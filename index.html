@@ -96,6 +96,7 @@ main { padding: 22px 0 60px; }
 .modal-body a { color: var(--blue); text-decoration: none; border-bottom: 1px solid #BFDBFE; }
 .modal-body a:hover { border-bottom-color: var(--blue); }
 .modal-body .src { font-size: 12.5px; white-space: nowrap; }
+mark { background: #FEF08A; color: inherit; padding: 0 1px; border-radius: 3px; }
 footer { text-align: center; color: var(--muted); font-size: 12px; padding: 20px; }
 @media (max-width: 640px) {
   .grid { grid-template-columns: 1fr; }
@@ -110,7 +111,7 @@ footer { text-align: center; color: var(--muted); font-size: 12px; padding: 20px
     <p class="sub" id="subline">加载中…</p>
     <div class="cats" id="cats"></div>
     <div class="toolbar">
-      <input id="q" type="search" placeholder="搜索标题或预览…">
+      <input id="q" type="search" placeholder="全文搜索：标题、正文、摘要…">
       <span id="count"></span>
     </div>
   </div>
@@ -135,7 +136,7 @@ footer { text-align: center; color: var(--muted); font-size: 12px; padding: 20px
 
 <script>
 const TYPES = ["观察与思考","产业动态","金融日课","统计雷达","报告日历","文献概览"];
-const state = { cards: [], current: "全部", q: "", shown: 0, detailCache: {} };
+const state = { cards: [], current: "全部", q: "", shown: 0, detailCache: {}, searchIdx: null };
 
 function escapeHtml(s) {
   return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
@@ -185,9 +186,32 @@ function filtered() {
   if (state.current !== "全部") list = list.filter(c => c.type === state.current);
   if (state.q) {
     const q = state.q.toLowerCase();
-    list = list.filter(c => (c.title + " " + c.preview).toLowerCase().indexOf(q) !== -1);
+    list = list.filter(function (c) {
+      const hay = (state.searchIdx && state.searchIdx.get(c.id)) || (c.title + " " + c.preview);
+      return hay.toLowerCase().indexOf(q) !== -1;
+    });
   }
   return list;
+}
+async function ensureSearch() {
+  if (state.searchIdx) return state.searchIdx;
+  const r = await fetch("data/search.json");
+  const j = await r.json();
+  state.searchIdx = new Map(j.cards.map(function (c) { return [c.id, c.text]; }));
+  return state.searchIdx;
+}
+function snippet(c) {
+  const text = (state.searchIdx && state.searchIdx.get(c.id)) || c.preview || "";
+  const q = state.q.toLowerCase();
+  const pos = text.toLowerCase().indexOf(q);
+  if (pos === -1) return escapeHtml(c.preview);
+  const start = Math.max(0, pos - 40);
+  const end = Math.min(text.length, pos + q.length + 90);
+  const snip = (start > 0 ? "…" : "") + text.slice(start, end) + (end < text.length ? "…" : "");
+  if (/[&<>"']/.test(q)) return escapeHtml(snip);
+  const esc = escapeHtml(snip);
+  const re = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi");
+  return esc.replace(re, function (m) { return "<mark>" + m + "</mark>"; });
 }
 function renderGrid() {
   const list = filtered();
@@ -209,7 +233,7 @@ function renderGrid() {
     el.className = "card";
     el.innerHTML = '<div class="top">' + badgeHtml(c.type) + '<span class="date">' + c.date + '</span></div>' +
       '<h3>' + escapeHtml(c.title) + '</h3>' +
-      '<div class="prev">' + escapeHtml(c.preview) + '</div>' +
+      '<div class="prev">' + (state.q ? snippet(c) : escapeHtml(c.preview)) + '</div>' +
       '<div class="foot"><span>查看全文 ↗</span><span class="n">' + (c.n_links > 0 ? c.n_links + " 个原文链接" : "") + '</span></div>';
     el.onclick = function () { openModal(c); };
     grid.appendChild(el);
@@ -241,10 +265,17 @@ function closeModal() {
 document.getElementById("m-close").onclick = closeModal;
 document.getElementById("modal").addEventListener("click", function (e) { if (e.target === this) closeModal(); });
 document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeModal(); });
+let qTimer = null;
 document.getElementById("q").addEventListener("input", function (e) {
-  state.q = e.target.value.trim(); state.shown = 0;
-  document.getElementById("grid").innerHTML = "";
-  renderGrid();
+  const v = e.target.value.trim();
+  clearTimeout(qTimer);
+  qTimer = setTimeout(async function () {
+    state.q = v;
+    if (v) { try { await ensureSearch(); } catch (err) {} }
+    state.shown = 0;
+    document.getElementById("grid").innerHTML = "";
+    renderGrid();
+  }, 220);
 });
 document.getElementById("more").onclick = function () { renderGrid(); };
 
