@@ -3,6 +3,672 @@
   {
    "blocks": [
     {
+     "k": "h",
+     "t": "欧盟政策 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "速卖通提出纠正措施以终止违反《数字服务法》的行为。",
+     "t": "[欧盟委员会数字战略] 速卖通概述终止违反《数字服务法》行为的纠正措施（AliExpress outlines corrective measures to terminate breaches of the Digital Services Act）",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act"
+    },
+    {
+     "k": "item",
+     "sub": "发布《数字服务法》下可信举报者相关指南。",
+     "t": "[欧盟委员会数字战略] 《数字服务法》下可信举报者指南（Guidelines on trusted flaggers under the Digital Services Act）",
+     "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·能源 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "能源部拨款7000万美元用于重建关键矿产劳动力。",
+     "t": "[美国能源部] 能源部拨款7000万美元重建美国关键矿产劳动力（Energy Department Awards $70 Million to Rebuild America’s Critical Minerals Workforce）",
+     "url": "https://www.energy.gov/articles/energy-department-awards-70-million-rebuild-americas-critical-minerals-workforce"
+    },
+    {
+     "k": "item",
+     "sub": "能源部向Fervo Energy提供43亿美元贷款支持增强型地热项目。",
+     "t": "[美国能源部] 能源部宣布向Fervo Energy提供43亿美元贷款，用于全球最大增强型地热项目（Energy Department Announces $4.3 Billion Loan to Fervo Energy for the World’s Largest Enhanced Geothermal Project）",
+     "url": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (8)"
+    },
+    {
+     "k": "item",
+     "sub": "NIST启动项目以帮助辨别深度伪造与真实证据。",
+     "t": "[NIST] NIST启动帮助区分深度伪造与真实证据的工作（NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence）",
+     "url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence"
+    },
+    {
+     "k": "item",
+     "sub": "NASA领导层与克兰兹将讨论月球基地任务控制。",
+     "t": "[NASA] NASA领导层与吉恩·克兰兹将讨论月球基地任务控制（NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control）",
+     "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/"
+    },
+    {
+     "k": "item",
+     "sub": "好奇号记录片状岩层与零星深色卵石。",
+     "t": "[NASA] 好奇号博客，第5097–5103火星日：片状层与零星深色卵石（Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles）",
+     "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/"
+    },
+    {
+     "k": "item",
+     "sub": "展示北煤袋星云的天文图像。",
+     "t": "[NASA] 北煤袋星云（Northern Coalsack Nebula）",
+     "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA更新探索架构以与太空政策保持一致。",
+     "t": "[NASA] NASA更新探索架构以契合太空政策（NASA Updates Exploration Architecture to Align with Space Policy）",
+     "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
+    },
+    {
+     "k": "item",
+     "sub": "天文每日一图展示冬季核桃树间的双子座流星雨。",
+     "t": "[NASA] APOD：2026年12月17日——冬季核桃树间的双子座流星雨（APOD: 2026 December 17 – Geminids Between Winter Walnut Trees）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"
+    },
+    {
+     "k": "item",
+     "sub": "DARPA Lift挑战赛提高奖励规模。",
+     "t": "[DARPA] DARPA Lift挑战赛加倍奖励（DARPA Lift Challenge doubles the stakes）",
+     "url": "https://www.darpa.mil/news/2026/lift-challenge-2-prizes"
+    },
+    {
+     "k": "item",
+     "sub": "介绍AMPED项目提升功率的进展。",
+     "t": "[DARPA] 用AMPED提升功率（Turning up the power with AMPED）",
+     "url": "https://www.darpa.mil/news/2026/turning-up-power-amped"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "提出通过智能体组合实现灵巧性泛化的方法。",
+     "t": "[HF精选] 数据集即政策：通过智能体组合泛化灵巧性（Dataset as Policy: Generalizing Dexterity through Agentic Composition）",
+     "url": "https://arxiv.org/abs/2612.14378"
+    },
+    {
+     "k": "item",
+     "sub": "Cardea研究机器人策略对想象的依赖程度。",
+     "t": "[HF精选] Cardea：学习机器人策略应多大程度依赖想象（Cardea: Learning How Much Robot Policies Should Rely on Imagination）",
+     "url": "https://arxiv.org/abs/2612.27229"
+    },
+    {
+     "k": "item",
+     "sub": "提出将视频基础模型作为潜在空间动作策略学习器。",
+     "t": "[HF精选] Cosmos-Latent-Policy：视频基础模型是潜在空间中的动作策略学习器（Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space）",
+     "url": "https://arxiv.org/abs/2612.23913"
+    },
+    {
+     "k": "item",
+     "sub": "提出对LLM多智能体分配系统公平性的轨迹级审计方法。",
+     "t": "[arXiv] [cs.AI] FAIR-ALLOC：反馈驱动LLM多智能体分配系统公平性的轨迹级审计（[cs.AI] FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems）",
+     "url": "http://arxiv.org/abs/2612.28372v1"
+    },
+    {
+     "k": "item",
+     "sub": "通过策略引导任务合成训练自我改进的搜索智能体。",
+     "t": "[arXiv] [cs.AI] 在能力前沿训练：通过策略引导任务合成实现自我改进的搜索智能体（[cs.AI] Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis）",
+     "url": "http://arxiv.org/abs/2612.28290v1"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (21)"
+    },
+    {
+     "k": "item",
+     "sub": "一份关于全球选举后情况的报告。",
+     "t": "[OpenAI] 全球选举后报告（Global post-election report）",
+     "url": "https://openai.com/index/global-post-election-report"
+    },
+    {
+     "k": "item",
+     "sub": "PerfectTed致力于让AI惠及所有人。",
+     "t": "[OpenAI] PerfectTed正在让AI成为每个人的优势（PerfectTed is making AI everyone’s advantage）",
+     "url": "https://openai.com/business/customer-stories/perfectted"
+    },
+    {
+     "k": "item",
+     "sub": "介绍德国电信如何把对话转化为连接体验。",
+     "t": "[OpenAI] 德国电信如何将对话转化为连接（How Deutsche Telekom turns conversation into connection）",
+     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+    },
+    {
+     "k": "item",
+     "sub": "Brex测试Daybreak以加速安全审查流程。",
+     "t": "[OpenAI] Brex如何测试Daybreak以加快安全审查（How Brex is testing Daybreak to speed up security reviews）",
+     "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+    },
+    {
+     "k": "item",
+     "sub": "探讨判断力泡沫现象。",
+     "t": "[OpenAI] 判断力泡沫（The judgement bubble）",
+     "url": "https://openai.com/index/the-judgement-bubble"
+    },
+    {
+     "k": "item",
+     "sub": "介绍动态怪异机器编程方法。",
+     "t": "[OpenAI] 动态怪异机器编程（Dynamic Weird Machine Programming）",
+     "url": "https://openai.com/index/dynamic-weird-machine-programming"
+    },
+    {
+     "k": "item",
+     "sub": "AI应用加速普及，但企业之间的差距同时扩大。",
+     "t": "[OpenAI] AI应用正在加速，企业间差距也在扩大（AI use is accelerating. So is the gap between companies.）",
+     "url": "https://openai.com/index/enterprise-ai-in-2027"
+    },
+    {
+     "k": "item",
+     "sub": "Meesho利用AI处理低风险拉取请求。",
+     "t": "[OpenAI] Meesho如何让AI清理低风险拉取请求（How Meesho lets AI clear low-risk pull requests）",
+     "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+    },
+    {
+     "k": "item",
+     "sub": "介绍Gemini Live 1与Duplex 1在自然对话方面的进展。",
+     "t": "[DeepMind] 以Gemini Live 1和Gemini Live Duplex 1推进自然对话前沿（Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1）",
+     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍Gemini Titanium在前沿网络防御中的应用。",
+     "t": "[DeepMind] 以Gemini Titanium推进前沿网络防御（Advancing frontier cyber defense with Gemini Titanium）",
+     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+    },
+    {
+     "k": "item",
+     "sub": "Lyria 4推动音乐生成向共同创作演进。",
+     "t": "[DeepMind] Lyria 4：将音乐生成演进为共同创作（Lyria 4: Evolving music generation into co-production）",
+     "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍Gemini 4如何助力科学家加快研究。",
+     "t": "[DeepMind] Gemini 4如何帮助科学家加速研究（How Gemini 4 is helping scientists accelerate their research）",
+     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍前沿决策模型Gemini Decision 2。",
+     "t": "[DeepMind] Gemini Decision 2：前沿决策模型（Gemini Decision 2: A frontier decision model）",
+     "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍面向生物医学的EmbeddingGemma嵌入模型。",
+     "t": "[GoogleAI] 推出面向生物医学的EmbeddingGemma（Introducing EmbeddingGemma for Biomedicine）",
+     "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+    },
+    {
+     "k": "item",
+     "sub": "新版Google财经iOS应用提供实时市场数据与即时洞察。",
+     "t": "[GoogleAI] 在iOS上试用新版Google财经应用，获取实时市场数据和即时洞察（Try the new Google Finance app on iOS for real-time market data and instant insights.）",
+     "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+    },
+    {
+     "k": "item",
+     "sub": "回顾2026年艺术家对创意工具的启示。",
+     "t": "[GoogleAI] 2026年艺术家教会我们关于创意工具的什么（What artists taught us about creative tools in 2026）",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍Gemini Titanium在前沿网络防御中的应用。",
+     "t": "[GoogleAI] 以Gemini Titanium推进前沿网络防御（Advancing frontier cyber defense with Gemini Titanium）",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+     "k": "item",
+     "sub": "Google Flow推出更实用的创意智能体。",
+     "t": "[GoogleAI] Google Flow中更有帮助的创意智能体（A more helpful creative agent in Google Flow）",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍Gemini 4如何助力科学家加快研究。",
+     "t": "[GoogleAI] Gemini 4如何帮助科学家加速研究（How Gemini 4 is helping scientists accelerate their research）",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    },
+    {
+     "k": "item",
+     "sub": "新数据揭示科学家使用AI的真实方式。",
+     "t": "[GoogleAI] 新数据显示科学家实际如何使用AI（How scientists really use AI, according to new data）",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+    },
+    {
+     "k": "item",
+     "sub": "总结6000万次AI交互带来的三点发现。",
+     "t": "[GoogleAI] 从6000万次AI交互中学到的三件事（3 things we learned from 60 million AI interactions）",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (40)"
+    },
+    {
+     "k": "item",
+     "sub": "纽约市拟调整亚马逊包裹配送规则，文章认为应审慎评估。",
+     "t": "[ITIF] 纽约市在改写亚马逊包裹配送方式前应三思（New York City Should Think Twice Before Rewriting How Amazon Delivers Packages）",
+     "url": "https://datainnovation.org/2026/12/new-york-city-should-think-twice-before-rewriting-how-amazon-delivers-packages/"
+    },
+    {
+     "k": "item",
+     "sub": "BBC资金审查可能给美国流媒体平台带来歧视性负担。",
+     "t": "[ITIF] BBC资金审查或对美国流媒体平台造成歧视性负担（The BBC Funding Review Could Impose a Discriminatory Burden on US Streaming Platforms）",
+     "url": "https://itif.org/publications/2026/12/16/bbc-funding-review-could-impose-discriminatory-burden-us-streaming-platforms/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍新兴技术观察站在2026年支持科技政策制定的四种方式。",
+     "t": "[CSET] 新兴技术观察站支持2026年科技政策制定的四种方式（4 Ways the Emerging Technology Observatory Supported Tech Policymaking in 2026）",
+     "url": "https://cset.georgetown.edu/article/4-ways-the-emerging-technology-observatory-supported-tech-policymaking-in-2026/"
+    },
+    {
+     "k": "item",
+     "sub": "专家表示特朗普在AI议题上面临中国与国会的双重压力。",
+     "t": "[CSET] 专家称特朗普在AI问题上“夹在中国与国会之间”（Trump ‘in the middle of China and Congress’ on AI issue, expert says）",
+     "url": "https://cset.georgetown.edu/article/trump-in-the-middle-of-china-and-congress-on-ai-issue-expert-says/"
+    },
+    {
+     "k": "item",
+     "sub": "CSET研究员布雷斯尼克就南亚和中亚议题在众议院小组委员会作证。",
+     "t": "[CSET] CSET研究员萨姆·布雷斯尼克在美国众议院外交事务委员会南亚和中亚小组委员会作证（CSET Research Fellow Sam Bresnick Testifies Before U.S. House Foreign Affairs Subcommittee on South and Central Asia）",
+     "url": "https://cset.georgetown.edu/article/cset-research-fellow-sam-bresnick-testifies-before-u-s-house-foreign-affairs-subcommittee-on-south-and-central-asia/"
+    },
+    {
+     "k": "item",
+     "sub": "文章呼吁谷歌让所有用户都能选择是否在搜索中使用AI。",
+     "t": "[EFF] 谷歌，别只停留在学校：让每个人都能选择搜索中的AI（Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.）",
+     "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search"
+    },
+    {
+     "k": "item",
+     "sub": "巴西通过一项关键法律，强化数字市场竞争监管。",
+     "t": "[EFF] 巴西通过关键法律加强数字竞争（Brazil Passes Crucial Law Stepping Up Digital Competition）",
+     "url": "https://www.eff.org/deeplinks/2026/12/brazil-passes-crucial-law-stepping-digital-competition"
+    },
+    {
+     "k": "item",
+     "sub": "加州法律要求为被监禁青少年提供技术使用机会。",
+     "t": "[EFF] 加州被监禁青少年需要依法获得技术使用机会（California’s Incarcerated Youth Need Access to Technology as Law Requires）",
+     "url": "https://www.eff.org/press/releases/californias-incarcerated-youth-need-access-technology-law-requires"
+    },
+    {
+     "k": "item",
+     "sub": "文章认为禁止密码学研究并不能提升安全性。",
+     "t": "[EFF] OpenAI和Anthropic的密码学研究禁令不会让我们更安全（Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer）",
+     "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer"
+    },
+    {
+     "k": "item",
+     "sub": "对5G测试平台与试验计划进行评估。",
+     "t": "[英国DSIT] 5G测试平台与试验计划评估（​​Evaluation of the 5G Testbeds and Trials programme​）",
+     "url": "https://www.gov.uk/government/publications/evaluation-of-the-5g-testbeds-and-trials-programme"
+    },
+    {
+     "k": "item",
+     "sub": "中国新锐时尚品牌正从本土走向全球竞争。",
+     "t": "[麦肯锡] 中国崛起的新锐时尚明星：从国内冠军到全球挑战者（China’s Rising Fashion Stars: From Domestic Champions to Global Challengers）",
+     "url": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers"
+    },
+    {
+     "k": "item",
+     "sub": "技术正在改变商业存款业务格局。",
+     "t": "[麦肯锡] 超越资产负债表：技术正在重塑商业存款（Beyond the balance sheet: Technology is reshaping commercial deposits）",
+     "url": "https://www.mckinsey.com/industries/financial-services/our-insights/beyond-the-balance-sheet-technology-is-reshaping-commercial-deposits"
+    },
+    {
+     "k": "item",
+     "sub": "探讨智能体现代化如何破解技术债务、推动AI规模化。",
+     "t": "[麦肯锡] 智能体现代化如何打破技术债务螺旋以规模化应用AI（How agentic modernization can break the tech-debt spiral to enable AI at scale）",
+     "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/how-agentic-modernization-can-break-the-tech-debt-spiral-to-enable-ai-at-scale"
+    },
+    {
+     "k": "item",
+     "sub": "分析AI数据中心电池储能的新经济逻辑。",
+     "t": "[麦肯锡] 超越备份：AI数据中心电池储能的新经济学（Beyond backup: The new economics of battery storage at AI data centers）",
+     "url": "https://www.mckinsey.com/industries/industrials/our-insights/beyond-backup-the-new-economics-of-battery-storage-at-ai-data-centers"
+    },
+    {
+     "k": "item",
+     "sub": "论述智能体与主数据管理相互依存的关系。",
+     "t": "[麦肯锡] 智能体需要主数据管理，主数据管理也需要智能体（Agents need master data management, and it needs them）",
+     "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them"
+    },
+    {
+     "k": "item",
+     "sub": "估算1980至2024年各群体成年人居住于持枪家庭的比例。",
+     "t": "[RAND研究报告] 1980–2024年各人口群体的枪支拥有情况：估算居住在持枪家庭中的成年人比例（Firearm Ownership Among Population Subgroups, 1980–2024: Estimating the Proportion of Adults Living in a Household with a Firearm）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4360-6.html"
+    },
+    {
+     "k": "item",
+     "sub": "基于美国青年面板，分析中学生数学辅导的可及性与看法。",
+     "t": "[RAND研究报告] 中学生获得数学辅导的机会与看法：美国青年面板的部分发现（Secondary Students’ Access to and Perceptions About Math Tutoring: Selected Findings from the American Youth Panel）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4742-6.html"
+    },
+    {
+     "k": "item",
+     "sub": "探讨实现AUKUS第二支柱成功的最优路径。",
+     "t": "[RAND研究报告] 探索AUKUS第二支柱成功的“最优路径”（Exploring the \"Optimal Pathway\" to AUKUS Pillar II Success）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA3536-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "快速综述文献，为英国2026年全国研究AI调查设计提供参考。",
+     "t": "[RAND研究报告] 绘制研究领域AI的图景：为英国2026年全国研究AI调查设计提供参考的快速文献综述（Mapping the terrain of AI in research: A rapid review of the literature to inform the design of the 2026 National AI in Research Survey in the UK）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5216-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "呈现英国2026年全国研究AI调查的主要结果。",
+     "t": "[RAND研究报告] 绘制研究领域AI的图景：英国2026年全国研究AI调查结果（Mapping the terrain of AI in research: Findings from the 2026 National AI in Research Survey in the UK）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5216-2.html"
+    },
+    {
+     "k": "item",
+     "sub": "综述州和地方教育政策中的兵役准备相关指标。",
+     "t": "[RAND研究报告] 州和地方教育政策中的兵役准备指标：学校问责体系、大学与职业准备框架及征兵人员准入政策综述（Indicators of Readiness for Military Service in State and Local Education Policies: A Review of School Accountability Systems, College and Career Readiness Frameworks, and Military Recruiter Access Policies）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4379-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "AI视频系统用于监测ICU患者的谵妄早期迹象。",
+     "t": "[斯坦福HAI] AI视频系统监测ICU患者谵妄早期迹象（AI-Enabled Video System Monitors ICU Patients for Early Signs of Delirium）",
+     "url": "https://hai.stanford.edu/news/ai-enabled-video-system-monitors-icu-patients-for-early-signs-of-delirium"
+    },
+    {
+     "k": "item",
+     "sub": "AI或大量进入州法院，但举证困难。",
+     "t": "[斯坦福HAI] AI可能正涌入州法院，但证明这一点是另一回事（AI Might Be Flooding State Court Houses, but Proving It Is Another Matter）",
+     "url": "https://hai.stanford.edu/news/ai-might-be-flooding-state-court-houses-but-proving-it-is-another-matter"
+    },
+    {
+     "k": "item",
+     "sub": "Anthropic经济指数报告探讨潜在趋势。",
+     "t": "[Anthropic研究] Anthropic经济指数报告：暗流（Anthropic Economic Index report: Undercurrents）",
+     "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+    },
+    {
+     "k": "item",
+     "sub": "发布2026年12月的Anthropic经济指数数据。",
+     "t": "[Anthropic研究] Anthropic经济指数数据发布：2026年12月（Anthropic Economic Index data release: December 2026）",
+     "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
+    },
+    {
+     "k": "item",
+     "sub": "探讨利用地球AI等技术构建抵御疾病暴发的韧性。",
+     "t": "[GoogleResearch] 2026年12月16日 构建抵御疾病暴发的行星韧性 地球AI·通用科学·机器智能（December 16, 2026 Building planetary resilience against disease outbreaks Earth AI · General Science · Machine Intelligence）",
+     "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/"
+    },
+    {
+     "k": "item",
+     "sub": "Google Research年度回顾：大胆提问并加速突破。",
+     "t": "[GoogleResearch] 2026年12月15日 Google Research 2026：提出大胆问题，加速突破 算法与理论·生成式AI·机器智能·年度回顾（December 15, 2026 Google Research 2026: Asking bold questions, accelerating breakthroughs Algorithms & Theory · Generative AI · Machine Intelligence · Year in Review）",
+     "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/"
+    },
+    {
+     "k": "item",
+     "sub": "分析美澳经济关系的深度与广度。",
+     "t": "[CSIS] 不止是盟友：美澳经济关系（More Than Allies: The U.S.-Australia Economic Relationship）",
+     "url": "https://www.csis.org/analysis/more-allies-us-australia-economic-relationship"
+    },
+    {
+     "k": "item",
+     "sub": "解析委内瑞拉公共债务的复杂局面。",
+     "t": "[CSIS] 委内瑞拉公共债务的迷宫（The Labyrinth of the Venezuelan Public Debt）",
+     "url": "https://www.csis.org/analysis/labyrinth-venezuelan-public-debt"
+    },
+    {
+     "k": "item",
+     "sub": "以十七艘船为切入点分析俄罗斯北极LNG贸易瓶颈。",
+     "t": "[CSIS] 十七艘船：俄罗斯北极LNG贸易的咽喉点（Seventeen Ships: The Chokepoint in Russia’s Arctic LNG Trade）",
+     "url": "https://www.csis.org/analysis/seventeen-ships-chokepoint-russias-arctic-lng-trade"
+    },
+    {
+     "k": "item",
+     "sub": "探讨国会如何帮助NASA应对阿尔忒弥斯计划挑战。",
+     "t": "[CSIS] 国会能否帮助NASA应对阿尔忒弥斯挑战？（Can Congress Help NASA Navigate Artemis Challenges?）",
+     "url": "https://www.csis.org/analysis/can-congress-help-nasa-navigate-artemis-challenges"
+    },
+    {
+     "k": "item",
+     "sub": "展示能源转型劳动力发展项目并交流知识。",
+     "t": "[美国国家科学院] 能源转型的劳动力发展：项目展示与知识交流（Workforce Development for the Energy Transition: Project Showcase and Knowledge Exchange）",
+     "url": "https://www.nationalacademies.org/news/workforce-development-for-the-energy-transition-project-showcase-and-knowledge-exchange"
+    },
+    {
+     "k": "item",
+     "sub": "从经济学角度分析霍尔木兹局势的解决路径。",
+     "t": "[布鲁金斯] 超越重开霍尔木兹：解决的经济学（Beyond reopening Hormuz: The economics of resolution）",
+     "url": "https://www.brookings.edu/articles/beyond-reopening-hormuz-the-economics-of-resolution/"
+    },
+    {
+     "k": "item",
+     "sub": "解读国务院新全球卫生战略并提出优化建议。",
+     "t": "[布鲁金斯] 国务院新全球卫生战略：是什么，如何优化？（The State Department’s new global health strategy: What is it, and how can it be optimized?）",
+     "url": "https://www.brookings.edu/articles/the-state-departments-new-global-health-strategy-what-is-it-and-how-can-it-be-optimized/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨如何发挥家庭作用促进孟加拉国中学教育成功。",
+     "t": "[布鲁金斯] 将家庭作为促进孟加拉国中学成功的资产（Leveraging families as assets in promoting secondary school success in Bangladesh）",
+     "url": "https://www.brookings.edu/articles/leveraging-families-as-assets-in-promoting-secondary-school-success-in-bangladesh/"
+    },
+    {
+     "k": "item",
+     "sub": "反思全球经济治理中联系加深与分歧扩大的矛盾。",
+     "t": "[布鲁金斯] 联系更紧密，分歧更明显：反思全球经济治理（More connected, more divided: Rethinking global economic governance）",
+     "url": "https://www.brookings.edu/articles/more-connected-more-divided-rethinking-global-economic-governance/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨美欧应对俄罗斯影子战争的策略。",
+     "t": "[布鲁金斯] 美国和欧洲如何应对俄罗斯的影子战争？（How can the United States and Europe manage Russia’s shadow war?）",
+     "url": "https://www.brookings.edu/articles/how-can-the-united-states-and-europe-manage-russias-shadow-war/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨欧洲应对俄罗斯影子战争的回应方式。",
+     "t": "[布鲁金斯] 欧洲人应如何回应俄罗斯在欧洲的影子战争？（How should Europeans respond to Russia’s shadow war in Europe?）",
+     "url": "https://www.brookings.edu/articles/how-should-europeans-respond-to-russias-shadow-war-in-europe/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍女孩能动性研究背后的全球与本土网络。",
+     "t": "[布鲁金斯] 全球化的本土化，本土化的全球化：女孩能动性研究背后的网络（Globalizing the local, localizing the global: Inside the network behind girls’ agency research）",
+     "url": "https://www.brookings.edu/articles/globalizing-the-local-localizing-the-global-inside-the-network-behind-girls-agency-research/"
+    },
+    {
+     "k": "item",
+     "sub": "汇编支持幼儿照护与教育成本核算及融资的工具。",
+     "t": "[布鲁金斯] 从规划到交付：支持幼儿照护与教育成本核算和融资的工具目录（From planning to delivery: A catalog of tools to support the costing and financing of early childhood care and education）",
+     "url": "https://www.brookings.edu/articles/from-planning-to-delivery-a-catalog-of-tools-to-support-the-costing-and-financing-of-early-childhood-care-and-education/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "AI专栏第199期，主题为点燃火焰。",
+     "t": "[Zvi] AI #199：点燃火焰（AI #199: Lighting a Fire）",
+     "url": "https://thezvi.wordpress.com/2026/12/17/ai-199-lighting-a-fire/"
+    },
+    {
+     "k": "item",
+     "sub": "阿莫代伊对AI失准和生存性风险持淡化态度。",
+     "t": "[Zvi] 达里奥·阿莫代伊淡化失准与AI生存性风险（Dario Amodei Downplays Misalignment and Existential AI Risks）",
+     "url": "https://thezvi.wordpress.com/2026/12/16/dario-amodei-downplays-misalignment-and-existential-ai-risks/"
+    },
+    {
+     "k": "item",
+     "sub": "Astra 6.3获得广泛好评。",
+     "t": "[Zvi] 几乎人人都喜欢Astra 6.3（Almost Everybody Likes Astra 6.3）",
+     "url": "https://thezvi.wordpress.com/2026/12/15/almost-everybody-likes-astra-6-3/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (9)"
+    },
+    {
+     "k": "item",
+     "sub": "从架构视角分析企业在互补性创新生态系统中的作用。",
+     "t": "[Research Policy] 企业在互补性创新生态系统涌现中的作用——架构视角（The role of firms in the emergence of complementary innovation ecosystems — An architectural perspective）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105680"
+    },
+    {
+     "k": "item",
+     "sub": "探讨企业是否为稳定派息而牺牲创新。",
+     "t": "[Research Policy] 企业是否会牺牲创新以维持对机构投资者的稳定派息？（Do firms sacrifice innovation to maintain stable payouts to institutional investors?）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105683"
+    },
+    {
+     "k": "item",
+     "sub": "利用消费数据推导最优最高所得税和资本税率。",
+     "t": "[Journal of Political Economy] 利用消费数据推导最优最高所得税与资本税率（Using Consumption Data to Derive Optimal Top Income and Capital Tax Rates）",
+     "url": "https://doi.org/10.1086/743901"
+    },
+    {
+     "k": "item",
+     "sub": "研究高技能移民和离岸研发对企业动态的影响。",
+     "t": "[Review of Economic Studies] 高技能移民、离岸研发与企业动态（High-Skill Immigration, Offshore R&amp;D, and Firm Dynamics）",
+     "url": "https://doi.org/10.1093/restud/rdag138"
+    },
+    {
+     "k": "item",
+     "sub": "以美国航空业为例，用时刻表差异化衡量竞争。",
+     "t": "[The Journal of Industrial Economics] 通过时刻表差异化衡量竞争：来自美国航空业的证据（Measuring Competition Through Schedule Differentiation: Evidence From the <scp>US</scp> Airline Industry）",
+     "url": "https://doi.org/10.1111/joie.70056"
+    },
+    {
+     "k": "item",
+     "sub": "比较中美制药和作物生物技术登记设计对创新可测性的影响。",
+     "t": "[The Journal of Technology Transfer] 登记设计与创新管道的可测性：来自中国和美国制药与作物生物技术的证据（Registry design and the measurability of innovation pipelines: evidence from pharmaceuticals and crop biotechnology in China and the United States）",
+     "url": "https://doi.org/10.1007/s10961-026-10429-5"
+    },
+    {
+     "k": "item",
+     "sub": "研究新太空经济初创企业的商业模式转型与技术转移。",
+     "t": "[The Journal of Technology Transfer] 变革的重力：新太空经济初创企业的商业模式转型与技术转移（The gravity of change: business model pivots and technology transfer in new space economy startups）",
+     "url": "https://doi.org/10.1007/s10961-026-10430-y"
+    },
+    {
+     "k": "item",
+     "sub": "探讨区块链驱动微证书的创新成本。",
+     "t": "[The Journal of Technology Transfer] 创新的成本：区块链驱动的微证书（The costs of innovation: micro-credentials powered by blockchain）",
+     "url": "https://doi.org/10.1007/s10961-026-10424-w"
+    },
+    {
+     "k": "item",
+     "sub": "分析美国B型企业可持续认证、商标与专利信号组合的形成。",
+     "t": "[The Journal of Technology Transfer] 基于知识产权的信号组合的时间形成：美国B型企业的可持续认证、商标与专利（The temporal formation of IP-based signal portfolios: sustainability certification, trademarks, and patents among US B Corporations）",
+     "url": "https://doi.org/10.1007/s10961-026-10433-9"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨组织如何因管理者归责和防御性遵从导致AI过度依赖。",
+     "t": "[Management Science] 管理者归责与防御性遵从：组织如何造成人工智能过度依赖（Managerial Blame and Defensive Adherence: How Organizations Create Artificial Intelligence Overreliance）",
+     "url": "https://doi.org/10.1287/mnsc.2024.07861"
+    },
+    {
+     "k": "item",
+     "sub": "以音乐产业为例研究份额所有权与版权许可。",
+     "t": "[Management Science] 份额所有权与版权许可：来自音乐产业的证据（Fractional Ownership and Copyright Licensing: Evidence from the Music Industry）",
+     "url": "https://doi.org/10.1287/mnsc.2024.08410"
+    },
+    {
+     "k": "item",
+     "sub": "研究认证如何改变企业的技术搜索方向。",
+     "t": "[Academy of Management Journal] 审视下的创新：认证如何重新引导技术搜索（Innovation under Scrutiny: How Certifications Reorient Technological Search）",
+     "url": "https://doi.org/10.5465/amj.2024.0600"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (10)"
+    },
+    {
+     "k": "item",
+     "sub": "分析2000至2024年全球撤稿趋势及论文工厂、AI滥用等问题。",
+     "t": "[Scientometrics] 2000–2024年全球研究撤稿趋势：大规模撤稿、学科差异、领先国家，以及论文工厂、生成式AI滥用和受损同行评审的兴起（Global research retraction trends from 2000–2024: mass retractions, disciplinary disparities, leading countries, and the rise of paper mills, generative AI misuse, and compromised peer review）",
+     "url": "https://doi.org/10.1007/s11192-026-05937-y"
+    },
+    {
+     "k": "item",
+     "sub": "研究发现期刊命名方式与机构新闻稿中的期刊虚高现象相关。",
+     "t": "[Scientometrics] 期刊命名架构与机构新闻稿中的期刊虚高相关（Journal naming architecture is associated with venue inflation in institutional press releases）",
+     "url": "https://doi.org/10.1007/s11192-026-05936-z"
+    },
+    {
+     "k": "item",
+     "sub": "探讨公共资助研究中数据共享的社会规范。",
+     "t": "[Scientometrics] 公共资助研究中数据共享的社会规范（Social norms regarding data sharing in publicly funded research）",
+     "url": "https://doi.org/10.1007/s11192-026-05944-z"
+    },
+    {
+     "k": "item",
+     "sub": "评论分配边际与作者署名不平等趋势的研究。",
+     "t": "[Quantitative Science Studies] 分配的两个边际与作者署名不平等趋势：对Orhan、van Rossenberg和Bal（2026）的评论（Two margins of allocation and the trend in authorship inequality: Comment on Orhan, van Rossenberg, and Bal (2026)）",
+     "url": "https://doi.org/10.1162/qss.c.523"
+    },
+    {
+     "k": "item",
+     "sub": "探讨合著者量化贡献声明与文献计量计数方法。",
+     "t": "[Quantitative Science Studies] 合著者的量化贡献声明与科学出版物文献计量计数方法（Co-authors' quantified contribution claims to scientific publications and bibliometric counting methods）",
+     "url": "https://doi.org/10.1162/qss.a.530"
+    },
+    {
+     "k": "item",
+     "sub": "长期比较国家自然科学基金青年科学基金的分层资助与研究画像。",
+     "t": "[Journal of Informetrics] 分层资助与研究画像：中国国家自然科学基金青年科学基金的长期比较（Tiered funding and research profiles: A long-term comparison of the Young Scientists Fund of the National Natural Science Foundation of China）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101915"
+    },
+    {
+     "k": "item",
+     "sub": "研究发表时间线中与奖项相关的溢价现象。",
+     "t": "[Journal of Informetrics] 发表时间线中的奖项溢价（The prize premium in publishing timelines）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101914"
+    },
+    {
+     "k": "item",
+     "sub": "利用引文网络推断科学知识流动的隐藏结构。",
+     "t": "[Journal of Informetrics] 从引文网络推断科学知识流动的隐藏结构（Inferring the hidden structure of scientific knowledge flows from citation networks）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101920"
+    },
+    {
+     "k": "item",
+     "sub": "提出可解释深度学习框架DeepTimeCiteX分类引文轨迹。",
+     "t": "[Journal of Informetrics] DeepTimeCiteX：用于科学出版物引文轨迹分类的可解释深度学习框架（DeepTimeCiteX: An explainable deep learning framework for classification of citation trajectories of scientific publications）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101910"
+    },
+    {
+     "k": "item",
+     "sub": "克服数据偏差以准确预测计算蛋白质设计中的酶kcat变化。",
+     "t": "[Proceedings of the National Academy of Sciences] 克服系统性数据偏差，实现计算蛋白质设计中酶kcat倍数变化的准确预测（Overcoming systematic data biases enables accurate prediction of enzyme <i>k</i> <sub>cat</sub> fold changes for computational protein design）",
+     "url": "https://doi.org/10.1073/pnas.2625112123"
+    }
+   ],
+   "date": "2026-12-18",
+   "id": "产业动态/2026-12-18",
+   "title": "📰 每日简报 2026-12-18",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
      "k": "p",
      "t": "📅 报告日历 12月18日"
     },
