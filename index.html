@@ -195,6 +195,12 @@ function renderGrid() {
   const more = document.getElementById("more");
   const count = document.getElementById("count");
   count.textContent = "共 " + list.length + " 张卡片";
+  if (state.shown === 0) grid.innerHTML = "";
+  if (!list.length) {
+    grid.innerHTML = '<div class="empty">没有匹配的卡片</div>';
+    more.hidden = true;
+    return;
+  }
   if (state.shown >= list.length) { more.hidden = true; return; }
   const batch = list.slice(state.shown, state.shown + 30);
   state.shown += batch.length;
@@ -209,9 +215,6 @@ function renderGrid() {
     grid.appendChild(el);
   }
   more.hidden = state.shown >= list.length;
-  if (!list.length && state.shown === 0) {
-    grid.innerHTML = '<div class="empty">没有匹配的卡片</div>';
-  }
 }
 async function openModal(c) {
   let detail = state.detailCache[c.date];
