@@ -1,0 +1,568 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "政府法规·美国 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "对关键量子与半导体技术实施部分管制措施。",
+     "t": "[Commerce Department] 对关键量子和半导体技术实施某些管制（Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies）",
+     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "天文每日一图展示旋转太阳上的细丝结构。",
+     "t": "[NASA] APOD：2026年12月15日——旋转太阳上的细丝（APOD: 2026 December 15 – Filaments on the Rotating Sun）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/"
+    },
+    {
+     "k": "item",
+     "sub": "展示马加迪湖呈现的多种色彩。",
+     "t": "[NASA] 马加迪湖的多种色调（Many Shades of Lake Magadi）",
+     "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA邀请媒体参与波音星际客机发射报道。",
+     "t": "[NASA] NASA邀请媒体采访波音“星际客机”发射（NASA Invites Media to Boeing’s Starliner Launch）",
+     "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/"
+    },
+    {
+     "k": "item",
+     "sub": "展示朝相反方向旋转的气旋。",
+     "t": "[NASA] 反向旋转的气旋（Cyclones Spinning in Opposite Directions）",
+     "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍NASA数据到发现挑战赛。",
+     "t": "[NASA] NASA“数据到发现”挑战赛（NASA Data to Discovery Challenge）",
+     "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "提出Ego-MINT，从第一人称人类与机器人数据学习通用操作策略。",
+     "t": "[HF精选] Ego-MINT：从自我中心视角的人类与机器人数据中学习通用操作策略（Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data）",
+     "url": "https://arxiv.org/abs/2612.19892"
+    },
+    {
+     "k": "item",
+     "sub": "提出RSI-Audit，评估前沿智能体审计RL环境以支持递归自我改进。",
+     "t": "[arXiv] [cs.AI] RSI-Audit：衡量前沿智能体审计强化学习环境以实现递归自我改进（[cs.AI] RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement）",
+     "url": "http://arxiv.org/abs/2612.22670v1"
+    },
+    {
+     "k": "item",
+     "sub": "提出梯度引导平滑方法用于大模型安全防御。",
+     "t": "[arXiv] [cs.AI] 面向大模型安全防御的梯度引导平滑（[cs.AI] Gradient-Guided Smoothing for LLM Safety Defense）",
+     "url": "http://arxiv.org/abs/2612.22423v1"
+    },
+    {
+     "k": "item",
+     "sub": "基于生产智能体日志，研究大模型护栏可节省多少人工审批。",
+     "t": "[arXiv] [cs.CY] 一个大模型护栏能省下多少人工审批？基于生产智能体日志的案例研究（[cs.CY] How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs）",
+     "url": "http://arxiv.org/abs/2612.21585v1"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (9)"
+    },
+    {
+     "k": "item",
+     "sub": "OpenAI与NORAD合作，为追踪圣诞老人活动增添节日氛围。",
+     "t": "[OpenAI] OpenAI与北美防空司令部为“NORAD追踪圣诞老人”增添节日魔力（OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”）",
+     "url": "https://openai.com/index/norad-tracks-santa-2026"
+    },
+    {
+     "k": "item",
+     "sub": "介绍Skydive。",
+     "t": "[OpenAI] 认识Skydive（Meet Skydive）",
+     "url": "https://openai.com/index/meet-skydive"
+    },
+    {
+     "k": "item",
+     "sub": "探讨超级智能时代如何守护人类的理解能力。",
+     "t": "[OpenAI] 在超级智能时代守护人类理解力（Preserving human understanding in the age of superintelligence）",
+     "url": "https://openai.com/index/preserving-human-understanding"
+    },
+    {
+     "k": "item",
+     "sub": "探讨保险是否为解决问题的答案。",
+     "t": "[OpenAI] 保险是答案吗？（Is insurance the answer?）",
+     "url": "https://openai.com/index/is-insurance-the-answer"
+    },
+    {
+     "k": "item",
+     "sub": "介绍MIXI各团队使用Codex开发软件的方式。",
+     "t": "[OpenAI] MIXI各团队如何用Codex构建软件（How teams across MIXI build software with Codex）",
+     "url": "https://openai.com/business/customer-stories/mixi-codex"
+    },
+    {
+     "k": "item",
+     "sub": "讲述CodeRabbit一位设计师借助Codex将想法转化为软件。",
+     "t": "[OpenAI] 在CodeRabbit，一位设计师用Codex把想法变成软件（At CodeRabbit, a designer turns ideas into software with Codex）",
+     "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+    },
+    {
+     "k": "item",
+     "sub": "介绍Ollive AI用Decisions API和Codex管控智能体。",
+     "t": "[OpenAI] Ollive AI借助Decisions API和Codex约束智能体（Ollive AI keeps agents in check with the Decisions API and Codex）",
+     "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+    },
+    {
+     "k": "item",
+     "sub": "探讨AI模型不断进步背景下企业的投资方向。",
+     "t": "[NVIDIA] 当AI模型持续进步时，企业该投资什么？（What Should Companies Invest in When AI Models Keep Getting Better?）",
+     "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
+    },
+    {
+     "k": "item",
+     "sub": "研究发现小幅模型修改可去除AI拒绝行为，训练式防御仍有效。",
+     "t": "[微软研究院] 小规模模型修改可消除AI拒绝行为，但基于训练的防御仍然有效（Small model edits can remove AI refusal behavior, but a training-based defense persists）",
+     "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (20)"
+    },
+    {
+     "k": "item",
+     "sub": "对有关成瘾性设计的各项主张进行事实核查。",
+     "t": "[ITIF] 核查“成瘾性设计”的说法（Fact-Checking Claims of Addictive Design）",
+     "url": "https://itif.org/publications/2026/12/14/fact-checking-claims-of-addictive-design/"
+    },
+    {
+     "k": "item",
+     "sub": "ITIF新报告指出，监管成瘾性设计的行动快于科学证据积累。",
+     "t": "[ITIF] 新ITIF报告发现：监管“成瘾性设计”的努力超前于科学证据（Efforts to Regulate “Addictive Design” Outpace Scientific Evidence, New ITIF Report Finds）",
+     "url": "https://itif.org/publications/2026/12/14/efforts-to-regulate-addictive-design-outpace-scientific-evidence-new-itif-report-finds/"
+    },
+    {
+     "k": "item",
+     "sub": "2026年全球半导体出口额首次超过石油与天然气出口。",
+     "t": "[ITIF] 本周事实：2026年全球半导体出口首次超过石油和天然气出口（Fact of the Week: Global Semiconductor Exports Surpassed Oil and Gas Exports for the First Time in 2026）",
+     "url": "https://itif.org/publications/2026/12/14/global-semiconductor-exports-surpassed-oil-gas-exports-first-time/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍美洲栗的回归。",
+     "t": "[ITIF] 美洲栗的回归（The Return of the American Chestnut）",
+     "url": "https://itif.org/publications/2026/12/14/the-return-of-the-american-chestnut/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍一项用于防止英伟达AI芯片流入中国的一毫秒测试。",
+     "t": "[CSET] 旨在阻止英伟达AI芯片流入中国的一毫秒测试（The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China）",
+     "url": "https://cset.georgetown.edu/article/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china/"
+    },
+    {
+     "k": "item",
+     "sub": "报道警方调取Flock车牌识别数据，理由仅为“因为”。",
+     "t": "[EFF] 警察为何调取Flock车牌识别数据？“因为。”（Why Did the Cop Search the Flock ALPR Data? \"Because.\"）",
+     "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because"
+    },
+    {
+     "k": "item",
+     "sub": "EFF发布工具，帮助用户掌控AI。",
+     "t": "[EFF] EFF推出帮助人们掌控AI的工具（EFF Launches Tool to Help People Take Control of AI）",
+     "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai"
+    },
+    {
+     "k": "item",
+     "sub": "提供链接，帮助用户掌控AI概览功能。",
+     "t": "[EFF] 仅链接：让你掌控AI概览（Just the Links:  Giving You Control Over AI Overviews）",
+     "url": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews"
+    },
+    {
+     "k": "item",
+     "sub": "介绍澳大利亚公益领域安全开展AI试点的方法。",
+     "t": "[麦肯锡] 澳大利亚公益领域的AI：如何安全试点（AI in the Australian for-purpose sector: How to pilot safely）",
+     "url": "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely"
+    },
+    {
+     "k": "item",
+     "sub": "介绍Visma构建AI时代软件业务的实践。",
+     "t": "[麦肯锡] Visma如何打造面向AI时代的软件业务（How Visma is building a software business for the AI era）",
+     "url": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era"
+    },
+    {
+     "k": "item",
+     "sub": "Brian G. Donley医学博士谈激发使命感与拥抱创新。",
+     "t": "[麦肯锡] Brian G. Donley医学博士谈激发使命感与拥抱创新（Brian G. Donley, MD, on inspiring purpose and embracing innovation）",
+     "url": "https://www.mckinsey.com/industries/healthcare/our-insights/brian-g-donley-md-on-inspiring-purpose-and-embracing-innovation"
+    },
+    {
+     "k": "item",
+     "sub": "评估西弗吉尼亚州饮用水问题，提出可负担可及服务的启示。",
+     "t": "[RAND研究报告] 评估西弗吉尼亚州饮用水挑战与解决方案：面向可负担、可及服务的启示（Assessing Drinking Water Challenges and Solutions in West Virginia: Insights for Affordable, Accessible Services）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5401-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "斯坦福HAI通过2026年Hoffman-Yee资助支持AI项目。",
+     "t": "[斯坦福HAI] 斯坦福HAI以2026年Hoffman-Yee资助支持雄心勃勃的AI项目（Stanford HAI Backs Ambitious AI Projects with 2026 Hoffman-Yee Grants）",
+     "url": "https://hai.stanford.edu/news/stanford-hai-backs-ambitious-ai-projects-with-2026-hoffman-yee-grants"
+    },
+    {
+     "k": "item",
+     "sub": "讨论中国违背WTO承诺后的后续走向。",
+     "t": "[CSIS] 中国打破了其WTO承诺。接下来会怎样？（China Broke Its WTO Bargain. What Comes Next?）",
+     "url": "https://www.csis.org/analysis/china-broke-its-wto-bargain-what-comes-next"
+    },
+    {
+     "k": "item",
+     "sub": "分析西班牙右转对其外交政策的影响。",
+     "t": "[CSIS] 西班牙转向右翼。其外交政策如何？（Spain Turns Right. What About Its Foreign Policy?）",
+     "url": "https://www.csis.org/analysis/spain-turns-right-what-about-its-foreign-policy"
+    },
+    {
+     "k": "item",
+     "sub": "新国防预算扩大日本军备，同时暴露国内制约因素。",
+     "t": "[CSIS] 新国防预算扩大日本军备建设，但凸显国内制约（New Defense Budget Expands Japan’s Buildup but Highlights Domestic Constraints）",
+     "url": "https://www.csis.org/analysis/new-defense-budget-expands-japans-buildup-highlights-domestic-constraints"
+    },
+    {
+     "k": "item",
+     "sub": "探讨得克萨斯如何在保持独立的同时避免孤立。",
+     "t": "[CSIS] 为下一个得克萨斯奇迹提供动力：独立而不孤立（Powering the Next Texas Miracle: Independence Without Isolation）",
+     "url": "https://www.csis.org/analysis/powering-next-texas-miracle-independence-without-isolation"
+    },
+    {
+     "k": "item",
+     "sub": "论述新获权力的民主党人限制AI时应保持谨慎。",
+     "t": "[哈德逊研究所] 为何新获权力的民主党人应对限制AI保持谨慎（Why Newly Empowered Democrats Should Be Cautious about Limiting AI）",
+     "url": "https://www.hudson.org/technology/why-newly-empowered-democrats-should-be-cautious-about-limiting-ai-thomas-duesterberg"
+    },
+    {
+     "k": "item",
+     "sub": "持续追踪特朗普的关税与其他贸易行动。",
+     "t": "[布鲁金斯] 追踪特朗普的关税及其他贸易举措（Tracking Trump’s tariffs and other trade actions）",
+     "url": "https://www.brookings.edu/articles/tracking-trumps-tariffs-and-other-trade-actions/"
+    },
+    {
+     "k": "item",
+     "sub": "解释央行数字货币概念及美联储不能发行的原因。",
+     "t": "[布鲁金斯] 什么是央行数字货币（CBDC），美联储为何不能发行？（What is a central bank digital currency (CBDC), and why can’t the Fed issue one?）",
+     "url": "https://www.brookings.edu/articles/what-is-a-central-bank-digital-currency-cbdc-and-why-cant-the-fed-issue-one/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "发布Astra 6.3系统卡。",
+     "t": "[Zvi] Astra 6.3：系统卡（Astra 6.3: The System Card）",
+     "url": "https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "研究分配性谈判中智能体选择与信念极化的关系。",
+     "t": "[Management Science] 分配性谈判中的智能体选择与信念极化（Agent Selection and Belief Polarization in Distributive Bargaining）",
+     "url": "https://doi.org/10.1287/mnsc.2024.05539"
+    },
+    {
+     "k": "item",
+     "sub": "以准自然实验证据研究非营利组织董事会作为政治联系平台。",
+     "t": "[Management Science] 非营利组织董事会作为政治联系平台：来自准自然实验的证据（Nonprofit Organization Boards as Platforms for Political Connections: Evidence from a Quasi-Natural Experiment）",
+     "url": "https://doi.org/10.1287/mnsc.2023.03103"
+    },
+    {
+     "k": "item",
+     "sub": "探讨禁止AI生成内容能否挽救用户生成问答平台。",
+     "t": "[Management Science] 禁止AI生成内容能否拯救用户生成问答平台？（Can Banning AI-Generated Content Save User-Generated Q&amp;A Platforms?）",
+     "url": "https://doi.org/10.1287/mnsc.2024.05263"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "用动态主题建模梳理《思想与价值》七十年的哥伦比亚哲学。",
+     "t": "[Scientometrics] 绘制哥伦比亚七十年哲学图景：《思想与价值》的动态主题建模（Mapping seven decades of philosophy in Colombia: dynamic topic modeling of Ideas y Valores）",
+     "url": "https://doi.org/10.1007/s11192-026-05908-3"
+    },
+    {
+     "k": "item",
+     "sub": "以医学期刊为例，分析新冠研究对文献计量指标的颠覆性影响。",
+     "t": "[Scientometrics] 新冠疫情研究对文献计量指标的颠覆性影响：以医学期刊为例（The disruptive impact of Covid-19 research on bibliometric indicators: the case of medical journals）",
+     "url": "https://doi.org/10.1007/s11192-026-05924-3"
+    },
+    {
+     "k": "item",
+     "sub": "研究单方面免签政策如何促进中国国际科研合作。",
+     "t": "[Scientometrics] 合作通行证：单方面免签政策如何促进中国国际科研合作（Passport to collaboration: how unilateral visa-free policies foster China’s international scientific collaboration）",
+     "url": "https://doi.org/10.1007/s11192-026-05918-1"
+    },
+    {
+     "k": "item",
+     "sub": "基于AI领域证据研究团队多样性与创新扩散的关系。",
+     "t": "[Journal of Informetrics] 团队多样性与创新扩散：来自AI领域的证据（Team diversity and innovation diffusion: Evidence from the AI domain）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101913"
+    },
+    {
+     "k": "item",
+     "sub": "研究BaCo2(AsO4)2中的场致一阶相变与相共存现象。",
+     "t": "[Proceedings of the National Academy of Sciences] Kitaev量子自旋液体候选材料BaCo2(AsO4)2中的场致一阶相变与相共存（Field-induced first-order transitions and phase coexistence in the Kitaev quantum spin liquid candidate BaCo <sub>2</sub> (AsO <sub>4</sub> ) <sub>2</sub>）",
+     "url": "https://doi.org/10.1073/pnas.2624244123"
+    }
+   ],
+   "date": "2026-12-15",
+   "id": "产业动态/2026-12-15",
+   "title": "📰 每日简报 2026-12-15",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📅 报告日历 12月15日"
+    },
+    {
+     "k": "p",
+     "t": "今天发布：\n无已预告的正式报告"
+    },
+    {
+     "k": "p",
+     "t": "明天发布：\n无已预告的正式报告"
+    },
+    {
+     "k": "p",
+     "t": "未来7天（仅列有明确日期预告）：\n1. 12月17日【经济合作与发展组织（OECD）】《欧洲职场中的女性与人工智能》（Women and AI in European workplaces）——50页政策论文，用欧洲职业的AI暴露度数据加7家德国企业案例，解释女性在工作中使用AI少于男性的组织成因，如许可限制、职业分隔、兼职人员培训时间不足，并建议按性别监测AI使用。\n链接 https://www.oecd.org/en/publications/women-and-ai-in-european-workplaces_bebbf316-en.html\n2. 12月17日【经济合作与发展组织（OECD）】《支持意大利能效与数字化投资：“转型5.0”税收抵免的评估证据》（Supporting Investment in Energy Efficiency and Digitalisation in Italy: Evidence from the Evaluation of the Transition 5.0 Tax Credit）——70页报告，评估意大利“转型5.0”税收抵免的设计与效果，对绿色与数字双重转型的财税激励有参考价值。\n链接 https://www.oecd.org/en/publications/supporting-investment-in-energy-efficiency-and-digitalisation-in-italy_8d03a19e-en.html"
+    },
+    {
+     "k": "p",
+     "t": "备注：OECD今天另有《衡量与理解区域全球价值链与外商直接投资》（173页）与《2026年就业与地方经济发展：全球贸易、地方就业》（165页，涉及汽车、电池、半导体等战略产业的区域就业机会）两份区域经济报告，明天另有《技能与培训的回报》（58页），均偏区域、就业与技能结构，未列入主表。牛津洞察《政府人工智能就绪指数2026》官方称12月发布，美国安全与新兴技术中心（CSET）《美中AI竞赛：通往通用人工智能的两条路径》仍标注“即将发布”，国际能源署《煤炭2026》按惯例于12月中旬出版，三者确切日期均待确认。补记：OECD《数字经济教育展望2026》（法文版，300页，生成式AI教学应用）已于12月14日发布，昨日日历未列。"
+    }
+   ],
+   "date": "2026-12-15",
+   "id": "报告日历/2026-12-15_Hermes_deepseek-v4-pro_报告日历",
+   "title": "报告日历 12月15日",
+   "type": "报告日历"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-12-15（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "「教育财政与教育经济学」"
+    },
+    {
+     "k": "p",
+     "t": "1. 《经济学季刊》（Quarterly Journal of Economics）｜中学补贴对技能、教育与劳动力市场结果的影响：来自加纳的实验证据\n英文标题：The Impact of Secondary School Subsidies on Skills, Education, and Labor Market Outcomes: Experimental Evidence from Ghana\n作者：Esther Duflo, Pascaline Dupas, Michael Kremer\n摘要：2008 年随机给约 2000 名考上中学却交不起学费的加纳学生三分之一发奖学金，追踪 15 年：获奖者毕业率 45%→73%、升大学 18%→25%，收入高 11%、进公共部门 12.6% 对 8.7%；幸福感按性别分化，女性更满意、男性反降。\n点评：Duflo、Kremer 15 年追踪 RCT，教育补贴长期回报与性别差异证据硬，可引用。\n链接：https://doi.org/10.1093/qje/qjag063"
+    },
+    {
+     "k": "p",
+     "t": "「公共经济学与财政政策」"
+    },
+    {
+     "k": "p",
+     "t": "2. 《美国国家科学院院刊》（Proceedings of the National Academy of Sciences, PNAS）｜纽约州北部的私人与公共食品援助使用动态\n英文标题：Private and public food assistance use dynamics in upstate New York\n作者：Christopher B. Barrett, John Hoddinott, Zixia Huang, Kelsey Schreiber 等\n摘要：纽约州北部六县 2018–21 年全量 SNAP 与私人食品救济用户的高频匹配行政数据发现：两体系基本并行，不到 12% 家庭同时用过；SNAP 覆盖家庭为私人网 2.4 倍，常先入 SNAP 再进食品银行；长期需求靠 SNAP、临时靠私人救济。\n点评：社会安全网公私双轨运行的高频行政数据证据，方法干净、口径清晰，公共经济学线可入库。\n链接：https://doi.org/10.1073/pnas.2633662123"
+    },
+    {
+     "k": "p",
+     "t": "「数字经济与 AI 经济」"
+    },
+    {
+     "k": "p",
+     "t": "3. 《管理科学》（Management Science）｜封禁 AI 生成内容能拯救用户问答平台吗？\n英文标题：Can Banning AI-Generated Content Save User-Generated Q&A Platforms?\n作者：Xiaoxiao Wang, Jinyang Zheng\n摘要：生成式 AI 冲击下问答社区纷纷封禁 AI 生成内容。作者用 Stack Exchange 分站分批次禁令的准自然实验加广义合成控制发现：封禁后答案量质双降、问题与解题同步下滑，因人类补位不足与跨边溢出，STEM 板块与低活跃用户受损最重。\n点评：反常识结论：封 AI 反而伤内容生态，与 AGI 治理、产业影响线对口，准实验方法可学。\n链接：https://doi.org/10.1287/mnsc.2024.05263"
+    },
+    {
+     "k": "p",
+     "t": "「科学学与科技统计」"
+    },
+    {
+     "k": "p",
+     "t": "4. 《科学计量学》（Scientometrics）｜合作\"通行证\"：单方面免签政策如何促进中国国际科研合作\n英文标题：Passport to collaboration: how unilateral visa-free policies foster China's international scientific collaboration\n作者：Songlin Cai, Xuan Liu, Xianwen Wang\n摘要：作者把中国分批次单方面免签当作准自然实验（15 个免签国、66 个对照国），用交错双重差分发现免签显著增加中外合著论文；机制靠航班连接改善与入境旅行增加，与会议合著存在替代；对地理距离远、科研能力弱的国家效果更强。\n点评：中国人才开放政策的因果评估，作者之一来自中国科协创新战略研究院，贴近科技人才与统计工作线。\n链接：https://doi.org/10.1007/s11192-026-05918-1"
+    },
+    {
+     "k": "p",
+     "t": "5. 《科学计量学》（Scientometrics）｜生物医学领域的\"专利—论文对\"识别：用文本嵌入消除姓名歧义\n英文标题：Patent–publication pairs in the biomedical sciences: reducing name ambiguities using text embeddings\n作者：Klaus Lippert, Konrad U. Förstner\n摘要：\"专利—论文对\"是成果转向应用的可测信号，但姓名匹配歧义大。作者用文本嵌入算两类文献相似度判重，比较 TF-IDF 到 LLM 嵌入五类模型，发现原始文本上 LLM 嵌入判别力最佳，经三种负对照验证，产出生物医学专利—论文对数据集。\n点评：LLM 嵌入用于科技统计实体匹配，专利—论文关联测度的现成方法素材，可直接借鉴。\n链接：https://doi.org/10.1007/s11192-026-05910-9"
+    },
+    {
+     "k": "p",
+     "t": "（NBER 工作论文本窗口无新条目。）"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    },
+    {
+     "k": "p",
+     "t": "注：今日素材管线曾故障（OneDrive 占位文件死锁致抓取脚本退出、NBER 官网源 403），已绕过修复并重抓，期刊部分完整。"
+    }
+   ],
+   "date": "2026-12-15",
+   "id": "文献概览/2026-12-15_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-12-15（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "CSIS报告全球产业政策支出军备竞赛中国六年最高5万亿美元"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年12月8日，美国战略与国际研究中心（CSIS，总部位于华盛顿的跨党派智库）发布由斯科特·肯尼迪（Scott Kennedy）与瑞安·费瑟斯顿（Ryan Featherston）主笔的《更多赤字：中国与他国的产业政策支出军备竞赛》（More Red Ink）。报告认为，中国凭借自身的大规模支出，诱导了一场全球性的产业政策支出军备竞赛，美国、日本、韩国等七个经济体正在加速追赶。为此，报告向美国提出的政策倡议，重点强调要采取高度定向的产业政策、推动各国支出透明化，而不是不加节制地全面加入竞赛。本文梳理报告核心观点，并从财政可持续、数据口径、政策节奏几个方面对我国产业政策评估提供重要借鉴。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）中国产业政策支出总量全球第一，2019—2024年累计支出上限估计达5万亿美元，约为美国的5倍。报告将直接补贴、税收优惠、低于市场利率的信贷、政府投资基金、政府采购、低价供地、国有企业信贷优势、债转股等八类工具纳入测算，按购买力平价口径估算，中国2019—2024年累计支出介于2.69万亿至5万亿美元之间，上限口径从2019年的6626亿美元增至2024年的9479亿美元。市场准入限制、本地含量要求、关税、汇率低估以及水电等要素低价未计入，报告称其上限估计仍偏保守。美国同期支出9896亿美元居第二，从2019年的98.9亿美元升至2024年的275.4亿美元。"
+    },
+    {
+     "k": "p",
+     "t": "（二）中国支出强度见顶回落，美日韩等七经济体加速跟进、差距明显收窄。按占国内生产总值比重衡量，中国产业政策支出2020年达到2.93%的峰值，2024年回落至2.48%，低于2019年的2.67%。美国2024年支出强度达到中国同期的64%，而2019年不足一半；韩国为58%，日本和台湾均约为53%。包括美国在内的七个经济体合计支出约2.1万亿美元，相当于中国上限口径的42%。报告据此判断，世界正在目睹一场产业政策支出军备竞赛（系报告用语）；肯尼迪在接受媒体访谈时称，如果各国不改弦更张，这场竞赛可能使相关经济体走向破产。"
+    },
+    {
+     "k": "p",
+     "t": "（三）中国支出结构由财政工具转向金融工具，背后是财政可持续性压力。直接财政支持占中国产业政策支出的比重从45.2%降至39.2%，低于市场利率的信贷、政府基金等金融工具比重从31.9%升至41.6%。报告称，中国财政赤字已逼近国内生产总值的8%至9%，产业政策机器不得不更多转向银行体系和资本市场融资。日本的台积电熊本厂与Rapidus项目、韩国220万亿韩元（约1669亿美元）的韩国新政及芯片与电池扶持、美国授权约2800亿美元的芯片与科学法案，均被报告视为对华跟进的代表性动作。"
+    },
+    {
+     "k": "p",
+     "t": "（四）报告主张美国不做全盘竞赛，转向高度定向的产业政策、支出透明化与关系管理。报告第七章以拥抱竞赛设问开篇，给出的政策建议集中在三条：采取高度定向的产业政策，聚焦关键技术与产业链环节；推动各国政府公开产业政策支出，以透明度约束竞赛升级；更有效地管理美国与盟友及中国的关系。报告同步发布产业政策支出计算器交互工具，供使用者自行设定假设生成估算。该报告系2022年《赤字》（Red Ink）的续作，由CSIS一般性经费资助。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）产业政策成本正从财政表内向金融系统转移，需同步防范财政与金融两端的风险累积。报告测算的中国金融工具占比上升与财政赤字走阔相互印证，提示在政策工具从补贴转向信贷、政府基金的过程中，要同步建立全周期绩效评估与退出机制，防止产业培育职能过度沉淀在银行体系和资本市场。"
+    },
+    {
+     "k": "p",
+     "t": "（二）美方已建立我国产业政策支出的全口径国际可比测度，并将其转化为对华施压与盟友动员的数据底座。5万亿美元上限估计经由美国媒体广泛传播，其口径包含国企信贷优势、低价要素等难以观测的项目。宜形成同一口径的自测能力，主动发布我国产业政策投入产出评估，掌握数据叙事的主动权。"
+    },
+    {
+     "k": "p",
+     "t": "（三）报告认可高度定向优于全盘竞赛，与我方聚焦关键领域、有进有退的政策逻辑存在相通之处，同时提示我国支出强度已过峰值、边际效应递减。后续政策宜从总量扩张转向堵点攻坚，并对七个经济体追赶带来的国际竞争格局变化保持跟踪。"
+    },
+    {
+     "k": "p",
+     "t": "来源：美国战略与国际研究中心，More Red Ink: The Industrial Policy Spending Arms Race by China and Others，2026年12月8日发布，https://www.csis.org/analysis/more-red-ink（已核实可访问）。"
+    }
+   ],
+   "date": "2026-12-15",
+   "id": "观察与思考/2026-12-15_Hermes_deepseek-v4-pro_CSIS报告全球产业政策支出军备竞赛中国六年最高5万亿美元",
+   "title": "CSIS报告全球产业政策支出军备竞赛中国六年最高5万亿美元",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "特习多拉尔晚宴聚焦贸易休战与稀土筹码1月10日双截止"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年12月15日晚（美东时间），美国总统特朗普与中国国家主席习近平在佛罗里达州特朗普国家多拉尔迈阿密高尔夫度假村举行小范围双边晚宴，地点即12月14日至15日二十国集团（G20）领导人峰会会场。白宫官员提前定调，晚宴不预期发布成果公告，议题围绕经贸关系定调与稀土等供应链展开，人工智能不作详细讨论。本文梳理会晤背景与关键变量，并从稀土管制传导精度、双重截止窗口、议程设置几个方面作要点评述。"
+    },
+    {
+     "k": "p",
+     "t": "一、事件要点"
+    },
+    {
+     "k": "p",
+     "t": "（一）年内第四次特习会晤以低预期开场，人工智能议题被白宫排除在详谈之外。据路透社报道，晚宴系对11月特朗普访深期间深圳午宴的回礼，属小型双边活动；白宫官员称会晤相当即兴、不预期发布公告，双方将继续为公平互惠的经贸关系定调，议题包括稀土等供应链。另据纽约时报援引金融时报报道，原定于G20期间举行的美中官方人工智能对话已陷入停滞。"
+    },
+    {
+     "k": "p",
+     "t": "（二）贸易休战2027年1月10日到期，续约与否是本次会晤最直接的可验证成果。特朗普近日已释放延长信号，北京尚未公开表态。"
+    },
+    {
+     "k": "p",
+     "t": "（三）稀土成为最尖锐的谈判筹码，价格裂口已达百倍级并传导至先进芯片制造端。纽约时报援引市场机构数据称，氧化钇在中国境外每公斤1100至1400美元，境内不足10美元，价差逾百倍；镝、铽价差达10至20倍；拟新增管制的铒在欧洲的价格一年上涨近6倍。日本村田制作所独家供应英伟达Blackwell芯片所需的高纯镝基电容器，中国对日镝出口中断已威胁其生产；同期中国10月对韩国单月出口镝40吨创纪录，对日收紧、对韩放松，显示管制工具的差异化使用。中国原计划2027年1月10日起对包括铒在内的另外五种稀土实施出口管制，已两度推迟，美国官员正施压中方再度延期。布鲁金斯学会研究员凯尔·陈（Kyle Chan）称，稀土供应近乎人工智能繁荣的总开关。"
+    },
+    {
+     "k": "p",
+     "t": "（四）芯片与量子管制摩擦同步升级，中国商务部就美方新规作出回应。美国商务部工业与安全局将大型氦制冷系统、Cryo-ECAD软件、超稳谐振腔、背面供电技术纳入全球出口许可的规则于12月15日生效；中国商务部新闻发言人12月14日至15日表示，将就美方量子与半导体新规全面评估影响，采取必要措施维护中方合法权益，敦促美方纠正错误做法。美国贸易代表格里尔13日在电视节目中表示，美国不会因报复威胁作出让步，人工智能核心技术领域就是要加以管制。"
+    },
+    {
+     "k": "p",
+     "t": "（五）多方预期晚宴以延续管控而非破局为目标。大西洋理事会专家阿利莎·钱加尼（Alisha Chhangani）预期，双方将延长贸易休战以维持各自在稀土问题上的筹码，但关税将保留；多数分析认为，会晤成果集中于管理分歧、防止失控。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）稀土管制的传导精度已从矿产贸易层延伸到器件制造层。美方先进人工智能芯片对单一来源高纯镝基电容器的依赖，使我国稀土管制可以直接冲击其旗舰产品生产节奏，杠杆效力可精确测算。在1月10日窗口内，加码、推迟或差异化对象国的每一种选择，本身就是可交易的筹码。"
+    },
+    {
+     "k": "p",
+     "t": "（二）1月10日构成贸易休战到期与稀土新规生效的双重截止日，是典型的拐点触发窗口。其后1月27日镓、锗、锑对美管制窗口相继接续，形成连续博弈节点，宜提前按续约加延期、破裂加加码两种情景准备数据与预案。"
+    },
+    {
+     "k": "p",
+     "t": "（三）白宫将人工智能排除在晚宴详谈之外，并不等于美方放松科技限制，而是行政口径上不把芯片议题放入双边交换。我方以商务部必要措施表态保持对称回应，宜同步利用多边场合推动人工智能合作议题化，对冲单边管制叙事。"
+    },
+    {
+     "k": "p",
+     "t": "来源：路透社（经香港英文虎报刊发）、纽约时报、联合早报2026年12月13日至15日报道，新华社2026年12月15日报道。链接：https://www.thestandard.com.hk/world/article/351213/Trump-to-host-Xi-for-dinner-at-end-of-G20-summit ，http://english.scio.gov.cn/pressroom/2026-12/15/content_118814411.html（均已核实可访问）。"
+    }
+   ],
+   "date": "2026-12-15",
+   "id": "观察与思考/2026-12-15_Hermes_deepseek-v4-pro_特习多拉尔晚宴聚焦贸易休战与稀土筹码1月10日双截止",
+   "title": "特习多拉尔晚宴聚焦贸易休战与稀土筹码1月10日双截止",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "【企业金融日课｜周二·续读日】2026年12月15日"
+    },
+    {
+     "k": "p",
+     "t": "续读目标：羲禾科技招股意向书（688815）。先补周一悬念的实锤：12月14日上交所《发行公告》定发行价88.70元每股（未超四数孰低值89.1009元），网下332家机构报价区间70.14至92.76元。按发行后总股本13018.9678万股计，市值约115.5亿元；88.70元对应2025年扣非前后孰低摊薄市盈率69.31倍，高于行业近一月平均静态市盈率、低于可比公司扣非后均值。实际募资约28.87亿元，超原拟18.3亿约10.6亿。明日（16日）申购、18日缴款。公告链接：http://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-15/688815_20261215_O2H8.pdf"
+    },
+    {
+     "k": "p",
+     "t": "风险因素（第41至45页）三读点：\n一、业绩可持续性：2023至2026上半年营收622.70万、7095.01万、46091.04万、56911.68万元；毛利率80.78%、50.75%、62.82%、59.24%，2026上半年因量产产品价格调整下滑；股权激励未来三年每年将计提4800.21万、6095.09万、5523.02万元费用。\n二、双集中：前五大客户占92.26%、第一大占55.55%且\"自研+外采\"；第一大供应商占90.08%；存货余额45万增至14599.26万元，2026上半年计提跌价2769.21万元。\n三、位势：中际旭创硅光芯片自研出货行业第一；NPO、CPO架构升级若掉队则份额被替代。"
+    },
+    {
+     "k": "p",
+     "t": "财务数据（第181、183、229页）四看点：2026上半年营收5.69亿、净利1.61亿、期末现金4.37亿、资产负债率7.30%、每股净资产12.12元；2026年1至9月营收11.77亿（+286.26%）、净利4.18亿（+247.50%）、扣非2.55亿（+499.86%）；同期经营现金流净额-5096.31万元（上年同期+4888.37万），系晶圆厂预付款项及产能保证金增加。"
+    },
+    {
+     "k": "p",
+     "t": "深挖两个：\n一、净利4.18亿对经营现金流-0.51亿，钱压在哪？沿现金流量表把净利润逐项调节到经营现金流，判断是扩产卡位还是需求错配。\n二、发行价88.70元比周一倒算的60元高近五成。用\"毛利率下行+第一大客户自研外采+第一大供应商90.08%\"三条，写未来三年利润乐观、中性、悲观三情景，各给毛利率与收入增速假设，再回答：发行价里有多少买的是\"确定性折价消失\"。"
+    },
+    {
+     "k": "p",
+     "t": "注：源站拦截自动下载，请用浏览器手动保存。"
+    }
+   ],
+   "date": "2026-12-15",
+   "id": "金融日课/2026-12-15_Hermes_deepseek-v4-pro_日课",
+   "title": "【企业金融日课｜周二·续读日】2026年12月15日",
+   "type": "金融日课"
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "美国政府·能源 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "美能源部宣布30亿美元贷款，强化夏威夷电网与能源安全。",
+     "t": "[美国能源部] 能源部宣布30亿美元贷款以增强夏威夷电网可靠性和能源安全（Energy Department Announces $3 Billion Loan to Strengthen Grid Reliability and Energy Security in Hawaii）",
+     "url": "https://www.energy.gov/articles/energy-department-announces-3-billion-loan-strengthen-grid-reliability-and-energy-security"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "NIST发布更新版超级智能风险管理框架草案并征询意见。",
+     "t": "[NIST] NIST起草更新版超级智能风险管理框架并征求公众意见（NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment）",
+     "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+    },
+    {
+     "k": "item",
+     "sub": "NASA科学激活计划支持各年龄段年轻科学家的成长。",
+     "t": "[NASA] NASA科学激活计划支持从幼儿园到终身的年轻科学家（NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life）",
+     "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA签订合同，为月球基地运输提供工程支持。",
+     "t": "[NASA] NASA授予月球基地运输工程支持合同（NASA Awards Moon Base Transportation Engineering Support Contract）",
+     "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA升级天气模型，提升数周至数月尺度的预报能力。",
+     "t": "[NASA] NASA升级未来数周至数月天气预报模型（NASA Upgrades Weather Models for Weeks, Months Ahead）",
+     "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA邀请媒体采访Artemis III短堆加注测试。",
+     "t": "[NASA] NASA邀请媒体采访Artemis III短堆加注测试（NASA Invites Media to Artemis III Short Stack Tanking Test）",
+     "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/"
+    },
+    {
+     "k": "item",
+     "sub": "钱德拉X射线天文台确认一对破纪录的黑洞。",
+     "t": "[NASA] NASA钱德拉确认破纪录的黑洞对（NASA’s Chandra Confirms Record-Breaking Black Hole Pair）",
+     "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "提出机器人日常考试，评测日常工作中自我改进的机器人代理。",
+     "t": "[HF精选] 机器人日常考试：评测日常工作中自我改进的机器人使用代理（Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work）",
+     "url": "https://arxiv.org/abs/2612.15352"
+    },
+    {
+     "k": "item",
+     "sub": "提出免训练指令回写方法，引导冻结的视觉-语言-动作策略。",
+     "t": "[HF精选] 通过免训练指令回写引导冻结的视觉-语言-动作策略（Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back）",
+     "url": "https://arxiv.org/abs/2612.14234"
+    },
+    {
+     "k": "item",
+     "sub": "对说话人识别中的部分欺骗检测器开展跨域运行审计。",
+     "t": "[arXiv] [cs.AI] 部分欺骗检测器有多可信？面向说话人识别的跨域运行审计（[cs.AI] How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition）",
+     "url": "http://arxiv.org/abs/2612.15384v1"
+    },
+    {
+     "k": "item",
+     "sub": "提出机器人日常考试，评测日常工作中自我改进的机器人代理。",
+     "t": "[arXiv] [cs.AI] 机器人日常考试：评测日常工作中自我改进的机器人使用代理（[cs.AI] Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work）",
+     "url": "http://arxiv.org/abs/2612.15352v1"
+    },
+    {
+     "k": "item",
+     "sub": "构建AraEmpCont数据集，比较微调、RAG与混合LLM审查合同合规。",
+     "t": "[arXiv] [cs.CL] 沙特劳动法下阿拉伯语雇佣合同合规自动审查：AraEmpCont数据集及微调、RAG与混合LLM方法比较（[cs.CL] Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches）",
+     "url": "http://arxiv.org/abs/2612.14920v1"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "OpenAI与Moonshot合作，通过更早干预预防暴力相关伤害。",
+     "t": "[OpenAI] OpenAI与Moonshot合作引入更早干预以帮助预防暴力相关伤害（OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm）",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    },
+    {
+     "k": "item",
+     "sub": "介绍马自达与OpenAI借助Astra重塑汽车设计流程。",
+     "t": "[OpenAI] 马自达与OpenAI如何用Astra重新思考汽车设计（How Mazda and OpenAI are rethinking automotive design with Astra）",
+     "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+     "k": "item",
+     "sub": "文章探讨AI运行所消耗的水资源和电力规模。",
+     "t": "[OpenAI] AI到底用多少水和电？（How much water and electricity does AI use?）",
+     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    {
+     "k": "item",
+     "sub": "介绍如何在符合条件的编程代理中试用Google AI Ultra。",
+     "t": "[GoogleAI] 在符合条件的编程代理中试用Google AI Ultra套餐（Try your Google AI Ultra plan in eligible coding agents）",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+     "k": "item",
+     "sub": "团队正与政策制定者共同设计一款AI研究助手。",
+     "t": "[GoogleAI] 我们正为政策制定者共同设计一款AI研究助手（We’re co-designing an AI research assistant for policymakers.）",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (21)"
+    },
+    {
+     "k": "item",
+     "sub": "ITIF认为欧盟把AWS和Azure列为核心平台服务，会威胁欧洲AI发展。",
+     "t": "[ITIF] ITIF称欧盟将AWS和Azure定为核心平台服务威胁欧洲AI发展（EU’s Designation of AWS and Azure as Core Platform Services Threatens European AI Development, Says ITIF）",
+     "url": "https://itif.org/publications/2026/12/08/eus-designation-of-aws-azure-core-platform-services-threatens-european-ai-development-says-itif/"
+    },
+    {
+     "k": "item",
+     "sub": "ITIF指出英国青少年社媒禁令限制访问，但未让互联网更安全。",
+     "t": "[ITIF] ITIF称英国青少年社交媒体禁令限制访问却未提升网络安全（UK Youth Social Media Ban Restricts Access Without Making the Internet Safer, Says ITIF）",
+     "url": "https://itif.org/publications/2026/12/08/uk-youth-social-media-ban-restricts-access-without-making-the-internet-safer-says-itif/"
+    },
+    {
+     "k": "item",
+     "sub": "文章呼吁国会立即行动，恢复强有力的专利审查机制。",
+     "t": "[EFF] 国会现在可采取行动恢复强有力的专利审查（Congress Can Take Action Now To Restore Strong Patent Reviews）",
+     "url": "https://www.eff.org/deeplinks/2026/12/congress-can-take-action-now-restore-strong-patent-reviews"
+    },
+    {
+     "k": "item",
+     "sub": "EFF会刊本期聚焦新年年龄验证门槛相关议题。",
+     "t": "[EFF] 🔞 新年新年龄门槛 | EFFector 38.22（🔞 New Year, New Age Gates | EFFector 38.22）",
+     "url": "https://www.eff.org/deeplinks/2026/12/new-year-new-age-gates-effector-3822"
+    },
+    {
+     "k": "item",
+     "sub": "英国启动“英国FBI”，EFF等团体呼吁政府保障透明度。",
+     "t": "[EFF] EFF与11家民间团体敦促英国在设立“英国FBI”时保障透明度（EFF and 11 Civil Society Groups Urge Government to Protect Transparency as UK Launches “British FBI”）",
+     "url": "https://www.eff.org/deeplinks/2026/12/eff-and-11-civil-society-groups-urge-government-protect-transparency-uk-launches"
+    },
+    {
+     "k": "item",
+     "sub": "报告估算2024年英国数据中心容量情况。",
+     "t": "[英国DSIT] 数据中心容量估算：英国2024年（Estimate of Data Centre Capacity: Great Britain 2024）",
+     "url": "https://www.gov.uk/government/publications/estimate-of-data-centre-capacity-great-britain-2024"
+    },
+    {
+     "k": "item",
+     "sub": "探讨营销未来如何借助AI释放企业增长潜力。",
+     "t": "[麦肯锡] 营销的未来：用AI释放企业增长（The future of marketing: Unlocking enterprise growth with AI）",
+     "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai"
+    },
+    {
+     "k": "item",
+     "sub": "分析AI带来的商业价值及其引发的行业颠覆。",
+     "t": "[麦肯锡] AI带来的商业价值与颠覆（Business value and disruption from AI）",
+     "url": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai"
+    },
+    {
+     "k": "item",
+     "sub": "文章展望AI基础设施发展的下一阶段。",
+     "t": "[麦肯锡] AI基础设施的下一阶段（The next phase of AI infrastructure）",
+     "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-next-phase-of-ai-infrastructure"
+    },
+    {
+     "k": "item",
+     "sub": "文章列举中国旅游市场的十大新变化趋势。",
+     "t": "[麦肯锡] 别卖给昨天的游客：中国旅游的十大新变化（Don’t sell to yesterday’s tourist: Ten new shifts in Chinese travel）",
+     "url": "https://www.mckinsey.com/industries/travel/our-insights/dont-sell-to-yesterdays-tourist-ten-new-shifts-in-chinese-travel"
+    },
+    {
+     "k": "item",
+     "sub": "文章从政治经济学角度分析多智能体治理问题。",
+     "t": "[Anthropic研究] 多智能体治理的政治经济学（The political economy of multi-agent governance）",
+     "url": "https://www.anthropic.com/research/multi-agent-governance"
+    },
+    {
+     "k": "item",
+     "sub": "文章讨论弹药采购与2027财年国防预算的关系。",
+     "t": "[CNAS] 弹药采购与2027财年国防预算（Munitions Procurement and the Fiscal Year 2027 Defense Budget）",
+     "url": "https://www.cnas.org/publications/reports/munitions-procurement-and-the-fiscal-year-2027-defense-budget"
+    },
+    {
+     "k": "item",
+     "sub": "探讨生物学成本曲线，预测与实验培养皿相互印证。",
+     "t": "[CSIS] 生物学的下一条成本曲线：预测遇上培养皿（The Next Cost Curve in Biology: Predictions Meet Petri Dishes）",
+     "url": "https://www.csis.org/analysis/next-cost-curve-biology-predictions-meet-petri-dishes"
+    },
+    {
+     "k": "item",
+     "sub": "文章探讨如何增强澳大利亚在对抗环境下的国防保障。",
+     "t": "[CSIS] 增强澳大利亚在对抗环境中的国防保障能力（Enhancing Australia’s Defense Sustainment for Contested Environments）",
+     "url": "https://www.csis.org/analysis/enhancing-australias-defense-sustainment-contested-environments"
+    },
+    {
+     "k": "item",
+     "sub": "汇总2026年12月9日当周美国各州政策动态。",
+     "t": "[CSIS] 各州周报：2026年12月9日（States Weekly: December 9, 2026）",
+     "url": "https://www.csis.org/analysis/states-weekly-december-9-2026"
+    },
+    {
+     "k": "item",
+     "sub": "发布2026年12月趋势线通讯，梳理近期趋势。",
+     "t": "[CSIS] 2026年12月趋势线通讯（Trendlines December 2026 Newsletter）",
+     "url": "https://www.csis.org/analysis/trendlines-december-2026-newsletter"
+    },
+    {
+     "k": "item",
+     "sub": "文章指出AI已引发一种不易察觉的治理危机。",
+     "t": "[布鲁金斯] AI已造成隐形的治理危机（AI has created an invisible governance crisis）",
+     "url": "https://www.brookings.edu/articles/ai-has-created-an-invisible-governance-crisis/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍哈萨克斯坦以家校协作支持青少年学习与福祉。",
+     "t": "[布鲁金斯] 通过哈萨克斯坦家庭与学校协作支持青少年学习与福祉（Supporting youth learning and well-being through family and school collaboration in Kazakhstan）",
+     "url": "https://www.brookings.edu/articles/supporting-youth-learning-and-well-being-through-family-and-school-collaboration-in-kazakhstan/"
+    },
+    {
+     "k": "item",
+     "sub": "文章探讨关税政策不确定多变背景下如何追踪贸易。",
+     "t": "[布鲁金斯] 在不确定且多变的关税政策中追踪贸易（Tracking trade amid uncertain and changing tariff policies）",
+     "url": "https://www.brookings.edu/articles/tracking-trade-amid-uncertain-and-changing-tariff-policies/"
+    },
+    {
+     "k": "item",
+     "sub": "文章认为严格责任与强制保险或能提升AI安全性。",
+     "t": "[布鲁金斯] 对AI开发者实行严格责任和强制保险或可提升AI安全（Strict liability and mandatory insurance for AI developers could improve AI safety）",
+     "url": "https://www.brookings.edu/articles/strict-liability-and-mandatory-insurance-for-ai-developers-could-improve-ai-safety/"
+    },
+    {
+     "k": "item",
+     "sub": "TechTank播客对话《牛鞭算法》作者Kamau Bobb。",
+     "t": "[布鲁金斯] 对话《牛鞭算法》作者Kamau Bobb | TechTank播客（A conversation with author Kamau Bobb on ‘The Bullwhip’s Algorithm’ | The TechTank Podcast）",
+     "url": "https://www.brookings.edu/articles/a-conversation-with-author-kamau-bobb-on-the-bullwhips-algorithm-the-techtank-podcast/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "文章介绍Perplexity，并讨论如何把握技术前沿节奏。",
+     "t": "[Zvi] 探索Perplexity及如何把握前沿节奏（Exploring Perplexity and How to Pace the Frontier）",
+     "url": "https://thezvi.wordpress.com/2026/12/09/exploring-perplexity-and-how-to-pace-the-frontier/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "研究就业目标与企业动态之间的关系及增长承诺。",
+     "t": "[Review of Economic Studies] 承诺增长：就业目标与企业动态（Committing to Grow: Employment Targets and Firm Dynamics）",
+     "url": "https://doi.org/10.1093/restud/rdag137"
+    },
+    {
+     "k": "item",
+     "sub": "以执业护士为例，研究职业许可的更广泛影响。",
+     "t": "[Journal of Public Economics] 职业许可的更广泛影响：来自执业护士的证据（The broader effects of occupational licensing: evidence from nurse practitioners）",
+     "url": "https://doi.org/10.1016/j.jpubeco.2026.105834"
+    },
+    {
+     "k": "item",
+     "sub": "研究地缘政治风险暴露如何重塑企业从AI创造到应用的技术战略。",
+     "t": "[The Journal of Technology Transfer] 从AI创造到应用：地缘政治风险暴露如何重塑企业技术战略（From AI creation to application: how geopolitical risk exposure reshapes firms’ technological strategies）",
+     "url": "https://doi.org/10.1007/s10961-026-10422-y"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (9)"
+    },
+    {
+     "k": "item",
+     "sub": "提出EVIDENT方法，用于科学文献的证据抽取与校准图推理。",
+     "t": "[Scientometrics] EVIDENT：面向科学文献的证据驱动抽取与校准图推理（EVIDENT: evidence-driven extraction and calibrated graph reasoning for scientific literature）",
+     "url": "https://doi.org/10.1007/s11192-026-05920-7"
+    },
+    {
+     "k": "item",
+     "sub": "利用多智能体大语言模型识别研究论文中的跨学科整合。",
+     "t": "[Scientometrics] 用多智能体大语言模型识别研究论文中的跨学科整合（Identifying interdisciplinary integration in research articles with multi-agent large language models）",
+     "url": "https://doi.org/10.1007/s11192-026-05902-9"
+    },
+    {
+     "k": "item",
+     "sub": "提出引文轨迹异质性的预分类检验方法。",
+     "t": "[Scientometrics] 从信号到特征：引文轨迹异质性的预分类检验（From signal to signature: a pre-classification test of citation-trajectory heterogeneity）",
+     "url": "https://doi.org/10.1007/s11192-026-05919-0"
+    },
+    {
+     "k": "item",
+     "sub": "在代表性不足的研究体系中重建机构学术足迹并审计数据覆盖。",
+     "t": "[Scientometrics] 超越单一指数重建机构学术足迹：代表性不足研究体系中的OpenAlex恢复、隶属审计与Scopus来源覆盖（Reconstructing institutional scholarly footprints beyond a single index: OpenAlex recovery, affiliation auditing, and scopus Source coverage in an underrepresented research system）",
+     "url": "https://doi.org/10.1007/s11192-026-05913-6"
+    },
+    {
+     "k": "item",
+     "sub": "提出LLM增强的混合框架，用于专利计量前瞻的创新制度分类。",
+     "t": "[Scientometrics] LLM增强的创新制度分类：面向专利计量前瞻的混合框架（LLM-augmented innovation regime classification: a hybrid framework for patentometric foresight）",
+     "url": "https://doi.org/10.1007/s11192-026-05928-z"
+    },
+    {
+     "k": "item",
+     "sub": "提出整体压力指数方法，评估LLM引文情感分析在压力下的可靠性。",
+     "t": "[Scientometrics] 结构与语义压力下基于LLM的引文情感分析可靠性：面向科学计量推断的整体压力指数方法（Reliability of LLM-based citation sentiment analysis under structural and semantic pressure: a holistic pressure index approach for scientometric inference）",
+     "url": "https://doi.org/10.1007/s11192-026-05907-4"
+    },
+    {
+     "k": "item",
+     "sub": "介绍科学外交游戏如何帮助研究者应对日益复杂的世界。",
+     "t": "[Proceedings of the National Academy of Sciences] 科学外交游戏帮助研究者为日益复杂的世界做准备（Science diplomacy games help researchers prepare for an increasingly complex world）",
+     "url": "https://doi.org/10.1073/pnas.2641327123"
+    },
+    {
+     "k": "item",
+     "sub": "研究发现数字素养影响用户对情绪操纵性政治内容的参与。",
+     "t": "[Proceedings of the National Academy of Sciences] 数字素养改变社交媒体上对情绪操纵性政治内容的参与（Digital literacy alters engagement with emotionally manipulative political content on social media）",
+     "url": "https://doi.org/10.1073/pnas.2618942123"
+    },
+    {
+     "k": "item",
+     "sub": "探讨以适应性科学间网络融合原住民科学与社生态治理。",
+     "t": "[Proceedings of the National Academy of Sciences] 通过适应性科学间网络编织原住民科学与社会-生态治理（Weaving Indigenous sciences and social–ecological governance through adaptive interscientific networks）",
+     "url": "https://doi.org/10.1073/pnas.2620391123"
+    }
+   ],
+   "date": "2026-12-10",
+   "id": "产业动态/2026-12-10",
+   "title": "📰 每日简报 2026-12-10",
+   "type": "产业动态"
+  }
+ ]
+}

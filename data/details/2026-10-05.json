@@ -1,0 +1,86 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[斯坦福HAI] How AI Is Accelerating Scientific Discovery",
+     "url": "https://hai.stanford.edu/news/how-ai-is-accelerating-scientific-discovery"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CNAS] Superpowers and AGI",
+     "url": "https://www.cnas.org/publications/reports/superpowers-and-agi"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] GTR: Gated Token Recurrence for Efficient Dense Prediction",
+     "url": "https://arxiv.org/abs/2609.26590"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] National Economic Power Industry War Conference",
+     "url": "https://itif.org/events/2026/11/17/national-power-industry-war-conference/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Immigration and firm innovation: Evidence from Finnish manufacturing",
+     "url": "https://doi.org/10.1016/j.respol.2026.105603"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Public Economics] Escaping temporary traps? Evidence from age-based incentives to permanent employment",
+     "url": "https://doi.org/10.1016/j.jpubeco.2026.105758"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Informetrics] Active or silent? The spiral of silence in social bots",
+     "url": "https://doi.org/10.1016/j.joi.2026.101870"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Informetrics] Foreign co-affiliations and performance measurement of universities and the National Academy of Sciences of Ukraine, 2020–2023",
+     "url": "https://doi.org/10.1016/j.joi.2026.101853"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Informetrics] Understanding self-citation: A statistical and contextual analysis of bibliographic and in-text citation in Indonesian social sciences",
+     "url": "https://doi.org/10.1016/j.joi.2026.101866"
+    }
+   ],
+   "date": "2026-10-05",
+   "id": "产业动态/2026-10-05",
+   "title": "📰 每日简报 2026-10-05",
+   "type": "产业动态"
+  }
+ ]
+}

@@ -1,0 +1,682 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Healing Moral Injury Among Veterans: A Landscape Analysis of Community Organizations Providing Faith-Based Support",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4405-6.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] The Postwar Threat to Gulf Energy Infrastructure",
+     "url": "https://www.csis.org/analysis/postwar-threat-gulf-energy-infrastructure"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] The AI Export Dilemma",
+     "url": "https://www.csis.org/analysis/ai-export-dilemma"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] U.S. Foreign Economic Policy Needs a Quarterback",
+     "url": "https://www.csis.org/analysis/us-foreign-economic-policy-needs-quarterback"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] The Self-Reliance Dividend: The Imperative of Syrian Refugees’ Economic Inclusion",
+     "url": "https://www.csis.org/analysis/self-reliance-dividend-imperative-syrian-refugees-economic-inclusion"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] AutoSciBench: Autonomous Benchmark Generation for Evaluating Scientific Agents",
+     "url": "https://arxiv.org/abs/2610.05140"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Building Rome from a Single Image",
+     "url": "https://arxiv.org/abs/2610.08790"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] EVISKILL: Grounding Skill Evolution in Replayable Evidence",
+     "url": "https://arxiv.org/abs/2610.05030"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] DuoMatching: Joint-Marginal Distribution Matching for Few-Step Video Generation",
+     "url": "https://arxiv.org/abs/2610.03543"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents",
+     "url": "https://arxiv.org/abs/2610.01892"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Hiding Tool Latency in On-Device Cascaded Voice Agent through Speculative Execution",
+     "url": "https://arxiv.org/abs/2610.07641"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] DiVeR: Decision-Critical Verifier Learning for VLA Test-Time Scaling",
+     "url": "https://arxiv.org/abs/2610.04933"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Making LLMs Say What They Think: Measuring and Improving CoT-Interpretability Alignment",
+     "url": "https://arxiv.org/abs/2609.38972"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] ALIVE: Interaction-Aligned Object Insertion for First-Frame-Guided Video Editing",
+     "url": "https://arxiv.org/abs/2610.08779"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Harness Engineering for Software Engineering via Modular Executable Dev-Primitives",
+     "url": "https://arxiv.org/abs/2610.07832"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] HiPLEX: Hierarchical Policy Factorization for Full Duplex Speech Language Models",
+     "url": "https://arxiv.org/abs/2610.07727"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] UnAct: Gradient-Free Unlearning via Targeted Activation Intervention",
+     "url": "https://arxiv.org/abs/2610.04426"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] The AI Theorist reveals excitonic structure in α-RuCl_3",
+     "url": "https://arxiv.org/abs/2610.02417"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] SEER: Self-Evolving Event Reasoning and Retrieval for Time Series Forecasting",
+     "url": "https://arxiv.org/abs/2610.04109"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] LoGRA: Scaling LLM Reinforcement Learning with Low-Rank Gradient Sketches",
+     "url": "https://arxiv.org/abs/2610.06647"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] How Jump Trading is scaling quant research with ChatGPT",
+     "url": "https://openai.com/index/jump-trading"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Sharing AI progress in mathematics",
+     "url": "https://openai.com/index/sharing-ai-progress-in-mathematics"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Advancing computer use with Ironclad",
+     "url": "https://openai.com/index/advancing-computer-use-with-ironclad"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Atlassian and OpenAI expand partnership to turn enterprise knowledge into action",
+     "url": "https://openai.com/index/atlassian-partnership"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[DeepMind] EmbeddingGemma 2: an open, lightweight multimodal embedding model",
+     "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Why Telecom Operators Are Building Their AI Strategy on Open Models",
+     "url": "https://blogs.nvidia.com/blog/telecom-operators-open-models/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleResearch] October 6, 2026 Unlocking Earth AI’s planetary geospatial foundation models for global public health Earth AI · Global · Health & Bioscience",
+     "url": "https://research.google/blog/earth-ais-planetary-geospatial-foundation-models-for-global-public-health/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSET] Should We Track AI Chips?",
+     "url": "https://cset.georgetown.edu/article/should-we-track-ai-chips/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Trump’s ‘morally binding’ AI pact is not enough",
+     "url": "https://www.brookings.edu/articles/trumps-morally-binding-ai-pact-is-not-enough/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Still waters, rapid currents: Early labor market transformation under generative AI",
+     "url": "https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] Childhood and Education #21: Grades and Standards",
+     "url": "https://thezvi.wordpress.com/2026/10/06/childhood-and-education-21-grades-and-standards/"
+    },
+    {
+     "k": "h",
+     "t": "学术论文 (53)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] DepthWorld: 3D World Model for Robot Manipulation",
+     "url": "http://arxiv.org/abs/2610.08780v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] EgoLAP: Learning from Egocentric Human Data through Language-Action Reasoning",
+     "url": "http://arxiv.org/abs/2610.08726v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] HygieneRoboBench: Benchmarking Hygiene-Aware Planning for Household Robots",
+     "url": "http://arxiv.org/abs/2610.08642v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] A Swarm-Coordinated Multi-Robot System for Early Stress Detection in Agricultural Rows Using Multimodal Leaf Sensing",
+     "url": "http://arxiv.org/abs/2610.08603v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] How Learning Governs Unlearning across the Memorization-Generalization Spectrum",
+     "url": "http://arxiv.org/abs/2610.08577v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] RAG-PIBench: A Leakage-Aware Benchmark for Prompt-Injection Detection in Trustworthy RAG Systems",
+     "url": "http://arxiv.org/abs/2610.08571v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Latent space bias directions in LLMs capture confidence, not fairness",
+     "url": "http://arxiv.org/abs/2610.08559v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Systemization of Knowledge (SoK): Human-Centered AI Safety for Youth",
+     "url": "http://arxiv.org/abs/2610.08554v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] How High Is 0.6? Floors, Ceilings, and Headroom in Interpretability Probing",
+     "url": "http://arxiv.org/abs/2610.08544v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Micro Neural Policies for Safe Real-Time Robotic Control",
+     "url": "http://arxiv.org/abs/2610.08541v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Toward Alignment Scaling Laws: A Framework and First Preregistered Measurements",
+     "url": "http://arxiv.org/abs/2610.08540v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] From Shared Demand Patterns to Local Uncertainty: Probabilistic Load Forecasting by Mixing Compact Adaptations",
+     "url": "http://arxiv.org/abs/2610.08538v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] MedCORE: Criteria-Grounded Clinical Reasoning for Interpretable Medical Image Diagnosis",
+     "url": "http://arxiv.org/abs/2610.08528v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] X-OPM: Explainable Automatic Digital On-Chip Power Modeling for Enhanced Robustness",
+     "url": "http://arxiv.org/abs/2610.08502v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] MetaLearnNCA: Few-Shot Offline Meta-Learning via Interacting Neural Cellular Automata",
+     "url": "http://arxiv.org/abs/2610.08479v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Rethinking Cross-Tokenizer On-Policy Distillation: From Alignment Coverage to Supervision Reliability",
+     "url": "http://arxiv.org/abs/2610.08448v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Generative AI translations in high-stakes emergency messaging",
+     "url": "http://arxiv.org/abs/2610.08601v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] STRUCTURALCOST: A controlled reading time dataset for modeling human sentence processing difficulty",
+     "url": "http://arxiv.org/abs/2610.08208v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Align, Then Correct: Training-Free Two-Stage Low-Rank Compensation for Extremely Quantized Large Language Models",
+     "url": "http://arxiv.org/abs/2610.08164v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Making COMET Comparable Across Scripts: Diagnosis and Correction of Tokeniser-Induced Script Bias in Indic MT Evaluation",
+     "url": "http://arxiv.org/abs/2610.08159v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Pseudowords as probes: Large Language Models show little of the sublexical sensitivity that governs human pseudoword processing",
+     "url": "http://arxiv.org/abs/2610.07936v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Personalized Recommendations Without Inducing Congestion: Mitigating Disparities in the NYC High School Match",
+     "url": "http://arxiv.org/abs/2610.08275v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Building A Civic Tool for Community-Police Engagement to Adapt Neighborhood Policing",
+     "url": "http://arxiv.org/abs/2610.08212v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Frontstage Mediation Work: Invisible Work Bridging Gaps Between AI Decisions and User Expectations",
+     "url": "http://arxiv.org/abs/2610.08067v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Benchmarking System One Models in Online Moderation",
+     "url": "http://arxiv.org/abs/2610.07953v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Preparing an AI-Augmented SIEM for the EU Cyber Resilience Act: A Practitioner Case Study",
+     "url": "http://arxiv.org/abs/2610.07873v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Online Sign Language Interpretation System",
+     "url": "http://arxiv.org/abs/2610.07872v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] The Amplifier Effect: Human-Factor Risks of AI-Suggested Correlation and Auto-Propagation in Multi-Framework GRC Self-Assessment",
+     "url": "http://arxiv.org/abs/2610.07866v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] ES-Trace: Auditing Ethical-Sourcing Disclosure of Code Generation Models Beyond Model Cards",
+     "url": "http://arxiv.org/abs/2610.07762v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Detecting LLM-Assisted Vietnamese Writing via Keystrokes under Behavioral Manipulation",
+     "url": "http://arxiv.org/abs/2610.07700v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] From Algorithmic Marginalization to AI-Mediated Re-Centering: Can Culturally Grounded AI Bring Hakka Language and Culture Back into Mainstream Society?",
+     "url": "http://arxiv.org/abs/2610.07672v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Evaluating human-AI workflows for field research in viticulture",
+     "url": "http://arxiv.org/abs/2610.07669v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Not What a Child Expressed: Auditing the Sign-to-Text Safety Interface in Child-Facing AI",
+     "url": "http://arxiv.org/abs/2610.07519v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] From Written Response to Dialogue with AI: How Activity Format, Interaction Modality, and Language Impact Student Learning and Engagement",
+     "url": "http://arxiv.org/abs/2610.07483v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Can Power Draw Constrain Covert Compute? Limits of Analogue Verification for AI Governance",
+     "url": "http://arxiv.org/abs/2610.07476v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Auditable Claims about AI Agents",
+     "url": "http://arxiv.org/abs/2610.07459v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] When the Rule-Maker Runs the World Championship: Late Patches and Procedural Accountability in League of Legends",
+     "url": "http://arxiv.org/abs/2610.07427v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Simulating Strategies for Defense Against Brand-Targeted Online Disinformation",
+     "url": "http://arxiv.org/abs/2610.07407v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Redistributing Harm: Document Transition and the Limits of Trans Inclusion in India's Identity Systems",
+     "url": "http://arxiv.org/abs/2610.07343v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Can LLM-assisted regularization increase forecast accuracy for migration flows in low data regimes?",
+     "url": "http://arxiv.org/abs/2610.07208v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] JEV versus LLMs: Accuracy, Cost and Calibration on Seven Political Science Replications",
+     "url": "http://arxiv.org/abs/2610.06625v2"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] WPTokens: A Dataset for Studying the Regulation of Wikipedia",
+     "url": "http://arxiv.org/abs/2610.07108v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Ownership and Non-Neutral Technological Change: Evidence from China's State-Owned Enterprise Privatization",
+     "url": "http://arxiv.org/abs/2610.08729v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Scalable Nonparametric Demand Estimation in Differentiated Product Markets",
+     "url": "http://arxiv.org/abs/2610.08467v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Competition with a Common Purpose",
+     "url": "http://arxiv.org/abs/2610.08455v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Organizational Lifespan as Commitment: The Case of Foundations",
+     "url": "http://arxiv.org/abs/2610.08447v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] A Theory of Value Growth",
+     "url": "http://arxiv.org/abs/2610.08302v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Understanding Interfirm AI Talent Flow Networks through Online Professional Profiles",
+     "url": "http://arxiv.org/abs/2610.08264v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] The Noise Is the Signal: Correlated Sampling Error Is Rank-Informative for Proxy Metric Selection",
+     "url": "http://arxiv.org/abs/2610.08194v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] University as catalyst of public R&D expenditures? An empirical assessment on EU NUTS 3 regions",
+     "url": "http://arxiv.org/abs/2610.08004v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Configurations, not thresholds: the middle-income trap in the CEE members of the OECD",
+     "url": "http://arxiv.org/abs/2610.07974v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Optimal Retirement of European Fossil Fuel Power Plants and the Cost of Delay",
+     "url": "http://arxiv.org/abs/2610.07239v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Verified, not generated: expert-verified AI study materials and the distribution of learning gains in a university course",
+     "url": "http://arxiv.org/abs/2610.07097v1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Science and Public Policy] Diagnosing systemic failures in national innovation systems: a coupled functional–structural analysis of Iran’s NIS",
+     "url": "https://doi.org/10.1093/scipol/scag068"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Management Science] Trading Off Business and Family Investments: Evidence from U.S. Entrepreneurial Households",
+     "url": "https://doi.org/10.1287/mnsc.2024.04789"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Management Science] Money Creation for Crypto Space: Stablecoins or Central Bank Digital Currencies?",
+     "url": "https://doi.org/10.1287/mnsc.2024.08420"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Informetrics] A revised disruption index considering detailed citation information: Enhancing noise resistance and differentiation",
+     "url": "https://doi.org/10.1016/j.joi.2026.101884"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Selective sparsity–enhanced synchronization in disordered semiconductor laser networks",
+     "url": "https://doi.org/10.1073/pnas.2612387123"
+    }
+   ],
+   "date": "2026-10-07",
+   "id": "产业动态/2026-10-07",
+   "title": "📰 每日简报 2026-10-07",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-10-07（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "教育财政\n1. Management Science | Trading Off Business and Family Investments: Evidence from U.S. Entrepreneurial Households\n作者：Olivia S. Kim\n点评：RDD 显示孩子满 18 岁上大学后创业家庭收缩企业规模，每 1 美元教育支出挤出 2.26 美元企业投资，盈利效率不变，高负债家庭最明显。\n链接：https://doi.org/10.1287/mnsc.2024.04789"
+    },
+    {
+     "k": "p",
+     "t": "公共经济学与财政政策\n2. Review of Economic Studies | The Marginal Propensity to Hire\n作者：Davide Melcangi\n点评：英国营业税重估的准自然实验测得企业边际雇佣倾向 39 便士/英镑，小企业和高杠杆企业最敏感，据此测算财政转移给企业的总量效应。\n链接：https://doi.org/10.1093/restud/rdag111"
+    },
+    {
+     "k": "p",
+     "t": "创新与科技政策\n3. Science and Public Policy | Diagnosing systemic failures in national innovation systems: a coupled functional–structural analysis of Iran's NIS\n作者：Ali Shirzadegan, Mostafa Safdari Ranjbar, Parisa Alizadeh\n点评：功能-结构耦合框架诊断伊朗创新体系：焦点组梳理 12 个功能域共 223 项系统失灵，制度学习被识别为跨层元机制，方法可移植国别 NIS 诊断。\n链接：https://doi.org/10.1093/scipol/scag068"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-10-07",
+   "id": "文献概览/2026-10-07_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-10-07（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "RAND汇总26场AI失控推演：识别、处置与归责三类能力均告缺失"
+    },
+    {
+     "k": "p",
+     "t": "2026年10月5日，兰德公司发布研究报告《无限潜能——五个场景下人工智能失控问题的洞察》（Infinite Potential，RR-A4767-3，29页）。报告汇总2025年6月至2026年2月间举行的26场情景桌面推演，覆盖商业与公民社会、网络突袭、欧洲能源、朝鲜半岛能源地缘政治、远程控制五个场景；每场推演有10至16名参与者、时长约两小时。报告提炼出五项关键问题：政府难以及时识别判读失控事件、缺乏可靠隔离关停手段、缺乏跨政府沟通协调渠道、难以维持社会连续性与公众信任、归责威慑与升级决策缺乏依据。总体判断：各国对人工智能失控的准备工作普遍有限，但多数补救措施现在即可着手。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点\n（一）识别失控比确定责任更难，现有归因机制远慢于危机节奏。五类场景的共同难题不是谁发动了攻击，而是攻击背后是否还有人类在控制。玩家缺乏判定人工智能自主运行的指标与框架，现有网络监测难以区分人工智能失控与常规网络攻击、系统故障或人为行动；欧盟层面没有任何机构有权实时评估，现有六周以上的归因周期对危机决策而言太慢。\n（二）各国缺乏实际停用或隔离失控系统的技术手段与法律授权。分布式部署使断电断网等措施是否有效存疑，用于监控失控系统的工具本身也可能被攻破；法律层面，没有任何法律能强制召回机器人或人工智能系统。报告建议预先绘制关键人工智能基础设施与依赖关系图，并以美国国防生产法为参照明确紧急干预权限。\n（三）失控危机需要新的沟通渠道，包括对手之间的。多场推演提出建立中美之间类似核热线的人工智能应急沟通线，把对话框架从相互指责转向共同脆弱性；台湾反无人机系统误杀中国水兵的场景显示，缺乏预设沟通渠道会使意外事件被解读为蓄意升级。\n（四）社会连续性与公众信任是危机响应的组成部分而非事后事项。玩家呼吁建立不依赖互联网的备份通信、模拟系统与人工接管能力，担心人工智能深度嵌入后人工操作技能流失；公共沟通预案与社区韧性预案被列为与国家层面响应同等重要的能力。\n（五）归责、威慑与升级的逻辑需要重写。如果一方失控的人工智能造成损害，报复会惩罚一个同样受害且其合作对控制危机不可或缺的国家；部分玩家主张以轻率部署为问责基础，即部署未经充分测试的系统本身就构成责任。这些原则之争缺乏国际法依据，是先于操作预案的谈判议题。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示\n（一）人工智能安全的政策重心正从实验室的对齐研究转向危机管理体制建设。报告列出的监测、检测、评估归因、隔离关停、跨政府沟通、连续性保障等能力清单，绝大多数属于组织与制度建设而非模型技术改进；这提示各国人工智能安全投入结构需要向应急体制扩展，中国亦需提前布局失控识别与处置的制度框架。\n（二）传统威慑框架的三个前提在失控场景中同时失效。威慑假设行为体可识别、意图可判读、报复可归责；人工智能失控情境中三者皆不成立，升级逻辑随之不同——对手可能同为受害者。这一解构对危机管理与军备控制议程的影响远超单一报告范围，值得持续跟踪。\n（三）美国研究界对中美人工智能危机场景的预演正在密集化。五个场景中三个直接涉及中国（网络突袭、朝鲜半岛、远程控制），其假设设定与玩家结构在多大程度上把中国人工智能能力塑造为失控风险源，将直接影响后续政策讨论的走向；我方宜建立对这类推演产品的系统性跟踪。\n（四）把核威慑时代的推演传统移植到通用人工智能危机并形成系列化、可比较的场景报告，是一种值得关注的机制化做法；报告的下一阶段将把玩家提出的预案开发为培训材料，其落地程度可作为观察美国人工智能应急体系建设的先行指标。"
+    }
+   ],
+   "date": "2026-10-07",
+   "id": "观察与思考/2026-10-07_Hermes_deepseek-v4-pro_RAND汇总26场AI失控推演识别处置归责三类能力均告缺失",
+   "title": "RAND汇总26场AI失控推演：识别、处置与归责三类能力均告缺失",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "RAND报告研判中美数字网络竞争：融资与打包生态决定第三国市场归属"
+    },
+    {
+     "k": "p",
+     "t": "2026年10月5日，兰德公司发布研究报告《新兴数字战场：中美数字网络竞争中产生优势的关键因素》（The Emerging Digital Battleground，RR-A4569-1，74页）。报告基于公开文献研究、四大优先领域评估（物理连接与基础设施、无线与物联网网络及标准、人工智能基础设施与数据生态、太空系统）、五个新案例（哥斯达黎加、尼日利亚、菲律宾、塞尔维亚及海底光缆）和十余位美政府官员与产业人士访谈，归纳出决定中美数字网络竞争胜负的九项因素，并提出美国战略的五项优先。核心判断：中国凭借数字丝绸之路的打包生态、成本与融资优势占据结构性有利位置，美国及盟国仍保有技术与规范优势，未来五至七年是决定性的窗口期。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点\n（一）中国最具竞争力的武器不是单项技术，而是打包的生态系统。报告指出，中国最稳定的优势在于把硬件、软件、融资、培训与外交整合为成套交钥匙方案；数字丝绸之路自2015年以来累计生成超过790亿美元数字基础设施项目，单个西方企业独立投标时难以匹敌这种整合报价。\n（二）成本与融资是发展中国家采购决策中被提及最一致的因素。2023年中国出口信贷融资约390亿美元，美国仅约27亿美元；四个领域的所有案例中，融资的提及频率高于技术质量、安全与政治站队。但海底光缆案例显示，比西方报价低20%至30%的中国投标仍可能因监管杠杆与制裁威胁而落败，融资并非万能。\n（三）美国及盟国保有实质优势，但窗口期只有五至七年。美国及盟国企业在人工智能、海底光缆、云计算与航天发射领域处于领先；报告判断，第三国正密集做出将锁定数十年依赖关系的关键决策，中国有风险像在5G领域一样在其他领域逐步复刻成功。\n（四）多数第三国选择对冲而非选边。除少数发达民主国家外，很少有国家完全倒向任一阵营，它们混用中国硬件与西方软件，把中国系统留给不敏感场景。这种模块化意味着中国未必需要整建制供应商主导，只需在足够多层面积累存在即可保持影响力。\n（五）美国缺乏统筹战略，报告提出五项优先补短板。包括设立国家战略与协调机构、创设对标中国优惠条件的数字网络融资计划、构建美欧日联合方案、在重点伙伴国部署数字服务官、重建以开放互操作安全标准为内容的规范联盟。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示\n（一）这场竞争的胜负手是生态集成能力而非单点技术领先。报告反复强调中国赢在集成与交付、美国输在缺乏统筹而非缺乏技术。这提示数字基础设施走出去的竞争中，成套方案、融资条件与本地化服务的重要性不低于技术指标；若美国补齐融资与统筹短板，中国当前的集成优势将被显著稀释，我方应持续提升交付体系的整体性以保持纵深。\n（二）390亿美元对27亿美元的出口信贷差距是最直观的量化缺口。这一数量级差距说明两国竞争工具箱的体量不对称；报告同时承认，中国的成本优势还源自规模、劳动力与受保护的本土市场，美国难以靠单国融资抹平，联合盟国资金池是更现实的工具，这与我方关于西方国家联合融资趋势的判断一致。\n（三）对冲格局意味着竞争从选边转向层面积累。大多数国家不排斥中国也不拒绝西方，谁能在不要求排他的前提下持续提供更好条件，谁就逐步增加存在；长期在场、培训与售后支持的价值因此上升，一次性大单的意义下降。\n（四）对我方研究而言，这份报告与同日发布的《评估中美技术扩散能力》形成互补：一个考察对外输出数字基础设施的能力，一个考察对内扩散技术的能力，共同把中美科技竞争的分析重心从创新能力推向系统集成与规模化应用环节，这一视角转换值得持续跟踪。"
+    }
+   ],
+   "date": "2026-10-07",
+   "id": "观察与思考/2026-10-07_Hermes_deepseek-v4-pro_RAND研判中美数字网络竞争融资与打包生态决定第三国市场归属",
+   "title": "RAND报告研判中美数字网络竞争：融资与打包生态决定第三国市场归属",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "RAND评估中美技术扩散能力：美国六项指标领先，两国同陷中小企业采用缺口"
+    },
+    {
+     "k": "p",
+     "t": "2026年10月5日，兰德公司发布研究报告《评估中美技术扩散能力》（Assessing Chinese and U.S. Technology Diffusion Capacity，RR-A4571-1，76页）。报告构建由行动主体、联结与情境因素组成的三元框架，以11项指标、按生产扩散与采用扩散两个维度，比较截至2026年年中中美两国把技术进步转化为生产率收益的能力。核心判断：美国在6项指标上占优、中国在2项指标上占优、其余3项无明确胜者，美国整体领先；但两国共同存在非科技型中小企业采用缺口这一关键瓶颈，中国官方亦承认其扩散体系存在短板。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点\n（一）美国整体占优，优势集中在制度与网络密度。美国在研究机构、企业动态、研究-企业联结、吸收能力、中介组织与法律商业制度6项指标上领先；其扩散模式由市场主导、网络驱动，形成能将新技术转化为跨部门商业应用的灵活创新体系。\n（二）中国在两项指标上领先，模式为国家协调型。中国在研究-研究联结与国家政策协调两项占优，支撑了更协调的技术采用架构；该模式能在战略部门快速动员资源、大规模部署产能，但选择性、政策驱动的联结制约更广泛的研究-企业融合，并带来低效、产能过剩与资源错配风险。\n（三）中国的采用扩散速度快但质量不均。报告援引数据指出，埃森哲数字化转型指数给中国企业数字成熟度评分为49分（满分100），约一半中国家庭名义上可及但并不真正使用互联网或电子支付；采用存在浅表化、应付式倾向，城乡与东西部差距持续存在。\n（四）两国最大共同短板是非科技型中小企业采用缺口。中小企业占两国就业的大多数，且未采用企业的边际采用回报最高；美国中小企业面临信息技术咨询成本壁垒，中国缺乏平台模式之外成熟的中介服务。报告据此判断，技术竞争的领导权将越来越取决于谁能把采用转化为领先企业与地区之外的持久生产率收益。\n（五）北京承认扩散短板但不改变自上而下的路径。中国官方虽不使用技术扩散一词，但通过产学研合作、科技成果转化等提法承认研究生态与产业基础联结薄弱，并以新型研究型大学、企业兼职教师、科创板科创成长层、孵化器质量导向考核等措施修补；报告判断北京不会放松自上而下的控制，未来成败取决于技术官僚能否持续选对优先技术。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示\n（一）把创新与扩散分开评估，中国的短板与长板都比表面数字更真实。报告挑战了以论文、专利、大模型排名等头部指标衡量科技竞争的习惯：美国头部指标亮眼但扩散广度有限，中国扩散深度存疑但动员与部署速度客观存在。观察中美科技竞争需要补充扩散维度的第二套指标。\n（二）通用技术的胜负手在嵌入经济肌理的深度。报告立论承接技术扩散史研究传统：19世纪美国靠扩散能力而非原创创新崛起，苏联创新强而扩散弱最终经济失败；人工智能作为新的通用目的技术，其竞争结果将更多由采用质量而非模型单点能力决定。\n（三）对中国而言，区域与企业间的采用差距是比创新差距更紧迫的政策议程。报告列举的中国官方已承认的缺陷清单——校企联结弱、人才错配、高风险资本不足、区域创新能力不均、技术转移服务落后、知识产权执行不力——与国内政策讨论高度重合；治理工具已在投放，但选择性联结等结构性问题尚未触动，提示制度供给需从指标激励转向真实采用效果。\n（四）对我方研究而言，该报告的行动主体-联结-情境框架与生产扩散、采用扩散二分法，可直接用于构建科技统计与战略评估的新维度；报告同时承认中国数据透明度不足可能导致低估中国非正式扩散机制，这既是研究局限，也指明数据补白的方向。"
+    }
+   ],
+   "date": "2026-10-07",
+   "id": "观察与思考/2026-10-07_Hermes_deepseek-v4-pro_RAND评估中美技术扩散能力美国六项领先两国同陷中小企业缺口",
+   "title": "RAND评估中美技术扩散能力：美国六项指标领先，两国同陷中小企业采用缺口",
+   "type": "观察与思考"
+  }
+ ]
+}

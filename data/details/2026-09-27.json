@@ -1,0 +1,96 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] Claude Opus 5.5 Should Raise Your Ambitions",
+     "url": "https://thezvi.wordpress.com/2026/09/26/claude-opus-5-5-should-raise-your-ambitions/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Implementing relational goods for responsible research evaluation",
+     "url": "https://doi.org/10.1007/s11192-026-05793-w"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Bibliometric performance and uncertainty in heterogeneous research groups: trends in authorship and fractional citation indicators",
+     "url": "https://doi.org/10.1007/s11192-026-05830-8"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Informetrics] The Impact of Hyperauthorship on University Rankings Across Different Counting Methods",
+     "url": "https://doi.org/10.1016/j.joi.2026.101871"
+    }
+   ],
+   "date": "2026-09-27",
+   "id": "产业动态/2026-09-27",
+   "title": "📰 每日简报 2026-09-27",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-09-27（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "教育财政与教育经济学\n1. The Quarterly Journal of Economics | Busing to Opportunity? The Impacts of the METCO Voluntary School Desegregation Program on Urban Students of Color\n作者：Elizabeth Setren\n点评：候补名单2SLS：郊区校就读使成绩升0.13-0.21σ、辍学率降75%、35岁收入+1.6万美元，首代大学生获益最大。\n链接：https://doi.org/10.1093/qje/qjag043"
+    },
+    {
+     "k": "p",
+     "t": "科学学与科技统计（科研评价）\n2. Scientometrics | Implementing relational goods for responsible research evaluation\n作者：Cinzia Daraio、Simone Di Leo、Kemin Huang、Antonio Malo 等\n点评：科研评价改革落地框架：划分8个\"关系域\"配指标与多元证据源（含AI辅助定性证据），附可行性实证。\n链接：https://doi.org/10.1007/s11192-026-05793-w\n3. Scientometrics | Bibliometric performance and uncertainty in heterogeneous research groups: trends in authorship and fractional citation indicators\n作者：Paolo Castellini、Alessia Caputo、Alberto Scocco\n点评：1286名研究者8.6万篇论文基础上提出C指数：作者分权+引文倒数加权，对冲超大合作与引文通胀，跨组可比性优于H指数。\n链接：https://doi.org/10.1007/s11192-026-05830-8"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-09-27",
+   "id": "文献概览/2026-09-27_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-09-27（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-09-27（日更快检 · 覆盖：2026-09-25 ~ 09-27）"
+    },
+    {
+     "k": "p",
+     "t": "临近：WIPO GII 2026 主报告（主题 Powering Entrepreneurs at the Frontier of Science）9/29 日内瓦发布，下周一综述跟进；《2025 年全国科技经费投入统计公报》预计 9 月下旬至 10 月上旬发布（2024 年度版去年 9/29 发布），发布即收；Eurostat R&D 支出条目更新排期 9/30。"
+    },
+    {
+     "k": "p",
+     "t": "OECD：\n1. OECD《研究与创新职业观测站 2026：人才、流动与工作条件关键指标》/ 补录：2026-09-14 发布，此前各期漏收 / OECD-欧盟联合 ReICO 观测站首份指标报告（120 页），按国别可比口径刻画研究与创新队伍的规模与构成、更新换代、行业分布、工作条件与国际流动；长期碎片化的 R&I 人才证据首次整合为国际可比指标，全新数据源+指标框架，可支撑科技人才指标测算与国际对标 / 链接：https://www.oecd.org/en/publications/research-and-innovation-careers-observatory-2026_138ed294-en.html"
+    },
+    {
+     "k": "p",
+     "t": "各源速览：WIPO 窗口内 0 条（GII 2026 主报告 9/29，见临近）；美国 NSF（NCSES）窗口内无新发布（FFRD、SED 两条已由 9/26 档收录，下一条 NPRA FY2024 排期 10/7）；OECD Blue Sky 会后成果页仍未更新；UNESCO UIS（SDG 9.5 下轮 11 月）、Eurostat、中国、联合国窗口内无新发布；科技财政与预算维度（美日欧等）窗口内无确凿命中。本轮仅 1 条（补录）。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-09-27）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-09-27",
+   "id": "统计雷达/2026-09-27_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-09-27（日更快检 · 覆盖：2026-09-25 ~ 09-27）",
+   "type": "统计雷达"
+  }
+ ]
+}

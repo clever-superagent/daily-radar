@@ -1,0 +1,86 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "美国政府·机构 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "NASA向月球基地相关运输、技术和科学项目授予合同或资助。",
+     "t": "[NASA] NASA授予月球基地运输、技术与科学项目（NASA Awards Moon Base Transportation, Technology, Science Projects）",
+     "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA启动招募，寻找新一代人选加入宇航员队伍。",
+     "t": "[NASA] NASA招募新一代探索者加入宇航员队伍（NASA Seeks Next Generation of Explorers to Join Astronaut Corps）",
+     "url": "https://www.nasa.gov/news-release/nasa-seeks-next-generation-of-explorers-to-join-astronaut-corps/"
+    },
+    {
+     "k": "item",
+     "sub": "当日天文图片展示德热拉什-科赫尔山块。",
+     "t": "[NASA] 每日天文一图：2026年11月7日——德热拉什-科赫尔山块（APOD: 2026 November 7 – De Gerlache-Kocher Massif）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-november-7-de-gerlache-kocher-massif/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "介绍名为SynthFaces的均衡大规模人脸数据集。",
+     "t": "[HF精选] SynthFaces：均衡的大规模人脸数据集（SynthFaces: Balanced Large Scale Human Dataset）",
+     "url": "https://arxiv.org/abs/2610.40119"
+    },
+    {
+     "k": "item",
+     "sub": "探讨从自主智能体走向AI增强人类智能的路径。",
+     "t": "[HF精选] 从自主智能体到认知共生体：迈向AI增强的人类智能（From Autonomous Agents to Cognitive Symbionts: Toward AI-Augmented Human Intelligence）",
+     "url": "https://arxiv.org/abs/2611.05376"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "文章主张反垄断执法须将国家安全纳入考量。",
+     "t": "[CSIS] 国家安全不能成为反垄断执法的事后考虑（National Security Cannot Be an Afterthought in Antitrust Enforcement）",
+     "url": "https://www.csis.org/analysis/national-security-cannot-be-afterthought-antitrust-enforcement"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "研究顶尖科学人才对科学与产业联系的影响。",
+     "t": "[The Journal of Technology Transfer] 解码科学与产业联系的“黑箱”：顶尖科学人才的影响（Decoding the black box of science-industry linkages: the influence of top scientific talent）",
+     "url": "https://doi.org/10.1007/s10961-026-10399-8"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "提出用大语言模型对照文献映射研究者概念词汇的方法。",
+     "t": "[Scientometrics] 概念分歧分析：用大语言模型将研究者概念词汇与其精选文献对照映射（Conceptual divergence analysis: LLM-assisted mapping of a researcher’s conceptual vocabulary against their curated literature）",
+     "url": "https://doi.org/10.1007/s11192-026-05883-9"
+    },
+    {
+     "k": "item",
+     "sub": "提出纳入详细引用信息的修订颠覆指数以提升抗噪和区分度。",
+     "t": "[Journal of Informetrics] 考虑详细引用信息的修订颠覆指数：提升抗噪性与区分度（A revised disruption index considering detailed citation information: Enhancing noise resistance and differentiation）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101884"
+    }
+   ],
+   "date": "2026-11-07",
+   "id": "产业动态/2026-11-07",
+   "title": "📰 每日简报 2026-11-07",
+   "type": "产业动态"
+  }
+ ]
+}

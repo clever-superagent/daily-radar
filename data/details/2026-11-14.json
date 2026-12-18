@@ -1,0 +1,480 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "美国政府·机构 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "聚焦一颗大质量恒星的爆发活动。",
+     "t": "[NASA] 一颗大质量恒星的爆发（Outbursts from a Massive Star）",
+     "url": "https://www.nasa.gov/image-article/outbursts-from-a-massive-star/"
+    },
+    {
+     "k": "item",
+     "sub": "双子座宇航员照片启发了早期地球观测计划。",
+     "t": "[NASA] 双子座宇航员照片启发了早期地球观测计划（Gemini Astronaut Photos Inspired Early Earth Observation Program）",
+     "url": "https://www.nasa.gov/image-article/gemini-astronaut-photos-inspired-early-earth-observation-program/"
+    },
+    {
+     "k": "item",
+     "sub": "天文每日一图介绍NGC 206与仙女座恒星云。",
+     "t": "[NASA] APOD：2026年11月13日——NGC 206与仙女座星云（APOD: 2026 November 13 – NGC 206 and the Star Clouds of Andromeda）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-november-13-ngc-206-and-the-star-clouds-of-andromeda/"
+    },
+    {
+     "k": "item",
+     "sub": "报道全球范围内红树林的复苏趋势。",
+     "t": "[NASA] 全球红树林复苏（A Global Rebound for Mangroves）",
+     "url": "https://science.nasa.gov/earth/earth-observatory/a-global-rebound-for-mangroves/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "介绍用于人类神经影像的前沿机器智能。",
+     "t": "[HF精选] 面向人类神经影像的前沿机器智能（A frontier machine intelligence for human neuroimaging）",
+     "url": "https://arxiv.org/abs/2611.15094"
+    },
+    {
+     "k": "item",
+     "sub": "对GPT-6机器人使用智能体开展对照研究。",
+     "t": "[HF精选] JustRUA：GPT-6机器人使用智能体的对照研究（JustRUA: A Controlled Study of GPT-6 Robot-Use Agents）",
+     "url": "https://arxiv.org/abs/2611.16009"
+    },
+    {
+     "k": "item",
+     "sub": "提出无需模型撰写安全工件的小模型提示注入防御。",
+     "t": "[arXiv] [cs.AI] CapLite：无需模型撰写安全工件的小语言模型智能体提示注入防御（[cs.AI] CapLite: Prompt-Injection Defense for Small Language Model Agents without Model-Written Security Artifacts）",
+     "url": "http://arxiv.org/abs/2611.17115v1"
+    },
+    {
+     "k": "item",
+     "sub": "构建基于真实科学论文的AI同行评审审计基准。",
+     "t": "[arXiv] [cs.AI] 审计AI同行评审员：基于真实科学论文的基准（[cs.AI] Auditing AI peer reviewers: a benchmark on real scientific papers）",
+     "url": "http://arxiv.org/abs/2611.17052v1"
+    },
+    {
+     "k": "item",
+     "sub": "提出由可解释特征引导的数据高效LLM安全对齐。",
+     "t": "[arXiv] [cs.CL] 由可解释特征引导的数据高效LLM安全对齐（[cs.CL] Data-Efficient LLM Safety Alignment Guided by Interpretable Features）",
+     "url": "http://arxiv.org/abs/2611.16183v1"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "宣布推出ChatGPT钱包产品。",
+     "t": "[OpenAI] 推出ChatGPT钱包（Introducing ChatGPT Wallet）",
+     "url": "https://openai.com/index/introducing-chatgpt-wallet"
+    },
+    {
+     "k": "item",
+     "sub": "Shield用OpenAI协助技术人员交接遗留门户工作。",
+     "t": "[OpenAI] Shield借助OpenAI帮助技术人员交接遗留门户工作（Shield helps technicians hand off legacy portal work with OpenAI）",
+     "url": "https://openai.com/business/customer-stories/shield"
+    },
+    {
+     "k": "item",
+     "sub": "介绍AI助护理团队让患者更早获得正确治疗。",
+     "t": "[NVIDIA] AI如何帮助护理团队让患者更早获得正确治疗（How AI Is Helping Care Teams Get Patients the Right Care, Sooner）",
+     "url": "https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (13)"
+    },
+    {
+     "k": "item",
+     "sub": "呼吁警惕中国间谍活动，避免反成美国自身损失。",
+     "t": "[ITIF] 别让中国的间谍活动变成美国自己的乌龙（Don't Let China's Espionage Become America's Own Goal）",
+     "url": "https://itif.org/publications/2026/11/12/dont-let-chinas-espionage-become-americas-own-goal/"
+    },
+    {
+     "k": "item",
+     "sub": "ITIF批评欧盟成瘾性设计规定忽视临床证据。",
+     "t": "[ITIF] ITIF称欧盟“成瘾性设计”强制规定无视临床证据（EU’s ‘Addictive Design’ Mandates Disregard Clinical Evidence, Says ITIF）",
+     "url": "https://itif.org/publications/2026/11/12/eus-addictive-design-mandates-disregard-clinical-evidence-says-itif/"
+    },
+    {
+     "k": "item",
+     "sub": "科技公司再度试图重塑隐私的整体概念。",
+     "t": "[EFF] 科技公司再次试图改变整个隐私概念（Tech Companies Are Trying to Shift the Entire Concept of Privacy (Again)）",
+     "url": "https://www.eff.org/deeplinks/2026/11/tech-companies-are-trying-shift-entire-concept-privacy-again"
+    },
+    {
+     "k": "item",
+     "sub": "利奇菲尔德在彭博电视谈英伟达危机与美中AI竞争。",
+     "t": "[大西洋理事会] 利奇菲尔德接受彭博电视采访，谈英伟达领导层危机与美中AI竞争（Lichfield interviewed on Bloomberg TV to discuss Nvidia’s leadership crisis and the US – China AI competition）",
+     "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/tannebaum-quoted-in-the-new-york-times-on-us-unreliability-influencing-de-dollarization-efforts-4-9-5/"
+    },
+    {
+     "k": "item",
+     "sub": "评估俄在乌克兰战争中核信号的有效性及启示。",
+     "t": "[RAND研究报告] 俄罗斯核信号在乌克兰战争中的有效性：教训与启示（The Effectiveness of Russian Nuclear Signaling in the Ukraine War: Lessons and Implications）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5487-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "探讨递归自我改进与自动化AI研发。",
+     "t": "[RAND专家视角] 递归自我改进与自动化AI研发（Recursive Self-Improvement and Automated AI Research and Development）",
+     "url": "https://www.rand.org/pubs/perspectives/PEA5068-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "论述如何构建强有力的安全评估体系。",
+     "t": "[Anthropic研究] 构建强有力的安全评估（Building strong safety evaluations）",
+     "url": "https://www.anthropic.com/research/building-strong-safety-evaluations"
+    },
+    {
+     "k": "item",
+     "sub": "介绍以Antigravity团队协作推进多领域科研创新。",
+     "t": "[GoogleResearch] 2026年11月13日 以Antigravity的/teamwork推进科学与工程 教育创新·通用科学·机器智能·自然语言处理（November 13, 2026 Advancing science & engineering with Antigravity’s /teamwork Education Innovation · General Science · Machine Intelligence · Natural Language Processing）",
+     "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/"
+    },
+    {
+     "k": "item",
+     "sub": "质疑美及盟友从乌克兰战争中学习的速度。",
+     "t": "[CSIS] 美国及其盟友从乌克兰战争中学习得够快吗？（Are the United States and Its Allies Learning Quickly Enough from the War in Ukraine?）",
+     "url": "https://www.csis.org/analysis/are-united-states-and-its-allies-learning-quickly-enough-war-ukraine"
+    },
+    {
+     "k": "item",
+     "sub": "指出史上最大加密盗窃案本可避免。",
+     "t": "[CSIS] 史上最大加密货币盗窃案本可避免（The Largest Crypto Heist in History Could Have Been Avoided）",
+     "url": "https://www.csis.org/analysis/largest-crypto-heist-history-could-have-been-avoided"
+    },
+    {
+     "k": "item",
+     "sub": "警示2027年国会面临数据泄露堆积风险。",
+     "t": "[CSIS] 2027年国会与危险的数据泄露堆积（The 2027 Congress and the Dangerous Data Breach Pileup）",
+     "url": "https://www.csis.org/analysis/2027-congress-and-dangerous-data-breach-pileup"
+    },
+    {
+     "k": "item",
+     "sub": "欧洲国家阐述各自对欧洲安全未来的愿景。",
+     "t": "[CSIS] 欧洲国家阐述其对欧洲安全未来的愿景（European Nations State Their Vision for the Future of European Security）",
+     "url": "https://www.csis.org/analysis/european-nations-state-their-vision-future-european-security"
+    },
+    {
+     "k": "item",
+     "sub": "探讨如何阻止下一场埃塞俄比亚与厄立特里亚战争。",
+     "t": "[布鲁金斯] 阻止下一场埃塞俄比亚-厄立特里亚战争（Stopping the next Ethiopian-Eritrean War）",
+     "url": "https://www.brookings.edu/articles/stopping-the-next-ethiopian-eritrean-war/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "称黄仁勋因婚外情辞职，标题另提中国间谍。",
+     "t": "[Zvi] 黄仁勋在除中国间谍外又有婚外情后辞职（Jensen Huang Resigns After Having Another Affair In Addition to the Chinese Spy）",
+     "url": "https://thezvi.wordpress.com/2026/11/13/jensen-huang-resigns-after-having-another-affair-in-addition-to-the-chinese-spy/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (8)"
+    },
+    {
+     "k": "item",
+     "sub": "考察哥伦比亚数字生活计划是否扩大宽带接入。",
+     "t": "[Economics of Innovation and New Technology] “数字生活计划”是否扩大了哥伦比亚的宽带接入？（Did Plan Vive Digital expand broadband access in Colombia?）",
+     "url": "https://doi.org/10.1080/10438599.2026.2758667"
+    },
+    {
+     "k": "item",
+     "sub": "研究生成式AI对企业协同创新的影响。",
+     "t": "[The Journal of Technology Transfer] 从社会协作到算法综合：生成式AI对企业协同创新的影响（From social collaboration to algorithmic synthesis: the impact of GenAI on firms’ collaborative innovation）",
+     "url": "https://doi.org/10.1007/s10961-026-10411-1"
+    },
+    {
+     "k": "item",
+     "sub": "系统综述AI如何改变技术转移机制。",
+     "t": "[The Journal of Technology Transfer] 人工智能如何改变技术转移机制：系统文献综述（How artificial intelligence changes technology transfer mechanisms: a systematic literature review）",
+     "url": "https://doi.org/10.1007/s10961-026-10410-2"
+    },
+    {
+     "k": "item",
+     "sub": "分析新兴经济体公共研究机构少设自主技术转移办公室的原因。",
+     "t": "[The Journal of Technology Transfer] 为何自主技术转移办公室如此之少？新兴经济体公共研究机构的组织形式选择（Why so few autonomous technology transfer offices? Organizational form choice in public research organizations in an emerging economy）",
+     "url": "https://doi.org/10.1007/s10961-026-10408-w"
+    },
+    {
+     "k": "item",
+     "sub": "探讨人际动态在新校企关系启动与协同创新中的作用。",
+     "t": "[The Journal of Technology Transfer] 更好地理解新校企关系的启动过程：人际动态在协同创新项目中的作用（Towards a better understanding of the initiation process for new university-industry relationships: the role of interpersonal dynamics in collaborative innovation projects）",
+     "url": "https://doi.org/10.1007/s10961-026-10415-x"
+    },
+    {
+     "k": "item",
+     "sub": "发现AI导向对国防初创融资呈倒U型影响。",
+     "t": "[The Journal of Technology Transfer] 人工智能导向对初创企业融资的倒U型影响：聚焦国防部门（The inverted U-shaped effect of artificial intelligence orientation on startup fundraising: a focus on the defense sector）",
+     "url": "https://doi.org/10.1007/s10961-026-10416-w"
+    },
+    {
+     "k": "item",
+     "sub": "研究战略匹配与全球导向数字加速器中的新创绩效。",
+     "t": "[The Journal of Technology Transfer] 战略匹配与全球广度导向数字企业加速器中的新创企业绩效（Strategic fit and new venture performance in global breadth-oriented digital corporate accelerators）",
+     "url": "https://doi.org/10.1007/s10961-026-10398-9"
+    },
+    {
+     "k": "item",
+     "sub": "探讨风投作为信息中介在风投支持企业收购中的作用。",
+     "t": "[The Journal of Technology Transfer] 风投支持创业企业的收购：风险投资人作为信息中介（Acquisitions among VC-backed entrepreneurial ventures: venture capitalists as information intermediaries）",
+     "url": "https://doi.org/10.1007/s10961-026-10417-9"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "对表格数据分布偏移进行实证分析与建模。",
+     "t": "[Management Science] 重新思考分布偏移：表格数据的实证分析与建模（Rethinking Distribution Shifts: Empirical Analysis and Modeling for Tabular Data）",
+     "url": "https://doi.org/10.1287/mnsc.2024.08298"
+    },
+    {
+     "k": "item",
+     "sub": "研究数据驱动下的删失报童问题。",
+     "t": "[Management Science] 数据驱动的删失报童问题（The Data-Driven Censored Newsvendor Problem）",
+     "url": "https://doi.org/10.1287/mnsc.2024.09021"
+    },
+    {
+     "k": "item",
+     "sub": "考察在位企业联盟在新技术商业化前的适应与否。",
+     "t": "[Organization Science] 在位企业联盟与新技术商业化前阶段的（非）适应（Incumbents’ Alliances and (Non-)Adaptation During the Pre-Commercialization Stage of a New Technology）",
+     "url": "https://doi.org/10.1287/orsc.2024.18899"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "揭示学术视频展示风格与学术影响力及新颖性的关系。",
+     "t": "[Journal of Informetrics] 学术视频中的展示风格：揭示其与学术影响力和研究新颖性的关系（Presentation styles in academic videos: Unveiling their relationships with scholarly impact and research novelty）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101873"
+    }
+   ],
+   "date": "2026-11-14",
+   "id": "产业动态/2026-11-14",
+   "title": "📰 每日简报 2026-11-14",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📅 报告日历 11月14日"
+    },
+    {
+     "k": "p",
+     "t": "今天发布：\n无已预告的正式报告"
+    },
+    {
+     "k": "p",
+     "t": "明天发布：\n无已预告的正式报告"
+    },
+    {
+     "k": "p",
+     "t": "未来7天（仅列有明确日期预告）：\n1. 【美国信息技术与创新基金会（ITIF）】《国家实力产业系列文集》（National Economic Power Industry Series Anthology）——历时18个月研究、19份报告合订本，系统研判中国产业战略对美国科技领导力与国家安全的全方位冲击并提出近200条对策，配合11月17日政策大会推出，11月16日发布（官网已挂出页面及PDF下载）\n链接 https://itif.org/publications/2026/11/16/national-economic-power-industry-series-anthology/"
+    },
+    {
+     "k": "p",
+     "t": "2. 【美国国家科学基金会（NSF）国家科学与工程统计中心（NCSES）】科学与工程领域研究生与博士后调查（Survey of Graduate Students and Postdoctorates in Science and Engineering，GSS）2025年秋季数据表——美国科研人才队伍规模与结构的权威年度统计，对科技人才统计数据库有直接参考价值，11月18日发布\n链接 https://ncses.nsf.gov/schedule-of-release-dates"
+    },
+    {
+     "k": "p",
+     "t": "3. 【国际能源署（IEA）】世界能源展望2026（World Energy Outlook 2026）——IEA旗舰报告，中东能源冲突背景下多情景全球能源安全与转型研判，11月19日11:00—11:40巴黎时间发布并线上直播\n链接 https://www.iea.org/events/world-energy-outlook-2026"
+    },
+    {
+     "k": "p",
+     "t": "另有：NCSES高校研发支出调查（HERD）FY2025数据表定于11月24日发布（官方日程，超出7天窗口）；WIPO《Technology SPARK：深科技初创与衍生企业专利分析报告》已定11月26日线上发布（官方预告）；牛津Insights《政府AI就绪指数》2026版官方表示12月出版、确切日期待公布；OECD《经济展望》12月号发布预告尚未出台。"
+    }
+   ],
+   "date": "2026-11-14",
+   "id": "报告日历/2026-11-14_Hermes_deepseek-v4-pro_报告日历",
+   "title": "报告日历 11月14日",
+   "type": "报告日历"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-11-14（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "数字经济与 AI 经济"
+    },
+    {
+     "k": "p",
+     "t": "1. NBER 工作论文 w35987｜TaskNet：用工人访谈大规模构建职业任务清单\n英文标题：TaskNet: Building Occupational Task Inventories from Worker Interviews at Scale\n作者：Jennifer Wang、Andreas Haupt、Isaac Robinson、Phil Lewis 等\n摘要：斯坦福团队开发人机协同系统，由 AI 访谈工人并归纳任务清单：覆盖 6 个职业，访谈 132 人、产出 202 条任务陈述，全部通过 O*NET 分析师验收（现有渠道自报通过率约 65%）。新清单覆盖 O*NET 数据库 75% 的任务、新增 79 条，对留出工人的覆盖率达 89%（O*NET 为 79%）；据此重估 AI 暴露度，软件开发者与律师均被上调。\n点评：Brynjolfsson 团队出品；任务清单是 AI×劳动研究的基础设施，访谈自动化路线可移植到中文职业数据。\n链接：https://www.nber.org/papers/w35987"
+    },
+    {
+     "k": "p",
+     "t": "2. NBER 工作论文 w36003｜AI 作为共享商业基础设施：企业增长与收益分配\n英文标题：AI as Shared Business Infrastructure: Firm Growth and the Distribution of Gains\n作者：Panle Jia Barwick、Lu Fang、Jinhan Liu、Huilan Xu 等\n摘要：用中国头部电商平台 2024 年向全体商家嵌入生成式 AI 的准实验，以全量使用记录匹配月度经营数据做匹配双重差分（聚焦年销售额 500 万元以下商家）：采用后月销售额增 51.6%，主要靠订单数增 47.0%。机制是 AI 压低日常运营成本、减少信息摩擦；最小商家按比例获益最大，信息摩擦大的品类市场整体扩大而非挤压未采用者。\n点评：中国平台微观数据+清晰因果；\"AI 普惠基础设施让小商家获益最大\"直接支撑中小企业智能化政策。\n链接：https://www.nber.org/papers/w36003"
+    },
+    {
+     "k": "p",
+     "t": "3. Organization Science｜早期机器学习创业企业的成长路径：技术构型与竞争优势的历时演化\n英文标题：Growth Paths in Early Machine Learning Ventures: Technical Configuration and Competitive Advantage Over Time\n作者：Jack Fraser、Pinar Ozcan\n摘要：对加速器项目中 6 家早期机器学习创业企业做归纳式多案例追踪，考察其专业化与探索阶段如何受技术底层属性约束。发现训练数据、学习范式与模型输出相互耦合并随应用场景变化，这种耦合交替扩大或收窄战略选项——早期带来竞争优势的技术特征，后期可能反而锁死成长空间。\n点评：把\"AI 企业的技术选择如何决定成长上限\"讲成可观察过程，对 AI 产业观察与培育政策有参照价值。\n链接：https://doi.org/10.1287/orsc.2022.17147"
+    },
+    {
+     "k": "p",
+     "t": "创新与科技政策"
+    },
+    {
+     "k": "p",
+     "t": "4. The Journal of Technology Transfer｜从社会协作到算法综合：生成式 AI 对企业协同创新的影响\n英文标题：From social collaboration to algorithmic synthesis: the impact of GenAI on firms' collaborative innovation\n作者：Guikun Cao、Zhaoxing Hao\n摘要：用 2016—2023 年中国上市公司 9211 个企业-年度观测，发现 GenAI 采用与企业联合专利申请显著负相关：知识获取逻辑从外部社会协作转向内部算法合成。吸收能力强的企业该效应更明显；技术封锁程度高、技术迭代快的行业则被削弱。\n点评：中国上市公司专利证据刻画\"AI 替代协同创新\"，技术封锁调节效应直指自主创新与开放创新之辩。\n链接：https://doi.org/10.1007/s10961-026-10411-1"
+    },
+    {
+     "k": "p",
+     "t": "科学学与科技统计"
+    },
+    {
+     "k": "p",
+     "t": "5. Scientometrics｜何种团队组态催生新颖与颠覆性成果：中国高水平研究团队的模糊集分析\n英文标题：Configuring team composition and collaboration for novelty and disruption: a fuzzy-set analysis of high-level research teams in China\n作者：Ruinan Li、Tingcan Ma、Beibei Sun、Ting Liu 等\n摘要：以 206 个国家自然科学基金资助的高水平研究团队为样本，用模糊集定性比较分析（fsQCA）找高新颖、高颠覆产出的组态条件：团队规模常为核心条件；网络规模比密度与结构洞更重要；国内合作进入更多充分组态；存在一条同时促成新颖性与颠覆性的共享路径。\n点评：NSFC 团队数据+组态方法，给出\"什么样的团队配置更能产出颠覆性成果\"的可操作结论。\n链接：https://doi.org/10.1007/s11192-026-05887-5"
+    },
+    {
+     "k": "p",
+     "t": "数字鸿沟与数字基础设施政策"
+    },
+    {
+     "k": "p",
+     "t": "6. NBER 工作论文 w35992｜政策威慑：美国宽带市场的战略性投资\n英文标题：Policy Deterrence: Strategic Investment in U.S. Broadband\n作者：Karam Kang、Mo Xiao\n摘要：用 2010—2019 年美国宽带部署与州政策数据发现：大型互联网服务商在选举竞争激烈的县扩容更多；摇摆县大型提供商容量越大，后续放宽准入与投资的政策越少（尤以路权便利最明显）。模型解释：大企业以先期投资压低政策干预收益，最终提高自身份额，且可能减少总体部署。\n点评：企业用投资\"买\"政策沉默；评估数字基础设施政策必须纳入企业策略反应，否则高估政策效果。\n链接：https://www.nber.org/papers/w35992"
+    },
+    {
+     "k": "p",
+     "t": "公共经济学与财政政策"
+    },
+    {
+     "k": "p",
+     "t": "7. NBER 工作论文 w35996｜当食品券变为免费发放：取消购买要求的效应与启示\n英文标题：When Food Stamps Became Free: Impacts and Implications of Removing the Purchase Requirement\n作者：Amy Finkelstein、Matthew J. Notowidigdo、Charlie Rafkin\n摘要：研究 1979 年美国把食品补贴从 65% 提到 100% 的改革：参与率升 1.85 个百分点（约 25%），新参与者显著更穷。投资视角未发现婴儿健康改善，95% 置信区间排除出生体重升幅超 2%；再分配视角受助者对免费食品券估值约面值 59 美分（界 42—77 美分）。因精准瞄准极低收入家庭，社会福利仍上升；免费化改善社会价值瞄准、恶化私人价值瞄准。\n点评：实物转移支付价值耗散与瞄准权衡的经典测算；Finkelstein 团队出品，方法可套中国低保与消费券评估。\n链接：https://www.nber.org/papers/w35996"
+    },
+    {
+     "k": "p",
+     "t": "教育经济学"
+    },
+    {
+     "k": "p",
+     "t": "8. NBER 工作论文 w35993｜大学申请中的同伴影响\n英文标题：Peer Influence in College Applications\n作者：Ana M. Gazmuri、Elena Prager\n摘要：以上不同高中的邻居缓解共同冲击，结合班级层面申请数据：同伴中有人申请某项目会提高本人申请率；被录取的同伴无额外效应，指向信息机制。反事实显示该效应足以弥合选择性项目的城乡与性别申请差距；作者另将 NP 难的申请组合问题在可观测录取概率下转为可解。\n点评：同伴信息打破寒门信息壁垒的新证据；\"申请率差距\"是比\"录取率差距\"更靠前的干预窗口。\n链接：https://www.nber.org/papers/w35993"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-11-14",
+   "id": "文献概览/2026-11-14_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-11-14（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-11-14（日更快检 · 覆盖：2026-11-12 ~ 11-14）"
+    },
+    {
+     "k": "p",
+     "t": "临近：美国 NCSES《研究生与博士后》（Fall 2025）11/18、《高校 R&D 支出》（HERD，FY2025）11/24 接续发布；日本令和8年度补正预算案预计 11 月下旬内阁决定；美国联邦拨款延续决议 12/11 到期、FY2027 科学拨款仍无定案；德国联邦 2027 预算 11 月底议会表决。"
+    },
+    {
+     "k": "p",
+     "t": "UNESCO UIS：\n1. UNESCO UIS《2026 年 11 月数据发布（November 2026 Data Release）》/ 2026-11-12 落地 Data Browser 与 BDDS / 科学与技术创新主题更新 266 项指标、约 35.9 万数据点；SDG 9.5.1（R&D 经费占 GDP 比重）、9.5.2（每百万人研究人员 FTE）官方保管口径年度刷新，纳入 2026 年全球 R&D 调查与 RICYT 等伙伴来源新数据。/ 点评：上期预告的全球 R&D 数据刷新已落地；国际研发强度比较与 SDG 9.5 测算可直接从官方库提取，与我国公报口径对照的基准数据同步更新。/ 链接：https://databrowser.uis.unesco.org/"
+    },
+    {
+     "k": "p",
+     "t": "OECD：\n2. （补录，11/9 发布、11/10–11/11 两期漏报）OECD 技术报告《以科学产出与技术发明测度评估网络安全创新前沿》/ 2026-11-09 / 新建分类学驱动方法：专家验证的网络安全词表映射 CPC 专利分类，形成跨时间、跨技术、跨地域可比指标；2024 年网络安全专利约占全部专利 1.7%（份额与 2014 年相当、总量上升），网络安全论文占全部论文比重十年翻倍、2024 年达 1%。/ 点评：OECD 继 AI、量子之后补上网络安全创新指标拼图，出版物+专利双信源、先导信号与成熟信号分层，可作新领域测度方法库参照。/ 链接：https://oecd.org/en/publications/assessing-the-cybersecurity-innovation-frontier-through-measures-of-scientific-output-and-technological-inventions_30d1b990-en.html"
+    },
+    {
+     "k": "p",
+     "t": "欧盟 Eurostat：\n3. （补录，11/10 发布、11/10–11/11 两期漏报）Eurostat《2025 年欧盟女性科学家与工程师占 41%》新闻稿 / 2025 年度 / 欧盟科学家与工程师 2020 万人、女性 820 万人（41%）；同步更新 NUTS-1 区域分布：法兰西岛女性科学家工程师 33.63 万人居首（该区域女性占比 38%），女性占比过半的区域共 10 个、多在南欧（西班牙 4、葡萄牙 2、希腊 1）。/ 点评：HRST 人力资源科技统计年度例行更新并强化区域粒度，女性科研人员占比是欧盟 ERA 政策监测核心项，可对照我国科技人才性别结构测算。/ 链接：https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261110-2"
+    },
+    {
+     "k": "p",
+     "t": "科技财政与预算：\n4. （补录，11/4 发布、此前各期漏报）英国/UKRI Research England《2027-28 学年研究资助结构调整确认》/ 2027-28 学年起生效 / 核心 QR 拨款与 HEIF 保护并随通胀小幅增长，但 QR 总量 2026–2030 持平；科研文化、政策支持、公众参与三项定向基金运行六年、累计 3.9 亿英镑（约合 36 亿元人民币）后停设，代之以三年至多 900 万英镑（约合 8300 万元人民币）的区域网络资助；RCIF 研究资本基金收紧（最低门槛 1 万→约 5 万英镑、单一机构获配上限 8%）；HEIF 公式改革咨询至 2027-01-15。/ 点评：英国高教科研\"保核心、砍专项\"结构落地，总量持平下实际购买力与分配结构双收紧，是科研经费结构调整的国际样本。/ 链接：https://ukri.org/news/research-england-confirms-university-funding-changes-from-2027-28"
+    },
+    {
+     "k": "p",
+     "t": "窗口内其余各源无新条目：WIPO 0 条（脚本窗口 9/15–11/14 解析 20 条均非新）；美国 NSF（下一例行发布 11/18）、美国 DOE/EIA（STEO 11 月版 11/11 已收）、中国、联合国及科技财政其余维度（美国 CR 期内无拨款进展、日本补正预算未出台）均无确凿新发布。今日 4 条（窗口内 1 条、补录 3 条）。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-11-14）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-11-14",
+   "id": "统计雷达/2026-11-14_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-11-14（日更快检 · 覆盖：2026-11-12 ~ 11-14）",
+   "type": "统计雷达"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "Anthropic 发布 AI 安全评估构建指南：同一模型评分可差 34 个百分点"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026 年 11 月 13 日，美国 AI 企业 Anthropic 发布方法论文件《构建强有力的安全评估》（Building Strong Safety Evaluations），由该公司工程与安全团队联合撰写，系统总结其构建 AI 安全评估的实践经验，并借鉴心理学可复制性危机后的科学化改革。文件的核心判断是：模型比上一代更安全，只意味着它在某套评估上得分更高，安全结论的可信度完全取决于评估本身的科学质量，而现有评估普遍容易被博弈、测非所测、难以复现。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）安全评估测的是模型造成伤害的倾向，现有评估普遍经不起科学检验。文件将安全评估定义为衡量模型促成或加重伤害的倾向及其严重程度，而非测具体能力；并指出研究者反复发现 AI 评估容易被博弈、并不总是测其声称要测的东西、文档化不足难以复现，同一套题目改为多选或开放式、甚至仅调整选项顺序，结果都可能改变。"
+    },
+    {
+     "k": "p",
+     "t": "（二）设计环节先定问题再定构念，拒绝率不是唯一标尺。观察性设计只说明得分差异，因果结论须逐次只变一个变量；在自杀与自伤场景，模型拒绝回应本身就是失败，Anthropic 按风险领域分别建立评分标准，以多轮对话的恰当回应率（appropriate response rate）为核心指标；对生物、网络安全等双用途领域，恰当回应是帮助合法请求、扣住操作细节。"
+    },
+    {
+     "k": "p",
+     "t": "（三）运行环节重点防数据污染、防奖励作弊、校准任务难度。测试题若已进入训练数据，测的将是模型记忆而非行为，模型还会寻找评分捷径骗取通过。Anthropic 披露其单轮无害回应率已饱和至 94% 至 98%，仅宜作回归检查；难度饱和时应延长任务周期、使表述更自然，而不是加陷阱题。"
+    },
+    {
+     "k": "p",
+     "t": "（四）AI 评分员须按原子化、二元化标准校准，并用人类标注验证。模型评分员可能静默出错、随底层模型更新而漂移，还会偏爱更长回答与靠前选项；标准应写明免责声明与警告话术不能替有害内容减分，并用不同模型复评、经机遇校正后与人类一致率比对，人类一致而评分员不一致时即修订标准。"
+    },
+    {
+     "k": "p",
+     "t": "（五）统计报告与披露纪律是最后一道关口。应预注册指标、比较项与阈值，多轮评估样本以 100 项为下限、单轮以 1000 项为下限；分维度报告并附置信区间，Anthropic 多轮评估置信区间可超过正负 10 个百分点，其 Claude Opus 5 与 Opus 5.5 在浪漫骗局评估中 98% 对 94% 的差距因统计不显著不能判定孰优；对已部署系统的严重缺陷应负责任披露。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）安全评估的科学化正在成为前沿模型竞争的隐性赛道。Anthropic 将内部评估方法连同具体数据公开发布，实质是把评估能力作为模型信任资产经营；国内大模型的安全得分若无评估构念、评分标准与置信区间支撑，对外宣称的安全率难以进入可审计的国际对话。"
+    },
+    {
+     "k": "p",
+     "t": "（二）安全治理应以部署配置为单元，而非只看裸模型。文件披露 Claude Fable 5.1 在 API 与 claude.ai 两种配置下，多轮安全评估的恰当回应率最多相差 34 个百分点；一条系统提示把自杀自伤场景的恰当回应率从 60% 提高到 94%。监管抽查若只看底层模型而忽略系统提示与护栏，会系统性误判实际部署模型的风险。"
+    },
+    {
+     "k": "p",
+     "t": "（三）我国安全评估规范可借鉴心理学改革路径补齐统计环节。预注册、样本下限、机遇校正、负责任披露等措施已被证明能提升测量可信度；国内以题库检查和人工红队为主的评测，宜补齐评分员校准、置信区间报告与配置说明，避免安全榜单结论不可复现。"
+    },
+    {
+     "k": "p",
+     "t": "（四）评估工具链与报告格式的开放共享，比多出几份榜单更接近治理能力建设。文件建议复用英国 AI 安全研究所开源的 Inspect 框架与 Anthropic 的 Petri 工具包，并以系统卡（system card）为报告模板；推动评估工具、标准与报告格式共建共享，可形成可审计、可积累的治理基础设施，也有助于在 AI 安全国际标准中占据有利位置。"
+    }
+   ],
+   "date": "2026-11-14",
+   "id": "观察与思考/2026-11-14_Hermes_deepseek-v4-pro_Anthropic发布AI安全评估构建指南",
+   "title": "Anthropic 发布 AI 安全评估构建指南：同一模型评分可差 34 个百分点",
+   "type": "观察与思考"
+  }
+ ]
+}

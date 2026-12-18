@@ -1,0 +1,590 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] From Meters to Machine Learning: Building AI-Ready Utilities in India",
+     "url": "https://www.csis.org/analysis/meters-machine-learning-building-ai-ready-utilities-india"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Strength in Unity: Climate Action for the Pacific Islands",
+     "url": "https://www.csis.org/analysis/strength-unity-climate-action-pacific-islands"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Transshipment Crackdowns Won’t Fix the U.S.-China Trade Imbalance",
+     "url": "https://www.csis.org/analysis/transshipment-crackdowns-wont-fix-us-china-trade-imbalance"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] What Latin America Can Teach the United States about Drone Defense",
+     "url": "https://www.csis.org/analysis/what-latin-america-can-teach-united-states-about-drone-defense"
+    },
+    {
+     "k": "h",
+     "t": "政府法规·美国 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Education Department] Accreditation, Innovation, and Modernization: The Secretary's Recognition of Accrediting Agencies; Institutional Eligibility Under the Higher Education Act of 1965, as Amended; Student Assistance General Provisions",
+     "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22174/accreditation-innovation-and-modernization-the-secretarys-recognition-of-accrediting-agencies"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·能源 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[美国EIA·今日能源] The share of solar generation with co-located battery storage is increasing",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68384"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[美国能源部] Energy Department Announces Over $230 Million Funding Opportunity to Strengthen America's Grid Supply Chain and Lower Electricity Costs",
+     "url": "https://www.energy.gov/articles/energy-department-announces-over-230-million-funding-opportunity-strengthen-americas-grid"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NASA] NASA Releases MAX POWER Key Events for Media, Participants",
+     "url": "https://www.nasa.gov/news-release/nasa-releases-max-power-key-events-for-media-participants/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NASA] NASA’s James Webb Space Telescope Captures Eerie Cat’s Head",
+     "url": "https://www.nasa.gov/image-article/nasas-james-webb-space-telescope-captures-eerie-cats-head/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NASA] NASA Explores Potential Commercial Servicing for Hubble Telescope",
+     "url": "https://science.nasa.gov/missions/hubble/nasa-explores-potential-commercial-servicing-for-hubble-telescope/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NASA] November’s Night Sky Notes: Light-Day Away",
+     "url": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/novembers-night-sky-notes-light-day-away/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NASA] APOD: 2026 October 30 – Haunting the Cepheus Flare",
+     "url": "https://science.nasa.gov/image-article/apod-2026-october-30-haunting-the-cepheus-flare/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] EPSBench: Benchmarking LLM Agents for Earnings Forecasting",
+     "url": "https://arxiv.org/abs/2610.38293"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Weaken to Strengthen: Weakening-Induced On-Policy Self-Distillation for Large Reasoning Models",
+     "url": "https://arxiv.org/abs/2610.38681"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Unlocking Any-Order Generation in Pretrained Autoregressive Image Models",
+     "url": "https://arxiv.org/abs/2610.39293"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Matched Capabilities, Different Behaviors: A Controlled Study of MCP and CLI Interfaces for Language Agents",
+     "url": "https://arxiv.org/abs/2610.34298"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Broken on Arrival: Non-Functional Quantized LLM Artifacts in Public Model Registries and How to Catch Them",
+     "url": "https://arxiv.org/abs/2609.05881"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Training Foundation Models with a Single Algorithm",
+     "url": "https://arxiv.org/abs/2610.40564"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] ABF-Bench: A Verifiable Benchmark for Agentic Blockchain Forensics",
+     "url": "https://arxiv.org/abs/2610.23656"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Proving and Improving the Platonic Representation Hypothesis with JEPAs",
+     "url": "https://arxiv.org/abs/2610.39302"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Scaling Lean Theorem Proving for Real-World Code Verification",
+     "url": "https://arxiv.org/abs/2610.38174"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] FDSML: Formula-Driven Supervised Metric Learning with Parameter-Aware Triplet Loss",
+     "url": "https://arxiv.org/abs/2610.39423"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion",
+     "url": "https://arxiv.org/abs/2610.25276"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Youtu-Parsing-Omni: One Encoder, One Schema, All Modalities",
+     "url": "https://arxiv.org/abs/2610.39301"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] OpenFlyV2: An onboard vision-language-action model for aerial perception and navigation",
+     "url": "https://arxiv.org/abs/2610.39287"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] PhysInsert: Physically Plausible Object Insertion with Geometric Priors and Bidirectional Object-Scene Interactions",
+     "url": "https://arxiv.org/abs/2610.40453"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] AB-Attention: Accurate Block Attention for Accelerating Video Diffusion Transformers",
+     "url": "https://arxiv.org/abs/2610.39663"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Making it easier for websites to express AI training preferences",
+     "url": "https://openai.com/index/helping-websites-express-ai-training-preferences"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Community safety report and new protections for teens",
+     "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Fair use benefits everyone",
+     "url": "https://openai.com/index/fair-use-benefits-everyone"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot",
+     "url": "https://openai.com/index/credit-saison"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Things That Go Beep in the Night: Agentic AI Joins the Search for Extraterrestrial Signals",
+     "url": "https://blogs.nvidia.com/blog/ai-joins-the-search-for-extraterrestrial-signals/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[微软研究院] From synthetic enterprise data evaluations to real Microsoft Copilot AI confidence",
+     "url": "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Rewriting Copyright Law for Generative AI Would Hurt Everyone",
+     "url": "https://www.eff.org/deeplinks/2026/10/rewriting-copyright-law-generative-ai-would-hurt-everyone"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Why VPNs Are Worth Defending",
+     "url": "https://www.eff.org/deeplinks/2026/10/why-vpns-are-worth-defending"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] Closing banking’s AI value gap: A CEO guide",
+     "url": "https://www.mckinsey.com/industries/financial-services/our-insights/closing-bankings-ai-value-gap-a-ceo-guide"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] A detailed, affordable plan for transition insurance in the AI era",
+     "url": "https://www.brookings.edu/articles/a-detailed-affordable-plan-for-transition-insurance-in-the-ai-era/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Where do chief AI officers go after federal service?",
+     "url": "https://www.brookings.edu/articles/where-do-chief-ai-officers-go-after-federal-service/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] Childhood and Education #22: Voice Without Exit",
+     "url": "https://thezvi.wordpress.com/2026/10/30/childhood-and-education-22-voice-without-exit/"
+    },
+    {
+     "k": "h",
+     "t": "学术论文 (34)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Gym-Anything for Robotics: Scaling physical simulations with digital agents",
+     "url": "http://arxiv.org/abs/2610.40565v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Comparing Human Role-Players and LLM-Simulated Clients in Online Counselling Training: An Analysis of Counselling Patterns",
+     "url": "http://arxiv.org/abs/2610.40563v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] FARMS: A Verifiable Foundation for Automated Computational Science",
+     "url": "http://arxiv.org/abs/2610.40560v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] BURGER: Benchmarking and Understanding Robotic Generalization via Embodied Drawing",
+     "url": "http://arxiv.org/abs/2610.40532v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] How I Aligned Your Model: Scaling Up Multilingual Safety Training with Templates",
+     "url": "http://arxiv.org/abs/2610.40516v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] IMPACT: Inverter-Informed Multimodal Learning for Photovoltaic Generation Forecasting",
+     "url": "http://arxiv.org/abs/2610.40418v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Retrieving from Your Own Mistakes: On-Policy Training of Embedding Models for Multi-Hop Retrieval-Augmented Generation",
+     "url": "http://arxiv.org/abs/2610.40409v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] EnvOS: Auditing Computer-Use Agents When the World Moves On : Phenomenon-Based Task Construction, Certification, and Evidence-Based Evaluation",
+     "url": "http://arxiv.org/abs/2610.40246v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] FARE: Factor-Aware Retrieval with Error-Guided Fusion for Retail Forecasting",
+     "url": "http://arxiv.org/abs/2610.40160v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] ShallowDefend: Harnessing Shallow Safety Alignment for Multi-Turn Defender",
+     "url": "http://arxiv.org/abs/2610.40627v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Every Token Needs Its Own Teacher: Multi-teacher Adaptive On-policy Self-distillation",
+     "url": "http://arxiv.org/abs/2610.40574v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] A Low-Rank Space Captures Linear Alignment Between LLM and Human Neural Activity During Naturalistic Language Listening",
+     "url": "http://arxiv.org/abs/2610.40511v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Discovering Interpretable Acoustic Features in Autoregressive Voice-Cloning TTS Models",
+     "url": "http://arxiv.org/abs/2610.40505v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] When the Top Answer Decides: Gender Bias in Decision Models",
+     "url": "http://arxiv.org/abs/2610.39747v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] AI in the EGI e-infrastructure -- Past experiences and future strategies",
+     "url": "http://arxiv.org/abs/2610.40494v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Crowds Believe in You: Online Prediction Markets Overestimate How Often People Achieve Their Own Goals",
+     "url": "http://arxiv.org/abs/2610.40324v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] The Price of a Chance in Artificial Societies",
+     "url": "http://arxiv.org/abs/2610.40259v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Measuring Organizational Influence on Digital News: An Information-Theoretic Framework for Media Pluralism and Editorial Independence",
+     "url": "http://arxiv.org/abs/2610.40172v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Who Owns Digital News, and Who Gets Cited: Measuring Media Concentration Across 77 Countries and Seven AI Systems",
+     "url": "http://arxiv.org/abs/2610.40164v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Reconstructing Missing Mandi Prices in North-East India with Regional Factors",
+     "url": "http://arxiv.org/abs/2610.39949v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Incorporating Machine-Others: An Enactive Exploration of Human-LLM Interactions",
+     "url": "http://arxiv.org/abs/2610.39869v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] TokWatt: an open, boundary-annotated database of AI inference energy, from chat answers to agents",
+     "url": "http://arxiv.org/abs/2610.39846v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Behind the Paper Explosion: Author Growth and Widening Gaps in Computer Science",
+     "url": "http://arxiv.org/abs/2610.39831v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Device-Induced Mobility Heterogeneity and Its Impact on Federated Next-Location Prediction",
+     "url": "http://arxiv.org/abs/2610.39791v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] GPU-Resident Speculative Decoding for In-Browser LLM Inference with WebGPU",
+     "url": "http://arxiv.org/abs/2610.39761v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Letting AI Formulate the Research Question: Autonomous Research Agents",
+     "url": "http://arxiv.org/abs/2610.39620v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Data Provenance and Ethics in the Curricula of U.S. Health AI Education Programs",
+     "url": "http://arxiv.org/abs/2610.39606v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Robustness of Chatbot LLM Judgments of Presidential Actions and Hypothetical Reforms",
+     "url": "http://arxiv.org/abs/2610.39398v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Does the Citation Matter? Quality, Grounding, and Physician-Rubric Accuracy of Google's AI Overviews for Medical Information",
+     "url": "http://arxiv.org/abs/2610.39339v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] When Does Storage Complement Solar? Investment and Cost Recovery under Advanced Net Metering",
+     "url": "http://arxiv.org/abs/2610.40650v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] A Proof for Generalized Egalitarianism",
+     "url": "http://arxiv.org/abs/2610.40312v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] When are complements and substitutes dual?",
+     "url": "http://arxiv.org/abs/2610.39844v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Did the energy crisis turn borrowers green? Zonal power prices and green bond choice on Oslo Børs",
+     "url": "http://arxiv.org/abs/2610.39843v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] What is Work For? Labor, Politics, and Meaning in the Age of AI",
+     "url": "http://arxiv.org/abs/2610.39375v1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[American Economic Review] Union Bargaining Power and the Amenity-Wage Trade-Off",
+     "url": "https://doi.org/10.1257/aer.20240766"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[American Economic Review] The Causal Effects of Global Supply Chain Disruptions on Macroeconomic Outcomes: Evidence and Theory",
+     "url": "https://doi.org/10.1257/aer.20250081"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Public Economics] Does ridesharing affect external-cause mortality? Evidence from U.S. Vital Statistics Data",
+     "url": "https://doi.org/10.1016/j.jpubeco.2026.105813"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[The Journal of Technology Transfer] Foreign technology adoption, democracy and SME innovation",
+     "url": "https://doi.org/10.1007/s10961-026-10405-z"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Organization Science] Demand for Research and the Composition of Scientific Response: Intellectual Distance, Research Productivity, and Research Outcomes",
+     "url": "https://doi.org/10.1287/orsc.2023.17926"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Response to “Why retracted papers continue to be cited: direct survey evidence complements citation-pattern analysis”",
+     "url": "https://doi.org/10.1007/s11192-026-05882-w"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Institutional visibility and professional participation of industrial bioengineers: evidence from Japan’s professional engineer system",
+     "url": "https://doi.org/10.1007/s11192-026-05863-z"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Patent strategies under different innovation modes: a comparative analysis of FDA-approved blockbuster drugs using Orange Book and USPTO data",
+     "url": "https://doi.org/10.1007/s11192-026-05886-6"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Do awards make scholars shine brighter? The halo effect on research career in Taiwan",
+     "url": "https://doi.org/10.1007/s11192-026-05877-7"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] The dynamic evolution and trend forecasting of disruptive innovation in China: an empirical study based on patent data",
+     "url": "https://doi.org/10.1007/s11192-026-05888-4"
+    }
+   ],
+   "date": "2026-10-31",
+   "id": "产业动态/2026-10-31",
+   "title": "📰 每日简报 2026-10-31",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-10-31（日更快检 · 覆盖：2026-10-29 ~ 10-31）\n临近：美国 NCSES 11 月发布密集——州政府 R&D（FY2025）11/5、研究生与博士后调查（Fall 2025）11/18、高校 R&D（HERD，FY2025）11/24；美 FY2027 拨款延续决议 12/11 到期。"
+    },
+    {
+     "k": "p",
+     "t": "中国：\n1. 国家统计局/科技部/财政部：《2025年全国科技经费投入统计公报》10/16 发布（2025 年度数据）——全国 R&D 经费 39288.2 亿元、增长 8.2%，投入强度 2.80%（提高 0.11 个百分点）；基础研究 2834.6 亿元、增长 13.3%，占比 7.21%（提升 0.33 个百分点）。点评：补录条目（10/16 早间运行早于发布，10/17–10/30 雷达停跑漏报）；\"十四五\"收官强度创新高、基础研究占比升幅近年最快，是科技强国指标测算的直接数据源。链接：https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/kjtjbg/kjtj2026/202610/t20261016_197519.html"
+    },
+    {
+     "k": "p",
+     "t": "美国 NSF：\n1. NCSES：《Business R&D Performance in the United States Increases to $765 Billion in 2024》（InfoBrief，NSF 27-301，BERD 2024 数据）10/29 发布——美国企业 R&D 执行额 7650 亿美元（约合 5.5 万亿元人民币）、增长 6.0%，其中企业自有资金 6790 亿美元、增长 6.9%。点评：美国企业研发连续扩张，是中美企业研发国际比较的核心数据源，可与我国公报企业口径（30394.4 亿元）对照，注意双方调查范围差异。链接：https://ncses.nsf.gov/pubs/nsf27301"
+    },
+    {
+     "k": "p",
+     "t": "科技财政与预算：\n1. 英国：《Budget 2026：Breathing Space for today, Fresh hope for the future》秋季预算案 10/28 发布（2027-28 财年）——UKRI 未来 4 年 10 亿英镑（约合 90 亿元人民币）\"big bets\"投向区域创新集群（出自 UKRI 既有预算）；Sovereign AI 单元追加 1.4 亿英镑（2027-28 基金 6000 万+研发采购 8000 万）；AI Pathfinder 基金 6000 万英镑。点评：研发经费与区域、AI 双挂钩，主权 AI 押注机器人、自主系统、先进制造等物理 AI；UKRI 资金投向调整与机构重整同步推进。链接：https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html"
+    },
+    {
+     "k": "p",
+     "t": "WIPO：窗口内无新发布。OECD、美国能源部 EIA、Eurostat、UNESCO UIS 检索无窗口内新发布；美国 FY2027 各机构拨款仍处延续决议期，无最终结果落地。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-10-31）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-10-31",
+   "id": "统计雷达/2026-10-31_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-10-31（日更快检 · 覆盖：2026-10-29 ~ 10-31）",
+   "type": "统计雷达"
+  }
+ ]
+}

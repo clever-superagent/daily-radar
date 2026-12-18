@@ -1,0 +1,302 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "美国政府·机构 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "NASA公布罗曼太空望远镜首批图像。",
+     "t": "[NASA] NASA罗曼太空望远镜首批图像揭晓（NASA’s Roman Space Telescope First Images Revealed）",
+     "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA发布罗曼太空望远镜的首批图像。",
+     "t": "[NASA] NASA发布南希·格雷斯·罗曼太空望远镜首批图像（NASA Releases First Images From Nancy Grace Roman Space Telescope）",
+     "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+    },
+    {
+     "k": "item",
+     "sub": "罗曼望远镜猎户座星云图像显示广泛恒星诞生。",
+     "t": "[NASA] NASA罗曼拍摄的猎户座星云图像展现广泛恒星诞生（NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth）",
+     "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/"
+    },
+    {
+     "k": "item",
+     "sub": "罗曼望远镜揭示银河系中心巨型黑洞所在区域。",
+     "t": "[NASA] NASA罗曼揭示银河系中心，巨型黑洞的家园（NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole）",
+     "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/"
+    },
+    {
+     "k": "item",
+     "sub": "罗曼望远镜展现遥远星系团中的星点景象。",
+     "t": "[NASA] NASA罗曼揭示遥远星系团中洒落的宇宙五彩纸屑（NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster）",
+     "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "提出基于3D人体运动的设置条件化IMU语言学习。",
+     "t": "[HF精选] SetCon：基于3D人体运动的设置条件化IMU-语言学习（SetCon: Setup-Conditioned IMU-Language Learning from 3D Human Motion）",
+     "url": "https://arxiv.org/abs/2611.32548"
+    },
+    {
+     "k": "item",
+     "sub": "提出面向企业AI智能体的零LLM写入长期记忆系统。",
+     "t": "[HF精选] LongMemOS：面向企业AI智能体的零LLM写入确定性长期记忆（LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents）",
+     "url": "https://arxiv.org/abs/2612.04831"
+    },
+    {
+     "k": "item",
+     "sub": "用对抗与协作游戏方式构建机器人外骨骼。",
+     "t": "[HF精选] 通过对抗与协作游戏构建机器人外骨骼（Structuring Robotic Harnesses Through Adversarial and Collaborative Play）",
+     "url": "https://arxiv.org/abs/2611.37676"
+    },
+    {
+     "k": "item",
+     "sub": "编程智能体可训练策略提升特权代码成功率。",
+     "t": "[HF精选] 智能体数据整理：编程智能体可训练策略达到特权代码成功率（Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates）",
+     "url": "https://arxiv.org/abs/2612.06252"
+    },
+    {
+     "k": "item",
+     "sub": "正确引导可释放通用机器人策略的隐藏技能。",
+     "t": "[HF精选] 通过正确引导释放通用机器人策略的隐藏技能（Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction）",
+     "url": "https://arxiv.org/abs/2611.39249"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "谷歌与Kaggle推出新AI评估强化课程，欢迎参与。",
+     "t": "[GoogleAI] 加入谷歌与Kaggle的新AI评估强化课程（Join Google and Kaggle’s new AI Evaluation Intensive）",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    },
+    {
+     "k": "item",
+     "sub": "英伟达供应商呼吁支持美国制造业发展。",
+     "t": "[NVIDIA] 美国制造业需要你，英伟达供应商表示（American Manufacturing Needs You, NVIDIA’s Suppliers Say）",
+     "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/"
+    },
+    {
+     "k": "item",
+     "sub": "英伟达开放模型邀研究者跨领域突破创新。",
+     "t": "[NVIDIA] 英伟达开放模型邀请研究人员在各领域开拓创新（NVIDIA Open Models Invite Researchers to Break Ground Across Fields）",
+     "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (16)"
+    },
+    {
+     "k": "item",
+     "sub": "处方药价格降4.5%，整体消费价格涨3.7%。",
+     "t": "[ITIF] 每周事实：处方药价格下降4.5%，而整体消费者价格上涨3.7%（Fact of the Week: Prescription Drug Prices Declined by 4.5 Percent While Overall Consumer Prices Increased by 3.7 Percent）",
+     "url": "https://itif.org/publications/2026/12/07/prescription-drug-prices-declined-while-overall-consumer-prices-increased-by-3-7-percent/"
+    },
+    {
+     "k": "item",
+     "sub": "EFF敦促最高法院阻止苹果规避保护竞争的法院命令。",
+     "t": "[EFF] EFF向最高法院：苹果不能规避旨在保护竞争的法院命令（EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition）",
+     "url": "https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition"
+    },
+    {
+     "k": "item",
+     "sub": "EFF报告称检测隐藏摄像头的应用大多不起作用。",
+     "t": "[EFF] EFF报告发现：检测隐藏摄像头的应用通常无效（Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds）",
+     "url": "https://www.eff.org/press/releases/apps-detecting-hidden-cameras-generally-dont-work-eff-report-finds"
+    },
+    {
+     "k": "item",
+     "sub": "测试20款隐藏摄像头检测应用，多不可靠甚至无用。",
+     "t": "[EFF] 我们测试了20款声称能发现隐藏摄像头的应用：它们令人困惑、常不可靠，有时毫无用处（We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless）",
+     "url": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable"
+    },
+    {
+     "k": "item",
+     "sub": "智能体软件开发提速关键在于规模化前先设护栏。",
+     "t": "[麦肯锡] “规模化前先设护栏”是智能体软件开发提速的关键（‘Guardrails before scale’ key to speed in agentic software development）",
+     "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/guardrails-before-scale-key-to-speed-in-agentic-software-development"
+    },
+    {
+     "k": "item",
+     "sub": "剖析AI原生组织的构成以助其适应竞赛。",
+     "t": "[麦肯锡] 适应竞赛：AI原生组织的解剖结构（Fit for the race: The anatomy of an AI-native organization）",
+     "url": "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization"
+    },
+    {
+     "k": "item",
+     "sub": "介绍研究人员如何用Claude推动科学发现。",
+     "t": "[Anthropic研究] AI助力科学发现：研究人员如何使用Claude（AI for scientific discovery: How researchers use Claude）",
+     "url": "https://www.anthropic.com/research/how-researchers-use-claude"
+    },
+    {
+     "k": "item",
+     "sub": "探讨编程智能体能否加速社会科学研究。",
+     "t": "[Anthropic研究] 编程智能体能加速社会科学研究吗？（Can coding agents accelerate social science?）",
+     "url": "https://www.anthropic.com/research/social-science-rct"
+    },
+    {
+     "k": "item",
+     "sub": "高市首相阐述其自由开放印太愿景。",
+     "t": "[CSIS] 高市首相构建自由开放印太的愿景（Prime Minister Takaichi’s Vision for a Free and Open Indo-Pacific）",
+     "url": "https://www.csis.org/analysis/prime-minister-takaichis-vision-free-and-open-indo-pacific"
+    },
+    {
+     "k": "item",
+     "sub": "AI驱动网络威胁格局剧变，需提高上限降低门槛。",
+     "t": "[CSIS] 提高上限、降低门槛：AI驱动的网络威胁格局剧变已然到来（Raise the Ceiling, Lower the Floor: The AI-Driven Step Change in the Cyber Threat Landscape Has Arrived）",
+     "url": "https://www.csis.org/analysis/raise-ceiling-lower-floor-ai-driven-step-change-cyber-threat-landscape-has-arrived"
+    },
+    {
+     "k": "item",
+     "sub": "CSIS举行发布会，展望G20领导人峰会。",
+     "t": "[CSIS] CSIS新闻发布会：展望G20领导人峰会（CSIS Press Briefing: Previewing the G20 Leaders' Summit）",
+     "url": "https://www.csis.org/analysis/csis-press-briefing-previewing-g20-leaders-summit"
+    },
+    {
+     "k": "item",
+     "sub": "探讨美国如何打破中国在关键矿产与能源供应链的掌控。",
+     "t": "[哈德逊研究所] 美国如何打破中国对关键矿产和能源供应链的掌控（How America Can Break China’s Grip on Critical Minerals and Energy Supply Chains）",
+     "url": "https://www.hudson.org/economics/how-america-can-break-chinas-grip-critical-minerals-energy-supply-chains-nick-snyder"
+    },
+    {
+     "k": "item",
+     "sub": "分析教育体系如何影响关键技能学习机会。",
+     "t": "[布鲁金斯] 教育体系如何塑造学习关键技能的机会（How education systems shape opportunities to learn the skills that matter）",
+     "url": "https://www.brookings.edu/articles/education-systems-opportunities-learn-skills-that-matter/"
+    },
+    {
+     "k": "item",
+     "sub": "分析金正恩访华对朝鲜半岛及地区的影响。",
+     "t": "[布鲁金斯] 金正恩国事访问北京对朝鲜半岛及更广地区意味着什么？（What does Kim’s state visit to Beijing mean for the Korean Peninsula and beyond?）",
+     "url": "https://www.brookings.edu/articles/what-does-kims-state-visit-to-beijing-mean-for-the-korean-peninsula-and-beyond/"
+    },
+    {
+     "k": "item",
+     "sub": "高市为日本防务雄心筹资面临多重选择。",
+     "t": "[布鲁金斯] 为日本防务雄心提供资源：高市面临的选择（Resourcing Japan’s defense ambitions: The choices facing Takaichi）",
+     "url": "https://www.brookings.edu/articles/resourcing-japans-defense-ambitions-the-choices-facing-takaichi/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨晚年长期照护需求带来的财务负担。",
+     "t": "[布鲁金斯] 晚年经历长期照护需求的财务负担（The financial burdens of experiencing a long-term care need late in life）",
+     "url": "https://www.brookings.edu/articles/the-financial-burdens-of-experiencing-a-long-term-care-need-late-in-life/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "一项针对密码学的AI研究已被暂停。",
+     "t": "[Zvi] 密码学AI研究被暂停（AI Research Into Cryptography Is Paused）",
+     "url": "https://thezvi.wordpress.com/2026/12/07/ai-research-into-cryptography-is-paused/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "研究大小企业云技术使用与增长率差异。",
+     "t": "[Research Policy] 扩展至云端：大小企业的云技术使用与增长率（Scaling up to the cloud: Cloud technology use and growth rates in small and large firms）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105644"
+    },
+    {
+     "k": "item",
+     "sub": "探讨职位等级与工资之间的关系。",
+     "t": "[Review of Economic Studies] 职位等级与工资（Job Levels and Wages）",
+     "url": "https://doi.org/10.1093/restud/rdag134"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "实地实验考察AI增强早期创新评估的效果。",
+     "t": "[Management Science] 叙事AI优势？AI增强早期创新评估的实地实验（The Narrative AI Advantage? A Field Experiment on AI-Augmented Evaluations of Early-Stage Innovations）",
+     "url": "https://doi.org/10.1287/mnsc.2024.07984"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨研究资助中跨项目互动的放大效应。",
+     "t": "[Quantitative Science Studies] 探索研究资助中的跨项目互动：“放大可能性”（Exploring cross-grant interactions in research funding: “Amplifying what is possible”）",
+     "url": "https://doi.org/10.1162/qss.a.518"
+    },
+    {
+     "k": "item",
+     "sub": "提出用Overton衡量机构政策参与的多层次框架。",
+     "t": "[Quantitative Science Studies] 从科学到政策：通过Overton衡量机构政策参与的多层次框架（From science to policy: A multilevel framework for measuring institutional policy engagement through Overton）",
+     "url": "https://doi.org/10.1162/qss.a.516"
+    },
+    {
+     "k": "item",
+     "sub": "德国研究者对研究资助抽签的潜力持乐观态度。",
+     "t": "[Quantitative Science Studies] 高期望？德国研究人员对资助抽签潜力持乐观态度（Great expectations? Researchers in Germany are optimistic about the potential of grant lotteries）",
+     "url": "https://doi.org/10.1162/qss.a.517"
+    },
+    {
+     "k": "item",
+     "sub": "国家层面分析印尼期刊与出版商特征格局。",
+     "t": "[Quantitative Science Studies] 印尼期刊出版格局：期刊与出版商特征的国家层面分析（The landscape of Indonesian journal publishing: A country-level analysis of journal and publisher characteristics）",
+     "url": "https://doi.org/10.1162/qss.a.515"
+    },
+    {
+     "k": "item",
+     "sub": "更正Tang等人关于深度学习智能服装睡眠监测的论文。",
+     "t": "[Proceedings of the National Academy of Sciences] Tang等人论文更正：一种用于日常生活中准确多样睡眠监测的深度学习智能服装（Correction for Tang et al., A deep learning–enabled smart garment for accurate and versatile monitoring of sleep conditions in daily life）",
+     "url": "https://doi.org/10.1073/pnas.2638566123"
+    },
+    {
+     "k": "item",
+     "sub": "自下而上与生成式计算可解释不同社会脑区反应。",
+     "t": "[Proceedings of the National Academy of Sciences] 自下而上与生成式计算独特解释不同社会脑区的神经反应（Bottom–up and generative computations uniquely explain neural responses across distinct social brain regions）",
+     "url": "https://doi.org/10.1073/pnas.2538046123"
+    }
+   ],
+   "date": "2026-12-08",
+   "id": "产业动态/2026-12-08",
+   "title": "📰 每日简报 2026-12-08",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-12-08（日更快检 · 覆盖：2026-12-06 至 12-08）"
+    },
+    {
+     "k": "p",
+     "t": "临近：今日 EIA《短期能源展望》12 月版发布（美东时间；含 2027 年电力消费与数据中心商用用电最新预测）；今日 Eurostat《研发支出》年度文章计划更新（载 2025 年初轮初步数，截至检索页面仍为 12/1 版，可做 2025 初轮与 2024 终值衔接）；明日 12/9 NCSES《年度企业调查》（ABS）2024 年企业研发数据；美国现行持续决议 12/11 到期，两院 FY2027 科学拨款版本仍无调和文本（NSF：参院 88.3 亿美元 vs 众院 70 亿美元），12/12 起有停摆风险；NCSES《FFRDC 博士后调查》FY2025 排期 12/7、截至今日晨未见发布。"
+    },
+    {
+     "k": "p",
+     "t": "各源速览：窗口内无新条目。WIPO 0 条（监控正常）；OECD 无统计类新发布；美国 NSF 无新（HERD 11/24 已收）；DOE 与 EIA 无新（STEO 12 月版见临近）；Eurostat 无新（年度文章今日更新，见临近）；UNESCO UIS 无新（11/24 数据发布已收）；中国无新（10/16 经费公报已收）；联合国备查：UNCTAD《全球贸易更新》12 月版 12/3 发布、此前各期未载——截至 2026 年 9 月四个季度 AI 服务器贸易额 +104%、半导体 +59%，科技产品贸易口径可作新兴领域监测素材；科技财政与预算：美国 CR 期内无新文本，日本、欧盟、英国无确凿新条目。今日仅 0 条。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-12-08）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-12-08",
+   "id": "统计雷达/2026-12-08_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-12-08（日更快检 · 覆盖：2026-12-06 至 12-08）",
+   "type": "统计雷达"
+  }
+ ]
+}

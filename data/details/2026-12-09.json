@@ -1,0 +1,314 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "欧盟政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "欧盟依《数字市场法》指定亚马逊和微软云服务。",
+     "t": "[欧盟委员会数字战略] 欧盟委员会依据《数字市场法》指定亚马逊和微软云服务（Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act）",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "NIST完成隐私框架更新并发布1.1版本。",
+     "t": "[NIST] NIST敲定隐私框架更新并发布1.1版（NIST Finalizes Update to Privacy Framework, Releases Version 1.1）",
+     "url": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11"
+    },
+    {
+     "k": "item",
+     "sub": "NASA与意大利航天局合作建造发射月球栖息舱。",
+     "t": "[NASA] NASA与意大利航天局合作建造并发射月球基地栖息舱（NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat）",
+     "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/"
+    },
+    {
+     "k": "item",
+     "sub": "发布2026年12月的卫星识别谜题。",
+     "t": "[NASA] 2026年12月卫星谜题（December 2026 Satellite Puzzler）",
+     "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA为太空天气星座项目选定首批供应商。",
+     "t": "[NASA] NASA为首个太空天气星座选定首批供应商（NASA Selects First Vendors for Space Weather Constellation）",
+     "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
+    },
+    {
+     "k": "item",
+     "sub": "毅力号拍摄“歌唱峡谷”层状坡地景象。",
+     "t": "[NASA] NASA“毅力号”观测“歌唱峡谷”的层状坡地（NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’）",
+     "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/"
+    },
+    {
+     "k": "item",
+     "sub": "IMAP任务揭示太阳系边缘的新结构。",
+     "t": "[NASA] NASA的IMAP揭示太阳系边缘的新结构（NASA’s IMAP Reveals New Structures at Solar System’s Edge）",
+     "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "评估上下文学习机器人策略能否超越精选演示。",
+     "t": "[HF精选] DemoShift-Bench：上下文学习机器人策略能否超越精选演示？（DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?）",
+     "url": "https://arxiv.org/abs/2612.08887"
+    },
+    {
+     "k": "item",
+     "sub": "梳理并审计AI可解释性研究的方法学风险。",
+     "t": "[HF精选] AI可解释性失控了吗？绘制与审计方法学风险（Is AI Interpretability Out of Control? Mapping and Auditing Methodological Risks）",
+     "url": "https://arxiv.org/abs/2612.10031"
+    },
+    {
+     "k": "item",
+     "sub": "将失败试运行转化为长程任务可复用技能。",
+     "t": "[HF精选] GigaEvo-Robotics：从失败试运行到仿真与真实机器人长程任务的可复用技能（GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots）",
+     "url": "https://arxiv.org/abs/2612.02290"
+    },
+    {
+     "k": "item",
+     "sub": "研究年轻人LLM使用目的及对社会影响的评估。",
+     "t": "[arXiv] [cs.AI]对我有用、对社会有害：年轻人的LLM使用、用途库与社会影响评估（[cs.AI] Useful to Me, Harmful to Society: Young Adults' LLM Use, Purpose Repertoires, and Assessments of Societal Impact）",
+     "url": "http://arxiv.org/abs/2612.11487v1"
+    },
+    {
+     "k": "item",
+     "sub": "提出双向属性级框架诊断生成式LLM隐性偏见。",
+     "t": "[arXiv] [cs.CL]超越表层公平：测量生成式LLM隐性偏见双向属性级诊断框架（[cs.CL] Beyond Surface Fairness: A Bidirectional, Attribute-Level Diagnostic Framework for Measuring Implicit Bias in Generative LLMs）",
+     "url": "http://arxiv.org/abs/2612.10697v1"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨如何扩大对关键漏洞的协调应对规模。",
+     "t": "[OpenAI] 扩大对关键漏洞的协调响应（Scaling a coordinated response to critical vulnerabilities）",
+     "url": "https://openai.com/index/vulnerability-response-with-ai"
+    },
+    {
+     "k": "item",
+     "sub": "Perplexity用Codex和Daybreak构建并保护AI搜索。",
+     "t": "[OpenAI] Perplexity借助Codex与Daybreak构建并保障AI搜索（Perplexity builds and secures AI search with Codex and Daybreak）",
+     "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+    },
+    {
+     "k": "item",
+     "sub": "Millennium扩大获取OpenAI模型与专业能力。",
+     "t": "[OpenAI] Millennium扩大对OpenAI模型与专业能力的获取（Millennium expands access to OpenAI models and expertise）",
+     "url": "https://openai.com/index/millennium-expands-openai-access"
+    },
+    {
+     "k": "item",
+     "sub": "Nano Banana 3为图像编辑提供精准创意控制。",
+     "t": "[DeepMind] Nano Banana 3为图像带来精准创意控制（Nano Banana 3 brings precise creative control to your images）",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    },
+    {
+     "k": "item",
+     "sub": "在搜索中用Nano Banana 3创建和编辑图像。",
+     "t": "[GoogleAI] 用最强图像模型Nano Banana 3在搜索中创建和编辑图像（Create and edit images in Search with Nano Banana 3, our best image model yet.）",
+     "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+    },
+    {
+     "k": "item",
+     "sub": "借助Ask Advisor回顾2026年成效以规划2027年。",
+     "t": "[GoogleAI] 用Google Analytics的Ask Advisor在规划2027年前回顾2026年成效（See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.）",
+     "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+    },
+    {
+     "k": "item",
+     "sub": "Perplexity Computer基于NVIDIA加速计算提升生产力。",
+     "t": "[NVIDIA] Perplexity Computer运行于NVIDIA加速计算，提升NVIDIA生产力（Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA）",
+     "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (18)"
+    },
+    {
+     "k": "item",
+     "sub": "批评韩国拟议平台规则对美国企业构成不公平负担。",
+     "t": "[ITIF] 韩国拟议的平台规则不公平地加重美国企业负担（Korea’s Proposed Platform Rules Unfairly Burden American Companies）",
+     "url": "https://itif.org/publications/2026/12/07/koreas-proposed-platform-rules-unfairly-burden-american-companies/"
+    },
+    {
+     "k": "item",
+     "sub": "主张政府不应限制AI加密领域的研究。",
+     "t": "[ITIF] 政府不应限制人工智能加密研究（The Government Should Not Restrict AI Encryption Research）",
+     "url": "https://itif.org/publications/2026/12/07/the-government-should-not-restrict-ai-encryption-research/"
+    },
+    {
+     "k": "item",
+     "sub": "以FTC诉亚马逊案探讨窄市场界定的风险。",
+     "t": "[ITIF] FTC诉亚马逊案与窄市场界定的陷阱（FTC v. Amazon and the Pitfalls of Narrow Market Definition）",
+     "url": "https://itif.org/publications/2026/12/07/ftc-v-amazon-and-the-pitfalls-of-narrow-market-definition/"
+    },
+    {
+     "k": "item",
+     "sub": "向财政部提交关于对外投资国家安全法C子章的意见。",
+     "t": "[ITIF] 就《综合对外投资国家安全法》C子章向财政部提交的意见（Comments to Dept. of Treasury Regarding Subtitle C of the Comprehensive Outbound Investment National Security Act）",
+     "url": "https://itif.org/publications/2026/12/07/comments-to-treasury-proposing-the-implementation-subtitle-c-of-the-comprehensive-outbound-investment-national-security-act-coins-act/"
+    },
+    {
+     "k": "item",
+     "sub": "讽刺某奖项颁给让公众不知情的做法。",
+     "t": "[EFF] 让公众蒙在鼓里？这还能获奖（Keeping the Public in the Dark? There’s an Award for That.）",
+     "url": "https://www.eff.org/deeplinks/2026/12/keeping-public-dark-theres-award"
+    },
+    {
+     "k": "item",
+     "sub": "与Trimble CEO探讨物理与数字AI的交汇。",
+     "t": "[麦肯锡] 物理与数字AI的交汇：对话Trimble CEO Rob Painter（Where physical and digital AI meet: A talk with Trimble CEO Rob Painter）",
+     "url": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-painter"
+    },
+    {
+     "k": "item",
+     "sub": "推动美台在拉美地区的新兴技术合作。",
+     "t": "[大西洋理事会] 推进美台在拉美的新兴技术伙伴关系（Advancing US-Taiwan emerging technology partnerships in Latin America）",
+     "url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/advancing-us-taiwan-emerging-technology-partnerships-in-latin-america/"
+    },
+    {
+     "k": "item",
+     "sub": "提出AI生物工具的“如果—那么”风险管理策略。",
+     "t": "[RAND研究报告] AI生物工具的风险阈值与政策应对：“如果—那么”生物风险管理策略（Risk Thresholds and Policy Responses for AI-Enabled Biological Tools: An “If-Then” Biorisk Management Strategy）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5277-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "剖析AI热潮中不均衡、崎岖的发展态势。",
+     "t": "[斯坦福HAI] AI繁荣的崎岖边缘（The Jagged Edge of the AI Boom）",
+     "url": "https://hai.stanford.edu/news/the-jagged-edge-of-the-ai-boom"
+    },
+    {
+     "k": "item",
+     "sub": "从公开数据中发现一颗新的矮行星。",
+     "t": "[Anthropic研究] 藏在公开数据中的一颗新矮行星（A new dwarf planet, hidden in public data）",
+     "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    },
+    {
+     "k": "item",
+     "sub": "介绍与世界气象组织合作的洪水预报试点项目。",
+     "t": "[GoogleResearch] 2026年12月8日 全球模型、本地河流：我们与世界气象组织的洪水预报试点（December 8, 2026 Global models, local rivers: our flood forecasting pilot with the WMO Climate & Sustainability · Earth AI · Machine Intelligence · Open Source Models & Datasets）",
+     "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+    },
+    {
+     "k": "item",
+     "sub": "分析中国等国产业政策支出的竞赛与赤字。",
+     "t": "[CSIS] 更多赤字：中国等国的产业政策支出竞赛（More Red Ink: The Industrial Policy Spending Arms Race by China and Others）",
+     "url": "https://www.csis.org/analysis/more-red-ink"
+    },
+    {
+     "k": "item",
+     "sub": "以六张图表回顾叙利亚两年来的转型。",
+     "t": "[CSIS] 两年之后：用六张图表看叙利亚转型（Two Years On: Syria's Transition in Six Charts）",
+     "url": "https://www.csis.org/analysis/two-years-syrias-transition-six-charts"
+    },
+    {
+     "k": "item",
+     "sub": "概述韩国的国家经济安全状况。",
+     "t": "[CSIS] 韩国：国家经济安全概览（South Korea: Country Economic Security at a Glance）",
+     "url": "https://www.csis.org/analysis/south-korea-country-economic-security-glance"
+    },
+    {
+     "k": "item",
+     "sub": "探讨寻找新合作伙伴的策略与意义。",
+     "t": "[CSIS] 寻找新伙伴（Finding New Partners）",
+     "url": "https://www.csis.org/analysis/finding-new-partners"
+    },
+    {
+     "k": "item",
+     "sub": "华盛顿州为SNAP受助者实现自动资格认定。",
+     "t": "[布鲁金斯] 在华盛顿州为SNAP受助者落实自动财务援助资格（Implementing automatic financial aid eligibility for SNAP recipients in Washington state）",
+     "url": "https://www.brookings.edu/articles/implementing-automatic-financial-aid-eligibility-for-snap-recipients-in-washington-state/"
+    },
+    {
+     "k": "item",
+     "sub": "指出对外投资规则在生物技术领域存在缺口。",
+     "t": "[布鲁金斯] 药品不是芯片：财政部对外投资规则在生物技术领域的缺失（Drugs aren’t chips: Where Treasury’s outbound investment rule misses in biotechnology）",
+     "url": "https://www.brookings.edu/articles/drugs-arent-chips-where-treasurys-outbound-investment-rule-misses-in-biotechnology/"
+    },
+    {
+     "k": "item",
+     "sub": "播客第5集聚焦教育部民权办公室。",
+     "t": "[布鲁金斯] 教育部民权办公室（OCR）|《深度削减》播客第5集（The Department of Education’s Office for Civil Rights (OCR) | The Deep Cuts Podcast, Episode 5）",
+     "url": "https://www.brookings.edu/articles/the-department-of-educations-office-for-civil-rights-ocr-the-deep-cuts-podcast-episode-5/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "介绍并解读加州AB 1和SB 27两项法案。",
+     "t": "[Zvi] RTFB：加州AB 1与SB 27法案（RTFB: California Bills AB 1 and SB 27）",
+     "url": "https://thezvi.wordpress.com/2026/12/08/rtfb-california-bills-ab-1-and-sb-27/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "研究社交媒体对音乐消费的跨平台溢出效应。",
+     "t": "[Management Science] 社交媒体、音乐消费与跨平台溢出效应（Social Media, Music Consumption, and Cross-Platform Spillover Effects）",
+     "url": "https://doi.org/10.1287/mnsc.2024.07720"
+    },
+    {
+     "k": "item",
+     "sub": "探讨以离散选择模型近似选择数据的方法。",
+     "t": "[Management Science] 用离散选择模型近似选择数据（Approximating Choice Data by Discrete Choice Models）",
+     "url": "https://doi.org/10.1287/mnsc.2025.01286"
+    },
+    {
+     "k": "item",
+     "sub": "分析初创公司A/B测试在真实环境中的局限。",
+     "t": "[Organization Science] 非受控环境中的受控实验：初创公司A/B测试的局限（Controlled Experiments in Uncontrolled Environments: The Limits of A/B Testing in Startups）",
+     "url": "https://doi.org/10.1287/orsc.2025.21384"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "提出从负责任指标走向负责任研究评价的框架。",
+     "t": "[Scientometrics] FRAME：从负责任指标到负责任研究评价（FRAME: from responsible metrics to responsible research evaluation）",
+     "url": "https://doi.org/10.1007/s11192-026-05885-7"
+    },
+    {
+     "k": "item",
+     "sub": "对印度被撤稿开放获取文章做Altmetric分析。",
+     "t": "[Scientometrics] 印度被撤稿开放获取文章的Altmetric分析（Altmetric analysis of retracted open access articles in India）",
+     "url": "https://doi.org/10.1007/s11192-026-05914-5"
+    },
+    {
+     "k": "item",
+     "sub": "利用卫星数据量化AI数据中心的NOx排放。",
+     "t": "[Proceedings of the National Academy of Sciences] 从太空量化AI数据中心的氮氧化物（NOx）排放（Quantifying AI data center nitrogen oxide (NO <sub> <i>x</i> </sub> ) emissions from space）",
+     "url": "https://doi.org/10.1073/pnas.2629795123"
+    },
+    {
+     "k": "item",
+     "sub": "质疑资助评审是否仍能识别科学卓越。",
+     "t": "[Proceedings of the National Academy of Sciences] 资助评审还能区分科学卓越吗？（Can grant evaluation still distinguish scientific excellence?）",
+     "url": "https://doi.org/10.1073/pnas.2623433123"
+    }
+   ],
+   "date": "2026-12-09",
+   "id": "产业动态/2026-12-09",
+   "title": "📰 每日简报 2026-12-09",
+   "type": "产业动态"
+  }
+ ]
+}

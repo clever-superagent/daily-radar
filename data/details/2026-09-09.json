@@ -1,0 +1,384 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Novel technologies for security-sector governance and management",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4634-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] An analysis of Veterans’ and Reservists’ participation in the labour market",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4997-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[斯坦福HAI] AI Companions May Worsen Loneliness for Vulnerable Users, Stanford Study Finds",
+     "url": "https://hai.stanford.edu/news/ai-companions-may-worsen-loneliness-for-vulnerable-users-stanford-study-finds"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Redesigning UK Defense Procurement for the AI Era",
+     "url": "https://www.csis.org/analysis/redesigning-uk-defense-procurement-ai-era"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Polysilicon and the Merits of Trade Measures as Industrial Policy",
+     "url": "https://www.csis.org/analysis/polysilicon-and-merits-trade-measures-industrial-policy"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] How Central Banks Can Win the Digital Currency Race",
+     "url": "https://www.csis.org/analysis/how-central-banks-can-win-digital-currency-race"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] The Narco Highway: Mapping the Pacific’s Drug Trade",
+     "url": "https://www.csis.org/analysis/narco-highway-mapping-pacifics-drug-trade"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (13)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] SimpleMemVLA: A Simple but Effective Native-Video Memory for Vision-Language-Action Models",
+     "url": "https://arxiv.org/abs/2609.05533"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Privacy Failure in Split-LLM Training, The Returned Gradient Nullifies the Decoys",
+     "url": "https://arxiv.org/abs/2609.04382"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Unifying Conformal Language Tasks with In-Context Ensembles",
+     "url": "https://arxiv.org/abs/2609.03005"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Causal Foundation Models",
+     "url": "https://arxiv.org/abs/2609.03003"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Safety for Whom? Boundary-Aware Self-Distillation for Controlled LLM Safety Refusal",
+     "url": "https://arxiv.org/abs/2609.04482"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] ENEAS: Embedding-guided Neural Ensemble for Adaptive Segmentation",
+     "url": "https://arxiv.org/abs/2609.03756"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Unlocking Lossless Speedups in LLMs via Discrete Diffusion",
+     "url": "https://arxiv.org/abs/2609.04010"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] One Symptom, Three Levers: A Critical Review of On-Policy Self-Distillation",
+     "url": "https://arxiv.org/abs/2608.25936"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] EmbodiedSkills: A Unified Framework for Orchestrating, Training, and Deploying VLA Agents",
+     "url": "https://arxiv.org/abs/2609.01281"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] FlowBalance: Verifier-Grounded Self-Improvement from On-Policy Reasoning Experience",
+     "url": "https://arxiv.org/abs/2609.03241"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] What Else Needs Fixing? Exploring Cost-Effective Test-Time Compute for Revision Propagation in Artifacts Generated Through Conversation",
+     "url": "https://arxiv.org/abs/2609.03254"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Verify Before You Distill: Prompt-Level Teacher Gating for On-Policy Distillation",
+     "url": "https://arxiv.org/abs/2609.02998"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Real-World Knowledge-Guided Change Data Synthesis for Remote Sensing",
+     "url": "https://arxiv.org/abs/2608.24263"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (8)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] How GPT-5.6 Sol helps run quantum computing experiments",
+     "url": "https://openai.com/index/codex-quantum-computing-experiments"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] The Work Now Within Reach",
+     "url": "https://openai.com/index/the-work-now-within-reach"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Introducing ChatGPT Images 2.5",
+     "url": "https://openai.com/index/introducing-chatgpt-images-2-5"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] On the Navier–Stokes Millennium Prize Problem",
+     "url": "https://openai.com/index/navier-stokes-solution"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Funding grants for new research into AI and teen development",
+     "url": "https://openai.com/index/teen-development-research-grants"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] OpenAI expands initiatives to support journalism from classrooms to newsrooms",
+     "url": "https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] 1Password increases engineering productivity 21% with Codex",
+     "url": "https://openai.com/index/1password"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[DeepMind] AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
+     "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (12)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] Coalitions and Working Groups",
+     "url": "https://itif.org/coalitions/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] Debate: Do the Risks of Artificial Intelligence Outweigh Its Benefits?",
+     "url": "https://itif.org/events/2026/10/03/debate-do-the-risks-of-artificial-intelligence-outweigh-its-benefits/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] China’s Biopharma Rise: How America Should Respond",
+     "url": "https://itif.org/events/2026/09/30/chinas-biopharma-rise-how-america-should-respond/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] Balancing Optimism With Anxiety: How Think Tanks View Technology, Trade, and Geopolitics",
+     "url": "https://itif.org/publications/2026/09/08/balancing-optimism-with-anxiety-how-think-tanks-view-technology-trade-and-geopolitics/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] An EU-wide Social Media Ban is the Wrong Approach to Protecting Kids Online, Says ITIF",
+     "url": "https://itif.org/publications/2026/09/08/an-eu-wide-social-media-ban-is-the-wrong-approach-to-protecting-kids-online-says-itif/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] Transatlantic Subnational Innovation Competitiveness Index 3.0",
+     "url": "https://itif.org/publications/2026/09/08/transatlantic-subnational-innovation-competitiveness-index-3-0/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] GTIPA Perspectives: Making AI Policy to Drive Innovation",
+     "url": "https://itif.org/publications/2026/09/08/gtipa-perspectives-making-ai-policy-to-drive-innovation/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] Fact of the Week: Firms Investing More in AI Experienced Roughly One Additional Percentage Point of Productivity Growth Per Year",
+     "url": "https://itif.org/publications/2026/09/08/investing-more-ai-experienced-roughly-one-percentage-point-productivity-growth-per-year/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] What Communities Stand to Lose by Blocking Data Centers",
+     "url": "https://datainnovation.org/2026/09/what-communities-stand-to-lose-by-blocking-data-centers/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] 3 reasons why ‘going slow to go fast’ is the right approach for AI in schools",
+     "url": "https://www.brookings.edu/articles/3-reasons-why-going-slow-to-go-fast-is-the-right-approach-for-ai-in-schools/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Europe’s China Shock 2.0: Where does it go from here?",
+     "url": "https://www.brookings.edu/articles/europes-china-shock-2-0-where-does-it-go-from-here/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Middle power AI agency: Preserving choice between the United States and China",
+     "url": "https://www.brookings.edu/articles/middle-power-ai-agency-preserving-choice-between-the-united-states-and-china/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] Astra Is Hard to Monitor",
+     "url": "https://thezvi.wordpress.com/2026/09/08/astra-is-hard-to-monitor/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Economics of Innovation and New Technology] Automation, employment and economic outcomes across European industries",
+     "url": "https://doi.org/10.1080/10438599.2026.2726465"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Management Studies] Who Are You Hanging Out With? The Conditional Importance of Investment Managers’ Personal Reputation in the Formation of Venture Capital Syndication Ties",
+     "url": "https://doi.org/10.1111/joms.70156"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Assessing and comparing the coverage of publications of six Italian universities in OpenCitations",
+     "url": "https://doi.org/10.1007/s11192-026-05788-7"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Quantum-enhanced coherent Raman spectroscopy with broadband squeezed-light detection",
+     "url": "https://doi.org/10.1073/pnas.2611941123"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Reply to Li et al.: Fluorinated liquid crystal monomers highlight a need for more data on emerging PFAS",
+     "url": "https://doi.org/10.1073/pnas.2626781123"
+    }
+   ],
+   "date": "2026-09-09",
+   "id": "产业动态/2026-09-09",
+   "title": "📰 每日简报 2026-09-09",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-09-09（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "「劳动市场与人力资本」"
+    },
+    {
+     "k": "p",
+     "t": "1. Proceedings of the National Academy of Sciences（期刊·科学学/科技统计）| Heritability and social interaction in labor market outcomes: Evidence from the population of twins in the United States\n作者：David Card, Jesse Rothstein, Moises Yi\n点评：4.4万对双胞胎普查样本+AKM分解：收入遗传率0.36，同企业社交互动致高估约15%——教育等社会结果的遗传率估计或同样有偏。\n链接：https://doi.org/10.1073/pnas.2620927123"
+    },
+    {
+     "k": "p",
+     "t": "「创新创业」"
+    },
+    {
+     "k": "p",
+     "t": "2. The Journal of Technology Transfer（期刊·经济学创新政策）| Different strokes for different folks? Cross-disciplinary syntheses and directions on growth\n作者：Ludvig Levasseur, David Audretsch, Siri Terjesen, Shibin Thali Parambil\n点评：企业成长与创业-增长关系的跨学科综述，落脚数字创业-成长的混合方法议程——数字经济创业选题可作文献地图与政策敏感设计参照。\n链接：https://doi.org/10.1007/s10961-026-10368-1"
+    },
+    {
+     "k": "p",
+     "t": "3. Journal of Management Studies（期刊·管理学）| Who Are You Hanging Out With? The Conditional Importance of Investment Managers' Personal Reputation in the Formation of Venture Capital Syndication Ties\n作者：Massimo G. Colombo, Annalisa Croce, Elisa Ughetto\n点评：VC经理“被认识”与“以质闻名”两类个人声誉如何分步影响初次联合投资关系形成——创新融资网络的微观机制证据。\n链接：https://doi.org/10.1111/joms.70156"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-09-09",
+   "id": "文献概览/2026-09-09_Hermes_deepseek-v4-flash_文献概览",
+   "title": "今日文献概览 · 2026-09-09（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 WIPO 2026 百强创新集群排名速报（补发）· 2026-09-09\n榜单于 9 月 8 日由 WIPO 先行发布；原定 9/8 晚间与 9/9 早间推送因电脑休眠未发出，现补发。完整《2026 全球创新指数（GII）》报告将于 9 月 29 日发布，主题为\"为科学前沿的创业者赋能\"。"
+    },
+    {
+     "k": "p",
+     "t": "【全球总览】\n世界前十：1 深圳-香港-广州、2 东京-横滨、3 圣何塞-旧金山、4 首尔、5 北京、6 上海-苏州、7 纽约、8 伦敦、9 波士顿-剑桥、10 巴黎。位次变化：仅首尔与北京互换第 4/5 位、巴黎升 2 位进前十（洛杉矶跌至第 12），其余名次不变；深圳-香港-广州连续第二年居全球第一。前五集群合计占全球 PCT 申请约 32.9%，即全球约每 3 件 PCT 申请中有 1 件来自这五大集群。\n经济体分布：中国 25 席（较 2025 年 +1）居首，美国 20 席（较 2025 年 −2），中、美连续第四年领跑、合计 45 席接近百强半数；其后为德国 7 席（慕尼黑 28 居首）、印度 4 席（班加罗尔 24）、英国 4 席（伦敦 8），日本、韩国、加拿大各 3 席，法国 2 席。中印之外另有 6 个中等收入经济体入榜：圣保罗 49（巴西）、开罗 86（埃及，非洲唯一）、德黑兰 65（伊朗）、吉隆坡 90（马来西亚）、墨西哥城 82（墨西哥）、伊斯坦布尔 64（土耳其）。\n新晋与跌出：新入百强 2 席——利雅得 92（沙特阿拉伯首次入榜）、福州 96（2024 年后重返）；跌出 2 席——美国盐湖城、安娜堡。此外费城升至第 20 进前 20，西雅图跌至第 25；斯德哥尔摩升至第 30 进前 30，柏林跌至第 31。前 40、前 50 组成与 2025 年相比无变化。\n方法与口径：与 2025 年一致，按 PCT 专利申请、科学论文、风险投资（VC）交易三项指标综合排名；VC 指标为 2025 版首次引入后第二年计入。数据来自 WIPO 统计数据库（2026 年 6 月快照）。区域分布：东亚/东南亚/大洋洲 36 席、欧洲 30 席、北美洲 23 席。"
+    },
+    {
+     "k": "p",
+     "t": "【中国集群（核心）】\n总数 25 席，较 2025 年增加 1 席（福州回归），无中国集群跌出，连续第四年居各国之首；世界前十占 3 席（前五占 2 席）、前 20 占 6 席、前 50 占 12 席。25 席名单与 2026 位次：\n深圳-香港-广州 第 1（持平，连续第二年第一，粤港跨境集群）\n北京 第 5（较 2025 年第 4 降 1 位：科学论文仍遥遥领先，但 PCT 与 VC 被首尔反超，VC 份额在前十集群中偏低）\n上海-苏州 第 6（持平）\n杭州 第 13（持平）、南京 第 15（持平）、武汉 第 17\n成都 21、西安 23、合肥 32、青岛 33、长沙 41、天津 45、重庆 52\n济南 63、长春 69、哈尔滨 70、郑州 73、沈阳 74、厦门 78、大连 85、镇江 94、澳门-珠海 99（粤澳跨境集群）\n台北-新竹 42（WIPO 单独计列）\n亮点一：宁德由第 99 跃升至第 75，升 24 位为百强最大升幅——PCT 申请 +38.7%、论文 +24.7%、VC 交易 +50.0%，由宁德时代（CATL）专利活动驱动；创新强度榜（相对人口规模）升至全球第 3（2025 年第 4），仅次于圣何塞-旧金山与剑桥。\n亮点二：宁波第 87（2025 年为 93，升 6 位）；福州第 96 重返百强（上一次在榜为 2024 年）。"
+    },
+    {
+     "k": "p",
+     "t": "【解读】\n1. VC 指标的第二年效应显现。VC 口径连续第二年计入后，对位次的影响已从单年扰动转为结构性力量：首尔正是凭 PCT 与 VC 双项优势反超北京；牛津（VC −9.4%）跌 7 位至第 84、伊斯坦布尔（VC −35.5%）跌 6 位至第 64。这与 GII 2026 主题\"为科学前沿的创业者赋能\"相呼应——创业融资维度在 WIPO 集群评估中的权重持续上升，创投短板对位次的拖累将不断显性化。\n2. 中美集群结构对比。中国 +1、美国 −2，双方差距拉大至 5 席且合计近半数；但动能来源不同：美国位次更多由 VC 密集度支撑（强度榜前十美国占 4 席，VC 指标由圣何塞-旧金山、纽约领跑），中国集群主要靠专利与论文规模驱动，且福州回归、宁德跃升显示创新沿产业链向东南沿海二三线城市扩散，链主企业（华为、CATL）是核心引擎。\n3. 政策含义（CASTED 视角）。深港穗蝉联第一、宁德强度第三说明\"专利密集型＋链主企业\"模式在全球创新地理中竞争力突出，区域创新政策宜沿产业链布局节点而非均匀铺开；北京退居第 5 则提示论文长板无法对冲创业金融短板，培育深科技创投、壮大耐心资本是头部集群位次再上台阶的关键；观测排名时应拆解三指标看结构，避免把 VC 口径带来的波动误读为基础研究或产业实力的变化。\n4. 跟踪提示。9 月 29 日 GII 2026 完整发布后，可结合经济体主榜及 WIPO 已逐集群开放的简介 PDF 做进一步分析。"
+    },
+    {
+     "k": "p",
+     "t": "数据以 WIPO 官网为准。\n官方链接：\n新闻稿：https://www.wipo.int/pressroom/en/articles/2026/article_0013.html\n集群页（含各集群简介）：https://www.wipo.int/en/web/global-innovation-index/2026/innovation-clusters\n完整百强榜单章节：https://www.wipo.int/web-publications/global-innovation-index-2026-cluster-ranking-reports/en/gii-2026-ranking-of-world-s-top-100-innovation-clusters.html"
+    }
+   ],
+   "date": "2026-09-09",
+   "id": "统计雷达/2026-09-09_WIPO百强集群排名速报",
+   "title": "WIPO 2026 百强创新集群排名速报（补发）· 2026-09-09",
+   "type": "统计雷达"
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Russia’s Turn to China Under Sanctions: Sanctions Decay, Substitution Elasticity, and the Challenge of Sustaining Pressure",
+     "url": "https://www.csis.org/analysis/russias-turn-china-under-sanctions"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (11)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] GraphDecisionBench: Benchmarking System One Models on Graph Tasks",
+     "url": "https://arxiv.org/abs/2610.06354"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Learning Representations to Guide Pixel Diffusion Transformers",
+     "url": "https://arxiv.org/abs/2610.12978"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Here the World in Stereo: Learning Dynamic Spatial Correspondence for Immersive Joint Video-Audio Generation",
+     "url": "https://arxiv.org/abs/2609.38748"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Rethinking Relative Policy Differences Transfer of On-Policy Distillation",
+     "url": "https://arxiv.org/abs/2610.13205"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] EmbodiedCLBench: Evaluating Continual Learning for Self-Evolving Embodied Agents",
+     "url": "https://arxiv.org/abs/2610.13021"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Judging in Latent Space: Efficient Generative Reward Modeling via Semantics-Preserving Compression",
+     "url": "https://arxiv.org/abs/2610.09788"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] RSI-Anything: Unlocking Recursive Self-Improvement with World Models",
+     "url": "https://arxiv.org/abs/2610.13912"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] AMLworld-Compact: Importance-Weighted Downsampling for Cost-Effective LLM Evaluation and Error Diagnosis",
+     "url": "https://arxiv.org/abs/2610.13627"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] PolyOCR-Venus: Unified OCR Foundation Models for Text-Centric Visual Intelligence",
+     "url": "https://arxiv.org/abs/2609.37712"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] SoloQ: Calibration-Free Quantization for Diffusion Language Models",
+     "url": "https://arxiv.org/abs/2610.07121"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] ProgramGym: Scaling Training Environments for Long-Horizon Program Reproduction Agents",
+     "url": "https://arxiv.org/abs/2610.13395"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Informetrics] To sign or not to sign initiatives to reform research evaluation: A discussion of the pros and cons",
+     "url": "https://doi.org/10.1016/j.joi.2026.101872"
+    }
+   ],
+   "date": "2026-10-12",
+   "id": "产业动态/2026-10-12",
+   "title": "📰 每日简报 2026-10-12",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-10-12（周度综述 · 覆盖：2026-10-05 至 10-12）\n临近：《2025年全国科技经费投入统计公报》已超出往年发布窗口（上年度版 2025-09-29 发布）仍未发布，发布即收；英国秋季预算案 10/28 发布，研发与区域创新资金细节届时落地。"
+    },
+    {
+     "k": "p",
+     "t": "窗口内新条目仅 1 条；另补录 2 条 10/1 发布、此前各期推送窗口均未覆盖的条目。"
+    },
+    {
+     "k": "p",
+     "t": "美国 NSF\n1. 美国 NSF/NCSES《非营利机构研发活动（NPRA）调查 FY2024》2026-10-07 / FY2024 非营利机构内部研发（R&D）支出 294 亿美元，同比降 4%；联邦政府为最大资金来源（112 亿、占 38%）；对外资助其他机构 R&D 105 亿美元，同比大增 33%。 / 点评：非营利部门 R&D 收缩、与高校部门增势背离，53% 经费投向基础研究；美国第三部门研发投入年度快照，基础研究资金来源结构的重要拼图。 / 链接：https://ncses.nsf.gov/pubs/nsf26329"
+    },
+    {
+     "k": "p",
+     "t": "欧盟\n2. 欧盟 EC《Science, Research and Innovation Performance of the EU 2026》（SRIP 2026）2026-10-01 发布（窗口前补录）/ 两年一度旗舰报告，主题\"确保欧洲增长\"（Securing Europe's growth），含 R&D 投资、欧洲科学体系、技术领导力与供应链依赖、AI 专章等指标分析。 / 点评：指标密集型旗舰报告，与创新记分牌互补；第 7 章 AI 可作我国相关指标测算的国际参照。 / 链接：https://research-and-innovation.ec.europa.eu/strategy/support-policy-making/support-national-research-and-innovation-policy-making/srip-report_en\nEurostat 窗口内无新发布：R&D 支出页为 9 月更新（2024 年度数据），下轮 12/3；GBARD 新闻（政府研发拨款 10 年增 61%）8/7，窗口外。"
+    },
+    {
+     "k": "p",
+     "t": "中国\n《2025年全国科技经费投入统计公报》截至检索时间未见官方发布，国家统计局/科技部公开目录最新仍为 2024 年度版（2025-09-29）。发布即收。参考：https://www.stats.gov.cn/sj/zxfb/202509/t20250929_1961429.html"
+    },
+    {
+     "k": "p",
+     "t": "联合国\nUNESCO UIS 窗口内无新发布：2026 R&D 数据发布于 2-3 月（43 国新数据，窗口外）；下一轮数据刷新（含 2026 调查成果）暂定 11 月，届时留意。"
+    },
+    {
+     "k": "p",
+     "t": "OECD\n窗口内无新发布；Blue Sky 论坛（9/14-16）会后成果页暂无更新（oecd.org/innovation/blue-sky.htm 反爬 403，以 STI 指标主题页判断）。"
+    },
+    {
+     "k": "p",
+     "t": "WIPO\n窗口内无新条目；GII 2026 主报告 9/29 已见报。今日自动监控脚本运行失败（exit code 1，连续第二日），本节由检索补位。"
+    },
+    {
+     "k": "p",
+     "t": "科技财政与预算\n3. 法国/政府《2027 年财政法草案（PLF 2027）》2026-10-01 提交国民议会（窗口前补录）/ 2027 财年国家支出总额 5110 亿欧元；使命\"研究\"预算 +5 亿欧元，与国防（+64 亿）、教育（+11 亿）同为增额部门，研究税收抵免（CIR）保留。 / 点评：430 亿欧元紧缩计划中研究部门被明确豁免削减、获温和增额；对观察压缩性财政下科技投入优先级有参照价值。 / 链接：https://www.vie-publique.fr/loi/304797-budget-2027-projet-de-loi-de-finances-plf\n美国 FY2027 自 10/1 起由持续决议（CR）维持至 12/11，窗口内无新拨款动作。日本（10/7 仅传出小规模灾害补正预算设想，无科技经费内容）、英国（等 10/28 预算案）、韩国（未检索到窗口内预算条目）无确凿条目。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO（今日脚本异常 exit code 1，由网络检索补位）+ 网络检索（检索时间 2026-10-12）。对某条想展开（指标口径/数据获取），回复编号即可。\n⚠️ 运维提示：云盘 2026-10-06 期存档仍处未实体化状态（Errno 11），本期去重无法核对该期内容，如与 10/6 推送重复请忽略。"
+    }
+   ],
+   "date": "2026-10-12",
+   "id": "统计雷达/2026-10-12_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-10-12（周度综述 · 覆盖：2026-10-05 至 10-12）",
+   "type": "统计雷达"
+  }
+ ]
+}

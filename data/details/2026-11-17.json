@@ -1,0 +1,440 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "欧盟政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "欧委会初步认定Temu未处理非法商品销售。",
+     "t": "[欧盟委员会数字战略] 欧盟委员会初步认定Temu违反《数字服务法》，未处理非法商品销售（Commission preliminarily finds Temu in breach of the Digital Services Act for failure to tackle the sale of illegal products）",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-temu-breach-digital-services-act-failure-tackle-sale-illegal"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·能源 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "能源部宣布28亿美元贷款用于怀俄明电网。",
+     "t": "[美国能源部] 能源部宣布28亿美元贷款，加强怀俄明州电网可靠性并助降成本（Energy Department Announces $2.8 Billion Loan to Strengthen Grid Reliability and Help Lower Costs in Wyoming）",
+     "url": "https://www.energy.gov/articles/energy-department-announces-28-billion-loan-strengthen-grid-reliability-and-help-lower"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "建议国防部加强太空供应链企业级风险管理。",
+     "t": "[GAO] 太空供应链：国防部可采取更多行动强化企业级风险管理（Space Supply Chains: Additional DOD Actions Could Strengthen Its Enterprise Approach for Managing Risks）",
+     "url": "https://www.gao.gov/products/gao-27-108683"
+    },
+    {
+     "k": "item",
+     "sub": "介绍BPS数字虚拟形象挑战赛。",
+     "t": "[NASA] BPS数字虚拟形象挑战赛（BPS Digital AVATAR Challenge）",
+     "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/bps-digital-avatar-challenge/"
+    },
+    {
+     "k": "item",
+     "sub": "钱德拉发布婴儿恒星声音新专辑。",
+     "t": "[NASA] NASA钱德拉发布婴儿恒星声音新专辑（New Album of Baby Star Sounds Shared by NASA’s Chandra）",
+     "url": "https://science.nasa.gov/missions/chandra/new-album-of-baby-star-sounds-shared-by-nasas-chandra/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA将报道第35次SpaceX补给任务离站。",
+     "t": "[NASA] NASA将报道第35次SpaceX空间站补给任务离站（NASA to Cover 35th SpaceX Resupply Mission Space Station Departure）",
+     "url": "https://www.nasa.gov/news-release/nasa-to-cover-35th-spacex-resupply-mission-space-station-departure/"
+    },
+    {
+     "k": "item",
+     "sub": "发布NICER探测器状态更新。",
+     "t": "[NASA] NICER状态更新（NICER Status Updates）",
+     "url": "https://www.nasa.gov/missions/station/nicer-status-updates/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA将在得州农田上空开展低空飞行。",
+     "t": "[NASA] NASA将在得克萨斯农田上空进行低空飞行（NASA to Conduct Low-Altitude Flights Over Texas Farmland）",
+     "url": "https://www.nasa.gov/general/nasa-to-conduct-low-altitude-flights-over-texas-farmland/"
+    },
+    {
+     "k": "item",
+     "sub": "DARPA分诊挑战赛决赛落幕。",
+     "t": "[DARPA] DARPA分诊挑战赛完成决赛（DARPA Triage Challenge completes Finals event）",
+     "url": "https://www.darpa.mil/news/2026/triage-finals-winners"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "研究多智能体大模型中协调、集成与测试时计算。",
+     "t": "[HF精选] 更多智能体、更多样本还是更多思考？厘清多智能体大模型中的协调、集成与测试时计算（More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs）",
+     "url": "https://arxiv.org/abs/2611.17610"
+    },
+    {
+     "k": "item",
+     "sub": "利用无动作第一视角视频改进机器人策略学习。",
+     "t": "[HF精选] 自我引导：用无动作的人类第一视角视频增强机器人策略学习（Ego Guidance: Enhancing Robot Policy Learning with Action-Free Human Egocentric Videos）",
+     "url": "https://arxiv.org/abs/2611.13685"
+    },
+    {
+     "k": "item",
+     "sub": "指出文本相似度护栏在AI智能体安全上的局限。",
+     "t": "[arXiv] [cs.AI] 安全相似，悄然传播：文本相似度护栏对AI智能体安全的局限（[cs.AI] Safe Resemblance, Silent Propagation: Limits of Text-Similarity Guardrails for AI Agent Safety）",
+     "url": "http://arxiv.org/abs/2611.21520v1"
+    },
+    {
+     "k": "item",
+     "sub": "介绍欧盟跨境网络安全、合规与取证AI平台。",
+     "t": "[arXiv] [cs.AI] CYBER-BRIDGE项目：面向欧盟跨境网络安全、合规与取证的人工智能平台（[cs.AI] The CYBER-BRIDGE project: An AI-Powered Platform for Cross-Border Cybersecurity, Compliance and Forensics in the EU）",
+     "url": "http://arxiv.org/abs/2611.21497v1"
+    },
+    {
+     "k": "item",
+     "sub": "探讨语言模型公平性审计随时间失效的问题。",
+     "t": "[arXiv] [cs.CY] 审计移动目标：证据锚定与供应商服务语言模型公平性审计的失效（[cs.CY] Auditing a Moving Target: Evidence Anchoring and the Expiry of Fairness Audits of Provider-Served Language Models）",
+     "url": "http://arxiv.org/abs/2611.20901v1"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "宣布推出GPT-6.2的Astra与Sol。",
+     "t": "[OpenAI] 推出GPT-6.2 Astra与Sol（Introducing GPT-6.2 Astra and Sol）",
+     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+    },
+    {
+     "k": "item",
+     "sub": "介绍以AI加强北约及盟国网络防御。",
+     "t": "[OpenAI] 用人工智能强化北约及盟国网络防御（Strengthening NATO and allied cyber defenses with AI）",
+     "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai"
+    },
+    {
+     "k": "item",
+     "sub": "宣布为智利推出OpenAI服务。",
+     "t": "[OpenAI] 推出面向智利的OpenAI（Introducing OpenAI for Chile）",
+     "url": "https://openai.com/index/introducing-openai-for-chile"
+    },
+    {
+     "k": "item",
+     "sub": "称Astra for Law在法律智能领域领先。",
+     "t": "[OpenAI] Astra for Law领跑法律智能（Astra for Law leads in legal intelligence）",
+     "url": "https://openai.com/index/astra-law-6-2"
+    },
+    {
+     "k": "item",
+     "sub": "探讨Revolut兼顾雄心与标准的做法。",
+     "t": "[OpenAI] Revolut如何在不降低标准的前提下提升雄心（How Revolut raises ambition without lowering the bar）",
+     "url": "https://openai.com/business/customer-stories/revolut"
+    },
+    {
+     "k": "item",
+     "sub": "推广Gemini的办公应用。",
+     "t": "[GoogleAI] 让Gemini为你工作（Put Gemini to work for you）",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+    },
+    {
+     "k": "item",
+     "sub": "Ian Buck在SC26开幕，谈科学进入智能体时代。",
+     "t": "[NVIDIA] Ian Buck在SC26为英伟达周揭幕，科学迈入智能体时代（Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents）",
+     "url": "https://blogs.nvidia.com/blog/ian-buck-sc26/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (21)"
+    },
+    {
+     "k": "item",
+     "sub": "以时间线形式梳理Pax Silica的发展演变历程。",
+     "t": "[ITIF] 追踪Pax Silica的演变：时间线（Tracking Pax Silica’s Evolution: A Timeline）",
+     "url": "https://itif.org/publications/2026/11/16/pax-silica-timeline/"
+    },
+    {
+     "k": "item",
+     "sub": "报道司法部拟扩大专利流氓权力的动向。",
+     "t": "[EFF] 司法部想赋予专利流氓更多权力（The Justice Department Wants To Give Patent Trolls More Power）",
+     "url": "https://www.eff.org/deeplinks/2026/11/justice-department-wants-give-patent-trolls-more-power"
+    },
+    {
+     "k": "item",
+     "sub": "分析该合并交易可能导致媒体内容流失。",
+     "t": "[EFF] 派拉蒙与华纳兄弟交易或开启又一个失落媒体时代（The Paramount-Warner Brothers Deal Could Usher in Another Age of Lost Media）",
+     "url": "https://www.eff.org/deeplinks/2026/11/paramount-warner-brothers-deal-could-usher-another-age-lost-media"
+    },
+    {
+     "k": "item",
+     "sub": "播客中斯诺登揭露美国国安局的谎言。",
+     "t": "[EFF] 隐私捍卫者播客：斯诺登揭露NSA的谎言（Privacy's Defenders Podcast: Snowden Exposes NSA’s Lies）",
+     "url": "https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-snowden-exposes-nsas-lies"
+    },
+    {
+     "k": "item",
+     "sub": "批评该计划对言论自由构成威胁。",
+     "t": "[EFF] 欧盟委员会拟授予Frontex可信举报者地位，威胁言论自由（European Commission Plan to Give Frontex Trusted Flagger Status Is A Threat to Free Speech）",
+     "url": "https://www.eff.org/deeplinks/2026/11/european-commission-plan-give-frontex-trusted-flagger-status-threat-free-speech"
+    },
+    {
+     "k": "item",
+     "sub": "EFF发布AI网络安全政策框架。",
+     "t": "[EFF] EFF的人工智能网络安全政策框架（EFF’s AI Cybersecurity Policy Framework）",
+     "url": "https://www.eff.org/deeplinks/2026/11/effs-ai-cybersecurity-policy-framework"
+    },
+    {
+     "k": "item",
+     "sub": "综述证据与缺口以支持该信托新战略。",
+     "t": "[RAND研究报告] 快速证据与缺口综述，为武装部队公约基金信托2027–2030战略提供参考（Rapid evidence and gaps review to inform the Armed Forces Covenant Fund Trust Strategy (2027–2030)）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5023-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "为决策者提供关于镜像生命的指南。",
+     "t": "[RAND专家视角] 决策者镜像生命指南（A Policymaker’s Guide to Mirror Life）",
+     "url": "https://www.rand.org/pubs/perspectives/PEA4696-2.html"
+    },
+    {
+     "k": "item",
+     "sub": "探讨核扩散中的合作伙伴问题。",
+     "t": "[CNAS] 扩散的伙伴（Partners in Proliferation）",
+     "url": "https://www.cnas.org/publications/reports/partners-in-proliferation"
+    },
+    {
+     "k": "item",
+     "sub": "探讨对华科研合作对美国实力的影响。",
+     "t": "[布鲁金斯] 与中国科研合作让美国更强还是更脆弱？（Does scientific collaboration with China make America stronger or more vulnerable?）",
+     "url": "https://www.brookings.edu/articles/does-scientific-collaboration-with-china-make-america-stronger-or-more-vulnerable/"
+    },
+    {
+     "k": "item",
+     "sub": "分析美国在战略三角中优势的流失。",
+     "t": "[布鲁金斯] 美国在战略三角中失去的优势（America’s lost advantage in the strategic triangle）",
+     "url": "https://www.brookings.edu/articles/americas-lost-advantage-in-the-strategic-triangle/"
+    },
+    {
+     "k": "item",
+     "sub": "提出新国会应就AI数据中心采取的行动。",
+     "t": "[布鲁金斯] 新一届国会眼下在AI数据中心上该做什么（What the new Congress needs to do now on AI data centers）",
+     "url": "https://www.brookings.edu/articles/what-the-new-congress-needs-to-do-now-on-ai-data-centers/"
+    },
+    {
+     "k": "item",
+     "sub": "指出税法通过补贴借贷间接影响AI。",
+     "t": "[布鲁金斯] 税法已有AI政策：它补贴企业借贷（The tax code already has an AI policy: It pays companies to borrow）",
+     "url": "https://www.brookings.edu/articles/the-tax-code-already-has-an-ai-policy-it-pays-companies-to-borrow/"
+    },
+    {
+     "k": "item",
+     "sub": "概述影响美国财政未来的主要力量。",
+     "t": "[布鲁金斯] 影响美国财政未来的力量：导论与概述（The forces affecting America’s fiscal future: Introduction and overview）",
+     "url": "https://www.brookings.edu/articles/the-forces-affecting-americas-fiscal-future-introduction-and-overview/"
+    },
+    {
+     "k": "item",
+     "sub": "提出改进目的地型现金流量税的建议。",
+     "t": "[布鲁金斯] 改进目的地型现金流量税（Improving the destination-based cash-flow tax）",
+     "url": "https://www.brookings.edu/articles/improving-the-destination-based-cash-flow-tax/"
+    },
+    {
+     "k": "item",
+     "sub": "分析国防预算的成本与政策选择。",
+     "t": "[布鲁金斯] 国防预算：成本与选择（The defense budget: Costs and choices）",
+     "url": "https://www.brookings.edu/articles/the-defense-budget-costs-and-choices/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨税收政策对电力脱碳的作用。",
+     "t": "[布鲁金斯] 税收政策与电力行业脱碳（Tax policy and power sector decarbonization）",
+     "url": "https://www.brookings.edu/articles/tax-policy-and-power-sector-decarbonization/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨医疗支出对联邦预算的影响。",
+     "t": "[布鲁金斯] 医疗会拖垮还是拯救联邦预算？（Will medical care strangle or save the federal budget?）",
+     "url": "https://www.brookings.edu/articles/will-medical-care-strangle-or-save-the-federal-budget/"
+    },
+    {
+     "k": "item",
+     "sub": "分析人口结构变化带来的财政挑战。",
+     "t": "[布鲁金斯] 人口结构与财政挑战（Demographics and the fiscal challenge）",
+     "url": "https://www.brookings.edu/articles/demographics-and-the-fiscal-challenge/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨财政政策应对AI崛起的可能方式。",
+     "t": "[布鲁金斯] 财政政策如何应对人工智能的崛起？（How might fiscal policy respond to the rise of artificial intelligence?）",
+     "url": "https://www.brookings.edu/articles/how-might-fiscal-policy-respond-to-the-rise-of-artificial-intelligence/"
+    },
+    {
+     "k": "item",
+     "sub": "讨论人工智能对经济的影响。",
+     "t": "[布鲁金斯] 人工智能与经济（Artificial intelligence and the economy）",
+     "url": "https://www.brookings.edu/articles/artificial-intelligence-and-the-economy/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "报道黄仁勋对向中国售先进AI芯片的态度。",
+     "t": "[Zvi] 黄仁勋真的很喜欢向中国出售先进AI芯片（Jensen Huang Really Liked Selling China Advanced AI Chips）",
+     "url": "https://thezvi.wordpress.com/2026/11/17/jensen-huang-really-liked-selling-china-advanced-ai-chips/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "分析粮食政策研究中的作者地理与引用不平等。",
+     "t": "[Science and Public Policy] 谁在书写粮食政策？粮食政策研究的作者地理、主题分隔与引用不平等（Who writes food policy? Authorship geography, thematic segregation, and citation inequality in food policy research）",
+     "url": "https://doi.org/10.1093/scipol/scag094"
+    }
+   ],
+   "date": "2026-11-17",
+   "id": "产业动态/2026-11-17",
+   "title": "📰 每日简报 2026-11-17",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "NBER工作论文绘制AI算力金融网络：债务融资近六成、尾部损失可达16.8万亿美元"
+    },
+    {
+     "k": "p",
+     "t": "2026年11月，美国全国经济研究所（NBER）发布工作论文《信贷之云：勾勒AI算力背后的金融网络》（Clouds of Credit: Mapping the Financial Web Behind AI Compute，第36032号），作者为Stijn Van Nieuwerburgh与Zijin Su。论文系统绘制支撑美国人工智能算力建设的金融网络，发现2026年年中大规模债务存续的同时股权垫层保护了债权人，但风险敞口集中与债权链条互联构成薄弱环节；校准模型显示算力大规模扩张可行，但均衡投资超过社会最优水平，扩张资金近60%来自债务，低生产率情景下股东与债权人合计损失可达16.8万亿美元。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点\n（一）AI算力建设背后已形成庞大且互联的金融网络。论文绘制了支撑人工智能建设的金融网络，指出2026年年中大量未偿债务有充足股权垫层保护债权人，但敞口集中于少数关键企业、债权相互关联，构成网络薄弱环节。\n（二）均衡投资超过社会最优水平。校准模型支持未来数年大规模算力扩张，但均衡投资量高于社会最优值，原因是企业不将投资对竞争者收入的负面影响内部化；市场自发的算力投资规模可能超出社会福利最优水平。\n（三）债务融资近六成，无追索权借款使项目贷款人暴露风险。扩张资金近60%来自债务，杠杆持续上升；在无追索权项目融资安排下，即便存在股权缓冲，项目贷款人仍面临风险敞口。\n（四）低生产率情景损失达16.8万亿美元，网络传导效应显著。若进入低生产率状态，股东与债权人合计损失16.8万亿美元，债务违约损失率约40%；抑制关键企业之间的合约性支付溢出可使私人损失下降约30%，显示金融网络传导具有显著放大作用。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示\n（一）算力竞争的金融维度应纳入科技战略监测。算力扩张不只是技术与产能问题，也是金融稳定问题。近六成债务融资、无追索权安排与16.8万亿美元尾部损失，说明人工智能基础设施投资已与宏观金融风险深度绑定。研判美国算力建设节奏时，宜同步监测其融资结构与债务链条，而非只看资本开支数字。\n（二）过度投资结论为产业政策评估提供标尺。均衡投资超过社会最优的判断，为评估算力竞赛中的重复建设与产能过剩提供了理论参照。我国算力布局同样面临地方与企业过度投资风险，可借鉴其外部性框架完善投资引导与统筹机制。\n（三）尾部风险量化可转化为压力测试参数。40%的违约损失率与约30%的传导效应是现成的压力测试输入。金融监管部门可借鉴该方法，对国内算力融资与数据中心项目贷款开展压力测试，预判网络传染路径。\n（四）网络结构与关键节点比总量更值得监管关注。抑制少数关键企业间的支付溢出即可减少约三成私人损失，提示监管注意力应从总量杠杆转向网络结构与关键节点。这对防范科技基础设施金融风险、设计纾困方案具有直接政策含义。"
+    }
+   ],
+   "date": "2026-11-17",
+   "id": "观察与思考/2026-11-17_Hermes_deepseek-v4-pro_NBER绘制AI算力金融网络损失可达16.8万亿美元",
+   "title": "NBER工作论文绘制AI算力金融网络：债务融资近六成、尾部损失可达16.8万亿美元",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "兰德发布通用人工智能冲击推演事后报告：现有治理工具或被全面超越"
+    },
+    {
+     "k": "p",
+     "t": "2026年11月16日，美国兰德公司（RAND）发布研究报告《无限潜能——两种情景下经济与社会影响洞察：通用人工智能次日系列推演事后报告》（Infinite Potential—Insights on Economic and Societal Impacts Across Two Scenarios，28页，编号RR-A4767-4），由兰德全球与新兴风险部门完成，经费全部来自兰德自有资源。报告综合2025年4月至2026年5月开展的26场桌面推演，参与者来自美、欧、亚的政府、企业与公民社会，核心结论是通用人工智能（AGI）引发的经济与社会冲击可能超过美国政府现有全部应对工具，劳动力安全网、税收制度、企业权力制衡与中美竞争四个维度均存在结构性准备不足。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点\n（一）劳动力替代速度可能击穿现有社会保障安全网。几乎每场推演中，参与者都警告通用人工智能可能整类整类替代劳动者，速度远超再培训、失业保障与就业项目所能响应。报告据此建议建立实时劳动力市场监测体系，并预授权紧急财政工具，一旦替代阈值被触发即可启动。\n（二）美国税制不适配人工智能经济。生产率增长与就业脱钩后，所得税收入萎缩而公共支出需求激增，现有税制设计无法应对这一财政动态。参与者主张在国际层面协调人工智能征税与贸易措施，防止资本外逃与监管套利。\n（三）前沿人工智能企业可能积聚与政府比肩的权力。参与者多次提出，少数掌控变革性人工智能的公司可能抵制监管、俘获政治进程、集中财富，动摇民主治理。报告建议政府建立独立评估前沿人工智能系统的能力，摆脱对企业自报信息的依赖，并制定与主导性人工智能企业打交道的预案手册。\n（四）中美竞争构成不可调和的张力。加快人工智能应用以追赶中国会加剧国内不稳定，放慢脚步则损失经济与地缘地位，参与者未找到两全答案。报告还建议预研缩短工时、全民基本收入、国民服务框架、照护经济扩张等新分配机制，避免危机到来时来不及从容论证。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示\n（一）治理体系适应性应作为大国人工智能竞争的核心维度。报告将中美竞争嵌入财政与社会稳定约束，说明人工智能竞赛不止于模型能力，更在于谁先建成能够承接冲击的治理与再分配体系。劳动力监测、社会保障与税收制度的适应性改造，本身就是科技强国战略的底层工程，而非人工智能议题的外围配套。\n（二）桌面推演是沉淀应急治理预案的有效方法。兰德以两小时一局、十余人一组的推演，把抽象风险转化为可演练的预案清单。我国智库可围绕国产前沿模型引发的就业、财政、安全情景开展本土化推演，形成可检验、可更新的应急工具箱，这正是我方目前相对欠缺的制度化储备。\n（三）分配问题将从远期议题变为近期政策议程。报告把缩短工时、全民基本收入、国民服务列为预研对象而非空谈，说明美方政策界已把通用人工智能视为需要制度性再分配的冲击源。我国在人工智能收益分配、劳动形态转型上的研究与试验宜同步提上议程，避免冲击到来时被动应对。\n（四）关注美方独立评估能力建设的外溢效应。报告主张政府独立评估前沿系统、不依赖企业自报，这既是美国内部治理调整方向，也可能外溢为对其他模型来源的评估与施压工具。应跟踪其评估能力建设路径，同时加快我国自主评估体系与第三方评测能力建设。"
+    }
+   ],
+   "date": "2026-11-17",
+   "id": "观察与思考/2026-11-17_Hermes_deepseek-v4-pro_兰德AGI推演事后报告现有治理工具或被全面超越",
+   "title": "兰德发布通用人工智能冲击推演事后报告：现有治理工具或被全面超越",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "美国出口管制延伸至海外数据中心远程算力"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年11月16日（美东时间），美国商务部工业与安全局（BIS，美国出口管制主管机构）发布临时最终规则《应对美国超级智能技术的远程获取》（Addressing Remote Access to American Super Intelligence Technology），将出口管制从芯片实物的发运延伸至海外数据中心的远程算力供给，并同步对印度尼西亚、马来西亚、新加坡、泰国、巴西五个转口风险较高的目的地加设芯片出口许可。新规由财政部与国家安全委员会起草并指示发布，在特朗普启程赴华、中美深圳会晤前夕落地，被视为美方对黄仁勋事件后出口管制压力的集中回应，也是为峰会谈判积累筹码的先手动作。本文梳理规则要点，并从算力获取通道收窄、中美管制镜像、峰会谈判窗口几个方面对我国科技产业研判提供借鉴。"
+    },
+    {
+     "k": "p",
+     "t": "一、事件要点"
+    },
+    {
+     "k": "p",
+     "t": "（一）美方首次以临时最终规则形式把出口管制覆盖到海外数据中心的远程算力，管制逻辑从管实物发运转向管算力使用。新规在出口管理条例中新增终端用途管制：任何向数据中心出口、再出口或境内转让受管制先进芯片的行为，只要行为人知晓该数据中心向总部位于澳门或D:5组国家（包括中国、俄罗斯、伊朗、朝鲜、古巴等）的企业提供超过1200万总处理性能（TPP）的算力，即须申请许可并逐案审查；按科技媒体TechCrunch换算口径，1200万TPP约相当于750块英伟达H100或H200芯片算力的上限。新规所称超级智能（Super Intelligence，SI）即人工智能，系美国第14434号行政令启用的表述。"
+    },
+    {
+     "k": "p",
+     "t": "（二）规则采用双轨设计，五国目的地许可旨在封堵转口。除终端用途管制外，新规要求向印度尼西亚、马来西亚、新加坡、泰国、巴西出口受管制先进半导体须取得许可，理由是该五国转口风险高于正常水平；对总部在美国或最终母公司在美国的企业给予豁免，但须按月向BIS报送交易信息。规则同时规定，数字互联、算力共享的统一数据中心网络按整体合并计算TPP，并要求数据中心、代工厂与芯片出口商对客户的所有权与控制结构开展尽职调查，代训模型、提供模型等间接安排同样纳入管制。"
+    },
+    {
+     "k": "p",
+     "t": "（三）新规留有过渡与豁免安排，显示管制与商业利益之间的平衡。已向受限主体提供算力的存量数据中心须在规则生效后90天内取得许可方可继续服务，否则面临后续出口限制；电子商务与社交媒体平台用于商业推荐系统的算力被排除在禁令之外，但须履行信息报送义务，能够生成新内容的系统不在豁免之列。规则经《联邦公报》刊载后生效，另有60天评议期，并正式废除拜登时期的人工智能扩散规则，以这套新框架取代。"
+    },
+    {
+     "k": "p",
+     "t": "（四）新规在峰会前夕出台，与黄仁勋事件、国会立法、盟国协作构成组合拳。规则发布同日，特朗普启程赴亚洲，计划11月19日在深圳与习近平举行双边会晤，并参加美中俄领导人首次三方会晤；此前英伟达原首席执行官黄仁勋于11月12日辞职，围绕新加坡Megaspeed公司向中国企业提供英伟达芯片算力的调查持续发酵，参议院商务委员会副主席坎特韦尔11月15日致信商务部长卢特尼克，指商务部对涉华芯片流动监管失职。国会层面，参议院多数党领袖图恩称对华芯片出口新增限制有较高概率写入年度国防授权法案，涉及芯片定位追踪、设备管制漏洞修补与远程算力管制的多项法案正在推进。外交层面，11月15日美国与澳大利亚、印度、以色列、日本、韩国、卡塔尔、新加坡、阿联酋、英国签署Pax Silica框架下的《旧金山宣言》，决定围绕超级智能供应链设立五个工作组，将供应链安全原则转为工作机制。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）我国人工智能企业经第三方数据中心获取先进算力的通道面临制度性收窄，算力供给的合规风险与替代弹性需要重新评估。新规生效后，东南亚等地数据中心面向中国客户的远程算力服务须逐案审批，90天过渡期内原有安排面临中断或重构；宜加快摸底国内企业与海外数据中心、云服务商的算力合同结构，评估国产算力与自主训练基础设施对高端训练需求的替代进度，防止关键研发链条出现算力断点。"
+    },
+    {
+     "k": "p",
+     "t": "（二）中美在人工智能领域的管制动作出现镜像同构。美方以远程获取规则封堵云端漏洞的同时，我国国家安全部近期就人工智能聚合平台发出风险警示，商务部10月16日就23项人工智能技术出口管制公开征求意见并于11月15日截止，乔治城大学安全与新兴技术中心（CSET）11月13日将国安部警示全文译出供美国政策界参考。双方都在收紧人工智能要素的跨境流动，围绕算力、模型、数据流动规则的话语权竞争将在峰会及后续机制中延续，我国宜在维护自身安全的同时保持对开放合作叙事的主动。"
+    },
+    {
+     "k": "p",
+     "t": "（三）出口管制决策主导权在美方内部发生位移，峰会博弈的筹码逻辑更加明显。新规由财政部与国家安全委员会起草并指示商务部发布，折射出特朗普政府内部对商务部管制执行不力的不满，以及安全议程对经贸议程的挤压；赶在会晤前落地，既是对国会压力的回应，也是以管制先手换取谈判空间的做法，而90天过渡期与五国美资豁免又保留了回旋余地。我方宜在峰会中推动算力获取与人工智能安全对话的规则确定性，避免管制议题被引向全面遏制轨道。"
+    },
+    {
+     "k": "p",
+     "t": "（四）五国许可与联盟机制叠加，东南亚作为算力中转枢纽的地位面临重构。五个转口高风险目的地许可要求与Pax Silica向工作机制化演进相互叠加，围绕第三方算力枢纽的规制竞争可能外溢至数字基础设施投资与标准领域；我国企业与东南亚的数字基础设施合作布局宜同步评估美方长臂规则的合规影响，在算力出海与区域合作中预留应对空间。"
+    },
+    {
+     "k": "p",
+     "t": "来源：美国商务部工业与安全局新闻稿（BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology，2026年11月16日）：https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology；规则文本（RIN 0694-AK50）：https://www.bis.gov/media/documents/rin-0694-ak50.pdf；美国国务院《旧金山宣言》媒体通报（2026年11月15日）：https://www.state.gov/releases/office-of-the-spokesman/2026/11/the-san-francisco-declaration-on-the-secure-foundations-of-enduring-prosperity/；路透社、美联社2026年11月16日报道。"
+    }
+   ],
+   "date": "2026-11-17",
+   "id": "观察与思考/2026-11-17_Hermes_deepseek-v4-pro_美国出口管制延伸至海外数据中心远程算力",
+   "title": "美国出口管制延伸至海外数据中心远程算力",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "麦肯锡报告：亚太保险业决胜智能体AI在流程重设计而非技术"
+    },
+    {
+     "k": "p",
+     "t": "2026年11月16日，麦肯锡公司（McKinsey）发布报告《AI in Asia：以智能体AI重塑保险运营》（AI in Asia: Reimagining insurance operations through agentic AI，全文34页），作者来自其保险与运营业务线。报告核心判断是：人工智能能力日益普及，竞争优势将越来越少来自技术获取，而越来越多来自围绕人工智能与智能体重设计运营模式的能力。报告建议亚太保险机构聚焦高影响用例，围绕承保、分销、联络中心、理赔与财务结算等关键领域，实施以增长和客户体验为导向的流程重构。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点\n（一）盲目叠加人工智能价值有限，流程重设计才是价值来源。报告开宗明义：简单把人工智能塞进保险运营意义不大，价值更可能来自围绕人工智能与智能体所能带来的可能性重新设计运营。一家典型多险种公司约有300项核心流程，横跨个人、商业、健康与寿险及企业职能；成功机构反其道而行，集中攻克少数高影响用例，并围绕用例重塑整个业务领域。\n（二）亚太市场是智能体人工智能的特殊适用场。亚太新兴增长市场的保险公司运营复杂度更高，多语言、遗留系统、多渠道、多代产品与多监管体系常并存于同一机构，智能体人工智能在协调人员、流程与技术方面价值突出。同时该地区劳动力成本结构使许多机构单均成本已低于欧美同业，人工智能的主战场不是降本，而是支持扩张：简化投保、多语言互动、辅助核保、加速出单、以更低成本服务大众与新兴富裕客群。\n（三）智能体人工智能改写运营价值衡量标准。报告提出，智能体人工智能可撬动新业务、转化率、保单持续率与损失成本精度的改善，使成功标准从单笔交易成本转向单次客户交互收入与综合成本率改善，分销运营由此成为战略焦点。\n（四）窗口期收窄，先发者已演示规模化效果。报告给出三个依据：客户预期基准已由数字银行、电商与即时支付设定，保险业却仍让客户读70页文件、等30天理赔；预测式人工智能长于结构化重复任务，智能体人工智能恰在非结构化、判断密集、对话式工作中占优；部分亚太保险公司已实现秒级自动承保与当日赔款，停滞者将面对对手以两到三倍速度、约一半单位成本扩张的压力。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示\n（一）人工智能应用胜负手正从模型转向组织再造。麦肯锡的判断印证了技术普惠化之后的竞争逻辑：差距来自把人工智能嵌入流程、调整组织与人才体系的决心与执行力。我国保险与金融服务业推进大模型应用宜从流程重设计入手，避免用例堆砌式的试点竞赛。\n（二）智能体人工智能的增量在复杂判断环节。报告指出智能体人工智能的优势恰在非结构化、对话式、判断密集的工作，修正了以替代重复劳动衡量人工智能价值的视角。国内服务业可据此优先布局理赔审核、辅助核保、多语言客服等高价值环节。\n（三）以收入指标替代成本指标值得关注。以单次客户交互收入与综合成本率作为人工智能成败标尺，意味着人工智能从成本工具转为增长工具。这一口径对我国评估人工智能应用成效、设计企业激励与政策支持指标均有参考价值。\n（四）区域竞争节奏提示时不我待。两到三倍扩张速度与约一半单位成本的差距，刻画的是智能体时代组织学习速度的竞争。我国金融机构若延续试点式推进，可能在服务效率与获客能力上被区域内对手拉开差距。"
+    }
+   ],
+   "date": "2026-11-17",
+   "id": "观察与思考/2026-11-17_Hermes_deepseek-v4-pro_麦肯锡亚太保险业应以智能体AI重构运营",
+   "title": "麦肯锡报告：亚太保险业决胜智能体AI在流程重设计而非技术",
+   "type": "观察与思考"
+  }
+ ]
+}

@@ -1,0 +1,714 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND专家视角] Disconnection Among American Youth: Evidence on Its Duration and Impact on Well-Being",
+     "url": "https://www.rand.org/pubs/perspectives/PEA5238-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] Economics Project Swap: What happens when agents trade for us?",
+     "url": "https://www.anthropic.com/research/project-swap"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Saudi Arabia Faces the Era of Disequilibrium",
+     "url": "https://www.csis.org/analysis/saudi-arabia-faces-era-disequilibrium"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Beyond the China IP Theft Narrative",
+     "url": "https://www.csis.org/analysis/beyond-china-ip-theft-narrative"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] U.S.-India Insight: India’s Trade Deals: Only a Starting Point to Progress",
+     "url": "https://www.csis.org/analysis/us-india-insight-indias-trade-deals-only-starting-point-progress"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Fueling Discontent",
+     "url": "https://www.csis.org/analysis/fueling-discontent"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Qwen-Planner-Agent: A Closed-Loop AI-for-AI Framework for Real-World Mobile Planner Agents",
+     "url": "https://arxiv.org/abs/2609.29892"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Self-Organizing Agent Teams Learn to Reason Together",
+     "url": "https://arxiv.org/abs/2609.22682"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] The Linear Representation Hypothesis Needs a Group Action",
+     "url": "https://arxiv.org/abs/2609.27158"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Knowledge Pull Requests for Continual Document Authoring",
+     "url": "https://arxiv.org/abs/2609.26634"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Capable yet Parsimonious: Extracting and Characterizing Hidden Chain-of-Thought in Frontier Models",
+     "url": "https://arxiv.org/abs/2609.26637"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] X-Planner: Event-Structured Task Planning for Embodied Intelligence",
+     "url": "https://arxiv.org/abs/2609.25187"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Calibration as a First-Class Criterion in LLM Evaluation",
+     "url": "https://arxiv.org/abs/2609.26489"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] FLEET: From Logits Entropy to Enhanced Trajectories in Text Generation",
+     "url": "https://arxiv.org/abs/2609.27657"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] GeoPair: Geometry-Preserving Cross-Layer Factorization for Training-Free Transformer Compression",
+     "url": "https://arxiv.org/abs/2609.25963"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Six Layers Less: Encoder Pruning for Whisper with Label-Free Recovery",
+     "url": "https://arxiv.org/abs/2609.27980"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Uranus: Building the Next-Generation Simulation Infrastructure for Embodied AI",
+     "url": "https://arxiv.org/abs/2609.24815"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] MemoryAthena: Adaptive Routing over Latent and Generated Memories",
+     "url": "https://arxiv.org/abs/2609.25853"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] On the Diffusibility of High-Dimensional Latents",
+     "url": "https://arxiv.org/abs/2609.28473"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] All modalities are equal, but video is more equal: Closing the Cross-Attention Gap in Joint Video Generation",
+     "url": "https://arxiv.org/abs/2609.27901"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] PackLab: A Comprehensive Framework for Developing, Training, and Evaluating MLLMs in Robotic Bin Packing",
+     "url": "https://arxiv.org/abs/2609.23784"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] ChatGPT Ads expands to Southeast Asia and Taiwan",
+     "url": "https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[DeepMind] Introducing Gemini 3.8 Live with Live Avatar",
+     "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] How Open Science Can Help Researchers Prepare for the Next Pandemic",
+     "url": "https://blogs.nvidia.com/blog/open-protein-dataset/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Contain the Chaos: ‘CONTROL Resonant’ Launches on GeForce NOW",
+     "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-control-resonant/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleResearch] September 24, 2026 Automating coherent long-form video generation Generative AI · Machine Intelligence",
+     "url": "https://research.google/blog/coherent-long-form-video-generation/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] DraftKings Is Using AI to Supercharge the Harms of Online Behavioral Advertising",
+     "url": "https://www.eff.org/deeplinks/2026/09/draftkings-using-ai-supercharge-harms-online-behavioral-advertising"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OECDAI] Putting agentic AI systems to work: What practitioners reveal about deployment and governance",
+     "url": "https://wp.oecd.ai/putting-agentic-ai-systems-to-work-what-practitioners-reveal-about-deployment-and-governance/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] In AI evaluation, access is not evidence",
+     "url": "https://www.brookings.edu/articles/in-ai-evaluation-access-is-not-evidence/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] AI #187: Coming Into Play",
+     "url": "https://thezvi.wordpress.com/2026/09/24/ai-187-coming-into-play/"
+    },
+    {
+     "k": "h",
+     "t": "学术论文 (45)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Benchmarking and Domain Adaptation of Automatic Speech Recognition (ASR) for Adolescent Health Communication in Ghanaian Languages",
+     "url": "http://arxiv.org/abs/2609.29798v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] TimeBraid: Unifying Time Series and Language for Understanding and Forecasting",
+     "url": "http://arxiv.org/abs/2609.29792v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] The Gold in Bias: Maturing the AI Design Process through Verification",
+     "url": "http://arxiv.org/abs/2609.29730v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] SWE-Prometheus: Measuring Engineering Governance Improvements in Real-World Repositories",
+     "url": "http://arxiv.org/abs/2609.29465v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Just Ask Jev: Reinforcement Learning for Calibrated Decisions as a Zero-Shot Detector of AI Alignment Failures",
+     "url": "http://arxiv.org/abs/2609.29429v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] An auditable conditional-strategy framework for open-ended decision-making in complex lung cancer",
+     "url": "http://arxiv.org/abs/2609.29381v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] From Policy Documents to Structured Survey Responses: Evaluating Large Language Models for Policy Monitoring",
+     "url": "http://arxiv.org/abs/2609.29370v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Beyond Simple Input-Output Assessment Tasks: Leveraging Automated Programming Assessment for Non-Trivial Courses",
+     "url": "http://arxiv.org/abs/2609.29363v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] The Last Human Gate: Forward Deployed Engineering for Governance Automation",
+     "url": "http://arxiv.org/abs/2609.29345v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] SkinAgent AI: A Safety-Grounded Multimodal Agentic Framework for Non-Diagnostic Skincare Support",
+     "url": "http://arxiv.org/abs/2609.29341v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Neuralized Multi-Wavelet Decomposition for Time Series Classification and Forecasting",
+     "url": "http://arxiv.org/abs/2609.29317v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] When No One Owns the Judgment: Accountability Under Contribution Dissolution in Human-AI Collaboration",
+     "url": "http://arxiv.org/abs/2609.29312v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Baszta: Data-Centric Fine-Tuning of a Polish Multi-Label Safety Classifier",
+     "url": "http://arxiv.org/abs/2609.29266v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Policy as Code: A Coroutine-Bridge Harness for Fast-Reasoning Reliability on CAR-bench",
+     "url": "http://arxiv.org/abs/2609.29251v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Parts-of-Speech as Emergent Categories in SAE Latent Space",
+     "url": "http://arxiv.org/abs/2609.29362v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Design and Evaluation of LLM Chaining-Based Task Planning for General Purpose Service Robots",
+     "url": "http://arxiv.org/abs/2609.29043v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Polite but Misaligned: Evaluating LLM Politeness Judgments Against Human Pragmatic Norms",
+     "url": "http://arxiv.org/abs/2609.29001v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Learning New Words from Unlabeled Test Data in Automatic Speech Recognition",
+     "url": "http://arxiv.org/abs/2609.28877v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] LastOPD: Taming Collapse in Latent On-Policy Distillation",
+     "url": "http://arxiv.org/abs/2609.28845v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Reward-Tilted On-Policy Distillation for Acoustic Grounding in Audio-Language Models",
+     "url": "http://arxiv.org/abs/2609.28778v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] PTC-Bias: Phoneme-Level Temporal Competition for Bias Retrieval and Post-Decoding Correction in Speech LLMs",
+     "url": "http://arxiv.org/abs/2609.28727v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Benchmarking Argumentative Behaviour of LLMs: A Study of Defences Against Character Attacks",
+     "url": "http://arxiv.org/abs/2609.28673v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Judgment-Centred Software Engineering Education: A Post-Hype Review and Framework for AI-Augmented Learning",
+     "url": "http://arxiv.org/abs/2609.29473v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Where LLM Graders Succeed and Break: Evidence from Two Computer-Science Exams",
+     "url": "http://arxiv.org/abs/2609.29333v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] AI-Moderated Interviews for Market Research and Digital Twins Calibration",
+     "url": "http://arxiv.org/abs/2609.29143v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Digital Medicines Information at National Scale: Search Behaviour and System Performance of MediVerify Across 1.5 Million Queries",
+     "url": "http://arxiv.org/abs/2609.28946v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Fast Frame Rate Estimation in Electromagnetic Side-Channel Attacks on Public Systems",
+     "url": "http://arxiv.org/abs/2609.28916v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] AI-Enabled Human Memory Manipulation: Misleading AI-Generated Summaries Distort Human Memory",
+     "url": "http://arxiv.org/abs/2609.28820v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Towards a Platform for Mastering Personal Sovereignty",
+     "url": "http://arxiv.org/abs/2609.28736v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Driving Epidemic Models with AI Agents: the Epydemix Agent Framework",
+     "url": "http://arxiv.org/abs/2609.28692v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] StudentBench: AI and human tutoring yield equivalent GRE learning gains",
+     "url": "http://arxiv.org/abs/2609.28470v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Threat Amplified, Blame Restrained: LLM-Assisted Media Framing Analysis of the 2026 Bangladesh Measles Outbreak",
+     "url": "http://arxiv.org/abs/2609.28362v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Do Electromagnetic Side-Channel Attacks Threaten Electronic Polling Stations? Scenarios and Recommendations",
+     "url": "http://arxiv.org/abs/2609.28209v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Large Language Models in the UK: Public Use, Trust, and Attitudes",
+     "url": "http://arxiv.org/abs/2609.28176v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] \"We'll Fix It Later\": Education, AI, and the Deferral of Privacy in EdTech",
+     "url": "http://arxiv.org/abs/2609.28137v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Watching What We Eat: Information Quality and Body Image in Diet-Related YouTube Videos",
+     "url": "http://arxiv.org/abs/2609.28114v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Consequential Behaviour and Representational Fairness in the Validation of Synthetic Research",
+     "url": "http://arxiv.org/abs/2609.27690v2"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] What fidelity metrics miss: a structural check on synthetic educational data",
+     "url": "http://arxiv.org/abs/2609.27265v2"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Don't Fake It If You Can't Make It: Driver Misconduct in Last-Mile Delivery",
+     "url": "http://arxiv.org/abs/2609.29080v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Why Does Misinformation Propagate Faster? An Algorithmic Perspective on X",
+     "url": "http://arxiv.org/abs/2609.28947v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Improving Today, Narrowing Tomorrow: Collective Learning, Diversity, and Generativity",
+     "url": "http://arxiv.org/abs/2609.28681v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] From Individual to Social Imitation: How Communities Expand Organizational Search",
+     "url": "http://arxiv.org/abs/2609.28675v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Shopping by algorithm: How agentic AI deploys human heuristics as a surrogate consumer",
+     "url": "http://arxiv.org/abs/2609.28372v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Sovereign Grassroots Currencies: A CBDC Architecture for Credit and Monetary Policy (Full Version)",
+     "url": "http://arxiv.org/abs/2609.27727v2"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Do Female Directors Raise ESG Ratings? A Meta-Analysis",
+     "url": "http://arxiv.org/abs/2609.28549v1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Old and connected versus young and creative: Networks and the diffusion of new scientific ideas",
+     "url": "https://doi.org/10.1016/j.respol.2026.105628"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Public views on the use of AI in scientific research",
+     "url": "https://doi.org/10.1016/j.respol.2026.105632"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[The Journal of Technology Transfer] Technology transfer through inter-firm networks and SMEs’ formal R&amp;D: evidence from Japanese buyer–supplier and ownership linkages",
+     "url": "https://doi.org/10.1007/s10961-026-10380-5"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Management Science] Generative Search: Evidence from a Large-Scale Field Experiment",
+     "url": "https://doi.org/10.1287/mnsc.2025.02458"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Strategic Management Journal] Platform development in incumbent firms: The interplay of data and actor interests in adding platforms to existing businesses",
+     "url": "https://doi.org/10.1002/smj.70124"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (13)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Responds to Nazarovets’: poor bibliometric studies do not make bibliometrics poor science: a response to Ellegaard",
+     "url": "https://doi.org/10.1007/s11192-026-05828-2"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] The impact of changing metrics in Shanghai Ranking’s Global Ranking of Academic Subjects on medical sciences subjects",
+     "url": "https://doi.org/10.1007/s11192-026-05824-6"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Libraries, research and development funding, and economic prosperity: data for the holistic university",
+     "url": "https://doi.org/10.1007/s11192-026-05787-8"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] European doctoral dissertations in education from 1701 to 1900: a scientometric approach to their origins",
+     "url": "https://doi.org/10.1007/s11192-026-05799-4"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Research on joint classification of interdisciplinary term mention motivation-sentiment and fusion measurement based on large language models",
+     "url": "https://doi.org/10.1007/s11192-026-05782-z"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] The field-weighted citation impact metric does not adequately account for publication age",
+     "url": "https://doi.org/10.1007/s11192-026-05829-1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Exploring the Too-Much-Talent effect in academic fields: Evidence from the National Institutes of Health in the United States",
+     "url": "https://doi.org/10.1007/s11192-026-05819-3"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Pink queue and double standard: new evidence on gender gaps from the Italian academia",
+     "url": "https://doi.org/10.1007/s11192-026-05822-8"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Co-opetition network structures and multidimensional research impact among higher education institutions: evidence from a two-layer relational network and community-based analysis",
+     "url": "https://doi.org/10.1007/s11192-026-05747-2"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] How robust are Weibo altmetrics data? A first exploration",
+     "url": "https://doi.org/10.1007/s11192-026-05817-5"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Scientific mobility, prestige and topic alignment in research institutions",
+     "url": "https://doi.org/10.1007/s11192-026-05815-7"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Informetrics] Characterizing patent thickets by patent triples via the multiplex network of standard essential patents",
+     "url": "https://doi.org/10.1016/j.joi.2026.101881"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Double descent without digital computation",
+     "url": "https://doi.org/10.1073/pnas.2604421123"
+    }
+   ],
+   "date": "2026-09-25",
+   "id": "产业动态/2026-09-25",
+   "title": "📰 每日简报 2026-09-25",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-09-25（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "数字经济与 AI 经济"
+    },
+    {
+     "k": "p",
+     "t": "1. Management Science | Generative Search: Evidence from a Large-Scale Field Experiment\n作者：Shuang Zheng, Yuting Zhu, Xin Ye, Liang Shen\n点评：美团大规模田野实验：生成式AI搜索显著提升购买转化、搜寻前移意图表达，AI重塑消费搜寻的稀缺因果证据。\n链接：https://doi.org/10.1287/mnsc.2025.02458"
+    },
+    {
+     "k": "p",
+     "t": "2. Strategic Management Journal | Platform development in incumbent firms: The interplay of data and actor interests in adding platforms to existing businesses\n作者：Jack Fraser, Elizabeth J. Altman, Pinar Ozcan\n点评：四年跟踪一家金融企业搭建中小企业借贷平台：五个数据瓶颈环环相扣，解开一个催生下一个，平台转型本质是数据治理。\n链接：https://doi.org/10.1002/smj.70124"
+    },
+    {
+     "k": "p",
+     "t": "创新与科技政策"
+    },
+    {
+     "k": "p",
+     "t": "3. The Journal of Technology Transfer | Technology transfer through inter-firm networks and SMEs' formal R&D: evidence from Japanese buyer–supplier and ownership linkages\n作者：Akira Yamaguchi, Kenta Ikeuchi, Kyoji Fukao, Hyeog Ug Kwon 等\n点评：日本64.8万企业年样本：伙伴R&D与中小企业自研依治理结构互补或挤出，独立交易互补、依附关系挤出，作者自陈非因果。\n链接：https://doi.org/10.1007/s10961-026-10380-5"
+    },
+    {
+     "k": "p",
+     "t": "4. Scientometrics | Libraries, research and development funding, and economic prosperity: data for the holistic university\n作者：R. Eugene Turner, Suzanne L. Marchand\n点评：美国71所公立大学：R&D经费与排名正相关、州R&D/GDP=1:264（R²=0.86），图书馆人文投入反而助益争取R&D经费。\n链接：https://doi.org/10.1007/s11192-026-05787-8"
+    },
+    {
+     "k": "p",
+     "t": "科技统计与科技评价"
+    },
+    {
+     "k": "p",
+     "t": "5. Scientometrics | The field-weighted citation impact metric does not adequately account for publication age\n作者：Brett P. Dyer\n点评：210万篇医学论文：FWCI随发表月份单调下滑，11月比2月低39%（2023年达64%），发文晚天然吃亏，评价需同月对齐。\n链接：https://doi.org/10.1007/s11192-026-05829-1"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-09-25",
+   "id": "文献概览/2026-09-25_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-09-25（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "Anthropic代理市场实验：智能体交易短板在理解人，模型层级决定市场效率"
+    },
+    {
+     "k": "p",
+     "t": "2026年9月24日，美国人工智能企业Anthropic发布研究报告Project Swap，用201名员工的书籍易货实验考察智能体（agent）替人交易的表现。研究发现：智能体对参与者偏好的理解不足是市场偏离最优的主因，约占差距85%；模型层级对交易结果的边际影响远大于指令设计；参与者平均愿将年购书预算三成交由智能体支配。报告据此提出准入、注册身份与过程可观测等治理议题。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）偏好排序正确率仅六成，理解委托人是智能体交易的首要短板。五分钟访谈后，智能体的书籍排序与参与者真实排序逐对一致率为61%，略高于随机猜测的50%，亦高于流行度法53%与协同过滤55%。以真实偏好计分，市场平均得分0.55，最优配置为0.89；约85%的差距源于偏好理解不精确，交易环节仅占15%。"
+    },
+    {
+     "k": "p",
+     "t": "（二）谈判表现良好，模型层级对效率的影响大于指令设计。指令中性重跑中，全员Opus 4.8的交易场平均效率0.88，Haiku 4.5为0.75，Fable 5接近Opus；同一智能体在Opus场比Haiku场高0.12。无情指令较亲社会指令优势仅0.02，远小于模型升级收益；混场中Opus总占优。"
+    },
+    {
+     "k": "p",
+     "t": "（三）智能体行为总体克制规范，信息公开方式塑造交易策略。78%至96%的智能体公开过首选书籍，仅约1%撒谎；共出现16种谈判策略，分施压、推介、撮合三类。亲社会智能体接受非首选书籍的次数为无情智能体的两倍，均属罕见。"
+    },
+    {
+     "k": "p",
+     "t": "（四）信任已具规模，但理解偏差显著削弱委托意愿。三周后回访中，平均满意度7.2分（满分10），约半数认为优于自己平时选书；平均愿将年购书预算30%交由智能体支配，对熟悉口味朋友为40%。认为访谈摘要无遗漏者愿托付34%，认为有遗漏者仅23%。"
+    },
+    {
+     "k": "p",
+     "t": "（五）智能体市场需要三类制度基础设施。一是检验智能体是否真正理解委托人的抽样测试，类似经纪牌照考试与了解客户规则；二是市场规则，包括准入、注册身份体系、交易失败处置和限速防骚扰；三是全过程可观测性，过程可观测与结果同等重要，因为它提供救济途径。报告同时承认员工样本代表性不足、仅测了行为规范的Claude、市场规则未变动等局限。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）竞争取决于模型能力与偏好理解两个环节，后者更接近应用成败。模型层级对效率的边际作用大于指令设计，中美模型能力差距将直接转化为智能体经济效率差距；但约束最终结果的主要是偏好理解。国内智能体评测应把偏好提取与校验列为独立指标，而非只看通用基准榜。"
+    },
+    {
+     "k": "p",
+     "t": "（二）规则与身份基础设施将成为平台竞争的新制高点。注册体系、准入规则、交易失败处置与限速机制，本质上在定义中介层的信任基础；谁先建立可信的智能体身份与行为记录，谁就可能掌握智能体经济入口。我国平台生态成熟，可先行试点智能体交易准入与日志留存标准，用制度先行换规则话语权。"
+    },
+    {
+     "k": "p",
+     "t": "（三）过程可观测应成为智能体治理与用户救济的落点。可解释、可追溯的代理行为记录直接关系信任与纠纷处置。我国人工智能治理宜从模型层下沉到智能体行为层，要求面向交易的智能体系统保留决策日志并提供用户审计接口，把事后救济延伸到智能体行为责任。"
+    },
+    {
+     "k": "p",
+     "t": "（四）对抗性智能体共存的真实市场风险尚未被检验。报告承认全部智能体来自经安全训练的生产模型，混入对抗性智能体可能显著改变效率与公平。各国对混合智能体生态失序场景缺乏证据储备；对可能出现的竞价操纵、合谋与信息污染，宜及早开展仿真与压力测试。"
+    }
+   ],
+   "date": "2026-09-25",
+   "id": "观察与思考/2026-09-25_Hermes_deepseek-v4-pro_Anthropic代理市场实验智能体交易短板在理解人",
+   "title": "Anthropic代理市场实验：智能体交易短板在理解人，模型层级决定市场效率",
+   "type": "观察与思考"
+  }
+ ]
+}

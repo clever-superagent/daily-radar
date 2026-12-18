@@ -1,0 +1,448 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Enhancing Leadership Selection: Recommendations for a Multi-Factor, AI-Supported Assessment Tool for the Evaluation and Selection of U.S. Air Force Squadron Command Teams",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4215-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] An Updated Look at Excess Spending and Affordability in California's Health Care System",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4803-1.html"
+    },
+    {
+     "k": "h",
+     "t": "欧盟政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[欧盟委员会数字战略] Local Digital Twins CiTiVERSE EDIC joins Smart City Expo World Congress 2026",
+     "url": "https://digital-strategy.ec.europa.eu/en/events/local-digital-twins-citiverse-edic-joins-smart-city-expo-world-congress-2026"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·能源 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[美国能源部] Energy Department Closes $5.1 Billion Loan to Lower Electricity Costs and Strengthen Grid Reliability in Iowa and Wisconsin",
+     "url": "https://www.energy.gov/articles/energy-department-closes-51-billion-loan-lower-electricity-costs-and-strengthen-grid"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[美国能源部] Energy Department Announces $5 Billion Loan to Boost Nuclear Power and Help Lower Costs in Illinois, Maryland, and Pennsylvania",
+     "url": "https://www.energy.gov/articles/energy-department-announces-5-billion-loan-boost-nuclear-power-and-help-lower-costs"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] WorkFactory: Turning Professional Intents into Executable Work for Scalable Agent Training",
+     "url": "https://arxiv.org/abs/2610.37161"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] After One-Click Video: The Inflow of Service-Type Content, the Failure of the Recommendation Pool Mechanism, and the BoLe System",
+     "url": "https://arxiv.org/abs/2610.37695"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] PreView: Enhancing GUI Grounding with Preprocessed Views and Cues",
+     "url": "https://arxiv.org/abs/2610.33645"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] PersonaCUABench: Benchmarking Computer-Use Agents Serving Diverse Personas",
+     "url": "https://arxiv.org/abs/2610.22990"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] LOB-Impact Benchmark: Emergent Market Impact in Generative Limit Order Book Models",
+     "url": "https://arxiv.org/abs/2610.27100"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Know, then Draw: A New Learning Paradigm for Visual Generation",
+     "url": "https://arxiv.org/abs/2610.37626"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Instruction Capacity: Behavior and Degradation of Language Models under Controlled Load",
+     "url": "https://arxiv.org/abs/2610.36095"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Evaluating DeepSeek V4.1 Flash-1017 for loss of control and harmful manipulation risks",
+     "url": "https://arxiv.org/abs/2610.35671"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Amortizing Sequential Experimental Design in Reasoning LLMs",
+     "url": "https://arxiv.org/abs/2610.20832"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] RealCLI: Toward a Unified Evaluation of Human-Agent Collaboration for CLI Agents",
+     "url": "https://arxiv.org/abs/2610.22507"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] LongZero: Enhancing Long-Context Reasoning in LLMs from Zero Data",
+     "url": "https://arxiv.org/abs/2610.30132"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] TauIndianBankBench: Procedure-Aware, Action-Oriented Evaluation of Tool-Using Conversational Agents",
+     "url": "https://arxiv.org/abs/2610.30161"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] CausGround: Causal Interaction Grounding for Adaptive Embodied Planning",
+     "url": "https://arxiv.org/abs/2610.29702"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] HuGe: Scaling Humanoid Generalist Vision-Language-Action Models with Egocentric Experience",
+     "url": "https://arxiv.org/abs/2610.34186"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] OmniSpectra: A Unified Foundation Model for Universal Spectra Representation Learning",
+     "url": "https://arxiv.org/abs/2601.15351"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] An updated Model Spec for more capable and beneficial AI",
+     "url": "https://openai.com/index/updated-model-spec"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] How we detect frontier model misalignment",
+     "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] How Ropes & Gray is developing AI for transactional diligence",
+     "url": "https://openai.com/index/ropes-gray-ai-diligence"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Slice Into GFN Thursday: ‘Phantom Blade Zero’ Launches on GeForce NOW",
+     "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-phantom-blade-zero/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Tech Tips for Parents this Digital Parenting Week",
+     "url": "https://www.eff.org/deeplinks/2026/10/tech-tips-parents-digital-parenting-week"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[英国DSIT] Artificial Intelligence sector study 2025",
+     "url": "https://www.gov.uk/government/publications/artificial-intelligence-sector-study-2025"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] The algorithm isn’t the advantage–the team is",
+     "url": "https://www.mckinsey.com/industries/financial-services/our-insights/the-algorithm-isnt-the-advantage-the-team-is"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] Banking on AI: How a new operating model can transform distressed credit management",
+     "url": "https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/banking-on-ai-how-a-new-operating-model-can-transform-distressed-credit-management"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Results from 2 years of Active Playful Learning in primary schools",
+     "url": "https://www.brookings.edu/articles/results-from-2-years-of-active-playful-learning-in-primary-schools/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Spending it faster: What a 10,000-agent proof means for AI’s borrowed expertise",
+     "url": "https://www.brookings.edu/articles/spending-it-faster-what-a-10000-agent-proof-means-for-ais-borrowed-expertise/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Parenting in an AI revolution",
+     "url": "https://www.brookings.edu/articles/parenting-in-an-ai-revolution/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] AI #192: Anthropic Is Going Public",
+     "url": "https://thezvi.wordpress.com/2026/10/29/ai-192-anthropic-is-going-public/"
+    },
+    {
+     "k": "h",
+     "t": "学术论文 (28)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Discovering Jailbreaks via Curriculum of Models",
+     "url": "http://arxiv.org/abs/2610.38833v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Leaving, Staying, or Living There? Duration Commonsense Reasoning with Human-LLM Co-annotations",
+     "url": "http://arxiv.org/abs/2610.38755v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Deogen: Automatic Benchmark Generation for Reasoning over Policies",
+     "url": "http://arxiv.org/abs/2610.38687v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Weaken to Strengthen: Weakening-Induced On-Policy Self-Distillation for Large Reasoning Models",
+     "url": "http://arxiv.org/abs/2610.38681v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Information-Theoretic Reliability--Safety Bounds and Finite-Alignment Dynamics in AI Knowledge Distillation",
+     "url": "http://arxiv.org/abs/2610.38651v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] On-Policy Self-Distillation with Teacher Evolution",
+     "url": "http://arxiv.org/abs/2610.38637v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] How Deterministic SAST and AI Security Agents Divide the Work: Coverage, Harness Policy and Cost in Snyk VulnBench 2.0",
+     "url": "http://arxiv.org/abs/2610.38617v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Episodic looking - using reinforcement learning to bias perception enhances few-shot and continual learning with protection from forgetting",
+     "url": "http://arxiv.org/abs/2610.38577v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] CALM: Conflict-Aware Lifecycle Memory Governance for Long-Horizon Language Agents",
+     "url": "http://arxiv.org/abs/2610.38573v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Co-Evolving Policy and Rubric via Capability Awareness for Open-Ended Generation",
+     "url": "http://arxiv.org/abs/2610.38566v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] PT$^3$: Prototype-Guided Self-Supervised Pretraining for Generalizable mmWave Human Point Cloud Representation",
+     "url": "http://arxiv.org/abs/2610.38551v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] An Alignment Benchmark for Enterprise Agents on Era by Eon",
+     "url": "http://arxiv.org/abs/2610.38544v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Value Probes: Learned Value Functions for Beam-Search Red Teaming",
+     "url": "http://arxiv.org/abs/2610.38526v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Governance-Aware Federated Learning for Multi-Agent AI Systems: A Policy-Driven Framework for Trustworthy Collaborative AI",
+     "url": "http://arxiv.org/abs/2610.38411v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] SCOPE: Selective Critical-Step On-Policy Self-Distillation for Agentic Reinforcement Learning",
+     "url": "http://arxiv.org/abs/2610.38391v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Statutory Article Retrieval from Arabic Judicial Narratives: Family Law and Law of Evidence in Saudi Arabia",
+     "url": "http://arxiv.org/abs/2610.38336v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Rethinking LLM Jailbreak Evaluation: Continuous Risk Landscapes Beyond Binary Outcomes",
+     "url": "http://arxiv.org/abs/2610.38595v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Similar Scores, Opposite Failures: Human Correction as an Instrument for Video Caption Evaluation",
+     "url": "http://arxiv.org/abs/2610.38511v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Does Chain-of-Thought Reliance Follow a Scaling Law?Larger Models Follow Their Steps More, Independent of Post-Training",
+     "url": "http://arxiv.org/abs/2610.38433v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] How Much Do Teacher Bridges Matter in Interleaved On-Policy Distillation?",
+     "url": "http://arxiv.org/abs/2610.38383v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] EPSBench: Benchmarking LLM Agents for Earnings Forecasting",
+     "url": "http://arxiv.org/abs/2610.38293v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Human Evaluation with Automatic Scores: Separating Sampling and Estimation Gains",
+     "url": "http://arxiv.org/abs/2610.38282v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Measuring the Inaccessible: Can AI Evaluate Accessibility in Heritage Tourism?",
+     "url": "http://arxiv.org/abs/2610.38642v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Integrated data, metadata, and paradata management system for 3D Digital Cultural Heritage objects: Workflow automation, federated authentication, and publication",
+     "url": "http://arxiv.org/abs/2610.38585v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] The State of the Practice in Privacy Impact Assessments: Understanding the Professionals' Perspectives, Experiences, and Current Procedures",
+     "url": "http://arxiv.org/abs/2610.38543v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] From Leniency to Suspicion: How an Open Post-Training Recipe Changes Whom LLM Fact-Checkers Believe",
+     "url": "http://arxiv.org/abs/2610.38532v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] The Indian Financial Automated Advice Bias (IFAAB) Dataset : Auditing Socioeconomic and Demographic Disparities in LLM-Generated Financial Advice in India",
+     "url": "http://arxiv.org/abs/2610.38239v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Pawnshops and Property-Related Crime: Lessons from Interwar Tokyo",
+     "url": "http://arxiv.org/abs/2610.38365v1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] The effects of national security assessments in public procurement on competition, sustainability, innovation, and critical technology procurement",
+     "url": "https://doi.org/10.1016/j.respol.2026.105657"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[American Economic Journal: Economic Policy] Trade Protection along Supply Chains",
+     "url": "https://doi.org/10.1257/pol.20240893"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[American Economic Journal: Economic Policy] The Unintended Consequences of Academic Leniency",
+     "url": "https://doi.org/10.1257/pol.20240582"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Economics of Innovation and New Technology] Automation and economic growth: the contribution of industrial robots to labor productivity in China",
+     "url": "https://doi.org/10.1080/10438599.2026.2752049"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Science and Public Policy] Understanding mission management: a multi-focal approach for mission-oriented innovation policy",
+     "url": "https://doi.org/10.1093/scipol/scag078"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Computation and sampling for Schubert specializations",
+     "url": "https://doi.org/10.1073/pnas.2615757123"
+    }
+   ],
+   "date": "2026-10-30",
+   "id": "产业动态/2026-10-30",
+   "title": "📰 每日简报 2026-10-30",
+   "type": "产业动态"
+  }
+ ]
+}

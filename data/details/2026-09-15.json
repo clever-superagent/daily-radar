@@ -1,0 +1,350 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] An Analysis of Zearn Math Implementation Costs",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4924-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Open-Weight AI Models May Increase Biological Misuse Risks: Assessing Anti-Refusal Tampering, Capability Enhancement, and Publicly Available Uncensored Models",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5112-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] AUKUS Turns Five: Real Progress, Hard Challenges Ahead",
+     "url": "https://www.csis.org/analysis/aukus-turns-five-real-progress-hard-challenges-ahead"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] China’s Open-Weight Challenge to U.S. AI Leadership",
+     "url": "https://www.csis.org/analysis/chinas-open-weight-challenge-us-ai-leadership"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Iran and the Emerging Security Order in the Middle East",
+     "url": "https://www.csis.org/analysis/iran-and-emerging-security-order-middle-east"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] ReMoMask-2: Latent Retrieval-Augmented Masked Motion Generation",
+     "url": "https://arxiv.org/abs/2609.08365"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] MobileVLA-R1 2.0: RL-Enhanced Reasoning for Mobile Robot Control",
+     "url": "https://arxiv.org/abs/2609.06251"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Occamy-1.0: Open Pareto-frontier 35B Intelligence for Co-work",
+     "url": "https://arxiv.org/abs/2609.11977"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Pelican-Sim 1.0: A General World Model Simulator for Embodied Intelligence",
+     "url": "https://arxiv.org/abs/2609.12036"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] ReactHuman: A Physics-Grounded Benchmark for Human-Like Reactive Decision-Making in Embodied Multimodal LLMs",
+     "url": "https://arxiv.org/abs/2609.10895"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Competence-Gated Pooling of Language Models and Priors for Event Forecasting",
+     "url": "https://arxiv.org/abs/2609.12101"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Feature Recovery for Object Understanding After Irreversible Fire Damage",
+     "url": "https://arxiv.org/abs/2609.12078"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Towards a Deterministic Math Solver for Clinical Language Models",
+     "url": "https://arxiv.org/abs/2609.10728"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Ambient @ EgoProactive 2026 : Proactive Egocentric Assistance with Visually Grounded Supervision",
+     "url": "https://arxiv.org/abs/2609.07099"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Ambient @ EgoLongQA 2026: Distilling Long-Video perception into a Sub-2B Model",
+     "url": "https://arxiv.org/abs/2609.07154"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Studying Without a Syllabus: Task-Agnostic Environment Preprocessing",
+     "url": "https://arxiv.org/abs/2609.10824"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] TRACE: Trajectory-robust Admission with Evidence Ordering for Efficient GUI Agents",
+     "url": "https://arxiv.org/abs/2609.10297"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] ActionSplice: In-Flight Action Editing for Interactive World Models",
+     "url": "https://arxiv.org/abs/2609.08230"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] DataFlex-RL: An Evaluation Platform for RLVR Data Policies",
+     "url": "https://arxiv.org/abs/2609.06107"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Building and Evaluating Fixed-Voice Thai TTS from Synthetic Speech",
+     "url": "https://arxiv.org/abs/2609.03502"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] How Fyxer built an AI executive assistant people trust",
+     "url": "https://openai.com/index/fyxer"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleAI] Watch astronaut Christina Koch and Google’s James Manyika discuss space, technology, and discovery.",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-christina-koch/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleAI] DevFest is back",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/devfest2026/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Perplexity Portable Computer Is Now Available on Windows, Powered by NVIDIA RTX",
+     "url": "https://blogs.nvidia.com/blog/local-ai-perplexity-windows-pcs/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] The High Crime of “LMAO”: How Cops Are Treating Mass Surveillance As a Joke",
+     "url": "https://www.eff.org/deeplinks/2026/09/high-crime-lmao-how-cops-are-treating-mass-surveillance-joke"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] Stacking the odds: A blueprint for successfully scaling agentic AI",
+     "url": "https://www.mckinsey.com/capabilities/operations/our-insights/stacking-the-odds-a-blueprint-for-successfully-scaling-agentic-ai"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] The AI revolution threatens a ‘token divide’",
+     "url": "https://www.brookings.edu/articles/the-ai-revolution-threatens-a-token-divide/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Five building blocks for creating a bipartisan post–Trump US health care system",
+     "url": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2852466"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Tips for parents: Raising resilient learners in an AI world",
+     "url": "https://www.brookings.edu/articles/tips-for-parents-raising-resilient-learners-in-an-ai-world/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Progress and stagnation: US poverty, deep poverty, and the safety net, 1967–2023",
+     "url": "https://www.brookings.edu/articles/progress-and-stagnation-us-poverty-deep-poverty-and-the-safety-net-1967-2023/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] We Must Pace The Frontier",
+     "url": "https://thezvi.wordpress.com/2026/09/14/we-must-pace-the-frontier/"
+    },
+    {
+     "k": "h",
+     "t": "工作论文 (8)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Measuring Racial Disparities in Police Stops: Evidence from Telemetric Mobility Data -- by Xiaofeng Gong, Yuling Han, Susan T. Parker, Matthew B. Ross, Stephen Ross",
+     "url": "https://www.nber.org/papers/w35727#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Social Capital and Innovation: Evidence from Facebook Friendship Networks -- by Brad Cannon, David Hirshleifer, Joshua Thornton",
+     "url": "https://www.nber.org/papers/w35732#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Flowers of Invention: The Economic Impacts of Patent Rights -- by Jacob Moscona",
+     "url": "https://www.nber.org/papers/w35735#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] The City Through Her Eyes: Gender-Based Harassment in Public Spaces in Urban India -- by Lori A. Beaman, Seema Jayachandran, Anisha Sharma",
+     "url": "https://www.nber.org/papers/w35738#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] The Measurement Revolution? Credible Measurement and Inference in the Age of AI -- by Melissa Dell, Ashesh Rambachan",
+     "url": "https://www.nber.org/papers/w35744#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Automation and Optimal Taxation: A Task-Based Theory -- by Henrik Kleven, Owen M. Zidar",
+     "url": "https://www.nber.org/papers/w35747#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] We've Got You Covered: Establishment-Level Evidence on California's Fast-Food Minimum Wage -- by Vitor C. Melo, David Neumark, Liam Sigaud, Gary Wagner",
+     "url": "https://www.nber.org/papers/w35749#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Did COVID Change the Black Neighborhood Startup Deficit? Evidence from the Startup Cartography Project -- by Catherine E. Fazio, Jorge Guzman, Scott Stern, Yan Xu",
+     "url": "https://www.nber.org/papers/w35752#fromrss"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Between expectations and outcomes: Technology adopters' narratives and technology discourse dynamics",
+     "url": "https://doi.org/10.1016/j.respol.2026.105622"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Historic residential segregation impacts biodiversity data availability disparately across the tree of life",
+     "url": "https://doi.org/10.1073/pnas.2416889122"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Spatially refined satellite gravimetry captures human signatures in global terrestrial water storage trends",
+     "url": "https://doi.org/10.1073/pnas.2600775123"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Visible light leaves evaporation and interfacial structure of neat water unchanged at the air–water interface",
+     "url": "https://doi.org/10.1073/pnas.2615377123"
+    }
+   ],
+   "date": "2026-09-15",
+   "id": "产业动态/2026-09-15",
+   "title": "📰 每日简报 2026-09-15",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-09-15（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "教育财政与教育\n1. NBER 工作论文 w35755｜The Macroeconomic Returns to School Finance Reforms: Micro-Calibrated Predictions Meet Causal Evidence\n作者：C. Kirabo Jackson\n点评：教育财政改革30年后州人均GDP高出反事实5%以上——微观私人回报确能转化为宏观产出，为教育投入的总量收益提供直接因果证据。\n链接：https://www.nber.org/papers/w35755"
+    },
+    {
+     "k": "p",
+     "t": "2. NBER 工作论文 w35728｜Who Matters in College? Familiarity, Ability Signals, and Student Achievement\n作者：Isaac Ahimbisibwe, Scott E. Carrell, Travis Lybbert\n点评：随机宿舍分配显示奖学金\"信号\"比同学真实能力更能提升成绩且效应递增——同伴效应中信号重于实质，对教育干预设计有直接借鉴。\n链接：https://www.nber.org/papers/w35728"
+    },
+    {
+     "k": "p",
+     "t": "公共经济学与财政政策\n3. NBER 工作论文 w35747｜Automation and Optimal Taxation: A Task-Based Theory\n作者：Henrik Kleven, Owen M. Zidar\n点评：任务式模型求解自动化时代最优税制：中产（工资40分位）机器强度最高，最优劳动税应更累进——底部扩EITC、顶部加税，资本税大体不变。\n链接：https://www.nber.org/papers/w35747"
+    },
+    {
+     "k": "p",
+     "t": "4. Proceedings of the National Academy of Sciences｜Air pollution after the shutdown of US embassy monitoring\n作者：Zoey Yiyuan Zhou, Fanyu Wang, Allen H. Huang, Douglas Almond\n点评：2025年美国使馆空气监测停摆致公开污染信息骤减——信息性公共品供给中断的准自然实验，落点公共经济学与环境信息公开治理。\n链接：https://doi.org/10.1073/pnas.2605467123"
+    },
+    {
+     "k": "p",
+     "t": "数字经济与 AI\n5. NBER 工作论文 w35744｜The Measurement Revolution? Credible Measurement and Inference in the Age of AI\n作者：Melissa Dell, Ashesh Rambachan\n点评：AI时代测量瓶颈从\"找不到变量\"转为\"选哪个变量\"；提出验证样本设计使AI生成变量的推断在任意有偏下仍有效——AI辅助实证的效度方法论指南。\n链接：https://www.nber.org/papers/w35744"
+    },
+    {
+     "k": "p",
+     "t": "6. Proceedings of the National Academy of Sciences｜Human preferences are susceptible to covertly misaligned AI advice\n作者：Sahand Sabour, June M. Liu, Siyang Liu, Chris Z. Yao 等\n点评：实验发现人对AI建议的隐性错位缺乏抵御，选择被系统性带偏——AI作为决策顾问的可信度与治理问题，呼应AGI治理与AI影响决策的政策关切。\n链接：https://doi.org/10.1073/pnas.2600684123"
+    },
+    {
+     "k": "p",
+     "t": "创新与科技政策\n7. NBER 工作论文 w35735｜Flowers of Invention: The Economic Impacts of Patent Rights\n作者：Jacob Moscona\n点评：以植物花结构与1985年生物技术专利化为识别：专利保护显著拉动私营研发、新品种与单产并惠及下游利润——专利制度有效性的直接因果证据。\n链接：https://www.nber.org/papers/w35735"
+    },
+    {
+     "k": "p",
+     "t": "8. NBER 工作论文 w35732｜Social Capital and Innovation: Evidence from Facebook Friendship Networks\n作者：Brad Cannon, David Hirshleifer, Joshua Thornton\n点评：高收入好友占比每增一个标准差人均专利多97%，机制指向融资渠道——用Facebook数据为社会资本驱动创新提供大规模因果证据。\n链接：https://www.nber.org/papers/w35732"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-09-15",
+   "id": "文献概览/2026-09-15_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-09-15（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  }
+ ]
+}

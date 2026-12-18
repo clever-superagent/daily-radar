@@ -1,0 +1,488 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[斯坦福HAI] Companies That Buy and Sell Your Data Are Not Following California’s Strict Privacy Laws",
+     "url": "https://hai.stanford.edu/news/companies-that-buy-and-sell-your-data-are-not-following-californias-strict-privacy-laws"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] Science Yes, Claude can do Nine Loops",
+     "url": "https://www.anthropic.com/research/yes-claude-can-do-nine-loops"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Trump Administration Ratchets Up Export Control Penalties",
+     "url": "https://www.csis.org/analysis/trump-administration-ratchets-export-control-penalties"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Learning to Discover Interesting Mathematics",
+     "url": "https://arxiv.org/abs/2609.28603"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] RGBD20K: A Large-Scale Benchmark for RGB-D Semantic Segmentation",
+     "url": "https://arxiv.org/abs/2609.29028"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] AV-GRPO: Modality-Anchored Decoupling Diffusion Reinforcement Learning for Joint Audio-Video Generation",
+     "url": "https://arxiv.org/abs/2609.29816"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Your Transformer Can Hold Two Thoughts at Once: Evidence of Linear Superposition in LLMs",
+     "url": "https://arxiv.org/abs/2609.29845"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Just Ask Jev: Reinforcement Learning for Calibrated Decisions as a Zero-Shot Detector of AI Alignment Failures",
+     "url": "https://arxiv.org/abs/2609.29429"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Parts-of-Speech as Emergent Categories in SAE Latent Space",
+     "url": "https://arxiv.org/abs/2609.29362"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Coding Agents for Generalized Task and Motion Planning Problems",
+     "url": "https://arxiv.org/abs/2609.30233"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] DeltaWAM: Delta World Action Models for Bimanual Manipulation",
+     "url": "https://arxiv.org/abs/2609.28811"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Rufus-Air: An Open LLM Post-Training Recipe",
+     "url": "https://arxiv.org/abs/2609.29421"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Neural Spectral Capacity: Measuring and Designing Architectures from Network Specification Alone",
+     "url": "https://arxiv.org/abs/2609.23087"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] IterSynth: Rethinking Deep Search Agents via Role-Decoupled Iterative Synthesis",
+     "url": "https://arxiv.org/abs/2609.29444"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] ViRDM: Taming Representation Distribution Matching for Few-Step Causal Video Generation",
+     "url": "https://arxiv.org/abs/2609.28923"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] AgentKernel: The Trust-Native Agentic Operating System",
+     "url": "https://arxiv.org/abs/2609.29647"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] PUBG Ally: A Conversational Embodied Agent as an AI Teammate",
+     "url": "https://arxiv.org/abs/2609.29837"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] OmniEcho: Spatial Audio Understanding for Embodied Agents",
+     "url": "https://arxiv.org/abs/2609.23407"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Proaction boosts sales 60% and saves 75+ hours with Codex",
+     "url": "https://openai.com/index/proaction"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] EFF to Court: Trump's Use of Truth Social's Pay-To-See-Posts-First Scheme Violates Americans' 1st Amendment Equal Access Rights",
+     "url": "https://www.eff.org/deeplinks/2026/09/ff-court-trumps-use-truth-socials-pay-see-posts-first-scheme-violates-americans"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OECDAI] Governing with agentic AI: when machines act on government’s behalf",
+     "url": "https://wp.oecd.ai/governing-with-agentic-ai-when-machines-act-on-governments-behalf/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] With vouchers and other school choice policies, read the fine print",
+     "url": "https://www.brookings.edu/articles/with-vouchers-and-other-school-choice-policies-read-the-fine-print/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] There’s precedent for regulating AI. Look to nuclear power.",
+     "url": "https://www.latimes.com/opinion/story/2026-09-23/regulating-artificial-intelligence-like-nuclear-power-industry"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] On Ezra Klein’s Podcast With Jensen Huang",
+     "url": "https://thezvi.wordpress.com/2026/09/25/on-ezra-kleins-podcast-with-jensen-huang/"
+    },
+    {
+     "k": "h",
+     "t": "学术论文 (20)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] RAPID: Robot Agentic Programming from Demonstrations",
+     "url": "http://arxiv.org/abs/2609.30249v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] PoEM: Predicting RL Outcomes from Existing Policies",
+     "url": "http://arxiv.org/abs/2609.30226v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] SAGE: Mitigating Long-Horizon Reasoning Biases via Topological Guidance",
+     "url": "http://arxiv.org/abs/2609.30192v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] PrivDrift: Auditing User-Secret Leakage Under Topic Drift in Active LLM Conversations",
+     "url": "http://arxiv.org/abs/2609.30094v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] How Reproducible Are Evaluation Conclusions? A Self-Audit of LLM-Inferred Prompt Structure",
+     "url": "http://arxiv.org/abs/2609.30074v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Can Labor Markets Function in the Age of AI? The Evaluation Bottleneck in Hiring",
+     "url": "http://arxiv.org/abs/2609.30058v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Automated Regulatory Compliance Question Answering in Financial Services with Domain-Adapted Retrieval-Augmented Generation",
+     "url": "http://arxiv.org/abs/2609.30009v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] World Action Agent: Harnessing VLMs for Robot Manipulation via World Action Rehearsal",
+     "url": "http://arxiv.org/abs/2609.29964v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Beyond Average Safety: Chance-Constrained LLM Fine-tuning",
+     "url": "http://arxiv.org/abs/2609.29960v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Augur: A Synthetic Decision Lab for Rehearsing Reactions to Product and Policy Changes",
+     "url": "http://arxiv.org/abs/2609.29952v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] When Temporal Perturbations Act Like Sensor Biases: Label-Free Auditing of Wearable Activity Recognizers",
+     "url": "http://arxiv.org/abs/2609.29937v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] MorphIK: Morphology-Conditioned Neural Inverse Kinematics for Unknown Robots",
+     "url": "http://arxiv.org/abs/2609.29908v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Working with Agentic `Teammates': When a New Organizational Actor Collides with the Human Ecosystem of Work",
+     "url": "http://arxiv.org/abs/2609.29901v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] ARGUS: Role-Aware Event Knowledge Graphs for U.S. Employment-Discrimination Complaints",
+     "url": "http://arxiv.org/abs/2609.30184v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] A Training Criterion with Token-Level Tolerance to Transcription Ambiguity for Automatic Speech Recognition",
+     "url": "http://arxiv.org/abs/2609.30160v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Artificial Societies Benchmark: A Validation Framework for Synthetic Research",
+     "url": "http://arxiv.org/abs/2609.30030v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] How does Adversarial Influence Scale in Multi-Agent Systems?",
+     "url": "http://arxiv.org/abs/2609.30028v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Quantifying AI impact in energy transitions: The Energy Justice Impact Assessment (EJIA) framework",
+     "url": "http://arxiv.org/abs/2609.30010v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Fair Feed Ranking for Participatory Budgeting",
+     "url": "http://arxiv.org/abs/2609.29819v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Decision-Relevant Information in Partially Observed Production Networks",
+     "url": "http://arxiv.org/abs/2609.29905v1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[The Quarterly Journal of Economics] How Does Wage Inequality Affect the Labor Movement?",
+     "url": "https://doi.org/10.1093/qje/qjag046"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[The Journal of Industrial Economics] Visibility of Technology and Cumulative Innovation: Evidence From Trade Secrets Laws",
+     "url": "https://doi.org/10.1111/joie.70046"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Economics of Innovation and New Technology] Exploring linkages among innovation, productivity, and non-resident patenting: a CDM approach",
+     "url": "https://doi.org/10.1080/10438599.2026.2737708"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Science and Public Policy] Types of impact of knowledge brokering organisations: evidence from the UK what works centres",
+     "url": "https://doi.org/10.1093/scipol/scag076"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Management Science] The Power of Data: Assessing Primary Care Performance Using Routinely Collected Emergency Department Data",
+     "url": "https://doi.org/10.1287/mnsc.2023.03234"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Quantitative Science Studies] Turning citation networks inside out: Studying science using content-based knowledge graphs from LLM-derived taxonomies",
+     "url": "https://doi.org/10.1162/qss.a.506"
+    }
+   ],
+   "date": "2026-09-26",
+   "id": "产业动态/2026-09-26",
+   "title": "📰 每日简报 2026-09-26",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-09-26（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "劳动经济学与集体行动"
+    },
+    {
+     "k": "p",
+     "t": "1. The Quarterly Journal of Economics | How Does Wage Inequality Affect the Labor Movement?\n作者：Barbara Biasi, Zoë Cullen, Julia Gilman, Nina Roussille\n点评：三重设计（组织者实验、威斯康星教师工资自然实验、编剧罢工信息干预）：工资不平等削弱工会，高议价能力者转向个体谈判，组织者收缩工资议题、缩小谈判单元。\n链接：https://doi.org/10.1093/qje/qjag046"
+    },
+    {
+     "k": "p",
+     "t": "数字经济与平台经济"
+    },
+    {
+     "k": "p",
+     "t": "2. Journal of Political Economy | Why Is Intermediating Houses So Difficult? Evidence from iBuyers\n作者：Greg Buchak, Gregor Matvos, Tomasz Piskorski, Amit Seru\n点评：iBuyer 交易数据+含逆向选择的动态搜寻模型：快卖流动性服务与精准定价难两全，平台只在流动高、易估价房产上盈利，信息摩擦划定模式边界。\n链接：https://doi.org/10.1086/742710"
+    },
+    {
+     "k": "p",
+     "t": "创新与科技政策"
+    },
+    {
+     "k": "p",
+     "t": "3. Economics of Innovation and New Technology | Exploring linkages among innovation, productivity, and non-resident patenting: a CDM approach\n作者：Aparna Sharma, Mohd Shadab Danish, Ruchi Sharma\n点评：CDM 三方程模型把非居民专利申请纳入创新产出环节，检验其与创新—生产率链条的关系，可与创新指标测度口径互参（全文无公开摘要，仅按标题与框架）。\n链接：https://doi.org/10.1080/10438599.2026.2737708"
+    },
+    {
+     "k": "p",
+     "t": "4. Science and Public Policy | Types of impact of knowledge brokering organisations: evidence from the UK what works centres\n作者：Eleanor MacKillop, Ioana Filipaș, James Downe\n点评：英国 What Works 中心网络：证据中介对政策与实践的影响此前少被系统检验，本文按类型梳理——与你\"情报→决策组织吸收\"的瓶颈判断同题。\n链接：https://doi.org/10.1093/scipol/scag076"
+    },
+    {
+     "k": "p",
+     "t": "公共部门绩效评估"
+    },
+    {
+     "k": "p",
+     "t": "5. Management Science | The Power of Data: Assessing Primary Care Performance Using Routinely Collected Emergency Department Data\n作者：Nicos Savva, Sandra Sülz, Mark Kinirons, Emer Sutherland 等\n点评：用急诊科常规运营数据反推并验证基层诊所绩效，免去专门调查，\"既有行政数据→服务提供方质量评估\"思路可迁移到教育等公共部门。\n链接：https://doi.org/10.1287/mnsc.2023.03234"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-09-26",
+   "id": "文献概览/2026-09-26_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-09-26（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-09-26（日更快检 · 覆盖：2026-09-24 ~ 09-26）"
+    },
+    {
+     "k": "p",
+     "t": "临近：WIPO GII 2026 主报告（主题 Powering Entrepreneurs at the Frontier of Science）9/29 日内瓦发布；《2025 年全国科技经费投入统计公报》预计 9 月下旬至 10 月上旬发布（2024 年度版去年 9/29 发布），发布即收。"
+    },
+    {
+     "k": "p",
+     "t": "美国 NSF（NCSES）：\n1. NSF《联邦设施研发（FFRD）调查 FY2025 数据表》及专题分析 / 2026-09-24 发布（数据期 FY2025）/ 国防部所属联邦设施研发支出同比增长 16%，民用联邦设施则下降 14%，分化显著；覆盖 36 个联邦机构 443 个研发设施，是政府内部研发执行的唯一设施级普查，可直接支撑政府研发投向结构的\"国防化\"证据链 / 链接：https://ncses.nsf.gov/pubs/nsf26327\n2. NSF《美国大学博士获得者：2025 数据表》（SED 2025 周期，学年 2024-07-01 ~ 2025-06-30）/ 2026-09-25 发布 / 抽样框覆盖 460 所机构、59,015 人的全量普查，含学科分布、资助来源、教育债务与毕业后去向（博士后承诺、起薪）；美国博士供给的权威基础统计，可联动 AI/半导体等关键领域人才测算，注意历年数据随补报有修订 / 链接：https://ncses.nsf.gov/surveys/earned-doctorates/2025"
+    },
+    {
+     "k": "p",
+     "t": "各源速览：WIPO 窗口内 0 条（GII 2026 主报告 9/29，见临近）；OECD Blue Sky 会后成果页未更新；Eurostat R&D 条目更新排期 9/30；UNESCO UIS 下轮 R&D 数据发布排期 11 月；中国公报未出；科技财政与预算维度（美国拨款、Horizon Europe、日本概算要求等）窗口内无新发布。本轮共 2 条，均为上期已预告的 NSF 年度例行发布。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-09-26）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-09-26",
+   "id": "统计雷达/2026-09-26_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-09-26（日更快检 · 覆盖：2026-09-24 ~ 09-26）",
+   "type": "统计雷达"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "美国出口管制执法转向处罚升级：2026年罚金总额已超过近五年平均水平三倍"
+    },
+    {
+     "k": "p",
+     "t": "2026年9月24日，美国战略与国际研究中心（CSIS）发布出口管制执法数据简报。简报指出，截至2026年9月，美国商务部工业与安全局（BIS）开出的罚金总额已超过2.97亿美元，为过去五年平均罚金总额的三倍以上，兑现了商务部长卢特尼克2025年3月关于大幅加强出口执法的承诺。处罚升级的制度基础是2024年9月生效的执法规则修订，即取消初犯等情形的25%强制罚金减免并上调非严重案件处罚上限，以及BIS对加重情节的更积极适用；国会待决的H.R.5853号法案还可能进一步抬高罚金上限。在此背景下，自愿披露成为企业唯一可靠的减罚通道。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）罚金规模创纪录，执法强度兑现官方承诺。截至2026年9月，BIS累计开出罚金超过2.97亿美元，为过去五年平均罚金总额的三倍以上。2018年《出口管制改革法》授权BIS按单次违规或交易价值两倍两者取其高确定处罚上限，简报认为卢特尼克2025年3月宣称的执法大幅升级已经落地。"
+    },
+    {
+     "k": "p",
+     "t": "（二）处罚上限被系统性抬高，规则修订是直接推手。2024年9月拜登政府修订出口管制执法规则，取消对初犯及其他减轻情形的25%强制罚金减免，并上调非严重违规案件的处罚上限；BIS同时更积极地适用明知违规等加重情节，使实际罚金不断向法定上限靠近。"
+    },
+    {
+     "k": "p",
+     "t": "（三）自愿披露是唯一可靠的减罚通道。按现行规则，涉及自愿披露案件的罚金至少减半；据BIS统计，99%的自愿披露案件未导致指控。简报据此提示企业和高校加大合规投入，并在违规发生后及时主动披露。"
+    },
+    {
+     "k": "p",
+     "t": "（四）立法加码与行政宣导收缩并存，合规压力上升。国会待决的H.R.5853号法案可能进一步抬高罚金上限，而政府对企业的出口合规培训与宣导却在放缓。简报的判断是，有效的内部合规体系对企业从未如此关键。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）美国出口管制进入以执法强度替代名单扩张的阶段。CSIS今年6月的图表显示实体清单新增速度降至2008年以来最慢，本次简报又显示罚金升至五年来均值的三倍以上。对中国企业而言，风险重心正从是否被列入清单转向违规交易的事后代价，单次违规最高罚至交易价值两倍，供应链各环节的合规责任都在加重。"
+    },
+    {
+     "k": "p",
+     "t": "（二）合规成本从政府向企业转移，构成新的竞争性负担。培训宣导放缓与罚则上调同步发生，意味着企业须自担合规能力建设成本，且犯错代价更高。涉美供应链中的中国企业应把出口合规体系视为经营基础设施，而非应对检查的临时文本。"
+    },
+    {
+     "k": "p",
+     "t": "（三）自愿披露制度以确定性减免换取违规线索，是高效的执法杠杆。披露后罚金至少减半、99%的披露案件免于指控，企业因此有动力主动暴露问题，执法机关得以低成本发现违规网络。这一激励相容设计对我国出口管制、数据跨境等执法体系有直接借鉴价值：惩罚梯度之外，还需给合规主体留一条可信的自首通道。"
+    },
+    {
+     "k": "p",
+     "t": "（四）执法威慑仍在爬坡期，中美科技竞争的制度摩擦将长期化。待决立法若通过，罚金上限继续上调，出口管制执法的威慑曲线尚未见顶。对研究而言，罚金总额、披露率、结案周期等执法数据是观测美国出口管制实际强度的关键指标，值得纳入长期跟踪。"
+    },
+    {
+     "k": "p",
+     "t": "原文链接：https://www.csis.org/analysis/trump-administration-ratchets-export-control-penalties"
+    }
+   ],
+   "date": "2026-09-26",
+   "id": "观察与思考/2026-09-26_Hermes_deepseek-v4-pro_美国出口管制执法重心转向处罚升级",
+   "title": "美国出口管制执法转向处罚升级：2026年罚金总额已超过近五年平均水平三倍",
+   "type": "观察与思考"
+  }
+ ]
+}

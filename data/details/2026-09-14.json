@@ -1,0 +1,86 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] Brand New AI Solves a Millennium Prize",
+     "url": "https://thezvi.wordpress.com/2026/09/13/brand-new-ai-solves-a-millennium-prize/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] An (almost) free lunch? Symbolic recognition and knowledge-sharing behavior in online communities",
+     "url": "https://doi.org/10.1016/j.respol.2026.105586"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Adoption survival frontiers: Artificial intelligence, financing frictions, and market structure",
+     "url": "https://doi.org/10.1016/j.respol.2026.105621"
+    }
+   ],
+   "date": "2026-09-14",
+   "id": "产业动态/2026-09-14",
+   "title": "📰 每日简报 2026-09-14",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-09-14（周度综述 · 覆盖：2026-09-07～09-14，近7天）"
+    },
+    {
+     "k": "p",
+     "t": "本周窗口内仅 1 条新发布，其余各源空窗。"
+    },
+    {
+     "k": "p",
+     "t": "OECD：\n1. OECD《The Space Economy at a Glance 2026》2026-09-09 发布（2025 年度数据）/ 航天经济统计旗舰两年更新：OECD 民用航天预算 464 亿美元、全球航天经济约 5500 亿美元、比肩半导体业；2025 年美国占轨道发射 55%、中国 28%。OECD 航天统计口径体系可作航天强国测算与国际对标参照。/ 链接：https://www.oecd.org/en/publications/the-space-economy-at-a-glance-2026.html"
+    },
+    {
+     "k": "p",
+     "t": "WIPO：窗口内无新条目；9/8 百强集群排名已推送专项速报，不重复编号。GII 2026 主报告定档 9/29 发布，届时跟进。\n链接：https://www.wipo.int/en/web/global-innovation-index/w/news/2026/save-the-date-gii-2026"
+    },
+    {
+     "k": "p",
+     "t": "美国 NSF（NCSES）：无新发布；按官方日程下一条为联邦资助研发中心研发支出 FY2025 数据（9/24）。\n链接：https://ncses.nsf.gov/schedule-of-release-dates"
+    },
+    {
+     "k": "p",
+     "t": "欧盟 Eurostat：无新发布；R&D 支出条目页更新排期 9/30。"
+    },
+    {
+     "k": "p",
+     "t": "UNESCO UIS：无新发布；SDG 9.5 的 R&D 数据下轮更新预计 2026 年 11 月。"
+    },
+    {
+     "k": "p",
+     "t": "中国：无新发布；科技部「科技统计」栏目最新仍为《2024年全国科技经费投入统计公报》（2025-09-30 刊发），2025 年度公报预计 9 月下旬-10 月上旬发布，发布即收。\n链接：https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/kjtjbg/"
+    },
+    {
+     "k": "p",
+     "t": "联合国（UNCTAD/UNSD）：无科技统计新发布。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-09-14）；OECD 官网与国家统计局站点对脚本访问有防护，OECD 条目经主题页与多方交叉确认。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-09-14",
+   "id": "统计雷达/2026-09-14_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-09-14（周度综述 · 覆盖：2026-09-07～09-14，近7天）",
+   "type": "统计雷达"
+  }
+ ]
+}

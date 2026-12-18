@@ -1,0 +1,816 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (8)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Towards an Australian Circular Economy for Solar Photovoltaic Technologies",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4495-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Improving HUD-VASH Utilization Under Changing Income Eligibility Requirements",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4405-7.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND专家视角] Disconnection Among American Youth: Evidence on Its Duration and Impact on Well-Being",
+     "url": "https://www.rand.org/pubs/perspectives/PEA5238-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] Project Swap: What happens when agents trade for us?",
+     "url": "https://www.anthropic.com/research/project-swap"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] Early progress on accelerating drug development with Claude",
+     "url": "https://www.anthropic.com/research/early-progress-drug-development"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] How AI agents shape experts’ judgment calls",
+     "url": "https://www.anthropic.com/research/agents-judgment-calls"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Business Support for Human Rights Defenders in an Era of Government Retrenchment",
+     "url": "https://www.csis.org/analysis/business-support-human-rights-defenders-era-government-retrenchment"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] New Zealand’s Two-Track China Policy",
+     "url": "https://www.csis.org/analysis/new-zealands-two-track-china-policy"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Can Test-Time Memory Evolution Outperform Test-Time Training for Scientific Discovery?",
+     "url": "https://arxiv.org/abs/2610.32046"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] SearchHorizonBench: A Benchmark for Search Value in AI Agents",
+     "url": "https://arxiv.org/abs/2610.34714"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Hy-Nomas: Towards Free-form Interactive World Generation",
+     "url": "https://arxiv.org/abs/2610.36729"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Can LLMs Uncover Hidden Physical Laws through Free Exploration?",
+     "url": "https://arxiv.org/abs/2610.37649"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Harness-Model Collaboration for Long-Horizon Continual Learning",
+     "url": "https://arxiv.org/abs/2610.34724"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] What Effort Level Should I Choose? On the Economics of Reasoning Effort in LLM Agents",
+     "url": "https://arxiv.org/abs/2610.34491"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Nemotron-Labs-Diffusion-Uni: Elastic Self-Refining Unified Diffusion LLM with Cross-Paradigm On-Policy Distillation",
+     "url": "https://arxiv.org/abs/2610.36466"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] RSI Arena: Towards Recursive Self-Improvement with Human Feedback",
+     "url": "https://arxiv.org/abs/2610.33624"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] ChronoReplay: One Answer Interface Is Not Enough for Streaming Spatial Intelligence",
+     "url": "https://arxiv.org/abs/2610.34283"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Cross-modal Steering Vectors Exist Across Both Image and Text Generation",
+     "url": "https://arxiv.org/abs/2610.36269"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] LociArt: A Unified Paradigm for Free-Style Local Video Stylization",
+     "url": "https://arxiv.org/abs/2610.36456"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] On the SPOT: Enhancing Speculative Decoding for Diffusion Language Models via Commit-Order Prediction",
+     "url": "https://arxiv.org/abs/2610.22543"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Rollback: Experience Backtracking in World Models for Policy Improvement",
+     "url": "https://arxiv.org/abs/2610.36068"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] OpenESM: Energy-Steered Models Are Scalable Foundation Learners",
+     "url": "https://arxiv.org/abs/2610.33005"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] CellTrack-Bench: Microscopic Cell Tracking Benchmark for Vision-Language Models",
+     "url": "https://arxiv.org/abs/2610.31566"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Retell uses OpenAI models to help power 100M monthly calls",
+     "url": "https://openai.com/index/retell-ai"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
+     "url": "https://openai.com/index/oracle-apps-in-chatgpt"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] How Check Point accelerates vulnerability research with Daybreak",
+     "url": "https://openai.com/index/check-point-daybreak"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[DeepMind] Genie 4: A new generation of world simulation",
+     "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] How AI Is Changing the Pace of Discovery for Millions Living With Dementia",
+     "url": "https://blogs.nvidia.com/blog/open-source-ai-tools-cbrain-dementia/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleResearch] October 27, 2026 The sleep framework: A new way for LLMs to retain knowledge in continual learning Education Innovation · General Science · Machine Intelligence · Natural Language Processing",
+     "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Social Media When Elections Are Close: Doing the Impossible Better",
+     "url": "https://www.eff.org/deeplinks/2026/10/social-media-when-elections-are-close-doing-impossible-better"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] New Records Obtained by EFF Expose More Problems with Medicare’s AI Experiment",
+     "url": "https://www.eff.org/deeplinks/2026/10/new-records-obtained-eff-expose-more-problems-medicares-ai-experiment"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] French Court’s Site-Blocking Orders Drive Quad9 Out Of France",
+     "url": "https://www.eff.org/deeplinks/2026/10/french-courts-site-blocking-orders-drive-quad9-out-france"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] What AI can’t replace—and why it matters for value",
+     "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/what-ai-cant-replace-and-why-it-matters-for-value"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Taxing artificial intelligence: What’s on the table, and what’s at stake",
+     "url": "https://www.brookings.edu/articles/taxing-artificial-intelligence-whats-on-the-table-and-whats-at-stake/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Is China’s economy broken?",
+     "url": "https://www.brookings.edu/articles/is-chinas-economy-broken/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] Anthropic Versus Anthropic",
+     "url": "https://thezvi.wordpress.com/2026/10/27/anthropic-versus-anthropic/"
+    },
+    {
+     "k": "h",
+     "t": "学术论文 (52)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] GAS-PFN: Graph-Aware Spatiotemporal Prior-Data Fitted Networks for Zero-Shot Traffic Forecasting",
+     "url": "http://arxiv.org/abs/2610.37598v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] When, Where, and What to Correct: Human-Guided Adaptive Residual Correction for Robot Policies",
+     "url": "http://arxiv.org/abs/2610.37547v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Which Hand Was Late? Diagnosis for Robot Failure Recovery in Bimanual Tool Use",
+     "url": "http://arxiv.org/abs/2610.37533v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Follow the Gradient: Tracing Safety Degradation Back to Training Data",
+     "url": "http://arxiv.org/abs/2610.37481v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Learning Quality-Controllable Robot Policies with Iterative Hindsight Relabeling",
+     "url": "http://arxiv.org/abs/2610.37393v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] ReForest: Interpretability Meets Reasoning in Isolation Forest",
+     "url": "http://arxiv.org/abs/2610.37316v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] A Lightweight Attention-Based CNN with Saliency-Map Interpretability for Skin Cancer Detection",
+     "url": "http://arxiv.org/abs/2610.37314v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] RPSD: Retrieval-Privileged On-Policy Self-Distillation with Optimal Transport",
+     "url": "http://arxiv.org/abs/2610.37281v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Aligning Large Language Models for Safety in African Languages: A Case Study of Hausa",
+     "url": "http://arxiv.org/abs/2610.37245v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Teach reality, not ethics: a drop-in continued-pretraining corpus installs coupled human-biosphere-AI welfare dispositions across model families",
+     "url": "http://arxiv.org/abs/2610.37484v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Your Policy Is Secretly a Harness: The Decision Geometry of Agent Interfaces",
+     "url": "http://arxiv.org/abs/2610.37255v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] What Survives Distillation? A Mechanistic Interpretability Study of GPT-2 and DistilGPT-2",
+     "url": "http://arxiv.org/abs/2610.37157v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Prospector: learning a compact graph traversal policy for scientific reasoning",
+     "url": "http://arxiv.org/abs/2610.37121v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Text Generation in Low-Resource Languages Using Human-Curated Vocabularies",
+     "url": "http://arxiv.org/abs/2610.37105v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Exploring the Limits of the Delta Learning Hypothesis: Single-Pair Generator Biases in Direct Preference Optimization",
+     "url": "http://arxiv.org/abs/2610.37058v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Mining the Nineteenth Century for the Thirteenth: Register-Scale Forced Alignment and HTR Bootstrapping via Legacy Regesta and Antiquarian Editions",
+     "url": "http://arxiv.org/abs/2610.36956v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] GUI-JEPA: Candidate-Conditioned JEPA Latents as a Fast Action Policy for Mobile GUI Agents",
+     "url": "http://arxiv.org/abs/2610.36877v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Words or Deeds? How LLMs Predict Users' Decisions in Human-Agent Dialogue",
+     "url": "http://arxiv.org/abs/2610.36813v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Extending the W3C Data Privacy Vocabulary to Cover the German Health Data Use Act - Lessons Learned",
+     "url": "http://arxiv.org/abs/2610.37527v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Penny for Your Prompts: A Measurement Study of Contextual Leakage in AI Chat Platforms",
+     "url": "http://arxiv.org/abs/2610.37467v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Neighborhood Deprivation Shapes Post-Flood Population Losses in Pune and Bandung",
+     "url": "http://arxiv.org/abs/2610.37418v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Uneven Use, Similar Trust Generative AI in Denmark and Romania",
+     "url": "http://arxiv.org/abs/2610.37348v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Conditional Values: The Contingent Foundations of Attitudes toward Artificial Intelligence",
+     "url": "http://arxiv.org/abs/2610.37197v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Algorithmic Monoculture in Machine Learning-based Site-Specific Fertilizer Recommendation",
+     "url": "http://arxiv.org/abs/2610.36941v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Edhivo: An AI-Native Platform for Scalable Assessment and Instant Feedback in Higher Education",
+     "url": "http://arxiv.org/abs/2610.36654v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Whether Is Not When: Separating Occurrence from Timing in Polymarket Prices",
+     "url": "http://arxiv.org/abs/2610.36639v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] The uneven rise of AI-generated web content",
+     "url": "http://arxiv.org/abs/2610.36631v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Governed Sovereign RAG for Public Administration: Tripartite Epistemic Routing, Facet-Guided Clarification, and Deterministic Numeric Verification in Citizen Services",
+     "url": "http://arxiv.org/abs/2610.36561v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Counting by the Book: Verifying Alaska's Ranked-Choice Elections",
+     "url": "http://arxiv.org/abs/2610.36494v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] CogArena: Benchmarking Multimodal Agents on Interactive Behavioral Experiments",
+     "url": "http://arxiv.org/abs/2610.36484v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Multi-Scale Spatio-Temporal Exploratory Analysis of Urban Vehicle Theft",
+     "url": "http://arxiv.org/abs/2610.36478v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] No Tokenizer, Still a Gap: Cross-Lingual Fairness of Homoglyph and Invisible-Character Watermarking",
+     "url": "http://arxiv.org/abs/2610.36432v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] MUSE: Revealing Responsiveness Gaps of LLM Tutors on Multiple-Solution Programming Problems",
+     "url": "http://arxiv.org/abs/2610.36367v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Bringing Hardware Security Education to All: A Seamless Curriculum Integration Approach",
+     "url": "http://arxiv.org/abs/2610.36219v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Is the education gap in generative AI use smaller than the internet's was at a similar level of use? Evidence from 16 European countries",
+     "url": "http://arxiv.org/abs/2610.36181v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Why and How to Do Science When AI Is Better at It: A Framework Grounded in Human Understanding and Direction",
+     "url": "http://arxiv.org/abs/2610.36116v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Game theory of academic effort and hiring in the age of AI",
+     "url": "http://arxiv.org/abs/2610.35802v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] The Watchtower Imperative: Lifespan-Calibrated Evaluation for Frontier AI",
+     "url": "http://arxiv.org/abs/2610.35725v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Reflective Computing",
+     "url": "http://arxiv.org/abs/2610.35696v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Practice Makes Perfect: Tacit Knowledge, Generative AI, and Returns to Schooling and Experience",
+     "url": "http://arxiv.org/abs/2610.36008v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Cheap AI-Assisted Reverse Engineering and What It Will Do",
+     "url": "http://arxiv.org/abs/2610.35633v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] ArchiveLens: A Generative Spatial Knowledge Framework for Semantic Reconstruction of Historical Maps",
+     "url": "http://arxiv.org/abs/2610.35606v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Routing Around the Queue: An Evaluation of Eco-Routing Protocol on different Traffic Scenarios",
+     "url": "http://arxiv.org/abs/2610.35479v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] PolicyMediator: Multi-Regional Policy Learning through Mediation Agents with Evolving Skills in OPC Ecosystems",
+     "url": "http://arxiv.org/abs/2610.35997v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Being judged through the record: A Rosenhan-inspired test of psychiatric label sensitivity in large language models",
+     "url": "http://arxiv.org/abs/2610.35326v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Application of Artificial Intelligence in the Management of Climate Change-Related Health Issues in Africa",
+     "url": "http://arxiv.org/abs/2610.35294v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Context Is Not Free: Carbon-Aware LLM Routing for Multi-Turn LLM Web Services across Geo-Distributed Data Centers",
+     "url": "http://arxiv.org/abs/2610.35230v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] High Scores, Hidden Failures: Evaluating Codebook-Based LLM Content Analysis",
+     "url": "http://arxiv.org/abs/2610.35179v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Hosting is not capturing: an exposure-capability framework and Hungary's electric-vehicle battery bet",
+     "url": "http://arxiv.org/abs/2610.37445v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Climate change, sea level rise, and the agricultural revolution",
+     "url": "http://arxiv.org/abs/2610.37306v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] From Tariff Changes to Trade Effects: A Practical Framework for Empirical Trade Policy Analysis",
+     "url": "http://arxiv.org/abs/2610.36171v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Leveraging US Commercial Adjustments: MFN Tariffs and Trade Diversion",
+     "url": "http://arxiv.org/abs/2610.35986v1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Science-Industry Collaborations over the Business Cycle: Evidence from European Regions",
+     "url": "https://doi.org/10.1016/j.respol.2026.105643"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Old and connected versus young and creative: Networks and the diffusion of new scientific ideas",
+     "url": "https://doi.org/10.1016/j.respol.2026.105628"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Political Economy] Safe Spaces: Shelters or Tribes?",
+     "url": "https://doi.org/10.1086/743388"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Review of Economic Studies] Conversations at Scale: Robust AI-led Interviews",
+     "url": "https://doi.org/10.1093/restud/rdag114"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Science and Public Policy] One, two, many postdoctoral careers? Subjective and objective career perspectives in academia and beyond",
+     "url": "https://doi.org/10.1093/scipol/scag089"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Management Science] Navigating the Rugged Data Landscape: The Impact of Data-Extrapolation Technologies on Knowledge Production",
+     "url": "https://doi.org/10.1287/mnsc.2023.04115"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Administrative Science Quarterly] Book Review: James S. Fishkin. Can Deliberation Cure the Ills of Democracy? FishkinJ. S. (2025). Can deliberation cure the ills of democracy?Oxford University Press, 2025. 192 pp. ISBN 9780198944416",
+     "url": "https://doi.org/10.1177/00018392261498050"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Is reviewer recognition associated with labor input? A large-scale analysis of PLoS One peer review reports and CRediT",
+     "url": "https://doi.org/10.1007/s11192-026-05869-7"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Informetrics] The world in the stacks: a quantitative study of geographic and language representation in the Library of Congress book collection",
+     "url": "https://doi.org/10.1016/j.joi.2026.101886"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Encoding metal coordination pathways and nuclearity by molecular knotting",
+     "url": "https://doi.org/10.1073/pnas.2610851123"
+    }
+   ],
+   "date": "2026-10-28",
+   "id": "产业动态/2026-10-28",
+   "title": "📰 每日简报 2026-10-28",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "NBER研究：生成式AI提取管理层预期构建经济景气指数，领先预测GDP五个季度"
+    },
+    {
+     "k": "p",
+     "t": "摘要：美国国家经济研究局（NBER）2026年10月发布工作论文《生成式人工智能、管理层预期与经济活力》（编号35949，作者Manish Jha、Jialin Qian、Michael Weber、Baozhong Yang）。论文以GPT-5 mini分两轮处理2006至2025年125830场美国上市公司财报电话会议（5513家公司），将管理层对经济前景的表述量化为七分制人工智能经济景气指数，并分解出行业与企业两级分数。主要发现：该指数对下季度实际GDP增速的解释力增量近5个百分点、领先预测五个季度，对工资领先约十个季度；与专业预测者调查同场比较旗鼓相当且信息独立；预测力集中于历史表现准确且无偏的管理层。论文判断，生成式人工智能使大规模提取管理层预期成为现实，该指数可作传统调查预测的补充。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）指数领先预测GDP、工业生产、就业与工资。指数上升一个标准差对应下季度实际GDP增速提高1.30个百分点；加入期限利差、实际联邦基金利率、信用利差等常规变量后，模型R²由0.438升至0.486，显著性延续五个季度，对就业延续五个季度、对工资延续约十个季度。脉冲响应显示，一次正向冲击使消费与产出累计高出趋势约2.5个百分点，投资峰值约8.5个百分点。"
+    },
+    {
+     "k": "p",
+     "t": "（二）行业与企业两级分数含独立信息且预测期更长。正交分解后，行业分数对行业实际GDP在16个季度内几乎每期显著；企业分数对增加值、销售、就业、工资均具预测力，对企业就业领先长达四年。整合14个提问维度的加权指数将全国GDP预测期延长至八个季度，第八季度R²达0.620。"
+    },
+    {
+     "k": "p",
+     "t": "（三）与专业预测者调查旗鼓相当且信息独立。人工智能指数模型R²为0.486，专业预测者调查模型为0.491，两者同场纳入均保持显著，说明管理层与专业预测者的信息集部分独立、可互补使用。"
+    },
+    {
+     "k": "p",
+     "t": "（四）预测力集中于准确且无偏的管理层，属信息而非噪音渠道。按历史准确性与偏差分类后，仅历史准确且无偏群体的分数具增量预测力，一贯乐观或悲观者的分数无显著增量；业务专注型企业的预测显著强于多元化企业。匿名化样本、模型训练窗口外样本及开源Gemma模型重估结论一致，排除前视偏差。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）生成式人工智能把管理层预期从昂贵调查变为可高频复制的公共品。传统CFO调查样本小、成本高，电话会议为公开文本，两轮提取即可产出全国、行业、企业三级指数。我国A股业绩说明会与中概公司电话会议同样公开可得，可低成本构建中国版管理层景气指数，与采购经理指数、企业家调查互为校验。"
+    },
+    {
+     "k": "p",
+     "t": "（二）该文是校准人工智能叙事的好样本。论文展示的人工智能用途是大规模、低成本的文本读取与打分而非超越人类的推理，模型不替代判断；其预测力来自管理层的真实信息，而非模型自身的神奇能力。这对过度渲染人工智能预测经济的宣传口径具有清醒剂作用。"
+    },
+    {
+     "k": "p",
+     "t": "（三）五至十个季度的领先窗口对科技产业监测有实用价值。管理层预期能提前捕捉资本开支、招聘与薪酬调整信号，可据此构造科技行业细分景气指数，监测半导体、软件与人工智能投资拐点，为科技战略研判提供先行指标。"
+    },
+    {
+     "k": "p",
+     "t": "（四）稳健性设计为机构用大模型处理文本树立了验证标准。作者以匿名化、训练窗口外样本、开源小模型复算三层设计排除前视偏差，提示我国机构在应用大模型开展舆情与会议纪要分析时，应配套同类验证流程，避免模型记忆造成的系统性偏误。"
+    },
+    {
+     "k": "p",
+     "t": "原文链接：https://www.nber.org/papers/w35949"
+    }
+   ],
+   "date": "2026-10-28",
+   "id": "观察与思考/2026-10-28_Hermes_deepseek-v4-pro_NBER生成式AI提取管理层预期构建经济景气指数领先五季度",
+   "title": "NBER研究：生成式AI提取管理层预期构建经济景气指数，领先预测GDP五个季度",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "NBER研究：让员工训练取代自己的AI抬高工资并拖慢自动化，完成奖金可解"
+    },
+    {
+     "k": "p",
+     "t": "摘要：美国国家经济研究局（NBER）2026年10月发布工作论文《训练你的替代者：员工激励与自动化的速度》（编号35950，作者Joshua S. Gans、Peter Landry）。论文在效率工资经典模型基础上引入员工边工作边训练将取代自己的AI这一设定，区分配合、怠工与消极阻挠三种行为，以2026年4月Meta安装键鼠与屏幕监控软件采集训练数据、遭1600余名员工联名抵制并于6月收缩的事件切入。核心结论：仅付工资时，企业必须抬高训练员工的租金，训练速度被人为放慢，甚至放弃采用人工智能；人工智能可创造工资高于产出的岗位，也可消灭它从未自动化的岗位；只有完成奖金足以覆盖员工原有租金时，企业才按最快速度训练。论文判断，自动化的速度不仅取决于技术，还取决于掌握岗位知识者的激励。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）训练替代自己的AI必然抬高员工工资与租金。无人工智能时员工租金为努力成本除以怠工检出率；引入训练后，租金变为努力成本除以怠工检出率与训练速率之差，员工境况比没有人工智能时更好，解雇的威慑随之减弱。"
+    },
+    {
+     "k": "p",
+     "t": "（二）训练速度受双重上限约束，企业主动放慢。员工仅在训练速率不超过阻挠被发现的速率时选择配合；即便加快训练能增加总剩余，企业仍会把速率压低以控制员工租金，在怠工检出率不高于贴现率时干脆不采用人工智能。社会计划者会在最快可行速率上采用，市场结果偏离效率。"
+    },
+    {
+     "k": "p",
+     "t": "（三）人工智能能创造工资高于产出的岗位，也能消灭它从未自动化的岗位。慢速训练系统使岗位值得以高于产出的工资维持，因为员工正在建造一台日后零成本生产的机器；快速训练系统要求企业支付其不愿支付的溢价，岗位直接消失、系统永不学习。两类效应都不表现为常规口径下的被替代。"
+    },
+    {
+     "k": "p",
+     "t": "（四）完成奖金是解开死结的唯一钥匙。当企业能可信地承诺一笔不低于员工无人工智能时租金的完成奖金时，员工不再从被替代中获益，企业按最快速率训练，训练期工资不高于无人工智能水平；奖金覆盖努力成本时工资可降为零。但完成承诺难以可信，企业有动机否认特定员工的配合完成了系统，迪士尼以留任90天换取10%遣散费的安排属于留任奖金而非完成奖金。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）Meta事件获得理论解释，企业考核体系存在盲区。员工抵制是阻挠期权的行使，阻挠表现为文档缺标注、例外不上报、走未记录渠道等形式，产出数据看不出异常。论文据此预测，以结果论英雄的考核将系统性漏掉这一隐蔽冲突，部署进度与产出指标必须分开监测。"
+    },
+    {
+     "k": "p",
+     "t": "（二）人工智能就业统计口径存在两类隐性失真。工资高于产出的训练型岗位与因训练溢价而不被雇佣的岗位，都不会反映在替代与新增的常规二分中，宏观就业不变而岗位性质已变。我国就业与人才监测宜增补训练型岗位与隐性不采用两类观察点，避免低估制度性摩擦。"
+    },
+    {
+     "k": "p",
+     "t": "（三）完成付费与数据贡献报酬机制是政策杠杆。按训练完成付费、数据贡献入股等安排可同时改善分配与采用效率，但需解决完成可验证性问题。若公共政策鼓励个人数据权益定价与贡献报酬机制，可能撬动企业更快部署，属人工智能治理中少见的效率与公平同向工具。"
+    },
+    {
+     "k": "p",
+     "t": "（四）从模型逻辑可推演中美自动化速度差的部分制度成因。论文证明完成承诺的可信度决定企业能否按最快速度训练，劳动契约执行强、股权与递延补偿工具完善的市场更易支撑可信承诺。据此，中美人工智能应用落地速度的差异中，激励工具与契约制度的成分值得单独估计，属路径差异而非纯技术差距。"
+    },
+    {
+     "k": "p",
+     "t": "原文链接：https://www.nber.org/papers/w35950"
+    }
+   ],
+   "date": "2026-10-28",
+   "id": "观察与思考/2026-10-28_Hermes_deepseek-v4-pro_NBER训练取代自己的AI员工激励与自动化速度",
+   "title": "NBER研究：让员工训练取代自己的AI抬高工资并拖慢自动化，完成奖金可解",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "美国生成式AI付费市场研究：渗透率仅2.9%、留存两成上下，同质化竞争侵蚀定价权"
+    },
+    {
+     "k": "p",
+     "t": "摘要：美国国家经济研究局（NBER）2026年10月发布工作论文《生成式人工智能的竞争：来自消费者需求的证据》（编号35953，作者Mark L. Egan、Dominic Russel、Claire Shi、Vincent Yao）。论文基于支付公司Fiserv的匿名信用卡与借记卡交易数据，覆盖1.74亿消费者、1140亿笔交易，首次从需求端刻画2021年1月至2026年4月美国生成式人工智能付费市场的竞争结构。主要发现：截至2026年4月仅2.9%的美国消费者为头部生成式人工智能服务付费，订阅留存率远低于流媒体等可比产品，消费者价格弹性达-4.6。论文判断，除非模型质量出现实质性分化，需求侧难以支撑厂商长期市场势力，消费者将捕获生成式人工智能的大部分剩余。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）付费渗透率低，高度集中于年轻、高收入、高学历群体。2026年4月，2.9%的美国消费者为至少一款头部生成式人工智能服务付费，折合约600万人；OpenAI占2.4%居首，Anthropic在2月发布Claude 4.6后三个月内付费占比增长两倍至0.5%。年收入20万美元以上群体的付费概率是5万美元以下群体的1.7倍，55岁以下群体是55岁以上群体的1.8倍，高学历聚居区渗透率4.3%，为低学历区两倍以上。"
+    },
+    {
+     "k": "p",
+     "t": "（二）订阅黏性显著低于可比产品，服务由互补走向替代。OpenAI首购后12个月留存约45%，Anthropic约30%，远低于Netflix、Spotify约70%的水平；月度留存率OpenAI 87%、xAI 66%，流媒体接近95%。多栖使用持续下降：2024年6月44%的Anthropic付费用户同时付费OpenAI，2026年4月降至28%，联合使用几率比由181倍降至18倍。"
+    },
+    {
+     "k": "p",
+     "t": "（三）模型发布成为用户切换触发器，厂商间偏好高度相关。厂商前沿模型改进当月，转向或增购该厂商的用户占比上升0.69个百分点、较均值高25%。结构估计显示，消费者对单一厂商的偏好远弱于对人工智能整体的偏好，OpenAI与Anthropic偏好相关系数0.89，平均价格弹性-4.6，即提价10%需求下降46%。"
+    },
+    {
+     "k": "p",
+     "t": "（四）同质化竞争已实质性压制厂商定价权。静态均衡下OpenAI月度加价约12美元、勒纳指数59%，引入用户规模驱动的动态质量改进后降至约4美元，边际成本占收入七至八成。反事实测算：若服务互为补品，价格将上升6至12美元；剔除Anthropic后OpenAI与xAI分别提价2.0%和1.1%，每名用户每季度福利损失5.05美元，较部分均衡估计高21%。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）生成式人工智能正复现消费互联网的同质化竞争剧本，市场势力评估应转向需求侧指标。能力收敛使旗舰模型难以锁定用户，留存、多栖与切换等数据比模型榜单更能反映真实竞争态势；研判全球人工智能产业格局宜将订阅留存率与切换率纳入常态化监测。"
+    },
+    {
+     "k": "p",
+     "t": "（二）消费红利高度集中且呈数字鸿沟梯度。前10%重度用户捕获97%以上的消费者剩余；付费渗透率仅2.9%，与高收入群体1.7倍渗透优势并存，提示生成式人工智能正在复制既有数字鸿沟，政策需关注付费能力边界群体与免费替代品的可及性。"
+    },
+    {
+     "k": "p",
+     "t": "（三）技术领先窗口收窄，对后发者与追赶型厂商是结构性利好。用户随模型发布即洗牌，市场奖励持续迭代与性价比而非一次性领先。中国大模型厂商出海可据此配置资源，在能力差距收敛区间以价格与更新节奏竞争份额。"
+    },
+    {
+     "k": "p",
+     "t": "（四）交易级支付数据展现数字经济监测基础设施的价值。论文以万亿级交易重建付费采用、留存、切换等指标，粒度远超问卷。建议推动支付与平台数据的合规科研开放，建立同口径的我国人工智能采用与竞争监测指标。"
+    },
+    {
+     "k": "p",
+     "t": "原文链接：https://www.nber.org/papers/w35953"
+    }
+   ],
+   "date": "2026-10-28",
+   "id": "观察与思考/2026-10-28_Hermes_deepseek-v4-pro_美国生成式AI付费市场渗透率仅2.9留存两成定价权受限",
+   "title": "美国生成式AI付费市场研究：渗透率仅2.9%、留存两成上下，同质化竞争侵蚀定价权",
+   "type": "观察与思考"
+  }
+ ]
+}

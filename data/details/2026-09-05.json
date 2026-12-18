@@ -1,0 +1,300 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Understanding the Implications of the U.S.-Venezuela Oil Deal",
+     "url": "https://www.csis.org/analysis/understanding-implications-us-venezuela-oil-deal"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] The Insurance Industry’s Retreat from AI Threatens to Slow Innovation and Adoption",
+     "url": "https://www.csis.org/analysis/insurance-industrys-retreat-ai-threatens-slow-innovation-and-adoption"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Nicaragua’s Dictatorship Deepens: What Can the International Community Do?",
+     "url": "https://www.csis.org/analysis/nicaraguas-dictatorship-deepens-what-can-international-community-do"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] From Shahed to Geran: How Russia Continues to Reinvent the One-Way Attack Drone",
+     "url": "https://www.csis.org/analysis/shahed-geran-how-russia-continues-reinvent-one-way-attack-drone"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] A Common Measure of Communication for Speech Brain-Computer Interfaces",
+     "url": "https://arxiv.org/abs/2609.02887"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] VeriPhy: Agentic Physical Reasoning for World Model Evaluation and Refinement",
+     "url": "https://arxiv.org/abs/2609.03153"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Locked at the Entrance, Open Inside: Where RLVR Narrows the Solution Space",
+     "url": "https://arxiv.org/abs/2608.29188"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] DRACO: Fine-Grained Credit Assignment with Dynamic Rubrics for Long-Horizon Agent Training",
+     "url": "https://arxiv.org/abs/2609.04094"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Last Translation Benchmark",
+     "url": "https://arxiv.org/abs/2609.04173"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] QCell: Recombining and Aligning Cell Queries for Overlapping Instance Segmentation",
+     "url": "https://arxiv.org/abs/2608.29253"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Select, Compress, Reinvest: A Controlled Study of Visual-Token Allocation in Long-Video MLLMs",
+     "url": "https://arxiv.org/abs/2609.03820"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Using Grounded Theory for Agent Behavior Analysis at Scale",
+     "url": "https://arxiv.org/abs/2608.30391"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Scal3R: Learning Efficient Multi-Relative Pose Query for Scalable Online 3D Reconstruction",
+     "url": "https://arxiv.org/abs/2609.04201"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Let Confidence Change, Not the Prediction: Prediction-Preserving Repair for Post-hoc Calibration",
+     "url": "https://arxiv.org/abs/2609.01072"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Compile by Training: Turning Natural-Language Specifications into Local Neural Functions",
+     "url": "https://arxiv.org/abs/2609.04199"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Percolation Dynamics in Optimization : Variance Cascades and Discrete Scale Invariance",
+     "url": "https://arxiv.org/abs/2609.02373"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] PACE: Towards Surfacing Hidden Conflicts in User Requests",
+     "url": "https://arxiv.org/abs/2609.03293"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Knowing When Not to Reuse: Conditional Experience Transfer in Autonomous LLM Post-Training",
+     "url": "https://arxiv.org/abs/2608.26730"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Puffin-World: Scaling a Unified Multimodal Model with Native 3D World States",
+     "url": "https://arxiv.org/abs/2609.04196"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] New Brookings podcast ‘Embedding Equality in Education’ shares a collaborative path to advancing gender equality in and through education",
+     "url": "https://www.brookings.edu/articles/new-brookings-podcast-embedding-equality-in-education-shares-a-collaborative-path-to-advancing-gender-equality-in-and-through-education/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Poor mobility limits the productivity benefits of cities",
+     "url": "https://www.brookings.edu/articles/poor-mobility-limits-productivity-benefits-of-cities/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Beyond arrests: How ICE enforcement depressed local employment in 2025",
+     "url": "https://www.brookings.edu/articles/beyond-arrests-how-ice-enforcement-depressed-local-employment-in-2025/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] Claude Fable 5.1 and Mythos 5.1: The System Card",
+     "url": "https://thezvi.wordpress.com/2026/09/04/claude-fable-5-1-and-mythos-5-1-the-system-card/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] A cord of three strands: Industry-university-research collaboration and corporate ESG performance",
+     "url": "https://doi.org/10.1016/j.respol.2026.105607"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Research on the gender differences in the knowledge breadth, knowledge depth and knowledge structuration degree of LIS scholars",
+     "url": "https://doi.org/10.1007/s11192-026-05794-9"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Unveiling research-interest evolution of Chinese prominent scientists: evidence from the Changjiang scholars and academicians of Chinese academy of sciences",
+     "url": "https://doi.org/10.1007/s11192-026-05797-6"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Informetrics] Revealing patterns of strategic knowledge evolution with BERTopic: Semantic–temporal trajectories via transparent adjacent-year linking in strategic management",
+     "url": "https://doi.org/10.1016/j.joi.2026.101868"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] The genomic origins and evolutionary path to a key innovation in the world’s most venomous snakes",
+     "url": "https://doi.org/10.1073/pnas.2621054123"
+    }
+   ],
+   "date": "2026-09-05",
+   "id": "产业动态/2026-09-05",
+   "title": "📰 每日简报 2026-09-05",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-09-05（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "财政与公共经济学\n1. The Quarterly Journal of Economics | Wealth and Property Taxation in the United States\n作者：Sacha Dray, Camille Landais, Stefanie Stantcheva\n点评：以19世纪初至今的财产税档案重建美国财富积累的历史与地理，税收与财富分配研究的史料方法范本。\n链接：https://doi.org/10.1093/qje/qjag038"
+    },
+    {
+     "k": "p",
+     "t": "2. Journal of Political Economy | Environmental Consequences of Hydrocarbon Infrastructure Policy\n作者：Thomas R. Covert, Ryan Kellogg\n点评：叫停DAPL管道将使约81%受阻原油改走铁路、本地外部性与私成本反升，反直觉的基础设施政策替代效应。\n链接：https://doi.org/10.1086/742713"
+    },
+    {
+     "k": "p",
+     "t": "科学学与科技人才\n3. Scientometrics | Unveiling research-interest evolution of Chinese prominent scientists: evidence from the Changjiang scholars and academicians of Chinese academy of sciences\n作者：Xianzhe Peng, Jin Shi\n点评：用BERTopic+轨迹聚类分析1513位院士/长江学者50.6万篇论文：方向先发散后收敛、由广转深，遴选由重广度转向重深度。\n链接：https://doi.org/10.1007/s11192-026-05797-6"
+    },
+    {
+     "k": "p",
+     "t": "AI for Science\n4. Proceedings of the National Academy of Sciences | Systematic discovery of circular permutations across the protein universe using CIRPIN\n作者：Aiden R. Kolodziej, S. Mazdak Abulnaga, Sergey Ovchinnikov\n点评：深度学习结构比对系统性发现被常规检索遗漏的环状排列蛋白，AI驱动基础发现的新例证。\n链接：https://doi.org/10.1073/pnas.2605178123"
+    },
+    {
+     "k": "p",
+     "t": "数字经济与信息治理\n5. Proceedings of the National Academy of Sciences | State-sponsored agenda setting: Measuring the impact of narrative laundering\n作者：Patrick L. Warren, Darren L. Linvill, Camille J. Saucier\n点评：对境外信息操纵\"叙事洗白\"做因果影响测量，突破纯描述性现状，关联AI时代内容治理。\n链接：https://doi.org/10.1073/pnas.2534920123"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-09-05",
+   "id": "文献概览/2026-09-05_Hermes_deepseek-v4-flash_文献概览",
+   "title": "今日文献概览 · 2026-09-05（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "美国保险业撤离AI承保或将拖慢AI创新与应用落地"
+    },
+    {
+     "k": "p",
+     "t": "摘要：美国战略与国际研究中心9月4日发布报告《保险业撤离AI将拖慢创新与应用》（The Insurance Industry's Retreat from AI Threatens to Slow Innovation and Adoption），作者格雷戈里·艾伦曾任该中心瓦德瓦尼AI中心高级顾问。报告指出，州保险监管机构已批准逾八成大型保险公司将AI损害排除出保单的申请，保险以撤离而非设标方式成为美国AI部署事实上的最主要监管者；按九项可保性标准，生成式AI三项直接不达标，承保人因无法定价而拒保；中国同期以科技保险政策动员扩保，形成方向性对照。报告提出四项修复建议并判断，保险政策就是AI产业政策。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）保险已成为美国AI部署事实上的最主要监管者，且以撤离方式监管。2026年4月州监管机构已批准逾八成将AI损害排除出保单的申请，逾60家财险公司提交AI除外条款，早期措辞宽至任何实际或被指称的AI使用；对企业而言，无法投保的活动近乎被禁止。"
+    },
+    {
+     "k": "p",
+     "t": "（二）生成式AI通不过沿用44年的行业可保性检验。按柏林纳九项准则，最大可能损失、损失频率与信息不对称三项直接亮红，其余六项承压；单一基础模型故障可在互不关联的保单持有人间同时触发数千起损失，系统性累积风险超出传统再保险的分散逻辑；既有损失金额横跨六个数量级，保费近乎猜测；逾九成企业决策者需要AI专属保障，缺口在定价科学而非需求。"
+    },
+    {
+     "k": "p",
+     "t": "（三）行业正复制网络保险先除外、后补位的成熟路径。专业承保人2026年才开始提供肯定式AI保障，单笔限额2500万至5000万美元，远低于数十亿美元的诉讼敞口；前沿实验室自身承保不足，OpenAI约3亿美元，Anthropic以自有资金支付15亿美元和解，残余风险沿责任上限下沉至中小企业与消费者。"
+    },
+    {
+     "k": "p",
+     "t": "（四）欧美责任立法同步失灵，公权不定规则则私人机制代定。欧盟撤回AI责任指令，高风险条款实施推迟至2027年底至2028年；英国法不将AI视为产品，责任由供应商合同条款决定，OpenAI以12个月客户费为责任上限；美国的规则实际写在50个州的保险备案与再保险条款之中。作者据此判断，欧洲不存在可供美国借鉴的现成模式。"
+    },
+    {
+     "k": "p",
+     "t": "（五）中国把保险用作AI产业政策的加速器，与美国形成方向性对照。2026年3月科技部等四部门联合印发20条科技保险指导意见，将AI与集成电路、量子、脑机接口并列为重点领域，配套风险准备金制度并在京津冀、长三角、大湾区先行试点，人保等已承保生成式AI侵权独立险；2025年科技险保费同比增长约44%，约为行业整体增速的6倍。报告判断，中美在保险问题上的差距不在能力而在决断。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）可保性是AI产业政策的新杠杆，保险角色应从补偿转向定价与风险分散。美方以监管默许收缩承保，中方以行政动员扩张承保，将直接改变两国企业尤其中小企业部署AI的边际成本与风险承担结构，可保性建设应纳入我国科技金融与AI治理的制度设计。"
+    },
+    {
+     "k": "p",
+     "t": "（二）信息不对称是总闸门，损失数据与验证基础设施决定保险市场能否形成。报告将AI事故数据库与独立验证机构列为优先修复项，提示AI治理竞争正从模型与芯片延伸到验证与责任基础设施；我国推进AI安全治理时同步建设可审计的部署级风险评估与事故报告体系，可同时获得治理与产业两重收益。"
+    },
+    {
+     "k": "p",
+     "t": "（三）警惕美国借保险修复争夺AI安全标准主导权。相关建议已进入立法轨道，康涅狄格州6月立法试点独立验证机构，联邦两党269页草案以其为执法骨架；若美方形成承保与验证联动，其审计标准可能外溢为国际通行的AI风险评估语言，我国宜跟踪进展并主动参与相关标准对话。"
+    },
+    {
+     "k": "p",
+     "t": "（四）注意报告立场：项目由主推独立验证机构模式的无党派组织Fathom资助，建议部分带有明确政策游说色彩，引用其数据与主张时宜交叉核验。"
+    }
+   ],
+   "date": "2026-09-05",
+   "id": "观察与思考/2026-09-05_Hermes_deepseek-v4-flash_美国保险业撤离AI承保或将拖慢AI创新与应用落地",
+   "title": "美国保险业撤离AI承保或将拖慢AI创新与应用落地",
+   "type": "观察与思考"
+  }
+ ]
+}

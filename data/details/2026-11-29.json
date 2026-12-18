@@ -1,0 +1,240 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "美国政府·机构 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "NASA科学实验与货物由诺斯罗普·格鲁曼CRS-25任务发射。",
+     "t": "[NASA] NASA科学载荷与货物搭乘诺斯罗普·格鲁曼CRS-25发射（NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25）",
+     "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍暗分子云巴纳德68的天文图片。",
+     "t": "[NASA] 每日天文一图：2026年11月29日——巴纳德68：暗分子云（APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨人工智能前沿发展背后的定居与治理问题。",
+     "t": "[RAND专家视角] AI前沿背后的定居与治理（Settlement and Governance Behind the AI Frontier）",
+     "url": "https://www.rand.org/pubs/perspectives/PEA5380-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "解析美国政府购买卢克石油公司资产的交易。",
+     "t": "[CSIS] 美国政府收购卢克石油资产交易解析（The U.S. Government’s Deal to Buy Lukoil’s Assets, Explained）",
+     "url": "https://www.csis.org/analysis/us-governments-deal-buy-lukoils-assets-explained"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "汇总2026年11月相关动态的月度综述。",
+     "t": "[Zvi] 月度综述#48：2026年11月（Monthly Roundup #48: November 2026）",
+     "url": "https://thezvi.wordpress.com/2026/11/29/monthly-roundup-48-november-2026/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "从四螺旋视角研究全球社交媒体AI研究对话。",
+     "t": "[Scientometrics] 全球社交媒体上关于人工智能研究的对话：四螺旋视角（Global social media dialogues on artificial intelligence research: the Quadruple Helix perspective）",
+     "url": "https://doi.org/10.1007/s11192-026-05904-7"
+    },
+    {
+     "k": "item",
+     "sub": "用时间序列分析考察知识来源结构对技术创新的影响。",
+     "t": "[Scientometrics] 揭示时间动态：知识来源结构对技术创新的影响——基于时间序列分析（Unveiling the temporal dynamics: the impact of knowledge source structure on technological innovation through time-series analysis）",
+     "url": "https://doi.org/10.1007/s11192-026-05912-7"
+    },
+    {
+     "k": "item",
+     "sub": "提出两阶段分层主题发现以降低神经主题模型离群率。",
+     "t": "[Scientometrics] 面向科学计量分析的两阶段分层主题发现：应对神经主题模型中的离群率（Two-stage hierarchical topic discovery for scientometric analysis: addressing outlier rates in neural topic models）",
+     "url": "https://doi.org/10.1007/s11192-026-05915-4"
+    }
+   ],
+   "date": "2026-11-29",
+   "id": "产业动态/2026-11-29",
+   "title": "📰 每日简报 2026-11-29",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📅 报告日历 11月29日"
+    },
+    {
+     "k": "p",
+     "t": "今天发布：\n无已预告的正式报告"
+    },
+    {
+     "k": "p",
+     "t": "明天发布：\n1. 【经济合作与发展组织（OECD）】《演进中的通信市场与连接生态系统的竞争动态》（Competition dynamics in evolving communication markets and the connectivity ecosystem），84页政策文件——讨论人工智能与前沿技术推高连接需求后，通信市场整合对投资与创新的影响、并购审查在其中的作用，以及通信监管机构同竞争主管机构各自的职责与协作，是观察数字基础设施治理与并购审查取向的参考。\n链接 https://www.oecd.org/en/publications/competition-dynamics-in-evolving-communication-markets-and-the-connectivity-ecosystem_bf651e38-en.html"
+    },
+    {
+     "k": "p",
+     "t": "未来7天（仅列有明确日期预告）：\n1. 12月1日【OECD】《量子科学与技术生态系统：研究与创新体系的比较分析》（Quantum science and technology ecosystems: A comparative analysis of research and innovation systems），72页工作论文——用统一框架测绘8个国家与欧盟的量子传感、量子通信、量子计算生态，比较知识基础、产业格局与资助环境，指出各国从研究到商业应用的转化均未完成，是量子领域少见的系统级国际对照。\n链接 https://www.oecd.org/en/publications/quantum-science-and-technology-ecosystems_6257198f-en.html"
+    },
+    {
+     "k": "p",
+     "t": "2. 12月1日【OECD】《人工智能的就业影响：来自2026年OECD雇主与劳动者调查的证据》（The employment impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers），9页政策简报——14国调查显示当前尚无普遍性的人工智能替代，但早期职业、低技能劳动者与大企业员工风险更高，劳动者对岗位安全的担忧仍显著，为“AI就业冲击”提供可比基线。\n链接 https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html"
+    },
+    {
+     "k": "p",
+     "t": "3. 12月1日【美国国家科学基金会国家科学与工程统计中心（National Center for Science and Engineering Statistics，NCSES）】《美国大学博士学位获得者》，2025学年数据——年度博士人才统计报告，给出授位规模、学科结构、生源国别与就业去向，是跟踪美国科研人才供给与留学结构变化的基准表。\n链接 https://ncses.nsf.gov/schedule-of-release-dates"
+    },
+    {
+     "k": "p",
+     "t": "4. 12月2日【欧洲研究基础设施战略论坛（European Strategy Forum on Research Infrastructures，ESFRI）】《2026年ESFRI研究基础设施路线图》（2026 ESFRI Roadmap on Research Infrastructures in Europe），当地时间09:30—12:30在罗马发布——第七版路线图，新增6个研究基础设施项目（含面向科研网络的光纤网络FOREST、先进电子显微设施Microscopy Europe、纳米制造与精细分析设施NFFA2050），4个2016年入列项目升为“旗舰”（Landmark），是观察欧洲科研基础设施布局与战略自主投向的官方清单。\n链接 https://www.esfri.eu/esfri-events/launch-2026-esfri-roadmap-research-infrastructures-europe"
+    },
+    {
+     "k": "p",
+     "t": "5. 12月4日【OECD】《OECD竞争与人工智能投入要素入门：面向七国集团（Group of Seven，G7）辖区》（OECD primer on competition and AI inputs for G7 jurisdictions），15页——梳理当前人工智能系统背后的价值链、市场演变与投入要素的关键不确定性，提出竞争政策层面的前瞻问题，为法国轮值主席下的2026年七国集团竞争政策制定者与执法者峰会准备。\n链接 https://www.oecd.org/en/publications/forthcoming.html#30a34951"
+    },
+    {
+     "k": "p",
+     "t": "另：OECD《经济展望》2026年第2期（300页）定于12月4日11:00（欧洲中部时间）发布，属宏观总量展望；牛津洞察《政府人工智能就绪指数》新一期官方称12月发布，确切日期待确认。"
+    }
+   ],
+   "date": "2026-11-29",
+   "id": "报告日历/2026-11-29_Hermes_deepseek-v4-pro_报告日历",
+   "title": "报告日历 11月29日",
+   "type": "报告日历"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-11-29（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "「创新与科技政策」"
+    },
+    {
+     "k": "p",
+     "t": "1. Scientometrics｜意大利产业博士：专业方向与创新能力的区域分析 / 英文标题：Industrial doctorates in Italy: a regional analysis of specializations and innovation capacities\n作者：Tindaro Cicero、Annalisa Di Benedetto\n摘要：用意大利全国博士注册库2022–2024年全部产业博士项目数据，叠加欧盟区域创新记分牌（RIS）指标与空间统计，考察产业博士的区域分布、学科专业化及其与区域创新能力的关系。发现分布高度不均衡，部分区域集中于工程技术领域、其余区域学科结构碎片化；产业博士与区域创新绩效仅弱相关，布局更多由制度与历史因素而非区域创新动态塑造。\n点评：全量注册数据×欧盟创新指标×空间统计，可直接对照我国工程硕博士培养改革专项的区域布局问题。\n链接：https://doi.org/10.1007/s11192-026-05896-4"
+    },
+    {
+     "k": "p",
+     "t": "「公共政策评估」"
+    },
+    {
+     "k": "p",
+     "t": "2. Journal of Policy Analysis and Management｜器官分配政策调整能否改善儿童肾移植结局？来自 Share 35 的证据 / 英文标题：Can Organ Allocation Policy Changes Improve Pediatric Kidney Transplant Outcomes? Evidence From Share 35\n作者：Bethany Lemont\n摘要：Share 35 是美国2014年实施的肾脏分配新政，让患儿优先获得年轻捐献者的肾脏，是\"预期生存匹配\"理念的早期实践。作者用美国移植受者科学登记库（SRTR）数据做因果评估，发现患儿虽更快拿到更高质量的肾脏，移植物存活率却无统计显著改善，挑战了该政策的核心逻辑。\n点评：反常识零结果：分配更快、肾脏更好，结局却没变；其因果评估设计可借鉴到公共资源配置类政策研究。\n链接：https://doi.org/10.1002/pam.70144"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-11-29",
+   "id": "文献概览/2026-11-29_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-11-29（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-11-29（日更快检 · 覆盖：2026-11-27 ~ 11-29）"
+    },
+    {
+     "k": "p",
+     "t": "美国 DOE/EIA：\n1. EIA《数据中心能耗调查（Data Center Energy Consumption Survey, DCECS）提案》/ 2026-11-27 联邦公报公示（评议期至 2027-01-26）/ 拟对 IT 设计容量 ≥1 兆瓦的全美数据中心实施强制性年度统计（表号 EIA-872），覆盖超大规模与托管中心、企业级设施、边缘算力及加密货币矿场，计划 2027 年起收集，此前 3 月已在得州、华盛顿州、北弗吉尼亚开展自愿试点。/ 点评：全球主要经济体首个数据中心能耗强制统计，AI 算力-能源统计由自愿试点转入法定口径，是中美算力能耗对比与 AI×能源研究线的基础数据源。/ 链接：https://www.federalregister.gov/documents/2026/11/27/2026-24077/agency-information-collection-proposed-new-survey"
+    },
+    {
+     "k": "p",
+     "t": "科技财政与预算：\n2. 德国/联邦议院《2027 年联邦预算案》三读通过 / 2026-11-27 记名表决（317 赞成、260 反对）/ 总支出 555.9 亿欧元、同比 +31.4 亿；联邦研究、技术与航天部（Bundesministerium für Forschung, Technologie und Raumfahrt, BMFTR）2027 年预算 21.97 亿欧元（约合 171 亿元人民币），与 2026 年 21.82 亿基本持平；结构调整：卓越战略（Exzellenzstrategie）被削 3900 万至 5.61 亿欧元，微电子与超算承付款项上调 1.3 亿至 1.56 亿欧元，国际科研合作与青年学者资助承付款项分别下调 1.79 亿、0.97 亿欧元；另获基建与气候中和特别基金 20.7 亿欧元补充（含高校科研设施 7.56 亿、高科议程 4.14 亿）。/ 点评：德国科研主部门名义持平、经通胀调整实为收缩，增量向半导体/超算等硬科技倾斜、国际合作与基础人才承压，与 OECD 政府研发预算（GBARD）连续两年下降的结构相互印证。/ 链接：https://www.tagesschau.de/inland/innenpolitik/haushalt-2027-ueberblick-102.html（分部门明细：https://www.forschung-und-lehre.de/politik/umschichtungen-im-etat-des-forschungsministeriums-8021）"
+    },
+    {
+     "k": "p",
+     "t": "其余源无新发布：WIPO 0 条；OECD（11/17 GBARD 统计发布已收，窗口内无新）；美国 NSF（感恩节假期，窗口内无新）；欧盟 Eurostat、中国、联合国/UNESCO UIS（11/24 数据发布已收）、美国国会（现行 CR 至 12/11，众议院 11/30 复会，无新文本）、日本（补正预算案仍未内阁决定）、韩国、英国窗口内均无确凿新条目。今日新收 2 条。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-11-29）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-11-29",
+   "id": "统计雷达/2026-11-29_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-11-29（日更快检 · 覆盖：2026-11-27 ~ 11-29）",
+   "type": "统计雷达"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "意大利工业博士全量盘点显示区域布局失衡且与创新能力关联微弱"
+    },
+    {
+     "k": "p",
+     "t": "《科学计量学》（Scientometrics）期刊2026年11月28日在线发表罗马墨卡托鲁姆大学（Universitas Mercatorum）学者奇切罗（Tindaro Cicero）与意大利国家统计局（Italian National Institute of Statistics，ISTAT）学者迪贝内代托（Annalisa Di Benedetto）的研究，整合国家博士注册库机构数据与欧盟区域创新记分牌（Regional Innovation Scoreboard，RIS）指标，对意大利2022至2024年启动的全部工业博士（Industrial PhD）项目进行区域分析。研究发现工业博士布局地理严重不均：部分区域集中于工程与技术领域，另一些区域学科格局碎片化、结构松散；空间统计显示项目分布的空间自相关有限，与区域创新绩效仅呈中度关联，表明意大利工业博士发展更多由制度与历史因素塑造，而非由区域创新动态驱动；作者据此呼吁将博士培养与区域创新能力更紧密衔接，并建议开展纵向追踪、经济分析与空间方法相结合的后续研究。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）工业博士布局呈现显著地理失衡。研究覆盖意大利2022至2024年启动的全部工业博士项目，以全国博士注册库数据与欧盟区域创新记分牌指标相互对证；部分区域项目集中于工程与技术领域、专业方向清晰，另一些区域学科门类分散、结构松散，区域间培养强度落差明显。"
+    },
+    {
+     "k": "p",
+     "t": "（二）区域专业分工两极分化。工程与技术主导的区域形成专门化格局，专业方向与本地产业结构相呼应；弱势区域缺乏明确学科聚焦，项目呈碎片化分布，产业导向性不足，难以形成人才培养与产业需求之间的匹配。"
+    },
+    {
+     "k": "p",
+     "t": "（三）项目分布的空间集聚有限。空间统计分析表明，工业博士项目未呈现显著的空间自相关，即相邻区域的博士培养布局彼此不形成带动与溢出，区域间缺乏协同集聚的格局。"
+    },
+    {
+     "k": "p",
+     "t": "（四）培养布局与区域创新绩效仅中度关联。以欧盟区域创新记分牌绩效对照，创新表现更强的区域并未系统性呈现更高的工业博士强度或更清晰的主题聚焦，培养资源投入与创新能力之间尚未形成良性循环。"
+    },
+    {
+     "k": "p",
+     "t": "（五）制度与历史惯性主导工业博士版图。作者判断，意大利工业博士发展迄今更多由制度安排与历史禀赋塑造，而非对区域创新动态的响应；政策应推动博士培养与区域创新能力整合，并补充纵向、经济与空间方法交叉的后续研究。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）我国专业学位博士扩招应引入产业需求对账机制。意大利证据表明，博士项目数量扩张若由制度惯性推动，会与区域创新能力脱钩；我国工程博士自2011年试点、近年大幅扩招，布局应同步对照区域产业需求图谱，防止学科评估与财政盘子驱动下的均质化摊开，重演意大利式碎片化格局。"
+    },
+    {
+     "k": "p",
+     "t": "（二）卓越工程师培养须以企业实质参与保障产业耦合。工业博士的生命力在于企业出题、企业带教与产业评价，而非名目与规模；我国国家卓越工程师学院建设应把企业出资、出题、带教与毕业去向作为硬指标考核，避免重申报轻耦合，防止培养端与创新端两张皮。"
+    },
+    {
+     "k": "p",
+     "t": "（三）可用空间与创新绩效对账检验我国人才布局质量。意大利研究提供了一套低成本检验工具，将人才项目布局与区域创新能力指标做空间关联分析，即可识别布局孤岛与创新盲区；我国可对工程博士、卓越工程师学院与新型研发机构布局做同类对账，为下一轮学位点布局与专项调整提供数据依据。"
+    },
+    {
+     "k": "p",
+     "t": "（四）科技人才政策评估宜区分制度红利与创新耦合。工业博士项目既是人才载体也是政策实验场，其区域版图反映制度传导效率而非单纯市场信号；我国科技人才监测可在人才规模之外引入空间与创新耦合维度，把政策评估从算人头推进到算联结。"
+    }
+   ],
+   "date": "2026-11-29",
+   "id": "观察与思考/2026-11-29_Hermes_deepseek-v4-pro_意大利工业博士全量盘点区域分布失衡与创新能力关联微弱",
+   "title": "意大利工业博士全量盘点显示区域布局失衡且与创新能力关联微弱",
+   "type": "观察与思考"
+  }
+ ]
+}

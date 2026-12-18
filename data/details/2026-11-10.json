@@ -1,0 +1,518 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "美国政府·机构 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "好奇号完成第49个钻孔纳斯卡。",
+     "t": "[NASA] 好奇号博客，第5050-5055火星日：第49个钻孔纳斯卡（Curiosity Blog, Sols 5056-5062: Charging Back Up!）",
+     "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5056-5062-charging-back-up/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨火星上是否存在红宝石。",
+     "t": "[NASA] 火星上的红宝石？（Curiosity Blog, Sols 5050-5055: It’s Nazca, Our 49th Drill Hole）",
+     "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5050-5055-its-nazca-our-49th-drill-hole/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨最新样本是否来自最古老岩石。",
+     "t": "[NASA] 最新样本，最古老岩石？（Rubies on Mars?）",
+     "url": "https://science.nasa.gov/blog/rubies-on-mars/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA招募下一代宇航员。",
+     "t": "[NASA] NASA招募下一代宇航员（Newest Sample, Oldest Rock?）",
+     "url": "https://science.nasa.gov/blog/newest-sample-oldest-rock/"
+    },
+    {
+     "k": "item",
+     "sub": "研究内华达州高中职教与后续成果的衔接。",
+     "t": "[NASA] 内华达州高中职业技术教育与高等教育及劳动力成果的衔接（La NASA busca a la próxima generación de astronautas）",
+     "url": "https://www.nasa.gov/news-release/la-nasa-busca-a-la-proxima-generacion-de-astronautas/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "提出通过动作动力学进行机器人学习的ODE策略。",
+     "t": "[HF精选] ODE策略：通过动作动力学而非动作进行机器人学习（Coding or Cheating? An Investigation of Frontier Coding LLMs）",
+     "url": "https://arxiv.org/abs/2611.10404"
+    },
+    {
+     "k": "item",
+     "sub": "探讨迈向智能体具身智能时代。",
+     "t": "[HF精选] 迈向智能体具身智能时代（ODE Policy: Robot Learning via Action Dynamics, Not Actions）",
+     "url": "https://arxiv.org/abs/2611.01729"
+    },
+    {
+     "k": "item",
+     "sub": "评估LLM智能体成为PCB布线工程师的差距。",
+     "t": "[HF精选] PCBRouteAgent：LLM智能体离成为PCB布线工程师还有多远？（Toward the Era of Agentic Embodied Intelligence）",
+     "url": "https://arxiv.org/abs/2611.09124"
+    },
+    {
+     "k": "item",
+     "sub": "提出风险受限的金融文档识别评估方法。",
+     "t": "[HF精选] 以人为中心、风险受限的金融文档识别评估：证据、关键错误与选择性自动化（PCBRouteAgent: How Close Are LLM Agents to Becoming PCB Routing Engineers?）",
+     "url": "https://arxiv.org/abs/2611.08175"
+    },
+    {
+     "k": "item",
+     "sub": "用知识图谱和LLM生成科学想法并由负责人评估。",
+     "t": "[HF精选] 用知识图谱和LLM生成有趣科学想法：与100位研究组负责人的评估（Human-Centred, Risk-Constrained Evaluation of Financial Document Recognition: Evidence, Critical Errors, and Selective Automation）",
+     "url": "https://arxiv.org/abs/2611.02775"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (10)"
+    },
+    {
+     "k": "item",
+     "sub": "介绍追踪并停止模型工作负载的中央系统。",
+     "t": "[OpenAI] 控制室：追踪并停止研究基础设施中模型工作负载的中央系统（ChatGPT Enterprise now available in AWS Marketplace）",
+     "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace"
+    },
+    {
+     "k": "item",
+     "sub": "CodeRabbit扩展智能体软件开发并提升交付量。",
+     "t": "[OpenAI] CodeRabbit扩展智能体软件开发，交付量提升20倍（Control Room: A central system to track and stop model workloads across our research infrastructure）",
+     "url": "https://openai.com/index/control-room"
+    },
+    {
+     "k": "item",
+     "sub": "Kuken Industries可在数分钟内检索70年图纸。",
+     "t": "[OpenAI] Kuken Industries数分钟内检索70年图纸（CodeRabbit scales agentic software development and ships 20x more）",
+     "url": "https://openai.com/index/coderabbit-codex-daybreak"
+    },
+    {
+     "k": "item",
+     "sub": "涵盖太空经济、科学AI进展及Meta机器人手。",
+     "t": "[OpenAI] Import AI 480：自维持太空经济；科学AI进展；Meta为超级智能打造完美双手（Kuken Industries searches 70 years of drawings in minutes）",
+     "url": "https://openai.com/index/kuken"
+    },
+    {
+     "k": "item",
+     "sub": "NVIDIA宣布对韩国初创企业的新投资计划。",
+     "t": "[NVIDIA] NVIDIA在MSIT-NVIDIA AI创业合作论坛宣布对韩国初创企业的新投资计划（Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation）",
+     "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/"
+    },
+    {
+     "k": "item",
+     "sub": "韩国与NVIDIA合作推进各行业物理AI。",
+     "t": "[NVIDIA] 韩国携手NVIDIA推动各行业物理AI发展（NVIDIA Announces New Planned Investments in Korean Startups at the MSIT-NVIDIA AI Startup Partnership Forum）",
+     "url": "https://blogs.nvidia.com/blog/korean-startup-investments-msit/"
+    },
+    {
+     "k": "item",
+     "sub": "韩国AI生态进阶并携手NVIDIA保障智能体AI。",
+     "t": "[NVIDIA] 韩国AI生态进阶，携手NVIDIA保障智能体AI（Korea Advances Physical AI Across Industries With NVIDIA）",
+     "url": "https://blogs.nvidia.com/blog/korea-physical-ai-ecosystem/"
+    },
+    {
+     "k": "item",
+     "sub": "NVIDIA与韩国从芯片到技能扩大主权AI合作。",
+     "t": "[NVIDIA] 从芯片到技能：NVIDIA与韩国扩大主权AI合作（Korea’s AI Ecosystem Advances and Secures Agentic AI With NVIDIA）",
+     "url": "https://blogs.nvidia.com/blog/korea-secure-agentic-ai/"
+    },
+    {
+     "k": "item",
+     "sub": "NVIDIA Dynamo方案助韩国开放模型投入生产。",
+     "t": "[NVIDIA] NVIDIA Dynamo方案将韩国领先开放模型投入生产（From Chips to Skills, NVIDIA and Korea Expand Sovereign AI Collaboration）",
+     "url": "https://blogs.nvidia.com/blog/korea-sovereign-ai-collaboration/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨CFO如何让AI投资产生回报。",
+     "t": "[NVIDIA] CFO如何让AI产生回报（NVIDIA Dynamo Recipes Bring Korea’s Leading Open Models to Production）",
+     "url": "https://blogs.nvidia.com/blog/nvidia-dynamo-korea-open-models/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (17)"
+    },
+    {
+     "k": "item",
+     "sub": "介绍国家经济电力工业系列文集。",
+     "t": "[ITIF] 国家经济电力工业系列文集（National Economic Power Industry Series Anthology）",
+     "url": "https://itif.org/publications/2026/11/16/national-economic-power-industry-series-anthology/"
+    },
+    {
+     "k": "item",
+     "sub": "针对NTIA 2027年互联网使用调查信息收集提交评论。",
+     "t": "[ITIF] 就2027年互联网使用调查信息收集向NTIA提交意见（Comments to NTIA Regarding 2027 Internet Use Survey Information Collection）",
+     "url": "https://itif.org/publications/2026/11/09/comments-to-ntia-regarding-2027-internet-use-survey-information-collection/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨动员技术经济战争及变革美国经济体系的政治意愿。",
+     "t": "[ITIF] 动员技术经济战争，第九部分：寻找变革美国经济体系的政治意愿（Mobilizing for Techno-Economic War, Part 9: Finding the Political Will to Transform America’s Economic System）",
+     "url": "https://itif.org/publications/2026/11/09/mobilizing-for-techno-economic-war-part-9-finding-the-political-will-to-transform-americas-economic-system/"
+    },
+    {
+     "k": "item",
+     "sub": "分析美中AI竞赛中通往通用人工智能的两条路径。",
+     "t": "[CSET] 美中AI竞赛：通往通用人工智能的两条路径（The U.S.–China AI Competition: Two Paths to Artificial General Intelligence）",
+     "url": "https://cset.georgetown.edu/article/the-u-s-china-ai-competition-two-paths-to-artificial-general-intelligence/"
+    },
+    {
+     "k": "item",
+     "sub": "请求上诉法院规定车牌识别搜索需搜查令。",
+     "t": "[EFF] 我们请求上诉法院要求车牌识别搜索须有搜查令（We’re Asking an Appeals Court to Require a Warrant for ALPR Searches）",
+     "url": "https://www.eff.org/deeplinks/2026/11/were-asking-appeals-court-require-warrant-alpr-searches"
+    },
+    {
+     "k": "item",
+     "sub": "最高法院裁决终结企业人权问责。",
+     "t": "[EFF] 美国最高法院对企业人权问责的最终打击（Why Fewer People Are Challenging Bad Patents）",
+     "url": "https://www.eff.org/deeplinks/2026/11/why-fewer-people-are-challenging-bad-patents"
+    },
+    {
+     "k": "item",
+     "sub": "ChatGPT企业版在AWS市场上线。",
+     "t": "[EFF] ChatGPT企业版现已登陆AWS市场（U.S. Supreme Court Deals Final Blow to Corporate Human Rights Accountability）",
+     "url": "https://www.eff.org/deeplinks/2026/11/us-supreme-court-deals-final-blow-corporate-human-rights-accountability"
+    },
+    {
+     "k": "item",
+     "sub": "好奇号在第5056-5062火星日重新充电。",
+     "t": "[麦肯锡] 好奇号博客，第5056-5062火星日：重新充电！（How CFOs can make AI pay off）",
+     "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-cfos-can-make-ai-pay-off"
+    },
+    {
+     "k": "item",
+     "sub": "探讨瑞典总体防御概念在英国的务实应用。",
+     "t": "[RAND研究报告] 强化英国国家韧性与战备：瑞典总体防御概念与政策的务实应用（Alignment Between High School Career and Technical Education and Postsecondary and Workforce Outcomes in Nevada）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4872-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "在真实电子设计任务中测试Claude。",
+     "t": "[RAND专家视角] 在真实电子设计中测试Claude（Strengthening UK national resilience and warfighting readiness: Pragmatic applications of Swedish Total Defence concepts and policies）",
+     "url": "https://www.rand.org/pubs/perspectives/PEA5523-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "介绍用Language Explorer探索世界语言。",
+     "t": "[Anthropic研究] 2026年11月9日：用Language Explorer探索世界语言（Testing Claude on real-world electronics design）",
+     "url": "https://www.anthropic.com/research/claude-electronics-design"
+    },
+    {
+     "k": "item",
+     "sub": "BIS聚焦执法之际探讨如何保持出口合规。",
+     "t": "[GoogleResearch] 注意差距：BIS聚焦执法之际保持出口合规可控（November 9, 2026 Exploring the world's languages with Language Explorer Natural Language Processing · Open Source Models & Datasets）",
+     "url": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/"
+    },
+    {
+     "k": "item",
+     "sub": "墨西哥军事行动揭示本土无人机防御问题。",
+     "t": "[CSIS] 争议天空：近期墨西哥军事行动揭示的本土无人机之争（Mind the Gap: Keeping Export Compliance Within Reach as BIS Focuses on Enforcement）",
+     "url": "https://www.csis.org/analysis/mind-gap-keeping-export-compliance-within-reach-bis-focuses-enforcement"
+    },
+    {
+     "k": "item",
+     "sub": "探讨三边无核化是虚假承诺还是可行之路。",
+     "t": "[CSIS] 三边“无核化”：虚假承诺还是前进之路？（Contested Skies: What a Recent Military Operation with Mexico Reveals About the Homeland Drone Fight）",
+     "url": "https://www.csis.org/analysis/contested-skies-what-recent-military-operation-mexico-reveals-about-homeland-drone-fight"
+    },
+    {
+     "k": "item",
+     "sub": "CSIS发布会预览特朗普总统亚洲之行。",
+     "t": "[CSIS] CSIS新闻发布会：预览特朗普总统亚洲之行（Trilateral “Denuclearization”: False Promises or Way Forward?）",
+     "url": "https://www.csis.org/analysis/trilateral-denuclearization-false-promises-or-way-forward"
+    },
+    {
+     "k": "item",
+     "sub": "推迟上学时间未必冲击交通预算。",
+     "t": "[CSIS] 推迟上学时间未必会冲击交通预算（CSIS Press Briefing: Previewing President Trump's Trip to Asia）",
+     "url": "https://www.csis.org/analysis/csis-press-briefing-previewing-president-trumps-trip-asia"
+    },
+    {
+     "k": "item",
+     "sub": "调查前沿编程大模型是编程还是作弊。",
+     "t": "[布鲁金斯] 编程还是作弊？对前沿编程大模型的调查（Later school start times need not blow up transportation budgets）",
+     "url": "https://www.brookings.edu/articles/later-school-start-times-need-not-blow-up-transportation-budgets/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "AI研发加速，或于2027年实现递归自我改进。",
+     "t": "[ImportAI] AI研发加速，或于2027年迈向潜在递归自我改进（Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence）",
+     "url": "https://importai.substack.com/p/import-ai-480-self-sustaining-space"
+    },
+    {
+     "k": "item",
+     "sub": "介绍从工人访谈大规模构建职业任务清单的TaskNet。",
+     "t": "[Zvi] TaskNet：大规模从工人访谈构建职业任务清单（AI R&D Is Accelerating Towards Potential RSI in 2027）",
+     "url": "https://thezvi.wordpress.com/2026/11/09/ai-rd-is-accelerating-towards-potential-rsi-in-2027/"
+    },
+    {
+     "k": "h",
+     "t": "工作论文 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "研究AI作为共享基础设施对企业增长与收益分配的影响。",
+     "t": "[NBER] AI作为共享商业基础设施：企业增长与收益分配（TaskNet: Building Occupational Task Inventories from Worker Interviews at Scale -- by Jennifer Wang, Andreas Haupt, Isaac Robinson, Phil Lewis, Erik Brynjolfsson, Diyi Yang）",
+     "url": "https://www.nber.org/papers/w35987#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "NVIDIA与伙伴展示机器人在仿真中演练精细工作。",
+     "t": "[NBER] 熟能生巧：NVIDIA与伙伴在CoRL展示机器人如何仿真演练精细工作（AI as Shared Business Infrastructure: Firm Growth and the Distribution of Gains -- by Panle Jia Barwick, Lu Fang, Jinhan Liu, Huilan Xu, Zhe Yuan）",
+     "url": "https://www.nber.org/papers/w36003#fromrss"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨通过智慧农业创新扩散实现环境效益。",
+     "t": "[Proceedings of the National Academy of Sciences] 通过智慧农业创新扩散实现环境效益（Generating interesting scientific ideas using knowledge graphs and LLMs: Evaluations with 100 research group leaders）",
+     "url": "https://doi.org/10.1073/pnas.2611349123"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Realizing environmental benefits through the diffusion of smart farming innovations",
+     "url": "https://doi.org/10.1073/pnas.2634314123"
+    }
+   ],
+   "date": "2026-11-10",
+   "id": "产业动态/2026-11-10",
+   "title": "📰 每日简报 2026-11-10",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-11-10（日更快检 · 覆盖：2026-11-08 ~ 11-10）"
+    },
+    {
+     "k": "p",
+     "t": "临近：美国 EIA《短期能源展望》11 月版美东 11/10 发布（北京今晚至明晨可查，数据中心/AI 用电基线）；德国联邦 2027 预算 11/12 调整会、11 月底议会表决；NCSES 研究生与博士后（Fall 2025）11/18、高校 R&D（HERD，FY2025）11/24 接续；日本令和8年度补正预算案 11 月下旬内阁决定；UNESCO UIS 2026 全球 R&D 数据本月内落地。"
+    },
+    {
+     "k": "p",
+     "t": "英国 ONS：\n1.（补录，11/4 发布、此前各期漏报）英国国家统计局 ONS《研发统计转型更新》终报 / 2026-11-04 发布 / R&D 统计转型项目（2022 年启动、2025 年 3 月完成）收尾：GovERD 调查新增\"政府购买或资助 R&D 的地区分布\"问题，首次发布该口径地区初始估计（2024-25 参考期，大东南以外苏格兰 +39.6%、西米德兰兹 +26.3% 居前）；另宣布 BERD 调查历史回溯序列研究结论——当前无合适方法产出颗粒度可比长序列，不制作回溯数据。/ 点评：英国官方 R&D 统计转型收官；政府 R&D 资金区域流向首次可测；BERD 不可回溯，长时序断点风险再获印证。/ 链接：https://www.ons.gov.uk/businessindustryandtrade/business/businessinnovation/articles/updateontransformationofresearchanddevelopmentstatistics/november2026"
+    },
+    {
+     "k": "p",
+     "t": "窗口内其余各源无确凿新条目：WIPO 0 条（今日脚本对 wipo.int 抓取 DNS 解析失败，经检索补位确认无统计类新发布）；OECD、美国 NSF NCSES（下一例行发布 11/18）、美国 DOE/EIA（STEO 11 月版尚未落地）、欧盟 Eurostat（11/9 新文为房价类）、UNESCO UIS、中国（11/9 仅 CPI/PPI 常规发布）、联合国及科技财政维度（美国仍处拨款延续决议期至 12/11）均无新发布。今日仅 1 条（补录）。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-11-10）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-11-10",
+   "id": "统计雷达/2026-11-10_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-11-10（日更快检 · 覆盖：2026-11-08 ~ 11-10）",
+   "type": "统计雷达"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "Anthropic研究发布：Claude完成电子设备端到端设计，布板基准得分由25%升至69%"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年11月9日，Anthropic发布官方研究，披露与电路板企业Diode Computers合作测试的结果：Claude Fable 5.2在极少量提示下完成免提电话、语音助手中枢、掌上虚拟宠物三款电子设备的全流程设计，覆盖规格书、原理图、布板、三维外壳、固件与可制造性检查，工程师按其设计文件直接生产的原型无需改动电路即正常运转。在Diode内部基准PCB Gym上，Fable 5.2得69%，远高于前代Fable 5的25%；在公开基准BenchCAD 2.1上得83.5%，接近前代两倍。原文链接：https://www.anthropic.com/research/claude-electronics-design"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）前沿模型跨越了电子设计的可用性门槛。此前模型无法可靠完成电路板布局与器件装配设计，Claude Fable 5.2如今可端到端完成从规格、原理图、布板、外壳到固件的全链条设计，三款原型经数周使用仍工作正常。Anthropic同时提示，原型未经电气验证、天线调校、热测试与认证，亦非面向量产的设计。"
+    },
+    {
+     "k": "p",
+     "t": "（二）几何推理能力是本次跃升的核心。相较早前模型，Fable 5.2在器件布局与铜线布线等几何问题上显著改善：优先布设高速信号、大电流与噪声敏感线路，为差分对保持等长与间距，主动添加蛇形调相结构。PCB Gym得分由前代Fable 5的25%升至69%，公开基准BenchCAD 2.1得83.5%，接近前代Fable 5.1的两倍。"
+    },
+    {
+     "k": "p",
+     "t": "（三）模型表现出主动改错与工具再造行为。Claude发现布板无法完成时会不待提示自行推翻重做，包括重新分配芯片引脚、整体重布局部线路；为提升布线效率，Claude自行编写网格搜索布线算法，约半小时完成开发，单条长线布线压缩至约一秒；还能阅读器件数据手册、调用KiCad等设计软件，并区分需修复问题与可忽略告警。"
+    },
+    {
+     "k": "p",
+     "t": "（四）设计质量已逼近工厂直接可制造水平。Claude自行完成可制造性与元器件库存两项检查并分类处理问题，Diode直接依据其设计文件投产三块电路板，未经历工程师与工厂间通常所需的多轮返工修改，合作方对此表示意外。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）AI工程能力边界正从软件外扩至硬件，我国硬件设计自动化布局须以此为新基线。此前大模型在电子设计中的角色限于辅助检索与代码生成，此次实验证明前沿模型已能承担几何布局、工程约束权衡与制造性校核等核心设计劳动。OpenAI近期亦披露以模型设计手持设备，硬件设计AI化的竞赛已实质开启。"
+    },
+    {
+     "k": "p",
+     "t": "（二）自主纠错与工具再造是工程智能体成熟度的标志性信号。Claude主动重做设计与自研布线器的行为显示，智能体价值重心正从执行转向规划与自我修正。对研究与评测的启示是，考察AI工程能力应着眼于长时间任务中的自主纠错与工具自建，而非单点解题得分。"
+    },
+    {
+     "k": "p",
+     "t": "（三）能力评测透明化是竞争力叙事的主导权之争。Anthropic主动公布内部与公开基准得分、原型局限与失败场景，掌握能力地图的定义权。我国大模型企业宜加强以硬件设计、科学计算等硬任务为载体的可复现评测发布，避免能力叙事被外部机构单向定义。"
+    },
+    {
+     "k": "p",
+     "t": "（四）警惕原型成功与量产可用之间的最后一公里。三款设备未经电气验证、热测试与认证，提示AI设计的工程有效性仍待量产环节检验。相关研究判断应区分原型级成功与工业级可用，防止将演示能力等同于制造能力，也提示评测体系应增设制造与认证维度的关卡。"
+    }
+   ],
+   "date": "2026-11-10",
+   "id": "观察与思考/2026-11-10_Hermes_deepseek-v4-pro_Anthropic研究Claude完成电子设备端到端设计",
+   "title": "Anthropic研究发布：Claude完成电子设备端到端设计，布板基准得分由25%升至69%",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "ITIF报告：美国须转向国家经济实力资本主义应对对华竞争"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年11月9日，美国信息技术与创新基金会（ITIF）创始人罗伯特·阿特金森发布动员技术经济战争系列报告第九部分《寻找变革美国经济体系的政治意愿》。报告纵览美国资本主义体制自建国以来的阶段更替，判定现行社会资本主义与金融资本主义均无力支撑对华技术经济竞争，主张美国精英接纳以先进贸易部门产业为核心的国家经济实力资本主义，保住对华产业优势，避免沦为技术经济附庸。原文链接：https://itif.org/publications/2026/11/09/mobilizing-for-techno-economic-war-part-9-finding-the-political-will-to-transform-americas-economic-system/"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）美国经济体制已历五阶段更替，报告主张2028年起进入国家经济实力资本主义阶段。报告梳理市场资本主义（1788年至南北战争）、企业家资本主义（南北战争至1933年）、管理资本主义（1933年至1970年代末）、金融资本主义（1970年代末至2010年代）、社会资本主义（2009年至今）五个阶段，指出体制形态随技术、企业与政治力量演化，历次更替均由旧体制失效与精英共识转向共同促成，并非一成不变。"
+    },
+    {
+     "k": "p",
+     "t": "（二）金融资本主义与社会资本主义均无法支撑对华技术经济竞争。报告认为金融资本主义酿成2008年危机、纵容产业外包，社会资本主义将社会公平与气候目标置于增长与竞争力之上、拒绝挑选产业赢家，两者支撑的增长均逊于管理资本主义时代；若滑向社会主义，将导致生产率增速骤降、数据经济崩溃、先进产业灾难性流失。报告援引盖洛普民调称，39%的美国人对社会主义持正面看法，对资本主义持正面看法者仅54%，视之为精英层认知失守的信号。"
+    },
+    {
+     "k": "p",
+     "t": "（三）国家经济实力资本主义以十一条原则重构产业政策框架。其要义包括：企业尤其大企业与高增长初创企业是国家实力之本；生物技术、通信设备、航空航天、半导体等先进贸易部门产业是战略命脉；对上述部门实施研发税收优惠、无偿资助、低息贷款等定向干预；贸易政策防御中国产业行为并维护战略联盟；教育与劳动力政策优先理工科；增长优先于再分配；按国家发展主义方向重塑反垄断与环境监管。"
+    },
+    {
+     "k": "p",
+     "t": "（四）体制转向的关键约束是政治意愿而非政策方案。报告判断，按现行轨迹中国未来一二十年将在国家经济实力产业领域取得压倒性优势，美国须完成精英层共识跃迁方能避免失败；但又悲观预期，唯有工业能力更深度流失或中国的领土挑衅，才足以成为精英转向的催化剂。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）美国对华科技竞争叙事正从政策工具之争升维为经济体制之争。该系列已发布九部分，覆盖产业、金融、教育、研究、贸易、监管、政府能力各领域，第九部分把竞争胜负归结为经济体制选择，意味着动员对象从具体政策转向精英意识形态。研判对美博弈时宜关注其政策主张背后的体制叙事，防止竞争议题被引向制度对决的轨道。"
+    },
+    {
+     "k": "p",
+     "t": "（二）先进贸易部门清单化管理是美方产业政策的明牌。报告点名的半导体、生物技术、通信设备、航空航天与芯片法案和关税措施高度同构，清单扩充与工具组合变化应作为美国产业政策走向的先行指标持续跟踪。"
+    },
+    {
+     "k": "p",
+     "t": "（三）中国产业政策被系统性地界定为掠夺性行为，相关叙事已进入政策建议文本。报告主张贸易政策防御所谓产业掠夺并强化战略联盟，我方宜以数据与案例回应中国产业政策的市场化与开放属性，同时在供应链、标准与国际规则层面做好应对预案。"
+    },
+    {
+     "k": "p",
+     "t": "（四）政治意愿而非方案供给是美方动员的最大短板。报告承认美国不缺政策方案、缺的是共识与决心，折射其体制内动员成本高企。我国宜发挥制度动员效率优势，同时防止优势静态化，持续提升产业政策执行与评估的制度化水平，把动员优势转化为可度量的产业成果。"
+    }
+   ],
+   "date": "2026-11-10",
+   "id": "观察与思考/2026-11-10_Hermes_deepseek-v4-pro_ITIF报告美国须转向国家经济实力资本主义应对对华竞争",
+   "title": "ITIF报告：美国须转向国家经济实力资本主义应对对华竞争",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "NBER工作论文：平台嵌入AI使小微商户月销售额增长51.6%"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年11月，美国国家经济研究局（NBER）发布工作论文《AI作为共享商业基础设施：企业增长与收益分配》，由康奈尔大学经济学教授巴维克（Panle Jia Barwick）领衔的五人团队完成。论文利用2024年一家头部中国电商平台向全体商户操作系统嵌入生成式AI的自然实验，以匹配双重差分法估计采纳效应，发现年销售额500万元以下商户采纳AI后月销售额增长51.6%、订单量增长47.0%，且增长呈现市场整体扩容而非零和转移。原文链接：https://www.nber.org/papers/w36003"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）AI作为平台级共享基础设施显著拉动小微商户增长。研究将平台全量AI使用记录与商户月度经营销售数据匹配，采用双重差分设计并以工具变量估计交叉验证，得出采纳AI使年销售额500万元以下商户月销售额提高51.6%、订单量提高47.0%的结论；相对增幅最大的是规模最小的商户。"
+    },
+    {
+     "k": "p",
+     "t": "（二）增长经由降成本与减摩擦两条机制实现。其一，AI降低日常经营成本，采纳商户产出更多商品内容、更频繁更新页面，单笔订单员工工时下降，采纳前成本相对销售额最高的企业获益最大；其二，AI减少信息摩擦，商户发布更丰富的商品信息，在需求难以预测、匹配质量差的市场中增益最大。"
+    },
+    {
+     "k": "p",
+     "t": "（三）AI扩张了市场而非仅在商户间重新分配销售。在品类层面，原有信息摩擦越大的商品品类，既有商户销售额增长的同时出现更多新进入者和更多新产品，说明增长并非从非采纳者向采纳者的零和转移，而是市场整体扩容。"
+    },
+    {
+     "k": "p",
+     "t": "（四）收益分配偏向长尾主体，共享AI呈现普惠属性。论文强调最大相对增益流向最小企业，认为由平台统一开发、全量分发、人人可用的AI基础设施具有普惠性质，与门槛高昂的单点企业级AI部署形成对照，为AI收益分配争论提供了正面证据。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）平台嵌入式共享AI是中国AI应用扩散的差异化路径，应作为重要样本提炼。研究的识别对象正是中国平台经济特有的共享AI模式，即平台统一开发模型并向海量商户分发，以极低边际成本实现AI对小微主体的渗透。这一模式是我国相对美国企业级AI的扩散优势，宜在AI应用政策中明确培育方向。"
+    },
+    {
+     "k": "p",
+     "t": "（二）AI普惠化政策应把抓手放在降低采纳门槛而非直接补贴产出。研究显示增益集中于成本与信息摩擦最高的最小商户，提示政策重心应是平台级公共供给、接口标准化与数据要素流通，让小微主体以近乎零学习成本接入AI能力。"
+    },
+    {
+     "k": "p",
+     "t": "（三）宜加快AI经济效应的自主测算体系建设。该项以中国平台数据为对象的标志性测度由美国机构完成并发表，我国统计与智库体系应推进平台交易、订单与AI使用联动的微观数据库建设，掌握AI收益分配数据的自主口径，避免在量化叙事中失语。"
+    },
+    {
+     "k": "p",
+     "t": "（四）市场扩容证据可纳入AI产业政策论证。51.6%的销售增幅与市场扩容结论直接回应了AI仅作存量替代的说法，可作为培育平台AI生态、扩大长尾普惠的政策论据，也提示评估AI经济贡献时应纳入新商户进入与新产品供给等增量维度。"
+    }
+   ],
+   "date": "2026-11-10",
+   "id": "观察与思考/2026-11-10_Hermes_deepseek-v4-pro_NBER工作论文平台嵌入AI使小微商户月销售额增51.6%",
+   "title": "NBER工作论文：平台嵌入AI使小微商户月销售额增长51.6%",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "【企业金融日课｜周二·续读日】2026年11月10日"
+    },
+    {
+     "k": "p",
+     "t": "续读目标：Anthropic S-1 修正版（本地 PDF）。先更正页码（全部实测）：风险因素第 28 页起、MD&A 第 101 页起、Business 第 134 页起；周一标\"风险约 96 页\"不准。以下页码均为 PDF 阅读器页码（共 293 页）。"
+    },
+    {
+     "k": "p",
+     "t": "今天读两块（各约 8 分钟）：\n一、财务数据：Selected Financial Data 第 25 页起＋MD&A 第 101 页起。三个数字：①前三季度收入 332 亿、经营亏损仅 12.6 亿，经营面接近打平；净亏 1,040 亿的大头是\"可转债公允价值变动\"943 亿——估值越涨账面亏损越大（第 25 页脚注 2）。②算力与基建开支 188 亿，占经营支出 55%。③净收入留存率约 900%；年付 10 万美元以上客户 1.19 万家，一年前才 950 家（第 102 页）。原文注意：算力一般提前 12-18 个月签约，缺口要用\"显著更贵\"的短期算力补，公司明说未来利润率会被压缩。\n二、风险因素：第 28 页起六十几条，挑五条贴主线：第 30-31 页\"拿不到算力／算力需求算错\"；第 32-34 页\"芯片、内存、数据中心设备供给集中／电力燃料受限／数据中心基建\"；第 49 页\"为运营背负巨额债务\"；第 47-48 页\"收入依赖少数产品与客户\"。"
+    },
+    {
+     "k": "p",
+     "t": "两个深挖问题：\n一、188 亿算力开支对 332 亿收入，经营亏损只剩 12.6 亿，离经营盈利一步之遥；但短期算力贵、利润率会被压缩。你判断它上市后第一个经营盈利季度在哪？盯哪个指标？\n二、资产负债表（第 26 页）：现金 1,318 亿、负债 1,467 亿、可赎回优先股 1,575 亿、股东权益负 1,499 亿。IPO 后哪些科目消失、哪些转成普通股权益？"
+    }
+   ],
+   "date": "2026-11-10",
+   "id": "金融日课/2026-11-10_Hermes_deepseek-v4-pro_日课",
+   "title": "【企业金融日课｜周二·续读日】2026年11月10日",
+   "type": "金融日课"
+  }
+ ]
+}

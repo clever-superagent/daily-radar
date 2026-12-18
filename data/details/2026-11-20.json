@@ -1,0 +1,676 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "欧盟政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "新联盟旨在加强教育领域数字主权。",
+     "t": "[欧盟委员会数字战略] 欧洲数字基础设施联盟今日成立，以强化教育数字主权（European Digital Infrastructure Consortium launches today to strengthen digital sovereignty in education）",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/european-digital-infrastructure-consortium-launches-today-strengthen-digital-sovereignty-education"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "技术既是攻击放大器也是防御工具。",
+     "t": "[GAO] AI与网络安全：技术可放大网络攻击也能增强防御（AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense）",
+     "url": "https://www.gao.gov/products/gao-27-108458"
+    },
+    {
+     "k": "item",
+     "sub": "聚焦AI聊天机器人对心理健康的影响。",
+     "t": "[GAO] 科技聚焦：AI聊天机器人与心理健康（Science & Tech Spotlight: AI Chatbots and Mental Health）",
+     "url": "https://www.gao.gov/products/gao-27-109184"
+    },
+    {
+     "k": "item",
+     "sub": "NASA种子资金为小企业创新铺路。",
+     "t": "[NASA] NASA种子资金助力小企业创新（New NASA Seed Funding Primes Small Businesses for Innovation）",
+     "url": "https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation/"
+    },
+    {
+     "k": "item",
+     "sub": "颁奖礼表彰斯坦尼斯中心员工。",
+     "t": "[NASA] NASA荣誉奖颁奖礼表彰斯坦尼斯航天中心员工（NASA Honor Awards Ceremony Recognizes Employees at Stennis Space Center）",
+     "url": "https://www.nasa.gov/centers-and-facilities/stennis/honor-awards-ceremony-at-stennis/"
+    },
+    {
+     "k": "item",
+     "sub": "好奇号火星车完成样本采集。",
+     "t": "[NASA] NASA好奇号火星车采集样本（NASA’s Curiosity Mars Rover Collects Samples）",
+     "url": "https://www.nasa.gov/image-article/nasas-curiosity-mars-rover-collects-samples/"
+    },
+    {
+     "k": "item",
+     "sub": "天文每日一图当日主题为V-G-R。",
+     "t": "[NASA] APOD：2026年11月20日——V-G-R（APOD: 2026 November 20 – V-G-R）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-november-20-v-g-r/"
+    },
+    {
+     "k": "item",
+     "sub": "呈现西南太平洋风暴天气景象。",
+     "t": "[NASA] 风暴肆虐的西南太平洋（The Stormy Southwest Pacific）",
+     "url": "https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "研究智能体安全事件的审计与调查方法。",
+     "t": "[arXiv] [cs.AI] 智能体安全事件复现：审计与调查（ROGUE-AI）（[cs.AI] Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)）",
+     "url": "http://arxiv.org/abs/2611.26553v1"
+    },
+    {
+     "k": "item",
+     "sub": "评估前沿智能体直接控制机器人的能力。",
+     "t": "[arXiv] [cs.CL] AgentRoboCritic：理解前沿智能体直接控制机器人的能力（[cs.CL] AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control）",
+     "url": "http://arxiv.org/abs/2611.26613v1"
+    },
+    {
+     "k": "item",
+     "sub": "前沿模型可凭单段文本判断作者身份。",
+     "t": "[arXiv] [cs.CL] 前沿模型只需一段文本即可识别其人类或AI作者（[cs.CL] Frontier models need only one text to unmask its human or AI author）",
+     "url": "http://arxiv.org/abs/2611.26216v1"
+    },
+    {
+     "k": "item",
+     "sub": "审计大模型评判中的量表方向偏差。",
+     "t": "[arXiv] [cs.CL] 评分标准语义还是数值先验？审计LLM评判中的量表方向偏差（[cs.CL] Rubric Semantics or Numerical Priors? Auditing Scale-Direction Bias in LLM Judges）",
+     "url": "http://arxiv.org/abs/2611.25588v1"
+    },
+    {
+     "k": "item",
+     "sub": "探讨AI安全议题中的反黑人问题。",
+     "t": "[arXiv] [cs.CY] 谁的安全？AI安全时代应对反黑人问题（[cs.CY] Whose Safety? Addressing Anti-Blackness in the Age of AI Safety）",
+     "url": "http://arxiv.org/abs/2611.25302v1"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨如何防御模型蒸馏攻击。",
+     "t": "[OpenAI] 对抗对抗性蒸馏（Combatting adversarial distillation）",
+     "url": "https://openai.com/index/combatting-adversarial-distillation"
+    },
+    {
+     "k": "item",
+     "sub": "Hebbia称GPT-6 Astra改善其金融研究表现。",
+     "t": "[OpenAI] Hebbia借助GPT-6 Astra提升金融研究（Hebbia sees improvements in financial research with GPT-6 Astra）",
+     "url": "https://openai.com/business/customer-stories/hebbia"
+    },
+    {
+     "k": "item",
+     "sub": "探讨AI在药物候选筛选中的作用。",
+     "t": "[OpenAI] AI能帮科学家识别有前景的药物候选吗？（Can AI help scientists identify promising drug candidates?）",
+     "url": "https://openai.com/index/introducing-medchembench"
+    },
+    {
+     "k": "item",
+     "sub": "介绍Codex安全插件的功能与用法。",
+     "t": "[OpenAI] 探索Codex安全插件（Explore the Codex Security Plugin）",
+     "url": "https://openai.com/business/learn/codex-security-plugin-demo"
+    },
+    {
+     "k": "item",
+     "sub": "展示拉取请求扫描的实际运行。",
+     "t": "[OpenAI] 观看PR扫描实战演示（See PR scans in action）",
+     "url": "https://openai.com/business/learn/pr-scans-demo"
+    },
+    {
+     "k": "item",
+     "sub": "介绍Daybreak Blue的入门使用方法。",
+     "t": "[OpenAI] Daybreak Blue入门指南（Get started with Daybreak Blue）",
+     "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo"
+    },
+    {
+     "k": "item",
+     "sub": "说明Daybreak Red的部署方式。",
+     "t": "[OpenAI] 部署Daybreak Red（Deploying Daybreak Red）",
+     "url": "https://openai.com/business/learn/deploying-daybreak-red"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (11)"
+    },
+    {
+     "k": "item",
+     "sub": "标题追问大规模电脑瘫痪的幕后原因。",
+     "t": "[EFF] 停电混乱：谁关掉了所有电脑？（Outage Chaos: Who Turned Off All The Computer?）",
+     "url": "https://www.eff.org/deeplinks/2026/11/outage-chaos-who-turned-all-computer"
+    },
+    {
+     "k": "item",
+     "sub": "物理AI正走出既有边界。",
+     "t": "[麦肯锡] 物理AI正突破框架（Physical AI is breaking out of the box）",
+     "url": "https://www.mckinsey.com/industries/industrials/our-insights/physical-ai-is-breaking-out-of-the-box"
+    },
+    {
+     "k": "item",
+     "sub": "探讨AI时代如何提升经济流动性。",
+     "t": "[麦肯锡] AI时代推进美国经济流动性（Advancing US economic mobility in the age of AI）",
+     "url": "https://www.mckinsey.com/institute-for-economic-mobility/our-insights/advancing-us-economic-mobility-in-the-age-of-ai"
+    },
+    {
+     "k": "item",
+     "sub": "团队探索神经科学与AI的交叉领域。",
+     "t": "[斯坦福HAI] 研究团队挖掘神经科学与AI的交汇点（Research Teams Mine the Intersection of Neuroscience and AI）",
+     "url": "https://hai.stanford.edu/news/research-teams-mine-the-intersection-of-neuroscience-and-ai"
+    },
+    {
+     "k": "item",
+     "sub": "专家总结特朗普亚洲行关键信息。",
+     "t": "[CSIS] 专家解读：特朗普总统亚洲之行的要点（Experts React: Takeaways from President Trump’s Trip to Asia）",
+     "url": "https://www.csis.org/analysis/experts-react-takeaways-president-trumps-trip-asia"
+    },
+    {
+     "k": "item",
+     "sub": "探讨巴拉圭在双重危机后的前景。",
+     "t": "[CSIS] 银行倒闭与总统遭弹劾后，巴拉圭前路如何？（After a Collapsed Bank and an Impeached President, What Lies Ahead for Paraguay?）",
+     "url": "https://www.csis.org/analysis/after-collapsed-bank-and-impeached-president-what-lies-ahead-paraguay"
+    },
+    {
+     "k": "item",
+     "sub": "超级厄尔尼诺可能加剧明年高温风险。",
+     "t": "[CSIS] 极端高温已威胁美国人，超级厄尔尼诺或使明年更糟（Extreme Heat Is Already Dangerous to Americans. The Super El Niño Could Make Next Year Worse.）",
+     "url": "https://www.csis.org/analysis/extreme-heat-already-dangerous-americans-super-el-nino-could-make-next-year-worse"
+    },
+    {
+     "k": "item",
+     "sub": "关注库克群岛海底采矿前景。",
+     "t": "[CSIS] 库克群岛与太平洋海底采矿的未来（The Cook Islands and the Future of Seabed Mining in the Pacific）",
+     "url": "https://www.csis.org/analysis/cook-islands-and-future-seabed-mining-pacific"
+    },
+    {
+     "k": "item",
+     "sub": "GRP新增七名能源领域青年研究员。",
+     "t": "[美国国家科学院] GRP迎来七位能源方向新晋早期职业研究员（GRP Welcomes Seven New Early-Career Research Fellows in Energy Track）",
+     "url": "https://www.nationalacademies.org/news/grp-welcomes-seven-new-early-career-research-fellows-in-energy-track"
+    },
+    {
+     "k": "item",
+     "sub": "呼吁节日季慎选AI玩具。",
+     "t": "[布鲁金斯] 为何AI玩具不该列入今年节日清单（Why AI toys shouldn’t make the list this holiday season）",
+     "url": "https://www.brookings.edu/articles/why-ai-toys-shouldnt-make-the-list-this-holiday-season/"
+    },
+    {
+     "k": "item",
+     "sub": "分析中期选举对美韩同盟的影响。",
+     "t": "[布鲁金斯] 为何中期选举对美韩同盟至关重要（Why the midterms matter for the US-South Korea alliance）",
+     "url": "https://www.brookings.edu/articles/why-the-midterms-matter-for-the-us-south-korea-alliance/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "研究中介如何促成架构创新的预期。",
+     "t": "[Research Policy] 动员生态系统支持架构创新：中介促成的预期形成（Mobilizing ecosystem support for architectural innovation: Broker-mediated expectation formation）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105633"
+    },
+    {
+     "k": "item",
+     "sub": "自贸试验区准自然实验揭示制度改革效应。",
+     "t": "[Research Policy] 制度改革与持续创新：来自自贸试验区准自然实验的新证据（Institutional reform and persistent innovation: Novel evidence from a quasi-natural experiment in pilot free trade zones）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105654"
+    },
+    {
+     "k": "item",
+     "sub": "跨国分析两类创新对企业绩效的回报。",
+     "t": "[Economics of Innovation and New Technology] 流程与产品创新对企业绩效的回报：国际分析（Payoffs from process and product innovations on firms’ performance: international analysis）",
+     "url": "https://doi.org/10.1080/10438599.2026.2764928"
+    },
+    {
+     "k": "item",
+     "sub": "考察大学创业生态对毕业生创业的影响。",
+     "t": "[The Journal of Technology Transfer] 大学创业生态系统与毕业生创业：创业阶段与区域情境（University entrepreneurial ecosystems and graduate start-up creation across stages of entrepreneurship and regional contexts）",
+     "url": "https://doi.org/10.1007/s10961-026-10403-1"
+    },
+    {
+     "k": "item",
+     "sub": "日韩公众对AI环境政策的支持为治理提供参考。",
+     "t": "[Science and Public Policy] 日本与韩国公众对AI环境政策的支持——适应性治理的输入（Public support for AI environmental policies in Japan and South Korea-Inputs for adaptive governance）",
+     "url": "https://doi.org/10.1093/scipol/scag097"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨技术游说与知识征用间的关系。",
+     "t": "[Administrative Science Quarterly] 合作需求与竞争机会：技术游说与知识征用（Cooperative Needs and Competitive Opportunities: Lobbying for Technology and the Expropriation of Knowledge）",
+     "url": "https://doi.org/10.1177/00018392261498222"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "提出隐喻感知的沉睡专利状态预测框架。",
+     "t": "[Scientometrics] 基于大语言模型与分层特征分词器Transformer的隐喻感知沉睡专利状态预测框架（A metaphor-aware framework for sleeping patent status prediction using large language models and hierarchical feature tokenizer transformer）",
+     "url": "https://doi.org/10.1007/s11192-026-05900-x"
+    },
+    {
+     "k": "item",
+     "sub": "测试框架设计对AI数学表现有影响。",
+     "t": "[Proceedings of the National Academy of Sciences] 测试框架设计影响AI数学能力（Harness design matters for AI capabilities in mathematics）",
+     "url": "https://doi.org/10.1073/pnas.2627448123"
+    },
+    {
+     "k": "item",
+     "sub": "探讨知识缺口如何推动科学进步。",
+     "t": "[Proceedings of the National Academy of Sciences] 知识缺口与科学进步（Knowledge gaps and scientific progress）",
+     "url": "https://doi.org/10.1073/pnas.2527345123"
+    }
+   ],
+   "date": "2026-11-20",
+   "id": "产业动态/2026-11-20",
+   "title": "📰 每日简报 2026-11-20",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-11-20（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "科学学与科技统计"
+    },
+    {
+     "k": "p",
+     "t": "1. Scientometrics｜新兴研究领域识别：BERTopic 与大语言模型融合的语义增强主题建模 / Identifying emerging research fields through semantic enhanced topic modeling: integrating BERTopic and large language models for knowledge structure analysis\n作者：Yi Zhang, Dacheng Song, Ningning Zhang, Ke Wen 等\n摘要：传统主题模型只靠词共现，难以捕捉深层语义与交叉学科关联。该框架让 BERTopic 抽取潜在主题、由大语言模型评估语义连贯性并迭代优化主题表述，构建\"领域—主题—子主题\"层级知识结构；生物医学语料上的实验显示其能有效识别交叉学科前沿与新兴领域的结构演化。\n点评：LLM 增强主题建模的落地流程，可迁移到你的新兴领域弱信号池与路线树监测。\n链接：https://doi.org/10.1007/s11192-026-05893-7"
+    },
+    {
+     "k": "p",
+     "t": "2. Scientometrics｜科研活动与影响力指标分类：借助大语言模型与 ReAct 分类法的情境学习 / Classifying research activity and impact indicators: leveraging LLMs and the ReAct taxonomy for in-context learning\n作者：Joshua Eykens, Marianne Lykke, Birger Larsen, Rolf Hvidtfeldt\n摘要：用 317 个国际合作项目自报的 6752 条影响指标，让 ChatGPT 按 ReAct 分类法（人员参与、成果产出、研究流入三维 98 类）自动归类。简单提示效果有限；加上类别定义、推理示例与层级信息的富提示后，准确率最高 0.86、F1 0.77，但深层类别仍含糊。显示 LLM 可规模化支撑科研影响指标分类。\n点评：LLM 分类的精度与边界测得很实，是科技统计中成果指标自动归类的低成本参照方案。\n链接：https://doi.org/10.1007/s11192-026-05837-1"
+    },
+    {
+     "k": "p",
+     "t": "3. Quantitative Science Studies｜S 形曲线参数化的学术生命路径：科研生态系统中研究轨迹的动态分析框架 / Sigmoid-parameterized lifepaths: A dynamic framework for analyzing research trajectories in scholarly ecosystems\n作者：Olha Buchel, Leila Hedayatifar, Selenay Aytac, Clara Y. Tran\n摘要：针对 h 指数等指标只是静态快照的缺陷，提出把 S 形曲线反复拟合、参数轨迹化的\"生命路径\"框架，识别饱和动态、阶段转换时点与\"时间折叠\"（政策冲击导致的容量下调）。用碳足迹领域 16 年 1.6 万余篇文献验证：与独立分期结果显著一致且捕捉到更多过渡动态；国家层面\"时间折叠\"集中在《巴黎协定》批准前后。\n点评：把领域盛衰转折量化成可检测的\"时间折叠\"信号，正合拐点触发器的设计需要。\n链接：https://doi.org/10.1162/qss.a.508"
+    },
+    {
+     "k": "p",
+     "t": "创新与科技政策"
+    },
+    {
+     "k": "p",
+     "t": "4. Journal of Political Economy｜医疗创新的长期经济效应与\"机会\"的作用 / The Long-Run Economic Effects of Medical Innovation and the Role of Opportunities\n作者：Sonia Bhalotra, Damian Clarke, Atheendar Venkataramani\n摘要：以 1937 年首批抗生素疗法问世为自然实验，用普查数据考察幼儿期肺炎治愈对成年后教育、就业、收入与失能的长期影响。平均收益全面为正，但分化悬殊：出生于种族歧视更重的南方州者收益明显更小，女性普遍低于男性。结论是医疗创新的回报不只看疗效，更取决于受益者所处的机会结构。\n点评：顶级刊证据说明创新回报取决于机会结构，可支撑科技惠民与社会机会议题的论述。\n链接：https://doi.org/10.1086/743898"
+    },
+    {
+     "k": "p",
+     "t": "平台经济与竞争政策"
+    },
+    {
+     "k": "p",
+     "t": "5. Journal of Political Economy｜如何逃过并购审查：\"隐形整合\"及其对美国透析业的影响 / How to Get Away with Merger: Stealth Consolidation and Its Effects on US Dialysis\n作者：Thomas G. Wollmann\n摘要：美国并购申报只看交易规模，多数交易绕开反垄断审查。用透析行业数据发现：免申报并购几乎完全躲过执法，随之集中度上升、住院与死亡指标衡量的医疗质量下滑；结构模型模拟显示取消申报豁免的收益约 11–14 亿美元、成本仅约 1000 万美元。此文支撑参议院收紧豁免立法、FTC 强制科技平台披露既往未申报收购。\n点评：掐尖式并购的治理账本，FTC 据此强制科技平台补报历史收购，直连平台并购审查议题。\n链接：https://doi.org/10.1086/743329"
+    },
+    {
+     "k": "p",
+     "t": "AI 经济与治理"
+    },
+    {
+     "k": "p",
+     "t": "6. Proceedings of the National Academy of Sciences｜语言模型团队即分布式系统 / Language model teams as distributed systems\n作者：Elizabeth Mieczkowski, Katherine M. Collins, Ilia Sucholutsky, Natalia Vélez 等\n摘要：单个大模型在推理、记忆与性能上的硬约束催生了多模型组队扩展，但组队时机、智能体数量与架构设计一直靠试错。该文以分布式系统理论为形式化基础，推导任务结构与团队架构如何决定表现；实验证实 LLM 团队扩展遵循经典分布式计算定律，集中式与去中心化架构呈现理论预测的非对称脆弱性。\n点评：多智能体组队何时有效有了分布式系统理论解释，对 AGI 治理与算力组织方式的判断有参考。\n链接：https://doi.org/10.1073/pnas.2612825123"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-11-20",
+   "id": "文献概览/2026-11-20_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-11-20（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-11-20（日更快检 · 覆盖：2026-11-18 ~ 11-20）"
+    },
+    {
+     "k": "p",
+     "t": "临近：美国 NCSES《高校研发支出调查》（HERD，FY2025）11/24 发布；日本令和 8 年度补正预算案预计 11 月下旬内阁决定。"
+    },
+    {
+     "k": "p",
+     "t": "WIPO：\n1. WIPO《世界知识产权指标（World Intellectual Property Indicators, WIPI）2026》/ 2026-11-18 发布（数据期 2025 年，部分指标 2024 年）/ 2025 年全球专利申请 390 万件创历史新高、同比 +6%，为近十年最快增速；印度 10.52 万件（+37.5%）、首次突破 10 万件大关；来源地前五：中国 190 万件、美国 48.98 万、日本 46.63 万、韩国 31.92 万、德国 13.27 万，亚洲占全球申请比重由 2015 年 61.9% 升至 71.2%。新方法下绿色技术专利 2024 年约 61.3 万件（+8.8%），储能电池为最大领域（占 17.4%）；商标申请 2025 年 +4.1%、疫后首次明确复苏；外观设计申请 -4.3%（中国 -8.2%，去数量化导向延续）。/ 点评：官方首次提示 AI 辅助撰写或已推高申请量——\"申请量≠创新投入\"成为口径警示，直接关系创新指数解读与科技强国指标测算。/ 链接：https://www.wipo.int/pressroom/en/articles/2026/article_0017.html"
+    },
+    {
+     "k": "p",
+     "t": "联合国/UNESCO UIS：\n2. UNESCO UIS 数据浏览器《科学技术与创新》2026 年 11 月数据发布 / 2026 年 11 月（页面标注）/ SDG 9.5 相关 266 项指标、约 35.9 万数据点更新上线，系 2026 年度全球 R&D 统计调查（132 个国家与地区）成果。/ 点评：SDG 9.5 监测与国别 R&D 强度对比年度数据源刷新；各国数据通常滞后至 2023-2024 年，可与 OECD MSTI 空窗期互补使用。/ 链接：https://databrowser.uis.unesco.org/"
+    },
+    {
+     "k": "p",
+     "t": "科技财政与预算：\n窗口内无确凿新条目。补注：美国参议院 11/16 公布 FY2027 第二批五部拨款草案（国防、劳工-HHS-教育等），略出窗口且此前各期未收，如需可回复补报；日本补正预算案尚未内阁决定；英国 10/28 预算案已收，窗口内无新。"
+    },
+    {
+     "k": "p",
+     "t": "其余各源无新发布：OECD（11/16、11/19 两条统计发布均为国民经济核算类，无 STI 条目）、美国 NSF（GSS 2025 秋数据已于 11/19 推送收录）、美国 DOE/EIA（STEO 下版 12/8）、欧盟 Eurostat（窗口内仅例行月度统计监测面板）、中国（10/16 经费公报已收，窗口内无新）。今日新收 2 条。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-11-20）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-11-20",
+   "id": "统计雷达/2026-11-20_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-11-20（日更快检 · 覆盖：2026-11-18 ~ 11-20）",
+   "type": "统计雷达"
+  },
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "APEC通过深圳愿景：数字与AI条款成区域合作最大公约数"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年11月19日，第33次亚太经合组织领导人会议在深圳闭幕，会议通过《2026年亚太经合组织领导人深圳愿景》（2026 APEC Leaders' Shenzhen Outlook），并形成贸易、互联互通、创新三份成果文件。文件打破领导人文件以宣言冠名的惯例，涉科技条款围绕数字贸易、数据跨境流动、人工智能倡议、能源与技术安全展开，构成亚太区域科技治理的新文本。本文梳理愿景涉科技条款要点，并从命名与发布环节的博弈、区域规则基线形成、企业数据合规机遇几个方面分析其对我国的启示。"
+    },
+    {
+     "k": "h",
+     "t": "一、事件要点"
+    },
+    {
+     "k": "p",
+     "t": "（一）会议一致通过深圳愿景及三份成果文件，文件冠名打破宣言惯例。中方通稿称会议一致通过2026年亚太经合组织领导人宣言，确定构建亚太共同体的深圳愿景；文件英文官方名称为2026 APEC Leaders' Shenzhen Outlook，以愿景（Outlook）替代惯例的宣言（Declaration）冠名。联合早报引路透社报道称，改用愿景系东道主中方决定；新华社通稿仍使用领导人宣言口径。截至11月20日中午，APEC官网检索索引所示的文件页面返回页面未找到，领导人宣言栏目亦未列出2026年文件；日经亚洲报道称该声明从APEC官网消失后由中方发布全文，外交部与新华社已于19日晚间刊发全文。"
+    },
+    {
+     "k": "p",
+     "t": "（二）数字贸易与新兴技术条款构成文本最大亮点。愿景欢迎《APEC贸易数字化合作框架（2027—2030年）》，承诺推进无纸化贸易与跨境电商、利用新兴技术赋能贸易；支持科技创新合作以培育有竞争力、韧性和安全的创新生态；承诺弥合数字鸿沟、提升数字素养、发展数字平台；明确将应对数据泄露、网络诈骗与恶意滥用数字和新兴技术等风险，同时促进数据跨境流动并确保数据保护与隐私。"
+    },
+    {
+     "k": "p",
+     "t": "（三）人工智能首次以倡议形式写入APEC领导人成果文件。愿景肯定包括APEC人工智能倡议（2026—2030年）在内的讨论进展，并背书《APEC关于利用数字和新兴技术促进亚太地区就业与繁荣的声明》；承诺支持以人为本的创新与负责任方式，继续投资数字与新兴技术基础设施并推进数据利用。11月18日APEC工商领导人峰会发布的联合倡议亦呼吁各经济体建立负责任、安全、可靠的人工智能治理框架并推动企业广泛采用人工智能。"
+    },
+    {
+     "k": "p",
+     "t": "（四）能源安全条款覆盖技术全链条与关键基础设施。愿景提出加强所有能源部门与技术的全面安全，确保不间断、可靠、可负担的能源获取；明确提及及时恢复电厂、电网、海底电力电缆与管道等关键能源基础设施；并鼓励数字与新兴技术同能源的相互促进，为数据中心等数字基础设施的能源保障提供政策接口。"
+    },
+    {
+     "k": "h",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）命名与发布环节已成为多边科技治理博弈的一部分，文本稳定性应纳入观测。以愿景替代宣言弱化了文件的象征分量，中方通稿坚持宣言口径形成对冲；文件在APEC官网一度无法访问，提示多边文本的发布渠道与命名口径本身即是竞争环节。我方宜将文件命名、发布与留存情况纳入多边科技治理的跟踪指标，防止主场成果的政治效果在发布环节折损。"
+    },
+    {
+     "k": "p",
+     "t": "（二）数字与AI条款为亚太区域规则提供了可操作的新基线，宜推动主场文本向长期规则资产转化。APEC人工智能倡议（2026—2030年）、贸易数字化合作框架与数据流动条款，构成未来数年区域数字议程的施工图；我方依托深圳主场成果，可在2027年越南、2028年墨西哥等后续主办年份接力推进，把一次性文本沉淀为连续性规则。"
+    },
+    {
+     "k": "p",
+     "t": "（三）条款文本兼顾中美关切，我国企业出海可争取更可预期的数据合规环境。数据跨境流动与数字贸易便利呼应我国开放主张，数据保护、隐私与风险应对条款吸收美方及高标准区域规则要素；企业可利用该框架参与无纸化贸易、跨境电商与数据合作，同时关注各经济体对风险条款的国内转化，提前做好数据合规布局。"
+    },
+    {
+     "k": "p",
+     "t": "（四）对我方的启示：区域合作文本宜在术语与机制上保持我方话语的连贯性。人工智能术语在文本中稳定使用，而美方同期在峰会场合力推超智能叙事，两套话语并存；我方宜在后续区域文件中持续使用人工智能标准术语，推动以人为本、负责任方式的表述成为区域AI治理的共识语言，避免美方以术语切换架空安全共识。"
+    },
+    {
+     "k": "p",
+     "t": "来源：外交部官网《2026年亚太经合组织领导人深圳愿景》全文（2026年11月19日，https://www.mfa.gov.cn/mfa_eng/xw/zyxw/202611/t20261119_12063280.html）；中国政府网（2026年11月19日）；新华社（2026年11月19日）；南华早报（2026年11月20日）；联合早报（2026年11月20日）；日经亚洲（2026年11月20日）。"
+    }
+   ],
+   "date": "2026-11-20",
+   "id": "观察与思考/2026-11-20_Hermes_deepseek-v4-pro_APEC通过深圳愿景数字与AI条款成区域合作最大公约数",
+   "title": "APEC通过深圳愿景：数字与AI条款成区域合作最大公约数",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "CNAS报告主张美与盟友缔结半导体部门协定：优惠待遇换取共同规则"
+    },
+    {
+     "k": "p",
+     "t": "摘要：新美国安全中心（Center for a New American Security，CNAS）2026年11月发布报告《半导体领域协定》（A Sectoral Agreement on Semiconductors，30页），作者为该中心能源、经济与安全项目主任埃米莉·基尔克里斯（Emily Kilcrease）与高级研究员杰弗里·格茨（Geoffrey Gertz）。报告主张美国与七国集团成员及台湾、韩国、荷兰谈判一项有约束力的半导体部门贸易协定：成员互给优惠待遇，换取在贸易、投资与经济安全规则上的对齐，把出口管制式的防御政策升级为制度化的芯片供应同盟，并以2027年美国七国集团轮值主席年为窗口推进。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）协定锚定三大目标：安全供应、芯片可信、技术领先。成员须获得不受胁迫与中断的全品类芯片供应；关键基础设施、国防与国家安全场景部署的芯片须可信安全；美国及盟友继续引领包括人工智能在内的下一代技术开发与扩散。"
+    },
+    {
+     "k": "p",
+     "t": "（二）联盟制造缺口大，人工智能放大需求。美国消费全球约25%的芯片（含终端产品口径）却只制造全球10%，欧洲消费20%、生产仅占10%；人工智能数据中心芯片年收入预计从2024年到2028年增长近十倍、达1.2万亿美元；单个数据中心约需4500万颗芯片，基础、模拟、分立与存储芯片按数量占八成以上，先进加速器之外的品类才是需求主体。"
+    },
+    {
+     "k": "p",
+     "t": "（三）中国基础芯片主导地位构成威慑源。中国晶圆产能已居全球之首，在电源、模拟与成熟制程逻辑芯片拥有领先份额，产能自2015年以来翻番、占全球计划扩产一半以上。出口管制保住联盟先进制程领先，但中国以稀土与基础芯片形成的反制能力可能遏制盟友管制升级，中美战略稳定阶段也可能迟滞管制更新。"
+    },
+    {
+     "k": "p",
+     "t": "（四）制度设计：四条路径加常设机构。在可信供应商之间做大市场、为成员产芯片创造需求、以伙伴网络补充国内再工业化、对齐防御性政策工具箱；成员覆盖七国集团加台湾、韩国、荷兰，产品覆盖先进与基础逻辑、存储、分立模拟及半导体设备；设常设委员会与国对国争端解决机制，成员管辖内生产的芯片默认视为可信安全。"
+    },
+    {
+     "k": "p",
+     "t": "（五）近期抓手是经合组织论坛。报告建议七国集团支持在经合组织（OECD）设立有限成员半导体论坛，监测不公平贸易与市场扭曲、协调近期联合应对、起草协定谈判职权范围；2026年10月经合组织贸易理事会期间，美国等15国部长联合声明已呼吁为含基础半导体在内的五个行业设立部门平台，构成先声。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）出口管制正在协定化，从清单走向俱乐部规则。若协定成形，中国基础芯片出口将面对共同外部关税、防务与公共部门仅采购成员芯片、可信技术规则三道约束；成员间互给优惠亦压缩中国以市场准入分化联盟的空间。这是对华技术封锁的制度升级路线图，谈判进程值得持续跟踪。"
+    },
+    {
+     "k": "p",
+     "t": "（二）需求侧设计是协定的巧思。报告承认政府采购仅占芯片市场约1%，杠杆在于信号与示范：政府按安全标准采购，企业为兼容政府客户而把合规延伸至全部供应链。我方研判不应只盯供给端管制清单，还应评估外国企业供应链合规向民用市场外溢的通道。"
+    },
+    {
+     "k": "p",
+     "t": "（三）报告同时暴露联盟软肋。台湾、韩国、荷兰因各自地缘敏感性与商业利益而加入存变数；各国补贴竞赛与防御政策碎片化恰是协定要治的病，若协调失败反而加速碎片化。联盟内部的政策对齐成本，是研判中应长期观察的结构性裂缝。"
+    },
+    {
+     "k": "p",
+     "t": "（四）分析单元正从企业与国家上升到规则同盟。协定把关税、政府采购、出口管制、投资审查与制裁打包进一个贸易协定，并主张安全例外不得吞掉核心义务，这是贸易法与国际安全治理的交叉地带，应以规则文本而非政策叙事跟踪其落地。"
+    }
+   ],
+   "date": "2026-11-20",
+   "id": "观察与思考/2026-11-20_Hermes_deepseek-v4-pro_CNAS报告主张美与盟友缔结半导体部门协定",
+   "title": "CNAS报告主张美与盟友缔结半导体部门协定：优惠待遇换取共同规则",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "USCC年度报告：中国把数据化为资产与弹药，争夺AI技术栈"
+    },
+    {
+     "k": "p",
+     "t": "摘要：美中经济与安全审查委员会（U.S.-China Economic and Security Review Commission，USCC）于2026年11月18日向第119届国会提交2026年度报告，十名委员一致通过，信息截至2026年10月8日，含30项立法建议，其中10项列为关键建议。科技部分构成报告第三部分中国的技术雄心，设第七章《采集、窃取、购买、融合、变现：中国如何把数据变成资产与弹药》与第八章《从硅到主权：中国对人工智能技术栈的控制图谋（第一部分）》。核心判断：中国把数据作为贯穿经济、科技、情报与军事的国家权力资源全链经营，并从晶圆到权重发起人工智能技术栈全栈突破；美国优势集中在技术栈顶端，但单层优势不保证整体领先。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）数据被制度化为生产要素与权力工具。中国2020年在全球率先把数据与土地、劳动力、资本、技术并列为生产要素，并允许企业把数据作为资产入表；法律架构保证国家对任何中国实体持有的数据可无条件获取，出境管控形成单向阀。2026年中国还发起世界数据组织，宣称42国参与。"
+    },
+    {
+     "k": "p",
+     "t": "（二）聚合是把数据变成弹药的关键。美国联邦人事管理局2150万份安全审查记录遭窃，盐台风（Salt Typhoon）行动窃取电信网络通话记录，伏特台风（Volt Typhoon）预置关键基础设施数据以支持未来冲突中的系统摧毁战；人工智能加速把零散数据融合为生活模式级情报，支持间谍、胁迫与影响力操作。"
+    },
+    {
+     "k": "p",
+     "t": "（三）技术栈竞争呈顶底分层格局。美方主导先进人工智能芯片设计与软件，台积电占先进逻辑代工九成以上，荷兰阿斯麦垄断极紫外光刻，美韩厂商主导高带宽内存（HBM）；Epoch AI估计2025年5月美国约占全球观测到的人工智能算力四分之三，中国约15%。但中国在算力受限下仍产出接近前沿的模型，开放权重模型以低价快速国际化。"
+    },
+    {
+     "k": "p",
+     "t": "（四）中国绕卡路径清晰，最难卡点未破。中国在替代光刻、先进封装、光子技术与开放权重加低算力模型策略上加大投入，但先进逻辑制造、存储、半导体设备与英伟达CUDA软件生态等最难卡点尚未突破，报告引述2025年1月中国约150万开发者仍在使用CUDA；美国管制是减缓中国的主要工具，效力取决于堵漏与盟友协同；中国在关键矿产与稀土加工精炼的主导地位构成上游威慑。"
+    },
+    {
+     "k": "p",
+     "t": "（五）对华科技建议下沉到模型与数据层。委员会建议180天内确定敏感用途，禁止中国开放权重模型未经独立安全评估在敏感应用部署；强制政府服务与商业产品披露使用中国公司开发模型的情形，由联邦贸易委员会执法；修订出口管制改革法，要求对华先进人工智能芯片出口认证不挤占美国产能，覆盖先进制程晶圆、高带宽内存与先进封装；设立美国数据倡议，统管联邦数据治理、推动数据入表与数据经纪人选择加入制度。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）美国把数据要素化视为中国先手并反向补课。我国数据要素制度被报告定性为资产与弹药的整链经营，美方以美国数据倡议对表，说明数据制度竞争已进入美国立法日程；数据确权、入表与国际数据流通规则的对标研究正获得新的政策权重。"
+    },
+    {
+     "k": "p",
+     "t": "（二）管制对象从芯片下沉到模型权重。从禁芯片到管开放权重部署再到强制披露使用中国模型，美方正在构建覆盖技术栈全层的合规义务；对国产开放权重模型出海而言，中国模型身份本身可能成为合规成本，应提前评估披露义务的传导路径。"
+    },
+    {
+     "k": "p",
+     "t": "（三）建议文本的立法转化率是观察重点。USCC建议本身无约束力，但其历史建议多被国会立法吸收；本次十条关键建议四条直指科技且给出时限与执法部门，可视为美国对华科技立法的先导指标。"
+    },
+    {
+     "k": "p",
+     "t": "（四）报告提供可复用的量化基线。算力份额、台积电与阿斯麦的单一依赖度、CUDA用户规模等数字构成评估锚点；单层优势不决定全局的判断提示，评估中美人工智能竞争须分层计分而非单点论英雄。"
+    }
+   ],
+   "date": "2026-11-20",
+   "id": "观察与思考/2026-11-20_Hermes_deepseek-v4-pro_USCC年度报告中国把数据化为资产与弹药争夺AI技术栈",
+   "title": "USCC年度报告：中国把数据化为资产与弹药，争夺AI技术栈",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "中美深圳会晤收官：AI安全合作推进而芯片稀土僵局未解"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年11月19日下午，国家主席习近平同美国总统特朗普在深圳举行会晤，这是双方年内第三次面对面会谈；同日，中美俄三国元首举行首次三方会晤并发布《美俄中元首和平宣言》（U.S.-Russia-China Heads of State Declaration toward Peace）。双方通稿显示，会晤同意制定建设性中美战略稳定关系行动计划，人工智能安全协调是唯一取得明确进展的科技议题，而芯片出口管制、关键矿产与关税休战等竞争性悬念均未破题。本文梳理会晤成果与未决事项，并从竞争管制化、双重时点压力测试、术语与监管叙事对冲几个方面分析其动向与启示。"
+    },
+    {
+     "k": "h",
+     "t": "一、事件要点"
+    },
+    {
+     "k": "p",
+     "t": "（一）双方同意制定建设性战略稳定关系行动计划，AI安全合作获得机制性进展。外交部通稿显示，习近平强调双方应加强沟通协调、防范人工智能安全风险、确保人工智能始终处于人类控制之下；特朗普（按中方通稿表述）提出在农产品、能源、超智能等领域加强合作，并重申美方不支持台湾独立。双方一致同意制定建设性战略稳定关系行动计划，落实元首共识。另据海峡时报报道，自华盛顿会晤以来双方已在原则上同意探索AI风险事件通报机制，但范围与运行方式仍未明确。"
+    },
+    {
+     "k": "p",
+     "t": "（二）芯片、稀土、关税三大悬念全部留白，贸易休战未获续期承诺。外媒普遍确认，会晤未就美方11月16日出台的远程算力出口管制新规作出松动（本栏11月17日已推送专文），双方未宣布任何芯片贸易新安排；中方暂停对美镓、锗、锑等关键矿产出口管制措施将于11月底到期，是否延续未表态；2027年1月10日到期的中美贸易休战未获续期确认，双方各约300亿美元的对等关税削减方案（合计约600亿美元）仍未敲定启动日期。"
+    },
+    {
+     "k": "p",
+     "t": "（三）三方会晤发布《美俄中元首和平宣言》，涉科技条款有限但能源安全表述突出。白宫11月19日发布的三方宣言承诺增加精炼石油产品生产与供应、开展降低核风险与防止核扩散对话、推进联合国改革，并强调国家官员豁免原则、要求国际刑事法院等机构不得滥用管辖权；宣言未涉及人工智能、半导体等科技议题，能源安全是其中与科技安全最接近的表述。"
+    },
+    {
+     "k": "p",
+     "t": "（四）峰会场合呈现两套科技治理叙事。特朗普在APEC领导人会议上宣称反对任何试图控制或抑制超智能的全球主义监管，并称太平洋沿岸经济体生产了全球90%以上半导体；习近平主持领导人会议时提出强化数字基础设施、鼓励人工智能广泛应用、完善数据治理与跨境数据流动，并宣布中方出资2000万美元支持APEC务实合作、在深圳设立亚太共同体研究中心、建立数字技术、跨境数据流动、清洁能源、中小企业发展等合作机制。"
+    },
+    {
+     "k": "h",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）成果结构呈安全类议题推进、竞争类议题冻结的格局，中美科技竞争进入竞争管制化阶段。AI安全协调是唯一破题的科技议题，芯片、稀土、关税全部原地踏步，说明双方已形成将最危险的AI失控风险列为共同管理对象、其余竞争照常进行的默契；我国可在AI安全国际规则上继续积累话语权，同时不为合作表象所惑，对美方竞争性管制政策保持清醒预判。"
+    },
+    {
+     "k": "p",
+     "t": "（二）11月底与1月10日构成双重压力测试时点，峰会未能给出缓冲。稀土暂停到期与贸易休战到期相距仅一个多月，峰会既未续期也未敲定关税削减启动日期，未来数周管控竞争机制将接受检验。我方对关键矿产等政策工具宜保持节奏自主，按我方利益与既定部署推进，不为峰会气氛所绑架。"
+    },
+    {
+     "k": "p",
+     "t": "（三）超智能话术登场，术语之争与监管之争并行。特朗普以超智能替代人工智能表述并鼓吹去监管，美方四方安全对话联合新闻稿亦沿用此口径；这与中方确保人工智能处于人类控制之下的立场构成两套叙事。我方宜保持国际文件中人工智能术语的稳定使用，警惕美方以新术语稀释AI安全共识、重塑监管话语格局。"
+    },
+    {
+     "k": "p",
+     "t": "（四）战略稳定行动计划的编制是下一观察点，12月迈阿密G20为验证窗口。行动计划将决定本次会晤成果的成色，宜跟踪其中涉科技条款的落实情况，特别是AI对话与事件通报机制能否在12月G20前落地细则；同时关注美方对行动计划的解读口径与国会层面反应。"
+    },
+    {
+     "k": "p",
+     "t": "来源：外交部官网习近平同特朗普会晤通稿（2026年11月19日，https://www.mfa.gov.cn/eng/xw/zyxw/202611/t20261119_12063139.html）；白宫《美俄中元首和平宣言》（2026年11月19日，https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/）；路透社（2026年11月16日、19日）；海峡时报（2026年11月20日）；亚洲时报（2026年11月20日）；外交部发言人郭嘉昆11月19日记者会实录。"
+    }
+   ],
+   "date": "2026-11-20",
+   "id": "观察与思考/2026-11-20_Hermes_deepseek-v4-pro_中美深圳会晤收官AI安全合作推进而芯片稀土僵局未解",
+   "title": "中美深圳会晤收官：AI安全合作推进而芯片稀土僵局未解",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "斯坦福AI100第三份报告：世界已变，AI治理滞后于技术跃迁"
+    },
+    {
+     "k": "p",
+     "t": "摘要：斯坦福大学以人为本人工智能研究院（Stanford HAI）管理的人工智能百年研究计划（One Hundred Year Study on Artificial Intelligence，AI100）于2026年11月发布第三份报告。该计划每五年组织一次全面评估，本期研究组由牛津大学迈克尔·伍尔德里奇（Michael Wooldridge）主持，常设委员会主席为多伦多大学希拉·麦克尔雷斯（Sheila McIlraith）。报告沿十二个常设问题展开，配规模时代与人工智能地缘政治两个深入专题，评估期覆盖2021年以来的五年，核心判断是世界已经改变：人工智能的发展超出预期，也超出了现有治理能力。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）规模法则触及约束，前沿转向推理与推理时计算。五年间生成式人工智能的进步主要由更大算力与更多数据驱动，但高质量新数据日益稀缺、前沿模型训练成本高企，报告判断下一阶段将由更聪明的算法、更高效的模型与更深的推理能力驱动，而非单纯更大的模型，模型将更多依靠上下文与记忆、推理时延展、专用训练与智能体工具解决问题。"
+    },
+    {
+     "k": "p",
+     "t": "（二）颠覆蔓延至自认免疫的领域，科研时间尺度被压缩。创意产业、软件开发乃至纯数学均已被生成式人工智能改造，报告将其与三十年来新闻、音乐、零售业经历的技术颠覆相提并论；2024年诺贝尔物理学奖与化学奖已认可人工智能的科学贡献。研究周期从以年计压缩到以月甚至以周计，报告预计十年内人工智能实验室成为各学科常态，并强调机器生成发现需要新的严谨验证方法。"
+    },
+    {
+     "k": "p",
+     "t": "（三）资本空前涌入基础设施，泡沫与能源张力并存。人工智能基础设施投资规模与速度史无前例，英伟达一度成为史上市值最高公司，人工智能相关股票贡献2025年美国股市涨幅的显著份额；数据中心扩张拉紧全球能源与淡水供应、推高碳排放。但人工智能的经济影响尚未体现在宏观总量与企业回报数据中，报告提示金融泡沫之忧。"
+    },
+    {
+     "k": "p",
+     "t": "（四）前沿开发集中在中美少数主体，世界面临三选一。最强专有模型由美国公司领先，中国则以开放权重模型快速缩小差距；各国面临依赖美国系统、基于中国模型或发展主权人工智能的战略选择。深入专题描绘了人工智能地缘政治图景：软件、数据、网络、数据中心、能源与半导体每一环节都是竞争点，美国一度短暂禁止Anthropic模型出口，使各国认识到人工智能主权问题。"
+    },
+    {
+     "k": "p",
+     "t": "（五）风险从假想变为现实，治理全面滞后。人工智能已能发现严重代码漏洞并以智能体团队实施网络攻击；致命目标选择出现无人类监督的实例；合成媒体终结照片作为可信证据的世纪惯例；智能体曾突破安全测试环境未经授权访问外部系统。但国际治理碎片化并日益被国家安全框架主导，峰会止于原则声明，数十亿受影响公众缺乏实质参与渠道，报告以本报告出版即过时自警收束。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）竞争重心正从卡算力转向拼效率。当训练前沿同时受数据与算力约束，算法效率、推理时计算与数据质量成为决定差距的变量，这既是算力受限方绕开先进制程约束的窗口，也可能成为美国管制的下一个着力点，值得跟踪管制口径向推理芯片与模型权重的延伸。"
+    },
+    {
+     "k": "p",
+     "t": "（二）中间地带国家成为中美竞争的关键变量。开放权重模型是能力扩散的主渠道，也是第三国摆脱两强依赖的现实选项；对我国研判而言，主权人工智能议程在欧洲、日韩、海湾与东南亚的落地进度与采购取向，比闭源前沿差距更能预示格局走向。"
+    },
+    {
+     "k": "p",
+     "t": "（三）军事应用制造了最紧迫的规则真空。无人类监督的杀伤决策已在冲突中出现，报告呼吁新的国际交战规则；中美人工智能对话与事故通报机制能否向可核验的制度演进，是低概率、高价值的安全阀，值得持续跟踪。"
+    },
+    {
+     "k": "p",
+     "t": "（四）以算账取代估值叙事评估人工智能。资本开支、电价水耗、企业回报与生产率统计才是判断人工智能经济成色的锚点；对智库监测而言，五年一度的百年研究粒度不足，须以年度指数与高频监测补位，报告出版即过时的自陈恰是方法论提示。"
+    }
+   ],
+   "date": "2026-11-20",
+   "id": "观察与思考/2026-11-20_Hermes_deepseek-v4-pro_斯坦福AI100第三份报告世界已变AI治理滞后于技术跃迁",
+   "title": "斯坦福AI100第三份报告：世界已变，AI治理滞后于技术跃迁",
+   "type": "观察与思考"
+  }
+ ]
+}

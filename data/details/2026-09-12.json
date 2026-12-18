@@ -1,0 +1,306 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Public procurement and AI governance: Developing a strategic framework for middle powers",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5284-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] A Pacific Leaders Meeting with Too Few Leaders",
+     "url": "https://www.csis.org/analysis/pacific-leaders-meeting-too-few-leaders"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] How Do the Latest Black Sea Attacks Affect Global Food Security?",
+     "url": "https://www.csis.org/analysis/how-do-latest-black-sea-attacks-affect-global-food-security"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Hormuz Needs a Community, Not a Condominium",
+     "url": "https://www.csis.org/analysis/hormuz-needs-community-not-condominium"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] The Billion-Dollar Chip: Who Can Afford to Design the Future?",
+     "url": "https://www.csis.org/analysis/billion-dollar-chip-who-can-afford-design-future"
+    },
+    {
+     "k": "h",
+     "t": "政府法规·美国 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[State Department] Amendment to the International Traffic in Arms Regulations: Prohibited Exports, Imports, and Sales to or From Certain Countries-Cyprus",
+     "url": "https://www.federalregister.gov/documents/2026/09/11/2026-18630/amendment-to-the-international-traffic-in-arms-regulations-prohibited-exports-imports-and-sales-to"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Studying Image Tokenizers as Visual Languages in Unified Multimodal Models",
+     "url": "https://arxiv.org/abs/2609.09143"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Think Before You Link: Rarity, Reasoning, and Retrieval in Multilingual Entity Linking",
+     "url": "https://arxiv.org/abs/2609.10745"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Building Multilingual Bridges: Data Mixing as the Pillar of Generalization for In-Language Reasoning",
+     "url": "https://arxiv.org/abs/2609.10445"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Adaptive Bridge: A Proxy-Based Decoupling Layer for Mitigating DDS Backpressure in ROS 2",
+     "url": "https://arxiv.org/abs/2608.15380"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Beyond Solver Verdicts: Generative Reward Models for Autoformalization",
+     "url": "https://arxiv.org/abs/2609.11085"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] ActReview: Rebuttal-Guided Training Data and Rubric Rewards for Actionable Peer Review Generation",
+     "url": "https://arxiv.org/abs/2609.09076"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] IdeaAMBIG: Benchmarking Implementation-Critical Gaps in Research-Idea Specifications",
+     "url": "https://arxiv.org/abs/2609.10539"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Memory as Plans: World-Action Modeling with Memory-Grounded Planning",
+     "url": "https://arxiv.org/abs/2609.11561"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Negative Self-Distillation: Learning to Reason by Avoiding Flaws",
+     "url": "https://arxiv.org/abs/2609.11699"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] FreeFlow: A Bias-free Hierarchical Transformer for Optical Flow Estimation",
+     "url": "https://arxiv.org/abs/2609.11486"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Mi-Ripple: Restoring Images Degraded by Iterative AI Editing",
+     "url": "https://arxiv.org/abs/2609.11317"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] DRG-MAPPO: Hierarchical Dynamic Role-Graph Multi-Agent Reinforcement Learning for Cooperative Air Combat",
+     "url": "https://arxiv.org/abs/2609.11155"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] MetroLLM-Bench: Evaluating Language Models as Transit Kiosk Runtimes",
+     "url": "https://arxiv.org/abs/2609.10016"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] UniH^3: Unifying Hierarchical Homogeneity and Heterogeneity for All-in-One Medical Image Restoration",
+     "url": "https://arxiv.org/abs/2609.11156"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] TempCloze: Can Video-LLMs Identify the Missing Middle?",
+     "url": "https://arxiv.org/abs/2609.01515"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Perplexity trusts GPT-6 Astra with end-to-end systems",
+     "url": "https://openai.com/index/perplexity-improving-accuracy-with-astra"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Rapidly scaling online storage to serve over 1 billion ChatGPT users",
+     "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Cognition helps Devin test its own work with GPT‑6 Astra",
+     "url": "https://openai.com/index/cognition-devin-testing-with-astra"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Governor Newsom Signs Student-Backed Digital Literacy Bills Alongside Misguided Bans",
+     "url": "https://www.eff.org/deeplinks/2026/09/governor-newsom-signs-student-backed-digital-literacy-bills-alongside-misguided"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Cold TAKE: Amazon's New Encryption Method Still Doesn't Deliver Real Privacy",
+     "url": "https://www.eff.org/deeplinks/2026/09/cold-take-amazons-new-encryption-method-still-doesnt-deliver-real-privacy"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] Jacob Coxon Warns of Human Extinction and Triggers a Preference Cascade",
+     "url": "https://thezvi.wordpress.com/2026/09/11/jacob-coxon-warns-of-human-extinction-and-triggers-a-preference-cascade/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] The Extinction Risk Preference Cascade: Quotes",
+     "url": "https://thezvi.wordpress.com/2026/09/11/the-extinction-risk-preference-cascade-quotes/"
+    },
+    {
+     "k": "h",
+     "t": "学术论文 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Don't Trust the Super-App: A Case Study of Russia's Max",
+     "url": "http://arxiv.org/abs/2609.11814v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Reproducibility in the Age of Agentic AI: Context Engineering at the Timescale of a Codebase",
+     "url": "http://arxiv.org/abs/2609.11728v1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] From academic lab to spinoff: How opportunity beliefs evolve from individual to venture during technology-market matching",
+     "url": "https://doi.org/10.1016/j.respol.2026.105585"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Dynamic platform strategies in an interconnected ecosystem: Navigating standards and complements in the emerging smart home ecosystem",
+     "url": "https://doi.org/10.1016/j.respol.2026.105609"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Political Economy] Rethinking Reference Dependence: Wage Dynamics and Optimal Taxi Labor Supply",
+     "url": "https://doi.org/10.1086/744012"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Political Economy] Equilibrium in the Market for Public School Teachers: District Wage Strategies and Teacher Comparative Advantage",
+     "url": "https://doi.org/10.1086/744049"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Review of Economic Studies] CompanyWage Policy in a Low-Wage Labor Market",
+     "url": "https://doi.org/10.1093/restud/rdag102"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Economics of Innovation and New Technology] Values of intellectual property protection policies",
+     "url": "https://doi.org/10.1080/10438599.2026.2731013"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Mission-oriented scientometrics: a data-driven framework for assessing national readiness and alignment in strategic innovation missions",
+     "url": "https://doi.org/10.1007/s11192-026-05802-y"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] LLM-assisted writing and citation advantage: evidence from scientific publications before and after ChatGPT release",
+     "url": "https://doi.org/10.1007/s11192-026-05805-9"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Presence and visibility of local journals in international scientific databases",
+     "url": "https://doi.org/10.1007/s11192-026-05810-y"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Understanding prolonged retraction lag among retracted biomedical papers: an explainable machine-learning analysis",
+     "url": "https://doi.org/10.1007/s11192-026-05808-6"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Quantitative Science Studies] The field-specificity of data practices and the public sharing of research data (Part 2): How patterns of data sharing and reuse reflect epistemic practices of research",
+     "url": "https://doi.org/10.1162/qss.a.507"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Informetrics] Presentation styles in academic videos: Unveiling their relationships with scholarly impact and research novelty",
+     "url": "https://doi.org/10.1016/j.joi.2026.101873"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Imaging the Meissner effect in lanthanum hydride using diamond quantum sensors",
+     "url": "https://doi.org/10.1073/pnas.2536915123"
+    }
+   ],
+   "date": "2026-09-12",
+   "id": "产业动态/2026-09-12",
+   "title": "📰 每日简报 2026-09-12",
+   "type": "产业动态"
+  }
+ ]
+}

@@ -1,0 +1,672 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "产业发布 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "介绍在格点框架下定义标准模型的研究进展。",
+     "t": "[OpenAI] 迈向在格点上定义标准模型的一步（A step toward defining the Standard Model on a lattice）",
+     "url": "https://openai.com/index/step-toward-defining-the-standard-model"
+    },
+    {
+     "k": "item",
+     "sub": "宣布推出一个面向科学内容的新博客。",
+     "t": "[OpenAI] 我们的科学新博客（Our new blog for science）",
+     "url": "https://openai.com/index/our-new-blog-for-science"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨如何评估医疗人工智能的真实能力。",
+     "t": "[斯坦福HAI] 衡量医疗AI实际能做什么（Measuring What Medical AI Can Actually Do）",
+     "url": "https://hai.stanford.edu/news/measuring-what-medical-ai-can-actually-do"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "从知识生态视角研究科研资助项目中协作知识策略的时间配置。",
+     "t": "[Journal of Informetrics] 驾驭团队动态：知识生态视角下科研资助项目协作知识策略的时间配置（Navigating team dynamics: the temporal configuration of collaborative knowledge strategies in scientific funding projects from the perspective of knowledge ecology） 📰 每日简报 2026-11-16（15 条新）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101891"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "提出面向长时程实时游戏智能体的通用视觉语言动作基础模型。",
+     "t": "[HF精选] Gamer：面向长时程实时游戏智能体的通用视觉-语言-动作基础模型（Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent）",
+     "url": "https://arxiv.org/abs/2611.18397"
+    },
+    {
+     "k": "item",
+     "sub": "研究显示AI审稿意见对论文附录存在系统性偏见。",
+     "t": "[HF精选] AI审稿对附录存在偏见（AI Reviews Are Biased Towards the Appendix）",
+     "url": "https://arxiv.org/abs/2611.17811"
+    },
+    {
+     "k": "item",
+     "sub": "展望智能体机器人技术开启机器人系统的新时代。",
+     "t": "[HF精选] 展望智能体机器人：机器人系统的新时代（Envisioning Agentic Robotics: A New Era of Robotic Systems）",
+     "url": "https://arxiv.org/abs/2611.18359"
+    },
+    {
+     "k": "item",
+     "sub": "发现分子相互作用基础模型中出现涌现的生物学能力。",
+     "t": "[HF精选] 分子相互作用基础模型中涌现的生物学能力（Emergent Biological Capabilities in a Foundation Model for Molecular Interactions）",
+     "url": "https://arxiv.org/abs/2611.14504"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "首尔AI日活动聚集韩国产业领袖、初创企业和开发者。",
+     "t": "[NVIDIA] 首尔AI日汇聚韩国产业领袖、初创企业与开发者社区（AI Day Seoul Brings Together Korea’s Industry Leaders, Startups and Developer Communities）",
+     "url": "https://blogs.nvidia.com/blog/ai-day-seoul-wrapup/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "讨论如何维持美国和盟友在半导体设备领域的领先地位。",
+     "t": "[哈德逊研究所] 杠杆工具：维护美国及盟友在半导体设备领域的领导地位（Tools of Leverage: Preserving US and Allied Leadership in Semiconductor Equipment）",
+     "url": "https://www.hudson.org/technology/tools-leverage-preserving-us-allied-leadership-semiconductor-equipment-jason-hsu"
+    },
+    {
+     "k": "h",
+     "t": "工作论文 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨最后一公里配送如何影响援助物资送达的效率与未来模式。",
+     "t": "[NBER] 最后一公里配送与援助的未来（Last-Mile Delivery and the Future of Aid -- by Erika Deserranno, Andrea Guariso, Nancy Qian）",
+     "url": "https://www.nber.org/papers/w36012#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "分析临时高技能移民项目对本地劳动力市场的影响。",
+     "t": "[NBER] 临时高技能移民项目的劳动力市场影响（The Labor Market Impact of Temporary High-Skill Immigration Programs -- by George J. Borjas）",
+     "url": "https://www.nber.org/papers/w36014#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "通过本科生小组调查考察AI在高等教育中的影响。",
+     "t": "[NBER] AI在高等教育中的影响：本科生小组调查（Impacts of AI in Higher Education: A Panel Survey of Undergraduates -- by Bruce Sacerdote, Mason Parris-Bacon）",
+     "url": "https://www.nber.org/papers/w36021#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "梳理支撑AI算力发展的金融网络与信贷关系。",
+     "t": "[NBER] 信贷之云：勾勒AI算力背后的金融网络（Clouds of Credit: Mapping the Financial Web Behind AI Compute -- by Stijn Van Nieuwerburgh, Zijin Su）",
+     "url": "https://www.nber.org/papers/w36032#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "基于关联行政数据研究孕前医疗补助对母婴健康的作用。",
+     "t": "[NBER] 孕前医疗补助与母婴健康：来自关联行政数据的证据（Preconception Medicaid and Maternal and Infant Health: Evidence from Linked Administrative Data -- by Genna Campain, Sarah Miller, Petra Persson, Maya Rossin-Slater, Laura Wherry, Katlyn N. King）",
+     "url": "https://www.nber.org/papers/w36033#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "探讨AI经济增长能否扩展到发展中国家。",
+     "t": "[NBER] AI增长能否惠及发展中国家？（Will AI Growth Reach the Developing World? -- by Daniel Björkegren, David Lagakos, Mitchell VanVuren）",
+     "url": "https://www.nber.org/papers/w36035#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "用风险投资和私募股权证据分析资本流向穷国的机制。",
+     "t": "[NBER] 资本如何流向贫穷国家？来自风险投资与私募股权的证据（How Does Capital Flow To Poor Countries? Evidence from Venture Capital and Private Equity -- by Emanuele Colonnelli, Marcio Cruz, Josh Lerner, Mariana Pereira-Lopez, Yuanchang Wei）",
+     "url": "https://www.nber.org/papers/w36036#fromrss"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "研究心理开放性与数字平台早期扩散在区域创新采纳中的作用。",
+     "t": "[Research Policy] 跨区域创新采纳：心理开放性与数字平台的早期扩散（Innovation adoption across regions: psychological openness and the early diffusion of digital platforms）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105610"
+    },
+    {
+     "k": "item",
+     "sub": "考察外部合作如何影响区域知识空间中的本地知识分化。",
+     "t": "[Research Policy] 外部合作与区域知识空间中的本地知识分化（External collaboration and local knowledge divergence in regional knowledge spaces） 📰 每日简报 2026-11-16（53 条新）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105641"
+    },
+    {
+     "k": "h",
+     "t": "重磅报告 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "认为美国对AI的悲观态度或使中国取得领先。",
+     "t": "[哈德逊研究所] 美国的AI悲观情绪可能让中国领先（America’s AI Pessimism Risks Handing China the Lead）",
+     "url": "https://www.hudson.org/technology/americas-ai-pessimism-risks-handing-china-lead-paul-sracic"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "拼图展示好奇号火星车钻出的49个钻孔。",
+     "t": "[NASA] 展示NASA好奇号火星车49个钻孔的拼图（A Collage Showing 49 Drill Holes Made by NASA’s Curiosity Mars Rover）",
+     "url": "https://science.nasa.gov/photojournal/a-collage-showing-49-drill-holes-made-by-nasas-curiosity-mars-rover/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA连续第16次获无保留财务审计意见。",
+     "t": "[NASA] NASA连续第16次获得“干净”财务审计意见（NASA Receives 16th Consecutive ‘Clean’ Financial Audit Opinion）",
+     "url": "https://www.nasa.gov/news-release/nasa-receives-16th-consecutive-clean-financial-audit-opinion/"
+    },
+    {
+     "k": "item",
+     "sub": "展示Sentinel-6B卫星绕地球运行的画面。",
+     "t": "[NASA] Sentinel-6B在地球轨道运行（Sentinel-6B in Orbit Around Earth）",
+     "url": "https://science.nasa.gov/photojournal/sentinel-6b-in-orbit-around-earth/"
+    },
+    {
+     "k": "item",
+     "sub": "展示雷鸟飞行表演队编队飞行。",
+     "t": "[NASA] 编队飞行的雷鸟（Thunderbirds in Formation）",
+     "url": "https://www.nasa.gov/image-article/thunderbirds-in-formation/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA欢迎由承包商转为公务员的Jim Mirandy。",
+     "t": "[NASA] 从承包商到公务员：NASA欢迎Jim Mirandy（Contractor to Civil Servant: NASA Welcomes Jim Mirandy）",
+     "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-jim-mirandy/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "用双人提问游戏剖析大语言模型的构思过程。",
+     "t": "[HF精选] 再搜索：通过双人提问游戏剖析大模型构思（Re-Search: Dissecting LLM Ideation Through a Two-Player Questioning Game）",
+     "url": "https://arxiv.org/abs/2611.14487"
+    },
+    {
+     "k": "item",
+     "sub": "介绍用于机器人学习的多材料物理引擎Alloy。",
+     "t": "[HF精选] Alloy：面向机器人学习的多材料物理引擎（Alloy: A Multi-Material Physics Engine for Robot Learning）",
+     "url": "https://arxiv.org/abs/2611.16312"
+    },
+    {
+     "k": "item",
+     "sub": "构建基准检验水下图像质量指标与人类感知的一致性。",
+     "t": "[HF精选] 水下图像质量指标与人类感知一致吗？基于人类选择、简单编辑与生成漂移的基准（Do Underwater Image Quality Metrics Agree with Human Perception? A Benchmark with Human Choices, Simple Edits and Generative Drift）",
+     "url": "https://arxiv.org/abs/2611.18429"
+    },
+    {
+     "k": "item",
+     "sub": "探讨自主AI智能体自生成更新的证据治理式采用。",
+     "t": "[HF精选] 自主AI智能体中自生成更新的证据治理式采用（Evidence-Governed Adoption of Self-Generated Updates in Autonomous AI Agents）",
+     "url": "https://arxiv.org/abs/2611.16378"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (19)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨如何让科学家更广泛地使用人工智能。",
+     "t": "[OpenAI] 扩大科学家对AI的使用渠道（Broadening access to AI for scientists）",
+     "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers"
+    },
+    {
+     "k": "item",
+     "sub": "推出新工具与支持以打击网络儿童性虐待。",
+     "t": "[OpenAI] 以新工具和支持加强打击网络儿童性虐待（Strengthening the fight against online child sexual abuse with new tools and support）",
+     "url": "https://openai.com/index/strengthening-online-child-safety"
+    },
+    {
+     "k": "item",
+     "sub": "介绍科学家在实际工作中使用ChatGPT的方式。",
+     "t": "[OpenAI] 前沿科学：科学家如何使用ChatGPT（Science at the Frontier: How scientists use ChatGPT）",
+     "url": "https://openai.com/index/science-at-the-frontier"
+    },
+    {
+     "k": "item",
+     "sub": "LVMH媒体部门与OpenAI宣布战略合作。",
+     "t": "[OpenAI] LVMH媒体部门宣布与OpenAI建立战略合作（LVMH’s Media Division announces strategic partnership with OpenAI）",
+     "url": "https://openai.com/index/lvmh-media-division-partnership"
+    },
+    {
+     "k": "item",
+     "sub": "介绍第一阶段嵌入式评估的相关情况。",
+     "t": "[OpenAI] 我们的第一阶段嵌入式评估（Our first phase of embedded assessments）",
+     "url": "https://openai.com/index/our-first-phase-of-embedded-assessments"
+    },
+    {
+     "k": "item",
+     "sub": "推进面向医疗团队的计算机使用智能体。",
+     "t": "[OpenAI] 为医疗团队推进计算机使用智能体（Advancing computer-use agents for healthcare teams）",
+     "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams"
+    },
+    {
+     "k": "item",
+     "sub": "介绍ChatGPT for Healthcare推动医疗护理的新方式。",
+     "t": "[OpenAI] 用ChatGPT for Healthcare推进护理的更多方式（More ways to move care forward with ChatGPT for Healthcare）",
+     "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare"
+    },
+    {
+     "k": "item",
+     "sub": "国王信托与OpenAI启动百万英镑合作项目。",
+     "t": "[OpenAI] 国王信托与OpenAI启动100万英镑合作（The King’s Trust and OpenAI launch £1m partnership）",
+     "url": "https://openai.com/index/the-kings-trust-and-openai"
+    },
+    {
+     "k": "item",
+     "sub": "Holiday Extras的dots系统主动提前开展工作。",
+     "t": "[OpenAI] 在Holiday Extras，dots在无人要求前就开始工作（At Holiday Extras, dots get to work before anyone asks）",
+     "url": "https://openai.com/business/customer-stories/holiday-extras-dots"
+    },
+    {
+     "k": "item",
+     "sub": "Ask Maps推出新功能帮助假日出行规划。",
+     "t": "[GoogleAI] Ask Maps新功能助力假日出行与准备（New Ask Maps features to help with holiday travel and prep）",
+     "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/"
+    },
+    {
+     "k": "item",
+     "sub": "DGX Spark开发者套件可将书桌变为超算实验室。",
+     "t": "[NVIDIA] NVIDIA DGX Spark开发者套件把书桌变成超算实验室（NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab）",
+     "url": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨先进AI基础设施供应链如何推动未来创新。",
+     "t": "[NVIDIA] 全球最先进AI基础设施供应链如何创造未来（How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future）",
+     "url": "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/"
+    },
+    {
+     "k": "item",
+     "sub": "Lambda用NVIDIA光子技术增强AI工厂韧性与效率。",
+     "t": "[NVIDIA] Lambda借助NVIDIA光子技术提升AI工厂韧性与效率（Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics）",
+     "url": "https://blogs.nvidia.com/blog/lambda-photonics/"
+    },
+    {
+     "k": "item",
+     "sub": "NVIDIA扩展Slurm，把量子计算融入超算。",
+     "t": "[NVIDIA] NVIDIA扩展Slurm将量子计算引入超级计算（NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing）",
+     "url": "https://blogs.nvidia.com/blog/slurm-quantum-computing-supercomputing/"
+    },
+    {
+     "k": "item",
+     "sub": "Vera Rubin首发领先，NVIDIA在MLPerf多项测试中领先。",
+     "t": "[NVIDIA] Vera Rubin首秀领先，NVIDIA横扫MLPerf训练与端点测试（NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance）",
+     "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/"
+    },
+    {
+     "k": "item",
+     "sub": "CUDA-X库为智能体加速科学发现提供工具。",
+     "t": "[NVIDIA] NVIDIA CUDA-X库为智能体提供加速科学发现的工具（NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery）",
+     "url": "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/"
+    },
+    {
+     "k": "item",
+     "sub": "回顾CUDA二十年来对科学计算的变革。",
+     "t": "[NVIDIA] CUDA二十年：该平台如何改变科学计算（CUDA at 20: How the Platform Transformed Scientific Computing）",
+     "url": "https://blogs.nvidia.com/blog/20-years-cuda/"
+    },
+    {
+     "k": "item",
+     "sub": "NVIDIA推出Rubin HPC新GPU，加速科学与工程智能体。",
+     "t": "[NVIDIA] NVIDIA发布Rubin HPC——加速科学、工程与分析智能体的新GPU（NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics）",
+     "url": "https://blogs.nvidia.com/blog/rubin-hpc/"
+    },
+    {
+     "k": "item",
+     "sub": "TokenEconomizer通过经验学习提升AI编程智能体效率。",
+     "t": "[微软研究院] TokenEconomizer：从经验中学习让AI编程智能体更高效（TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient）",
+     "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (17)"
+    },
+    {
+     "k": "item",
+     "sub": "中国贸易顺差在10个月内突破1万亿美元。",
+     "t": "[ITIF] 每周事实：中国贸易顺差仅用10个月突破1万亿美元（Fact of the Week: China’s Trade Surplus Surpasses $1 Trillion in Just 10 Months）",
+     "url": "https://itif.org/publications/2026/11/16/chinas-trade-surplus-surpasses-1-trillion-just-10-months/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍通过捐赠股票和DAF等方式支持数字权利。",
+     "t": "[EFF] 捐赠股权支持数字权利：股票、DAF与捐赠（Donate Equity to Support Digital Rights: Stocks, DAFs, and Giving）",
+     "url": "https://www.eff.org/deeplinks/2026/11/how-donate-equity-support-digital-rights-stocks-dafs-and-charity"
+    },
+    {
+     "k": "item",
+     "sub": "亚马逊Ring推出室内监控无人机，被指侵犯隐私。",
+     "t": "[EFF] 亚马逊Ring新款室内监控无人机与隐私不相容（Amazon Ring’s New Indoor Surveillance Drone Is Not Compatible with Privacy）",
+     "url": "https://www.eff.org/deeplinks/2026/11/amazon-rings-new-indoor-surveillance-drone-not-compatible-privacy"
+    },
+    {
+     "k": "item",
+     "sub": "介绍领先者对人工智能的采用计划。",
+     "t": "[英国DSIT] AI冠军们的AI采用计划（AI Champions’ AI Adoption Plans）",
+     "url": "https://www.gov.uk/government/publications/ai-champions-ai-adoption-plans"
+    },
+    {
+     "k": "item",
+     "sub": "Equinix CEO谈如何应对AI基础设施错配问题。",
+     "t": "[麦肯锡] 应对AI基础设施错配：Equinix CEO Adaire Fox-Martin（Navigating the AI infrastructure mismatch: Equinix CEO Adaire Fox-Martin）",
+     "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/navigating-the-ai-infrastructure-mismatch-equinix-ceo-adaire-fox-martin"
+    },
+    {
+     "k": "item",
+     "sub": "探讨用智能体AI重塑亚洲保险业务运营。",
+     "t": "[麦肯锡] 亚洲AI：以智能体AI重塑保险运营（AI in Asia: Reimagining insurance operations through agentic AI）",
+     "url": "https://www.mckinsey.com/capabilities/operations/our-insights/ai-in-asia-reimagining-insurance-operations-through-agentic-ai"
+    },
+    {
+     "k": "item",
+     "sub": "总结通用人工智能“次日”系列推演的事后洞察。",
+     "t": "[RAND研究报告] 无限潜能——两种情景下经济与社会影响洞察：通用人工智能“次日”系列推演事后报告（Infinite Potential—Insights on Economic and Societal Impacts Across Two Scenarios: After-Action Report from a Series of Day After Artificial General Intelligence Games）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4767-4.html"
+    },
+    {
+     "k": "item",
+     "sub": "提出振兴美韩同盟的新威慑框架。",
+     "t": "[RAND研究报告] 振兴美韩同盟：新的威慑框架（Revitalizing the U.S.-ROK Alliance: A New Deterrence Framework）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA3038-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "研究洛杉矶安全停车项目应对车辆无家可归问题。",
+     "t": "[RAND研究报告] 应对车辆无家可归问题：洛杉矶安全停车研究（Addressing Vehicular Homelessness: A Study of Safe Parking LA）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4731-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "追踪人工智能对劳动力市场的实时影响。",
+     "t": "[斯坦福HAI] 追踪AI对劳动力市场的实时影响（Tracking AI’s Real-Time Footprint On The Labor Market）",
+     "url": "https://hai.stanford.edu/news/tracking-ais-real-time-footprint-on-the-labor-market"
+    },
+    {
+     "k": "item",
+     "sub": "更新协调漏洞披露政策的相关时间安排。",
+     "t": "[Anthropic研究] 更新我们的协调漏洞披露政策时间表（Updating our coordinated vulnerability disclosure policy timelines）",
+     "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
+    },
+    {
+     "k": "item",
+     "sub": "强调数据具有物理属性，安全防护须同步。",
+     "t": "[CSIS] 数据是物理的；其安全也必须是（Data Is Physical; Its Security Must Be, Too）",
+     "url": "https://www.csis.org/analysis/data-physical-its-security-must-be-too"
+    },
+    {
+     "k": "item",
+     "sub": "分析AI智能体攻击对印度网络安全的影响。",
+     "t": "[CSIS] AI智能体攻击对印度网络空间意味着什么（What AI Agent Attacks Mean for India’s Cyberspace）",
+     "url": "https://www.csis.org/analysis/what-ai-agent-attacks-mean-indias-cyberspace"
+    },
+    {
+     "k": "item",
+     "sub": "解读中期选举结果对清洁能源和气候政策的影响。",
+     "t": "[CSIS] 中期选举结果对清洁能源与气候意味着什么？（What Do the Results of the Midterm Elections Mean for Clean Energy and Climate?）",
+     "url": "https://www.csis.org/analysis/what-do-results-midterm-elections-mean-clean-energy-and-climate"
+    },
+    {
+     "k": "item",
+     "sub": "探讨解放军在“和平病”下是否具备战斗准备。",
+     "t": "[CSIS] 和平病：解放军是否做好战斗准备？（Peace Disease: Is the PLA Battle Ready?）",
+     "url": "https://www.csis.org/analysis/peace-disease-pla-battle-ready"
+    },
+    {
+     "k": "item",
+     "sub": "关注日本即将发布的国家安全与防卫战略。",
+     "t": "[布鲁金斯] 日本即将出台的国家安全与防卫战略：值得关注（Japan’s forthcoming national security and defense strategies: Watch this space）",
+     "url": "https://www.brookings.edu/articles/japans-forthcoming-national-security-and-defense-strategies-watch-this-space/"
+    },
+    {
+     "k": "item",
+     "sub": "提出帮助新任州长提振州经济的五项举措。",
+     "t": "[布鲁金斯] 帮助新州长启动州经济的五项举措（Five plays to help new governors jump-start their state economies）",
+     "url": "https://www.brookings.edu/articles/five-plays-to-help-new-governors-jump-start-their-state-economies/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "介绍Fable 5.2这一强力新工具。",
+     "t": "[Zvi] Fable 5.2是新的“火箭筒”（Fable 5.2 is the New Bazooka）",
+     "url": "https://thezvi.wordpress.com/2026/11/16/fable-5-2-is-the-new-bazooka/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "提出信息生产中人与AI互补的概念框架。",
+     "t": "[Economics of Innovation and New Technology] 语言与信息：信息生产中人与AI互补的概念框架（Language and information: a conceptual framework of human–AI complementarity in information production）",
+     "url": "https://doi.org/10.1080/10438599.2026.2764930"
+    },
+    {
+     "k": "item",
+     "sub": "从能力—动机—机会视角研究开放政府数据对企业数字创新的促进。",
+     "t": "[The Journal of Technology Transfer] 开放政府数据如何促进企业数字创新？能力—动机—机会视角（How does open government data promote firm digital innovation? An ability-motivation-opportunity perspective）",
+     "url": "https://doi.org/10.1007/s10961-026-10413-z"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨数据科学家与领域专家互动中的AI认知冲突与知识转化。",
+     "t": "[Organization Science] 当数据科学家遇上领域专家：人工智能、认知冲突与知识转化（When Data Scientists Meet Domain Experts: Artificial Intelligence, Epistemic Conflict, and Knowledge Transformation）",
+     "url": "https://doi.org/10.1287/orsc.2023.17369"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "用多维引文内容分析比较JCR压制期刊与对照期刊的自引模式。",
+     "t": "[Journal of Informetrics] JCR压制期刊与对照期刊中期刊自引的情境模式：多维引文内容分析（Contextual patterns of journal self-citation in JCR-suppressed and comparator journals: a multi-dimensional citation content analysis）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101876"
+    },
+    {
+     "k": "item",
+     "sub": "研究空间技能训练中脑活动与心理表象的关系。",
+     "t": "[Proceedings of the National Academy of Sciences] 人类空间技能训练：以脑活动窥见心灵之眼（Training of human spatial skills: Brain activity as a window to the mind’s eye）",
+     "url": "https://doi.org/10.1073/pnas.2634315123"
+    },
+    {
+     "k": "item",
+     "sub": "分析中国煤与可再生能源并重的转型战略及风险。",
+     "t": "[Proceedings of the National Academy of Sciences] 中国兼顾煤炭与可再生能源的能源转型战略：经济风险与全球影响（China’s energy transition strategy favoring both coal and renewables: Economic risks and global implications）",
+     "url": "https://doi.org/10.1073/pnas.2531538123"
+    }
+   ],
+   "date": "2026-11-16",
+   "id": "产业动态/2026-11-16",
+   "title": "📰 每日简报 2026-11-16",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-11-16（周度综述 · 覆盖：2026-11-09 ~ 11-16）"
+    },
+    {
+     "k": "p",
+     "t": "临近：美国 NCSES《研究生与博士后》（Fall 2025）11/18、《高校 R&D 支出》（HERD，FY2025）11/24 接续发布；日本令和 8 年度补正预算案预计 11 月下旬内阁决定；德国联邦 2027 预算 11 月底议会表决；美国现行延续决议 12/11 到期、FY2027 科学拨款仍无定案。"
+    },
+    {
+     "k": "p",
+     "t": "科技财政与预算：\n1. 日本/内阁官房行政改革推进事务局《秋の年次公開検証（秋のレビュー）：先端技术四基金受审，经济安保 820 亿日元、生物制造 626 亿日元未交付，国库返纳被提上论点》/ 2026-11-12、13 举行（11/14 报道）/ 经济安全保障重要技术育成基金（文科省分，JST 持 2500 亿日元）截至 2025 年度仅交付决定 1663 亿日元，820 亿日元（约合 35 亿元人民币）交付先未定且从未国库纳付；生物制造革命推进基金（经产省，NEDO 持 3000 亿日元）626 亿日元（约合 27 亿元）五年未定交付先；两基金合计滞留 1446 亿日元（约合 62 亿元）。经产省已示\"采择结束后返纳为原则\"，文科省分尚无纳付实绩；有识者取りまとめ尚未公布。/ 点评：日本\"补正预算式\"科技基金执行慢于编成的问题显性化，与 7 月基金规则改革（3 年规则、阶段门必置、收益纳付原则化）联动，令和 9 年度预算编成中将定国库返纳的期间与额度；基金存量资金盘活与执行效率是科技财政研究线的直接样本。/ 链接：https://jpjj.jp/articles/autumn-review-2026-fund-idle-money"
+    },
+    {
+     "k": "p",
+     "t": "本周综述备查（均已在本周日更推送，不重复编号）：OECD《网络安全创新前沿测度》报告（11/9）；美国 EIA《短期能源展望》11 月版（11/10，数据中心驱动用电连续创纪录）；Eurostat《2025 年欧盟女性科学家与工程师占 41%》（11/10）；EIC《2026 Pathfinder Challenges 申请量创纪录》（11/10）；UNESCO UIS《2026 年 11 月数据发布》SDG 9.5 口径年度刷新（11/12）；美国参议院拨款委员会《FY2027 拨款法案草案五案》（11/12，NSF 88.3 亿美元 +0.9%、NASA 248.7 亿 +2%、DOE 科学办公室 85.2 亿 +1%，对照众院 NSF -20% 提案）；OECD《关键生物技术与纳米技术指标（KBI/KNI）年度更新》（11 月，新增生物技术出版物指标）。"
+    },
+    {
+     "k": "p",
+     "t": "窗口内其余各源无新发布：WIPO 0 条；美国 NSF（下一例行发布 11/18）；中国（10/16 经费公报已收，窗口内无新）；联合国、欧盟及科技财政其余维度（英国 10/28 预算案、韩国 39.5 万亿韩元 R&D 预算案 11/2 提交均属上期）无确凿新条目。今日新收 1 条（其余本周内已在日更推送，见上备查）。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-11-16）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-11-16",
+   "id": "统计雷达/2026-11-16_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-11-16（周度综述 · 覆盖：2026-11-09 ~ 11-16）",
+   "type": "统计雷达"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "ITIF发布19份报告文集：不转型美国将输掉对华技术经济战争"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年11月16日，美国信息技术与创新基金会（ITIF，对华鹰派倡导型智库）发布由其创始人罗伯特·阿特金森（Robert D. Atkinson）领衔团队编撰的《国家经济实力产业系列文集》（National Economic Power Industry Series Anthology），汇总该机构历时18个月完成的19份政策报告。报告认为，中国正以国家力量系统性推进对先进贸易部门产业的长期占领，这是一场旨在使美国与西方居于从属地位的技术经济贸易战（系报告用语）；若美国不从根本上改造技术产业经济体制，将沦为中国的技术经济附庸。为此，报告向美国政策界提出近200条政策倡议，重点强调要以国家实力产业战略取代现行经济政策框架，每年投入千亿美元量级战略投资，实施产业分类施策与盟国协同。本文梳理文集核心观点，并从产业政策叙事、政策清单跟踪、反制联动预案几个方面对我国科技产业竞争研判提供借鉴。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）文集是ITIF涉华产业研究的集大成，19份报告按总览、产业对标、动员建议三层展开，构成对华技术经济竞争的政策总装。文集收录2025年11月至2026年11月发布的19份报告，其中首份总览报告界定国家经济实力产业概念，第二组9份报告开展中美在国家经济实力产业表现的定量与定性对标，第三组9份动员报告提出近200条政策建议；发布次日ITIF即在华盛顿举行国家经济实力大会（National Economic Power Conference），使文集直接进入政策游说议程。"
+    },
+    {
+     "k": "p",
+     "t": "（二）报告将中美竞争定性为技术经济贸易战，并系统描述中国产业政策的六步行动剧本。报告称中国各行业均遵循同一剧本：以市场准入吸引外资、借合资要求等手段强制技术转让、支持本国企业仿制吸收、待国内企业成熟后挤压外资、给予巨额补贴（报告估算至少占中国GDP的1.73%、年逾4000亿美元）、再借一带一路投资超过1万亿美元支持企业出海抢占全球份额；报告据此判定中国对先进产业的行动系有组织的长期战役，而非正常市场竞争。"
+    },
+    {
+     "k": "p",
+     "t": "（三）报告逐一否定美国对华政策的三大既有阵营，并指两大现行政策框架与竞争现实错配。报告批评接触派忽视中国掠夺性行为、等待派迷信中国见顶论、创新派幻想凭人工智能与量子等新兴领域单点制胜；同时判定消费者福利经济学把土豆片与电脑芯片等量齐观、新新政进步主义以社会议程挤压战略产业，两类框架都无法回答市场为何要自发保留半导体、航空航天等国家实力产业。"
+    },
+    {
+     "k": "p",
+     "t": "（四）报告开出国家实力产业战略处方，并承认转型代价不菲。其要点包括：对产业按战略重要性分类施策，限制不公平贸易的中国商品进入盟国市场，以税收激励和直接支出形式每年新增约1000亿美元公共与私人战略投资并至少持续十年，与盟友统一应对，建设政府的产业战略能力；报告提出以美国在国家实力产业全球产出中的份额、美国生产在盟国中的占比等指标衡量胜负，并明言代价是部分消费品价格上涨、财政支出增加与部分资本回报下降。"
+    },
+    {
+     "k": "p",
+     "t": "（五）报告判断转型障碍主要在内部，时间窗口正在收窄。报告认为美国企业界深陷短期主义、劳资博弈、两党各自反对政企协同、政府缺乏产业战略人才，均构成转型阻力；并警告先进产业能力一旦流失极难重建，若不变革，美国将接受受控衰落、退居二等国家地位，且不存在第三条出路。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）美国对华科技竞争动员进入战略总装阶段，成套议程已具备可操作文本。文集叠加11月17日大会，标志美方动员从零散政策建议升级为覆盖体制、产业、金融、教育、研究、贸易、监管的转型议程，并嵌入中期选举后的政策窗口；宜将该文集作为研判美国对华科技政策长期走向的纲领性文本，重点跟踪其向国会立法与行政指令转化的进度。"
+    },
+    {
+     "k": "p",
+     "t": "（二）近200条建议构成可追踪的政策菜单，与现行政策高度同构，增量在于清单化与协同化。建议建立对文集的条目化跟踪台账，对照出口管制、芯片投资、盟国协同、研发与人才政策的最新动向逐一核查采纳情况，特别关注其关于投资审查、市场准入、关键矿产反制的联动扩围主张。"
+    },
+    {
+     "k": "p",
+     "t": "（三）报告大量引用党的二十大文件与领导人论述支撑竞争定性，对华叙事意识形态化进一步升级。报告以党内文件与领导人讲话论证所谓制度对决，意在动员精英层共识；我方宜以数据与案例澄清中国产业政策的开放属性与市场机制作用，防止科技产业竞争被引向制度对抗轨道，并做好话语层面的长期应对准备。"
+    },
+    {
+     "k": "p",
+     "t": "（四）报告自认美国最大短板是政治意愿与政府能力，其转型主张落地存疑，但局部议题仍可能快速行动。美方动员的高内部成本为我方争取了时间，但其在盟国协同、标准规则、采购限制等局部议题上仍具行动力；我方应保持战略定力，发挥制度动员效率优势，同时持续提升产业政策的制度化与可评估水平。"
+    },
+    {
+     "k": "p",
+     "t": "来源：https://itif.org/publications/2026/11/16/national-economic-power-industry-series-anthology/（ITIF官网，2026年11月16日发布；文集全文下载：https://www2.itif.org/2026-power-industry-anthology.pdf）"
+    }
+   ],
+   "date": "2026-11-16",
+   "id": "观察与思考/2026-11-16_Hermes_deepseek-v4-pro_ITIF发布19份报告文集不转型美国将输掉对华技术经济战争",
+   "title": "ITIF发布19份报告文集：不转型美国将输掉对华技术经济战争",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "哈德逊报告：中国半导体设备正以逐工序替代侵蚀美盟优势"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年11月11日，美国哈德逊研究所（Hudson Institute，保守派对华鹰派智库）发布由高级研究员杰森·许（Jason Hsu）、赫贝托·利马斯（Heberto Limas）、克里斯·戈林（Chris Gorin）主笔的研究报告《杠杆工具：保住美国与盟国在半导体设备领域的领导地位》（Tools of Leverage）。报告认为，出口管制迄今保住了美盟在半导体设备上的领先与算力代差，但中国设备商正沿成熟制程逐道工序取得资质、实施渐进替代，近期最大风险不是中国的跨越式突破，而是美盟设备商在中国本土与第三国市场被持续置换。为此，报告向美国政策界提出六项建议，重点强调要与荷兰、日本统一管制清单与许可规则，并纠正加征关税、挤压外籍工程师等自伤性政策。本文梳理报告核心观点，并从管制效力评估、国产设备替代节奏、反制预案设计几个方面对我国相关战略研判提供借鉴。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）半导体设备是美盟对华竞争的关键杠杆，EUV禁运被报告判定为出口管制最明确的成果。报告指设备行业高度集中于美国、日本与荷兰，另有香港、新加坡的小集群，ASML在EUV领域近乎垄断，应用材料、泛林、东京电子构成寡头，KLA独占检测计量市场过半份额，配方锁定与装机服务模式构成进入壁垒；中国迄今未获得EUV设备，报告据此判断中国短期内难以建成具有经济竞争力的7纳米以下产线。"
+    },
+    {
+     "k": "p",
+     "t": "（二）近期风险不在中国跨越式突破，而在逐工序渐进替代。报告认为中国设备商已在清洗、电镀、化学机械抛光、沉积、热处理、部分刻蚀与低端测试形成商用能力，华为、中芯与新凯来构成的互补能力栈系报告所称对美盟技术栈的真实组织威胁；报告援引人工智能未来项目（AI Futures Project）与美国人工智能政策与战略研究所（IAPS）2026年预测称，中国浸没式深紫外光刻机量产要到2032至2038年、EUV要到2038至2044年。"
+    },
+    {
+     "k": "p",
+     "t": "（三）出口管制保住了算力代差，但也把稳定需求推给了中国设备商。报告指中国头部人工智能实验室仍依赖美国芯片训练，如月之暗面Kimi K3部分依赖2万块英伟达Blackwell芯片、深度求索最新模型使用内蒙古Blackwell集群；同时中国半导体设备采购额2024年、2025年连续两年接近500亿美元，新产能须配置至少50%国产设备的政策使北方华创、中微公司在部分刻蚀环节替代泛林与东京电子；报告称累计约1.33万亿元投入后中国设备自给率仍仅约23%，官方正推动行业整合并确立11家国家队企业。"
+    },
+    {
+     "k": "p",
+     "t": "（四）美国自身的政策内耗是设备产业扩张的最大掣肘。报告列举三类问题：2026年8月签署的多晶硅15%从价关税推高回流成本，美光纽约州与SK海力士印第安纳州项目的环保诉讼暴露地方否决权，人才管线中约58%的净新增岗位面临无人填补、每年约1.6万名在美培养的硕博工程师离境；报告还指ASML最近一个季度87%的收入来自台湾、韩国与中国三个市场，客户需求重心在亚洲。"
+    },
+    {
+     "k": "p",
+     "t": "（五）报告开出六项建议，核心是买时间更要跑赢时间。报告主张把政策重心从延缓中国转向加速美盟自身技术进步，与荷兰、日本建立统一管制清单与共享许可，把供应链测绘下沉到设备部件层级并扶持单一故障点备份产能，将现场服务工程师视为战略人力资本并设立专用签证，对设备与备件给予与投资挂钩的常设关税豁免，在检测计量测试领域加大研发与芯片法案后续投入以拉大领先优势。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）美方对出口管制效力的自我评估趋于务实，管制政策重心正从封锁对手转向修复自身。报告以买时间而非买胜利定性管制，并公开承认管制推高了中国设备商的资质机会；我方在研判管制走向时应同步关注其联盟协调升级与内部自伤的消长，利用其政策内耗窗口加快关键环节攻关，同时防止其以统一清单、服务限制等方式收窄合规空间。"
+    },
+    {
+     "k": "p",
+     "t": "（二）报告对中国设备产业画像与国产化进程的判断大体客观，需重视其对第三国市场的预判。报告明确中国设备商已开始走向海外市场，美盟后续打压可能从中国本土延伸到第三国；我方宜加快国产设备企业的海外合规能力、现场服务与供应链体系建设，提前布局资质认证与售后网络，对冲可能的联合限制。"
+    },
+    {
+     "k": "p",
+     "t": "（三）报告将稀土与关键矿产列为美日荷反制的脆弱环节并建议提前预案，反制与防反制正在双向绑定。美方在推进设备管制升级时同步评估对华矿物依赖，说明其决策成本约束真实存在；我方在反制工具箱设计中可保持设备、材料、矿产多链条联动，放大其联盟协调难度。"
+    },
+    {
+     "k": "p",
+     "t": "（四）报告对美盟内部摩擦的披露显示联盟协调成本高企，分化空间客观存在。报告披露荷兰官员对MATCH法案表达异议、外国直接产品规则的域外适用引发盟友不满，以及对华销售H200并收取25%费用与管制逻辑自相矛盾；我方可通过强调规则一致性与市场确定性争取中立设备商与零部件企业，同时关注对华服务限制若落地将加速国内维保体系建设的窗口效应。"
+    },
+    {
+     "k": "p",
+     "t": "来源：https://www.hudson.org/technology/tools-leverage-preserving-us-allied-leadership-semiconductor-equipment-jason-hsu（哈德逊研究所官网，2026年11月11日发布；报告PDF：https://s3.us-east-1.amazonaws.com/media.hudson.org/Tools+of+Leverage+-+Preserving+US+and+Allied+Leadership+in+Semiconductor+Equipment+-+Jason+Hsu+-+Chris+Gorin+-+Heberto+Limas-Villers.pdf）"
+    }
+   ],
+   "date": "2026-11-16",
+   "id": "观察与思考/2026-11-16_Hermes_deepseek-v4-pro_哈德逊报告中国半导体设备正以逐工序替代侵蚀美盟优势",
+   "title": "哈德逊报告：中国半导体设备正以逐工序替代侵蚀美盟优势",
+   "type": "观察与思考"
+  }
+ ]
+}

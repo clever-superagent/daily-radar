@@ -1,0 +1,788 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "美国政府·机构 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "人员削减与规划缺失或危及该机构研究工作。",
+     "t": "[GAO] 教育科学研究所：人员削减与规划缺失或危及研究、评估与统计（Institute of Education Sciences: Staff Reductions and Lack of Planning May Put Research, Evaluation, and Statistics At Risk）",
+     "url": "https://www.gao.gov/products/gao-27-109041"
+    },
+    {
+     "k": "item",
+     "sub": "NASA发布基础模型用于支持医学研究。",
+     "t": "[NASA] NASA推出基础模型以支持医学研究（NASA Launches Foundation Model to Support Medical Research）",
+     "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA发布2026年12月观星指南。",
+     "t": "[NASA] 本月看点：NASA 2026年12月观星提示（What’s Up: December 2026 Skywatching Tips from NASA）",
+     "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
+    },
+    {
+     "k": "item",
+     "sub": "哈勃望远镜拍摄到壮观的星海景象。",
+     "t": "[NASA] 哈勃望远镜捕捉星海（Hubble Spots Sea of Stars）",
+     "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/"
+    },
+    {
+     "k": "item",
+     "sub": "天文每日一图展示撞击后的小行星双星系统。",
+     "t": "[NASA] APOD：2026年12月1日——撞击后的双生小行星迪迪莫斯与迪莫弗斯（APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/"
+    },
+    {
+     "k": "item",
+     "sub": "东北风暴在大西洋水域掀起波澜。",
+     "t": "[NASA] 东北风暴搅动大西洋水域（Nor’easter Churns Atlantic Waters）",
+     "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "提出在实时开放世界评测长时程视觉智能体的基准。",
+     "t": "[HF精选] LiveCraft：在实时开放世界中基准测试长时程视觉智能体（LiveCraft: Benchmarking Long-Horizon Visual Agents in Real-Time Open Worlds）",
+     "url": "https://arxiv.org/abs/2611.40397"
+    },
+    {
+     "k": "item",
+     "sub": "研究无需数据的同策略大语言模型自我进化方法。",
+     "t": "[HF精选] 大语言模型的零数据同策略自我进化（Zero-Data On-Policy Self-Evolution of Large Language Models）",
+     "url": "https://arxiv.org/abs/2612.00577"
+    },
+    {
+     "k": "item",
+     "sub": "RoMA借环境扩展使视觉语言模型成为通用机器人策略。",
+     "t": "[HF精选] RoMA：通过环境扩展让视觉语言模型成为通用机器人策略（RoMA: VLM as Universal Robot Policy via Environment Scaling）",
+     "url": "https://arxiv.org/abs/2611.41797"
+    },
+    {
+     "k": "item",
+     "sub": "提出评测具身世界模型的新框架与连续动作评估法。",
+     "t": "[HF精选] WorldOlympiad 2.0：用自进化智能体框架与连续动作评估评测具身世界模型（WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation）",
+     "url": "https://arxiv.org/abs/2611.41757"
+    },
+    {
+     "k": "item",
+     "sub": "提出应对长时程智能体任务涌现风险的对齐框架。",
+     "t": "[HF精选] AgentDoG2：面向长时程智能体任务中涌现风险的高效对齐框架（AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks）",
+     "url": "https://arxiv.org/abs/2611.41434"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (17)"
+    },
+    {
+     "k": "item",
+     "sub": "OpenAI与AWS在re:Invent上宣布扩大合作。",
+     "t": "[OpenAI] OpenAI与AWS在re:Invent大会上扩大合作（OpenAI and AWS expand partnership at re:Invent）",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    {
+     "k": "item",
+     "sub": "CellGemma通过预测细胞反应加速癌症研究。",
+     "t": "[DeepMind] CellGemma：预测细胞反应以助力加速癌症研究（CellGemma: Predicting cell responses to help accelerate cancer research）",
+     "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍用Google Antigravity进行数据整理与引文核验。",
+     "t": "[DeepMind] 借助Google Antigravity实现精准科学数据整理与引文核验（Accurate scientific data curation and citation verification with Google Antigravity）",
+     "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+    },
+    {
+     "k": "item",
+     "sub": "NVIDIA高管谈美国制造业回归中的人机协作。",
+     "t": "[NVIDIA] NVIDIA的Rev Lebaredian：美国制造业回归让人机协作（NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines）",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+    },
+    {
+     "k": "item",
+     "sub": "NVIDIA高管称开放模型正带来软件开发根本转变。",
+     "t": "[NVIDIA] NVIDIA的Kari Briski：开放模型正推动软件开发与构建的根本性转变（NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’）",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/"
+    },
+    {
+     "k": "item",
+     "sub": "NVIDIA高管谈为安全智能体构建技术基础。",
+     "t": "[NVIDIA] NVIDIA的Justin Boitano：为安全可靠的智能体构建技术基础（NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents）",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/"
+    },
+    {
+     "k": "item",
+     "sub": "NVIDIA高管称美国超算设施本土建设并走向太空。",
+     "t": "[NVIDIA] NVIDIA的Ian Buck：美国超算基础设施正本土建设并迈向轨道（NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit）",
+     "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+    },
+    {
+     "k": "item",
+     "sub": "NVIDIA与AWS在EC2上全面提供Vera Rubin，推进AI。",
+     "t": "[NVIDIA] NVIDIA与AWS在Amazon EC2上实现Vera Rubin全面可用，推进智能体与物理AI（NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI）",
+     "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+    },
+    {
+     "k": "item",
+     "sub": "NVIDIA推动无线网络发展为物理AI平台。",
+     "t": "[NVIDIA] NVIDIA推动无线网络成为物理AI平台（NVIDIA Advances Wireless Networks as Platforms for Physical AI）",
+     "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
+    },
+    {
+     "k": "item",
+     "sub": "GeoNeMo助开发者构建智能体加速地理空间智能。",
+     "t": "[NVIDIA] NVIDIA GeoNeMo帮助开发者构建智能体，加速从地球到轨道的地理空间智能（NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit）",
+     "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/"
+    },
+    {
+     "k": "item",
+     "sub": "NVIDIA用新聚变技术推进新能源发现研究。",
+     "t": "[NVIDIA] NVIDIA以新聚变技术扩展其Genesis Mission工作，推进新能源发现（NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources）",
+     "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/"
+    },
+    {
+     "k": "item",
+     "sub": "NVIDIA与医疗领袖加速研究，助患者获更好治疗。",
+     "t": "[NVIDIA] 随着NVIDIA与医疗领袖加速研究，患者更接近更好的治疗（Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research）",
+     "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
+    },
+    {
+     "k": "item",
+     "sub": "机器人借助NVIDIA技术承担工厂与农田重活。",
+     "t": "[NVIDIA] 从工厂车间到农田，机器人借助NVIDIA技术承担重活（From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies）",
+     "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
+    },
+    {
+     "k": "item",
+     "sub": "NVIDIA及伙伴助推美国工业扩张与芯片生产。",
+     "t": "[NVIDIA] 美国工业扩张随NVIDIA及伙伴加速，支持芯片生产、就业与本地供应商（America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers）",
+     "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/"
+    },
+    {
+     "k": "item",
+     "sub": "NVIDIA发布模型风险基准以识别缓解安全风险。",
+     "t": "[NVIDIA] NVIDIA推出模型风险基准以帮助识别和缓解安全风险（NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks）",
+     "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+    },
+    {
+     "k": "item",
+     "sub": "NVIDIA以量子纠错突破强化美国量子领先地位。",
+     "t": "[NVIDIA] NVIDIA凭借Groq 3 LPX量子纠错突破强化美国量子领导地位（NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction）",
+     "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/"
+    },
+    {
+     "k": "item",
+     "sub": "NVIDIA本地AI系统提供设备端私密安全访问。",
+     "t": "[NVIDIA] NVIDIA本地AI系统让美国在设备上私密安全地访问开源模型、智能体与操作系统（NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device）",
+     "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (24)"
+    },
+    {
+     "k": "item",
+     "sub": "多地选民反对数据中心，华尔街却对此漠不关心。",
+     "t": "[ITIF] 从卡斯维尔到图森，选民一致反对数据中心，而华尔街早已决定不在乎（From Cassville to Tucson, Voters Are United Against Data Centers, and Wall Street Has Already Decided It Doesn't Care）",
+     "url": "https://www.latintimes.com/voters-reject-data-center-expansion-2026-midterms-601972"
+    },
+    {
+     "k": "item",
+     "sub": "智能体商务应加强反欺诈而非增加交易摩擦。",
+     "t": "[ITIF] 智能体商务需要更好的欺诈控制，而非更多摩擦（Agentic Commerce Needs Better Fraud Controls, Not More Friction）",
+     "url": "https://datainnovation.org/2026/11/agentic-commerce-needs-better-fraud-controls-not-more-friction/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨地缘政治与AI政策如何影响企业全球战略。",
+     "t": "[ITIF] 地缘政治与AI政策：对企业全球战略的影响（Geopolitics and AI Policy: Implications for Corporate Global Strategy）",
+     "url": "https://www.europeanbusinessreview.com/geopolitics-and-ai-policy-implications-for-corporate-global-strategy/"
+    },
+    {
+     "k": "item",
+     "sub": "呼吁国会立法封堵境外盗版网站。",
+     "t": "[ITIF] 国会应继续推动立法封堵外国盗版网站（Congress Should Keep Pushing to Codify Blocking Foreign Pirate Websites）",
+     "url": "https://itif.org/publications/2026/11/30/congress-should-keep-pushing-to-codify-blocking-foreign-pirate-websites/"
+    },
+    {
+     "k": "item",
+     "sub": "报道版权投机者采用的新诉讼策略。",
+     "t": "[EFF] 版权蟑螂的新策略出现（A New Tactic for Copyright Trolls Emerges）",
+     "url": "https://www.eff.org/deeplinks/2026/12/new-tactic-copyright-trolls-emerges"
+    },
+    {
+     "k": "item",
+     "sub": "播客讨论隐私保护工作的接力传承。",
+     "t": "[EFF] 隐私捍卫者播客：隐私的接力赛（Privacy's Defenders Podcast: Privacy's Relay Race）",
+     "url": "https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-privacys-relay-race"
+    },
+    {
+     "k": "item",
+     "sub": "呼吁捐款，并称捐款可获等额配捐。",
+     "t": "[EFF] 🔌 充电吧⚡ 您的捐款可获得等额配捐！（🔌 Get Amped⚡ Your Donation Gets a Free Match!）",
+     "url": "https://www.eff.org/deeplinks/2026/11/get-amped-your-donation-gets-free-match"
+    },
+    {
+     "k": "item",
+     "sub": "介绍HAIP 2.0框架治理智能体AI的早期发现。",
+     "t": "[OECDAI] 治理智能体AI：HAIP 2.0报告框架的早期发现（Governing agentic AI: early findings from the HAIP 2.0 reporting framework）",
+     "url": "https://wp.oecd.ai/governing-agentic-ai-early-findings-from-the-haip-2-0-reporting-framework/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨动荡环境下智能体供应链的新运营模式。",
+     "t": "[麦肯锡] 智能体供应链：动荡世界中的新运营模式（Agentic supply chain: A new operating model for a volatile world）",
+     "url": "https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world"
+    },
+    {
+     "k": "item",
+     "sub": "建议从已有算力中挖掘更多价值以破解瓶颈。",
+     "t": "[麦肯锡] 破解AI瓶颈：从现有算力中获取更多价值（Fixing the AI bottleneck: Get more value from the compute you already have）",
+     "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have"
+    },
+    {
+     "k": "item",
+     "sub": "探讨联邦领导人如何助推美国国防制造业。",
+     "t": "[麦肯锡] 联邦领导人如何助力释放美国国防制造业潜力（How federal leaders can help unlock US defense manufacturing）",
+     "url": "https://www.mckinsey.com/industries/public-sector/our-insights/how-federal-leaders-can-help-unlock-us-defense-manufacturing"
+    },
+    {
+     "k": "item",
+     "sub": "探讨现金优化如何使AI投资自我回本。",
+     "t": "[麦肯锡] 现金优化如何让AI实现自我回本（How cash optimization can make AI pay for itself）",
+     "url": "https://www.mckinsey.com/industries/industrials/our-insights/how-cash-optimization-can-make-ai-pay-for-itself"
+    },
+    {
+     "k": "item",
+     "sub": "评估洛杉矶市imPACT重返社会项目第三批。",
+     "t": "[RAND研究报告] 对imPACT项目第三批的评估：洛杉矶市的重返社会项目（Evaluation of Cohort 3 of Project imPACT: A Reentry Program in the City of Los Angeles）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4794-1-v2.html"
+    },
+    {
+     "k": "item",
+     "sub": "RAND Europe就关键矿产提交证据材料。",
+     "t": "[RAND专家视角] 关键矿产：RAND Europe提交的证据（Critical minerals: Evidence submission by RAND Europe）",
+     "url": "https://www.rand.org/pubs/perspectives/PEA5566-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "介绍南非扩大HIV预防药物可及性的早期经验。",
+     "t": "[CSIS] 扩大新预防药物可及性以终结HIV疫情：南非的早期经验（Increasing Access to New Prevention Drugs to End the HIV Epidemic: Early Lessons from South Africa）",
+     "url": "https://www.csis.org/analysis/increasing-access-new-prevention-drugs-end-hiv-epidemic-early-lessons-south-africa"
+    },
+    {
+     "k": "item",
+     "sub": "分析也门局势走向及制定新战略的必要性。",
+     "t": "[CSIS] 也门的走向与制定新战略的必要（Yemen’s Trajectory and the Need for a New Strategy）",
+     "url": "https://www.csis.org/analysis/yemens-trajectory-and-need-new-strategy"
+    },
+    {
+     "k": "item",
+     "sub": "评述关税政策反复而本质未变的局面。",
+     "t": "[CSIS] 永无止境的关税故事，或曰万变不离其宗（The Never-Ending Tariff Story, or The More Things Change, the More They Stay the Same）",
+     "url": "https://www.csis.org/analysis/never-ending-tariff-story-or-more-things-change-more-they-stay-same"
+    },
+    {
+     "k": "item",
+     "sub": "探讨如何重建国内外对公共卫生的信任。",
+     "t": "[CSIS] 重建国内外对公共卫生的信任（Restoring Trust in Public Health at Home and Abroad）",
+     "url": "https://www.csis.org/analysis/restoring-trust-public-health-home-and-abroad"
+    },
+    {
+     "k": "item",
+     "sub": "介绍塞拉利昂助儿童安全留校学习的举措。",
+     "t": "[布鲁金斯] 让塞拉利昂儿童与家人一起留在学校、保持安全并持续学习（Keeping children in school, safe, and learning with families in Sierra Leone）",
+     "url": "https://www.brookings.edu/articles/keeping-children-in-school-safe-and-learning-with-families-in-sierra-leone/"
+    },
+    {
+     "k": "item",
+     "sub": "聚焦5国将家庭参与研究付诸实践的案例。",
+     "t": "[布鲁金斯] 变革冲刺：聚焦5个将家庭参与研究付诸实践的国家（Change sprints: Spotlight on 5 countries enacting family engagement research in practice）",
+     "url": "https://www.brookings.edu/articles/change-sprints-spotlight-on-5-countries-enacting-family-engagement-research-in-practice/"
+    },
+    {
+     "k": "item",
+     "sub": "更新2025至2028年移民流动的宏观经济影响。",
+     "t": "[布鲁金斯] 2025–2028年移民流动的宏观经济影响：2026年12月更新（Macroeconomic implications of immigration flows, 2025–2028: December 2026 update）",
+     "url": "https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨基础银行业如何转型以满足现代需求。",
+     "t": "[布鲁金斯] 改造基础银行业以满足现代需求（Transforming basic banking to meet modern needs）",
+     "url": "https://www.brookings.edu/articles/transforming-basic-banking-to-meet-modern-needs/"
+    },
+    {
+     "k": "item",
+     "sub": "调查美国民众对中国的看法。",
+     "t": "[布鲁金斯] 美国人如何看待中国？（How do Americans view China?）",
+     "url": "https://www.brookings.edu/articles/how-do-americans-view-china/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍哈钦斯中心的财政影响衡量指标。",
+     "t": "[布鲁金斯] 哈钦斯中心财政影响指标（Hutchins Center Fiscal Impact Measure）",
+     "url": "https://www.brookings.edu/articles/hutchins-center-fiscal-impact-measure/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "作者谈捐赠星期二及对相关项目的当前看法。",
+     "t": "[Zvi] 捐赠星期二：Balsa Research、Lightcone Commons与我当前的展望（Giving Tuesday: Balsa Research, Lightcone Commons and My Current Outlook）",
+     "url": "https://thezvi.wordpress.com/2026/12/01/giving-tuesday-balsa-research-lightcone-commons-and-my-current-outlook/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "研究结构化支持如何影响欠发达地区互联网使用。",
+     "t": "[Research Policy] 从连接到能力：结构化支持对欠发达地区互联网使用的影响（From connectivity to capability: The impact of structured support on internet use in underserved areas）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105668"
+    },
+    {
+     "k": "item",
+     "sub": "宣布撤回《管理与技术转移的长期效应》一文。",
+     "t": "[American Economic Review] 撤稿声明：《管理与技术转移的长期效应》（Retraction of “The Long-Term Effects of Management and Technology Transfers”）",
+     "url": "https://doi.org/10.1257/aer.2026notice"
+    },
+    {
+     "k": "item",
+     "sub": "针对该管理与技术转移论文发表评论。",
+     "t": "[American Economic Review] 《管理与技术转移的长期效应》：评论（The Long-Term Effects of Management and Technology Transfers: Comment）",
+     "url": "https://doi.org/10.1257/aer.20250473"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "用基础神经网络量子态研究二维量子自旋玻璃。",
+     "t": "[Proceedings of the National Academy of Sciences] 基于基础神经网络量子态研究二维无序海森堡模型中的量子自旋玻璃（Quantum spin glass in the two-dimensional disordered Heisenberg model via foundation neural-network quantum states）",
+     "url": "https://doi.org/10.1073/pnas.2605010123"
+    },
+    {
+     "k": "item",
+     "sub": "揭示脂质合成节点协调防御并预适应生物膜感染。",
+     "t": "[Proceedings of the National Academy of Sciences] 脂质生物合成节点协调可诱导空间防御并实现针对生物膜感染的代谢预适应（A lipid biosynthesis node coordinates inducible spatial defense and enables metabolic preconditioning against biofilm infections） 📰 每日简报 2026-12-02（18 条新）",
+     "url": "https://doi.org/10.1073/pnas.2618491123"
+    },
+    {
+     "k": "h",
+     "t": "政府法规·美国 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "总统决定确认叙利亚有资格获得相关国防物品与服务。",
+     "t": "[Executive Office of the President] 关于阿拉伯叙利亚共和国依据1961年《对外援助法》和《武器出口管制法》获得国防物品与国防服务资格的总统决定（Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles and Defense Services Under the Foreign Assistance Act of 1961 and the Arms Export Control Act）",
+     "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles"
+    },
+    {
+     "k": "h",
+     "t": "欧盟政策 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "欧盟针对AI生成裸体图像应用的禁令正式生效。",
+     "t": "[欧盟委员会数字战略] 欧盟对AI“脱衣”应用的禁令开始适用（EU ban on AI ‘nudification' apps starts to apply）",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+    },
+    {
+     "k": "item",
+     "sub": "就禁止AI生成非自愿私密影像和儿童性虐待材料的指南草案征询意见。",
+     "t": "[欧盟委员会数字战略] 关于禁止AI系统生成非自愿私密影像及儿童性虐待材料指南草案的咨询（Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material）",
+     "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "天文每日一图介绍Abell 35天体的奇特之处。",
+     "t": "[NASA] APOD：2026年12月2日——Abell 35的奇特案例（APOD: 2026 December 2 – The Curious Case of Abell 35）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/"
+    },
+    {
+     "k": "item",
+     "sub": "呈现日本秋季与冬季交替时的色彩景观。",
+     "t": "[NASA] 日本秋冬之交的色调（Shades of Autumn and Winter in Japan）",
+     "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "研究扩散大语言模型充当评判者时的准确性、延迟和偏差。",
+     "t": "[HF精选] 扩散大语言模型作为评判者：准确性、延迟与偏差（Diffusion Large Language Models as Judges: Accuracy, Latency and Biases）",
+     "url": "https://arxiv.org/abs/2611.36705"
+    },
+    {
+     "k": "item",
+     "sub": "提出EnterpriseSim，用于评估AI智能体可靠性的交易型基准。",
+     "t": "[HF精选] EnterpriseSim：面向AI智能体可靠性的交易型训练场与基准（EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability）",
+     "url": "https://arxiv.org/abs/2612.01881"
+    },
+    {
+     "k": "item",
+     "sub": "探讨利用涌现出的语域特征来引导政策制定。",
+     "t": "[HF精选] 以涌现语域引导政策（Steering Policies with Emergent Registers）",
+     "url": "https://arxiv.org/abs/2612.01958"
+    },
+    {
+     "k": "item",
+     "sub": "EZCAM为具身摄影提供数据集、评测基准与政策框架。",
+     "t": "[HF精选] EZCAM：具身摄影的数据、基准与政策（EZCAM: Data, Benchmark, and Policy for Embodied Photography）",
+     "url": "https://arxiv.org/abs/2611.40699"
+    },
+    {
+     "k": "item",
+     "sub": "探讨视觉语言模型能否判断为保障人类安全而停止行动。",
+     "t": "[HF精选] 视觉语言模型能否判断何时应为人类安全而停止？（Can VLMs Reason When to Stop for Human Safety?）",
+     "url": "https://arxiv.org/abs/2612.00917"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "报道称黄仁勋重新任职一事未引起反垄断方面的关切。",
+     "t": "[ITIF] 黄仁勋复职不引发反垄断担忧（Jensen Huang’s Reinstatement Does Not Raise Antitrust Concerns）",
+     "url": "https://itif.org/publications/2026/12/01/jensen-huangs-reinstatement-doesnt-raise-antitrust-concerns/"
+    },
+    {
+     "k": "item",
+     "sub": "聚焦残障成年人的数字包容议题，强调连接与可及性。",
+     "t": "[英国DSIT] 连接中的数字包容：面向残障成年人的数字包容（Digital inclusion for connection: digital inclusion for disabled adults）",
+     "url": "https://www.gov.uk/government/publications/digital-inclusion-for-connection-digital-inclusion-for-disabled-adults"
+    },
+    {
+     "k": "item",
+     "sub": "AI应用广泛普及，但实际价值仍在逐步显现。",
+     "t": "[麦肯锡] AI价值差距：处处采用，价值仍待显现（The AI value gap: Adoption everywhere, value still emerging）",
+     "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-ai-value-gap-adoption-everywhere-value-still-emerging"
+    },
+    {
+     "k": "item",
+     "sub": "能源限制趋严背景下，美国数据中心相关的公众舆论正在变化。",
+     "t": "[CSIS] 能源约束扩大与美国数据中心公众舆论的转变（Broadening Energy Constraints and Shifting Public Opinion on U.S. Data Centers）",
+     "url": "https://www.csis.org/analysis/broadening-energy-constraints-and-shifting-public-opinion-us-data-centers"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "通过企业署名出版物分析中国公司科学的兴起。",
+     "t": "[Scientometrics] 描绘中国公司科学的兴起：基于企业署名出版物的分析（Mapping the rise of corporate science in China: an analysis of firm-affiliated publications）",
+     "url": "https://doi.org/10.1007/s11192-026-05894-6"
+    },
+    {
+     "k": "item",
+     "sub": "从语义结构角度诊断公共科技元数据，考察开放数据对开放科学的作用。",
+     "t": "[Scientometrics] 开放数据能否促成开放科学？对公共科技元数据的语义结构诊断（Does open data enable open science? a semantic structural diagnosis of public science and technology metadata）",
+     "url": "https://doi.org/10.1007/s11192-026-05921-6"
+    },
+    {
+     "k": "item",
+     "sub": "大规模研究科学论文作者的贡献情况。",
+     "t": "[Scientometrics] 署名背后：大规模科学研究作者贡献研究（Behind the byline: a large-scale study of scientific author contributions）",
+     "url": "https://doi.org/10.1007/s11192-026-05872-y"
+    },
+    {
+     "k": "item",
+     "sub": "评估多种本地大语言模型从作者姓名推断性别的表现。",
+     "t": "[Journal of Informetrics] 用本地大语言模型从作者姓名推断性别：多模型评估（Inferring gender from author names with local LLMs: A multi-model evaluation）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101906"
+    }
+   ],
+   "date": "2026-12-02",
+   "id": "产业动态/2026-12-02",
+   "title": "📰 每日简报 2026-12-02",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "对外投资新规生效：半导体与人工智能技术外流全面纳入监管"
+    },
+    {
+     "k": "p",
+     "t": "**摘要**：2026年12月1日，国家发展改革委《对外投资管理办法》（国家发展改革委令第49号）正式施行，同步废止2017年《企业境外投资管理办法》。新规共76条，将境外再投资、数据、公共机构与居民个人纳入监管，要求任何规模的境外再投资履行十个工作日事先报告义务，半导体、人工智能等领域的跨境分拆、联合实验室与研究合作面临更严格的技术与人才合规审查。本文梳理新规要点，并从技术外流管控、企业合规成本、国际科技合作空间三个方面分析其影响。"
+    },
+    {
+     "k": "h",
+     "t": "一、事件要点"
+    },
+    {
+     "k": "p",
+     "t": "（一）新规施行并废止旧规，境外投资监管对象首次扩展至数据与个人。12月1日起，《对外投资管理办法》施行，废止2017年施行的《企业境外投资管理办法》（发展改革委令第11号）。新规于2026年10月15日经发展改革委第39次委务会议审议通过、10月16日由主任郑栅洁签署、10月22日公布，系落实《对外投资条例》（国务院令第837号，2026年7月1日起施行）的配套规章。与旧规相比，监管范围从企业扩展到数据、公共机构与居民个人，境内个人境外投资行为首次纳入统一管理框架。"
+    },
+    {
+     "k": "p",
+     "t": "（二）境外再投资全面纳入事先报告，优势产业技术与人才外流受重点管控。新规要求任何规模的境外再投资以及重大前期交易履行十个工作日事先报告义务；第十一条将中方投资额界定为货币、证券、设备、技术、数据、知识产权、股权、债权、融资、担保等出资形式之和。据美媒引述欧亚集团分析，执行重点在于遏制半导体、人工智能、电动汽车、光伏等优势产业核心技术、知识产权与专门人才的非授权外流，跨境分拆交易、联合实验室与研发合作将面临更严格审查。"
+    },
+    {
+     "k": "p",
+     "t": "（三）不设过渡期直接适用于存量交易，企业合规负担显著加重。新规对施行前已开展的交易无过渡豁免安排，直接适用于未决交易、重大变更（投资额变动百分之二十或一亿美元以上）与新的境外再投资；核准、备案文件有效期两年，需在有效期届满前三十个工作日内申请延期；存量境外投资须于2027年6月30日前完成首次年度报告申报。"
+    },
+    {
+     "k": "h",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）技术要素跨境流动进入双向收口阶段，科技竞争的政策工具正在对称化。美国在出口端收紧算力与技术转让的同时，我国在投资端同步管控技术与人才外流，两国对技术要素跨境流动的管控在出口与投资两个通道同时加码。跨境科技合作的政策空间进一步收窄，我国企业的海外研发布局、联合实验室与人才引进渠道需要在新规框架下重新进行合规设计。"
+    },
+    {
+     "k": "p",
+     "t": "（二）企业对外投资面临多层合规义务叠加，需预留可审计的合规留痕能力。企业境外投资需同时满足我国事先报告与核准备案要求、东道国投资安全审查以及美国长臂管辖约束，任一环节留痕缺失都可能引发连锁合规风险。对科研机构与高校而言，境外联合研究、人员长期派驻、数据跨境传输与合作成果回输均属新规敏感环节，宜尽早完成内部合规流程再造。"
+    },
+    {
+     "k": "p",
+     "t": "（三）应区分管控目标与学术交流边界，防止合规过宽伤及正常国际科技合作。新规有利于巩固半导体、人工智能等优势产业的技术积累与人才存量，但若执行中管控口径过宽，可能抬高民间学术往来与中小企业跨境合作的制度成本。宜通过实施细则与行业指引明确研发合作、学术交流的负面清单边界，在技术外流管控与国际开放合作之间保持平衡。"
+    },
+    {
+     "k": "p",
+     "t": "**来源**：国家发展改革委《对外投资管理办法》原文（https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202610/t20261022_1408298.html）；研究管理信息标准联盟（CASRAI）网站新闻页面（https://casrai.org/news/china-ndrc-outbound-investment-10-day-notice-semiconductor-ai-2026）。"
+    }
+   ],
+   "date": "2026-12-02",
+   "id": "观察与思考/2026-12-02_Hermes_deepseek-v4-pro_对外投资新规生效半导体与人工智能技术外流全面纳入监管",
+   "title": "对外投资新规生效：半导体与人工智能技术外流全面纳入监管",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "美国政府问责署报告教育科学研究所裁员九成无规划危及研究评估统计"
+    },
+    {
+     "k": "p",
+     "t": "摘要：美国政府问责署（Government Accountability Office，GAO）2026年12月1日发布报告，审查教育部教育科学研究所（Institute of Education Sciences，IES）2025年1月至2026年9月的人员裁减与合同终止情况。报告指出，该所2025年依据行政令实施裁员重组，人员由192人骤减至22人，降幅约九成，约108项合同被终止且未征询代理所长意见；维持20人编制的决策无任何分析支撑，事后又不得不回聘已裁人员。报告认为裁员缺乏战略方向与劳动力规划支撑，危及该所承担的教育研究、评估与统计职能，并提出两项整改建议。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）以行政令驱动的裁员将人员压缩九成，联邦教育研究统计核心力量被削弱。2025年3月教育部依据行政令对教育科学研究所实施裁员与重组，人员由192人降至22人，减幅约90%，主要方式为政策性减员；据教育部官员称，此次裁员造成研究所丧失其后续认定仍属必需的专业技能。"
+    },
+    {
+     "k": "p",
+     "t": "（二）约108项合同被终止且未咨询代理所长，部分法定研究与统计工作被迫中断。GAO对联邦合同数据的分析显示，教育部自2025年2月起终止该所约108项合同，事先未与研究所代理所长磋商；事后研究所才依据法定时间表与工作连续性需要，列出拟恢复、重新谈判或替换的合同清单。"
+    },
+    {
+     "k": "p",
+     "t": "（三）维持20人的编制决策无文件或分析支撑，随后的事实证明教育部门对人员需求严重失察。教育部在法庭文件中称，2025年3月裁员时确定该所履行法定职责仅需20人，但教育部与该所均未提供支撑这一数字的记录；2025年9月研究所开始重建队伍，至少重新聘用9人，其中至少7人为裁员对象，另发布至少12个岗位招聘，若干岗位裁员前即已存在。"
+    },
+    {
+     "k": "p",
+     "t": "（四）重建先于规划，关键统计产品与研究活动明显延误。截至报告发布，该所尚未确定统计、研究与评估工作的战略方向，也未制定劳动力计划，做法不符合联邦人事管理局先定方向、再作劳动力分析的指导；2025年度《教育状况》全本报告比法定截止时间晚11个月，两个研究中心连续17个月未发布新的课题招标，截至2026年9月两名人员兼任六名高层职位中五职的职责。"
+    },
+    {
+     "k": "p",
+     "t": "（五）GAO提出两项建议，要求确定并记录研究所战略方向与目标，据此制定并实施包含劳动力分析的劳动力计划。该所对两项建议均表示部分同意，GAO表示将持续核验落实情况。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）科研机构能力的破坏可在一夜之间完成，恢复却以年计，科研统计体系须为极端行政冲击预留制度缓冲。九成裁员凭一纸行政令完成，而法定统计产品延误11个月、课题招标停摆17个月，说明基础数据与研究评估能力的存量一旦摧毁，重建周期远长于破坏周期。对我国而言，基础统计与评估机构的法定职责清单化、编制保障法定化，是抵御类似冲击的制度防线。"
+    },
+    {
+     "k": "p",
+     "t": "（二）先定编制数字、再被事实证伪的过程，暴露了目标与手段的颠倒。教育部先认定20人足矣、数月后被迫回聘被裁人员的教训表明，科研机构规模决策必须建立在逐项核算法定职能的基础上；GAO提出的战略方向加劳动力分析的路径，与我国科研事业单位改革强调的按使命定职能、按职能定编制的思路同构，可互为印证。"
+    },
+    {
+     "k": "p",
+     "t": "（三）美国教育统计与研究数据的断档将外溢至全球学术共同体。该所负责的国家教育进展评估与年度教育状况统计是国际比较研究的基础数据源，其停摆直接影响依赖美国数据的教育经济学与比较教育研究的数据可用性；对我国研究者而言，2025年以来引用美国教育统计的文献需注意数据口径与时效的变异，这正是数据基础设施重要性的实证注脚。"
+    }
+   ],
+   "date": "2026-12-02",
+   "id": "观察与思考/2026-12-02_Hermes_deepseek-v4-pro_美国政府问责署教育科学研究所裁员九成无规划危及研究评估统计",
+   "title": "美国政府问责署报告教育科学研究所裁员九成无规划危及研究评估统计",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "美国经济评论撤稿马歇尔计划技术转移名作评论指档案主张不实且文件现数字排版"
+    },
+    {
+     "k": "p",
+     "t": "摘要：美国经济学会旗舰期刊《美国经济评论》（American Economic Review，AER）2026年12月刊发布撤稿声明，正式撤回Giorcelli 2019年发表的头篇文章《管理与技术转移的长期效应》，同期发表Cantoni撰写的评论。该论文利用美国技术援助与生产率项目（1952—1958年）研究马歇尔计划下管理培训与先进机器转让对意大利企业的长期绩效效应，是管理与技术转移研究领域被广泛引用的代表作。评论对论文识别策略赖以成立的三个关键史实逐一核查，认为均无证据支持，并指出作者提供的1950年代文件图像呈现数字排版特征。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）论文的因果识别建立在三个可核查的史实主张之上。Giorcelli（2019）的三个核心主张是：该项目共派出1275名意大利经理赴美培训；因意外预算削减，项目仅在维琴察、蒙扎、比萨、萨莱诺、巴勒莫五个省份实施；参与企业及相关档案记录可从三处档案馆获得。论文据此比较获选企业与因预算削减落选企业的长期绩效。"
+    },
+    {
+     "k": "p",
+     "t": "（二）评论逐项核验后认定三项主张均无证据支持。Cantoni依据二手文献与论文所引档案馆资料查证发现，该项目实际规模显著更小，无证据显示存在地理范围限制；论文所称参与企业与个人的档案记录无法找到。三项主张均不成立意味着论文的识别策略失去基础。"
+    },
+    {
+     "k": "p",
+     "t": "（三）作者提供的档案图像呈现现代数字排版特征，构成材料真实性疑点。评论指出，作者回应质疑时提供的数幅1950年代文件图像具有数字排版特征，其中一幅的字体与某计算机字体完全吻合；20世纪50年代的纸质文件不应出现此类排版，这一证据指向档案材料可能系后期制作。"
+    },
+    {
+     "k": "p",
+     "t": "（四）AER正式撤稿，创新经济学一项核心证据被撤销。撤稿声明刊于2026年12月刊第116卷第12期，评论同期刊发；该论文曾为2019年第1期头篇文章，被广泛引用于管理与技术转移的政策讨论，其撤稿将削弱相关结论在政策引用中的可信度。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）技术转移政策的证据底座须经得起档案级复现检验。这篇论文长期被用作技术与管理转移带来持久生产率红利的经典证据，撤稿意味着以美国对欧技术援助论证当代技术转移政策效果的文献链条出现缺口。对我国技术引进与创新政策研究而言，引用历史案例类实证结论前应核查原始档案的可及性与真实性，而非仅依赖期刊发表状态。"
+    },
+    {
+     "k": "p",
+     "t": "（二）从发表到撤稿历时七年，学术共同体的复制与验证机制在发挥实质纠错功能。触发撤稿的是同行对档案的系统性复核而非作者自查，说明期刊生态对里程碑式结论存在自发的再检验压力；在人工智能内容生成普及的背景下，历史档案的鉴伪将更加依赖数字排版、字体与印刷工艺比对等取证技术，科研诚信治理须同步升级技术工具。"
+    },
+    {
+     "k": "p",
+     "t": "（三）AER将评论与撤稿声明同刊发布、公开页码与标识符，为学术纠错提供了完整记录范式。质疑证据、作者回应与处置决定全程留痕，便于后续研究者追溯该结论为何失效；对我国期刊撤稿机制而言，把质疑材料与撤稿决定同步公开并明确处置流程，是提升学术纠错公信力、避免撤稿变冷处理的可借鉴做法。"
+    }
+   ],
+   "date": "2026-12-02",
+   "id": "观察与思考/2026-12-02_Hermes_deepseek-v4-pro_美国经济评论撤稿马歇尔计划技术转移名作评论指档案主张不实",
+   "title": "美国经济评论撤稿马歇尔计划技术转移名作评论指档案主张不实且文件现数字排版",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "麦肯锡分析AI算力七年增六百倍数据通路仅增12至65倍存量算力效率成新瓶颈"
+    },
+    {
+     "k": "p",
+     "t": "摘要：麦肯锡公司2026年12月1日发布分析文章《破解AI瓶颈：从已有算力中获取更多价值》，基于对公开GPU参数的分析指出，2017年以来AI算力容量增长约600倍，而内存带宽、视频解码、PCIe带宽等关键数据吞吐能力仅提升12至65倍，数据通路成为结构性瓶颈；大量算力被消耗在低价值信息的等精度处理上。文章提出三项提高算力利用率的路径，并测算更聪明的算力配置可释放约680亿美元额外经济价值，其中一半以上来自扩大已展现潜力的AI应用规模。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）算力扩张速度远超为其供数的基础设施，瓶颈已从芯片本身转移到数据通路。据麦肯锡对公开GPU规格的分析，AI算力容量相对2017年增长约600倍，而关键数据吞吐能力仅提升12至65倍，形成结构性瓶颈；内存带宽等基础设施技术进步有助于收窄差距，但仅靠模型优化与增加算力容量无法解决该问题。"
+    },
+    {
+     "k": "p",
+     "t": "（二）低价值信息处理消耗了大量算力。文章指出，现有系统普遍对全部数据作等精度处理：视频分析模型须检索并解码每一帧的每个像素，即便只有局部区域相关；AI智能体每一步重读全部上下文，即便大部分内容未发生变化。此类冗余处理占用内存、解码与传输带宽，是效率损失的主要来源。"
+    },
+    {
+     "k": "p",
+     "t": "（三）三项路径可提升单位算力的智能产出。一是只对关键信息投入算力，先以低分辨率筛查视频、仅在检出异常的区域调取全细节；二是避免搬运与标记模型不需要的信息，采用可分层访问的计算感知格式（如SMPTE VC-6编码），让同一份存储资产服务多个模型；三是使计算投入与具体任务需求相匹配，不必对全部帧作同等精度推理。"
+    },
+    {
+     "k": "p",
+     "t": "（四）更聪明的算力配置可释放约680亿美元额外经济价值。该测算来自提升存量算力生产率而非新增硬件，其中一半以上价值来自扩大已展现潜力的AI应用规模；相对增幅最大的领域是工业与制造业、能源与交通运输、公共与社会部门。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）算力竞争的边际战场正从芯片产能转向系统效率，这为受出口管制约束的算力追赶提供了替代路径。先进芯片获取受限的国家若持续以堆叠数量弥补差距，成本将随规模指数上升；麦肯锡的测算表明，内存带宽、互联与调度层面的效率改进同样能创造可观增量价值。国产芯片生态下数据通路优化、推理调度与模型服务架构设计，战略意义不亚于制程追赶。"
+    },
+    {
+     "k": "p",
+     "t": "（二）智算中心建设应把端到端利用率与带宽纳入立项验收指标，而非仅考核浮点算力总量。算力与数据通路失衡的教训提示，沿用单点扩容逻辑的智算基础设施会复制同一瓶颈；规划阶段即按工作负载匹配计算资源、预留分级存储与互联带宽，是避免建成即落后的关键。这与我国推动算力基础设施集约化、提高利用率的政策方向一致，麦肯锡的测算可为其提供外部论据。"
+    },
+    {
+     "k": "p",
+     "t": "（三）存量算力的价值重估将改变AI投资叙事。文章隐含的判断是，未来数年的AI经济收益相当部分不必依赖新增芯片，而来自运营层的精耕细作；对企业与地方政府的AI投资决策而言，先证明存量算力的产出效率、再论证新增投资的边际必要性，是更稳妥的节奏。"
+    }
+   ],
+   "date": "2026-12-02",
+   "id": "观察与思考/2026-12-02_Hermes_deepseek-v4-pro_麦肯锡分析AI算力七年增六百倍数据通路仅增12至65倍存量算力",
+   "title": "麦肯锡分析AI算力七年增六百倍数据通路仅增12至65倍存量算力效率成新瓶颈",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "黄仁勋国会作证坚称合规：对华芯片管制立法提速"
+    },
+    {
+     "k": "p",
+     "t": "**摘要**：2026年12月1日，美国芯片企业英伟达（NVIDIA）首席执行官黄仁勋出席美国国会众议院外交事务委员会与众议院美中战略竞争特别委员会（House Select Committee on China）主要领导人的闭门笔录质询，就高端人工智能芯片涉嫌经第三国转售流入中国一事接受问询，历时逾八小时。此次作证显示，美国国会认定黄仁勋答问回避核心事实，并正酝酿将新一轮出口管制条款捆绑进入年底国防授权法案（NDAA）；英伟达则于质询前一日发布芯片身份与位置核验新规。本文梳理事件要点，并从管制逻辑转向、立法与行政博弈、企业合规证据化三个方面分析对我国算力供给与科技竞争策略的启示。"
+    },
+    {
+     "k": "h",
+     "t": "一、事件要点"
+    },
+    {
+     "k": "p",
+     "t": "（一）黄仁勋坚称英伟达全程合规，国会议员指其回避关键事实。12月1日，黄仁勋出席众议院外交事务委员会与众议院美中战略竞争特别委员会共四名领导成员的闭门质询，并提交五页书面声明。声明核心主张有三：英伟达遵守全部出口管制与国家安全法律；未向任何其认为会向中国转运芯片的客户销售受限芯片；不认为曾向美方怀疑为中国情报人员的新加坡企业Megaspeed前高管提供任何敏感或保密信息。质询结束后，外交事务委员会主席马斯特（Brian Mast）称其答问存在故意视而不见（willful blindness，系马斯特原话），出现频率最高的表述是不记得、不知道，答问远不能令人满意。美中战略竞争特别委员会主席穆伦纳尔（John Moolenaar）称，黄仁勋对中国共产党以及中国国家安全法对其个人构成的杠杆作用极其天真。"
+    },
+    {
+     "k": "p",
+     "t": "（二）芯片流入中国的规模证据在国会集中披露，构成收紧管制的直接依据。作证前后披露的关键数据包括：众议院外交事务委员会上月公开商务部审批记录，显示美方批准向中国公司销售英伟达与超威半导体（AMD）芯片超过85万颗，其中部分公司被五角大楼认定与中国军方有关联；耶鲁大学高管领导力研究院研究人员在《财富》杂志刊文估算，英伟达约100亿美元受限高端芯片已落入中国企业和中国军方之手；路透社援引Megaspeed内部文件报道，该公司记录有约133亿美元英伟达人工智能硬件合同，其中包括与阿里巴巴子公司的交易。美联社报道称，国会两党多名成员正酝酿多项出口管制提案，拟捆绑进入年底国防授权法案。"
+    },
+    {
+     "k": "p",
+     "t": "（三）黄仁勋公开反对严格管制，与白宫及国会鹰派立场正面冲突。黄仁勋在书面声明中为其对华销售策略辩护，核心论据是：限制美国供应商，反而会给予华为等中国厂商一个受保护的本土市场，使其得以建立与美国竞争的技术与标准，并扩大中国在全球的影响力；同时承认并非每一笔销售都应被允许，国家安全必须划定边界。这一立场与白宫此前明示将进一步收紧对华芯片管制的信号、与国会正在推进的立法议程均不一致，显示美国内部围绕出口管制效用的分歧已经公开化。"
+    },
+    {
+     "k": "p",
+     "t": "（四）英伟达抢先发布芯片核验工具，后续质询与立法节点接踵而至。质询前一日，英伟达宣布要求客户使用新的核验工具确认产品身份与位置，并收紧对使用其芯片的海外数据中心的远程访问管控，呼应商务部11月16日远程算力新规。后续安排上，英伟达总法律顾问泰特（Tim Teter）定于12月2日接受同一组委员会闭门质询；黄仁勋定于12月3日出席参议院银行委员会公开听证；12月1日质询笔录预计最早于12月2日对外公布。"
+    },
+    {
+     "k": "h",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）美国出口管制逻辑正从限制芯片交易转向监控芯片使用，算力获取通道加速收窄。商务部远程算力新规将管制延伸到海外数据中心的算力开放行为，英伟达核验工具则将客户身份与芯片位置纳入产品级监控。管制对象的迁移意味着，我国机构通过第三国数据中心、算力租赁与转口贸易获取受限算力的传统路径将面临事前核验拦截，国内算力自主供给与技术自主可控的紧迫性进一步上升。"
+    },
+    {
+     "k": "p",
+     "t": "（二）美国管制政策进入行政收紧与立法加码双轨并行阶段，年底国防授权法案是下一观察窗口。白宫明示再收紧、国会酝酿将管制条款捆绑立法、企业界公开反对，三方博弈使政策走向高度不确定。若年底国防授权法案纳入新管制条款，其对我国人工智能模型训练算力供给、半导体设备进口替代节奏的量化影响需提前评估；宜同步跟踪法案文本与听证笔录的发布节点，为政策应对留出提前量。"
+    },
+    {
+     "k": "p",
+     "t": "（三）美国对企业合规的要求正从声明式转向可审计的证据式，高管个人行为被纳入国家安全审查范围。英伟达被迫以核验工具自证合规，显示合规留痕与可验证性已成为涉华供应链企业的准入前提；黄仁勋个案中，高管个人关系与公司合规责任被捆绑审查，个人电子设备使用习惯均成为质询对象。对有涉美业务或供应链关联的我国科技企业而言，宜提前建立产品去向、客户身份、远程访问的可审计留痕机制，并对高管人员建立涉外关系风险防范制度。"
+    },
+    {
+     "k": "p",
+     "t": "**来源**：消费者新闻与商业频道（CNBC）报道（https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html）；科技媒体TechCrunch报道（https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/）；全国广播公司（NBC）报道（https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061）；美联社报道（https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e）。"
+    }
+   ],
+   "date": "2026-12-02",
+   "id": "观察与思考/2026-12-02_Hermes_deepseek-v4-pro_黄仁勋国会作证坚称合规芯片管制立法提速",
+   "title": "黄仁勋国会作证坚称合规：对华芯片管制立法提速",
+   "type": "观察与思考"
+  }
+ ]
+}

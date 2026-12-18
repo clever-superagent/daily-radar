@@ -1,0 +1,80 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "arXiv精选 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Morphometric Imitation: From Morphology and Contact Aware Hand Retargeting to Sim-to-Real Visuomotor Policy",
+     "url": "https://arxiv.org/abs/2609.28660"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] The Quest for Embedded Evaluators",
+     "url": "https://thezvi.wordpress.com/2026/09/27/the-quest-for-embedded-evaluators/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[The Journal of Technology Transfer] How institutional quality configurations shape national innovation: a configurational moderation approach",
+     "url": "https://doi.org/10.1007/s10961-026-10391-2"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[The Journal of Technology Transfer] Structure over intensity: decomposing interdisciplinarity as a diagnostic for technology transfer complexity in academic spin-offs",
+     "url": "https://doi.org/10.1007/s10961-026-10384-1"
+    }
+   ],
+   "date": "2026-09-28",
+   "id": "产业动态/2026-09-28",
+   "title": "📰 每日简报 2026-09-28",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-09-28（周度综述 · 覆盖：2026-09-21 至 09-28）"
+    },
+    {
+     "k": "p",
+     "t": "临近：WIPO GII 2026 主报告 9/29（明日）发布，主题 Powering Entrepreneurs at the Frontier of Science；Eurostat R&D 支出统计文章 9/30 例行更新（GERD 2025 年度数据）；中国《2025年全国科技经费投入统计公报》预计近日发布（2024 年度数据版去年 9/29 发布），发布即收。"
+    },
+    {
+     "k": "p",
+     "t": "WIPO\n窗口内无新新闻稿/统计稿（监控解析 20 条、新增 0）。百强集群排名 9/8 已见专项速报；GII 2026 主报告明日发布，见文首临近。"
+    },
+    {
+     "k": "p",
+     "t": "欧盟 Eurostat\n1. 欧盟 Eurostat《2026 年地区统计年鉴（Eurostat Regional Yearbook 2026）》/ 9/23 发布，第 55 版年度例行更新，覆盖 27 个成员国、9 个候选国与 4 个 EFTA 国家，数据为各地区最新可得年份。/ 含地区层面 R&D 专章：R&D 强度、人均经费、按执行部门强度、研究人员与 HRST。/ 点评：欧盟区域级 R&D 指标年度底稿，可用于区域创新分化与收敛测算（强度分位数、核心—边缘差距），对标我国省域投入强度口径。/ 链接：https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Eurostat_regional_yearbook"
+    },
+    {
+     "k": "p",
+     "t": "科技财政与预算\n窗口内无确凿新条目（本周各源偏安静，编号条目仅上述 1 条）。背景备忘：美国 FY2027 已于 9/2 签署延续决议（H.R. 6500，各机构维持 FY2026 水平至 12/11），新财年 10/1 开始，正式拨款案仍在国会推进；日本令和 9 年度概算要求季（8 月末提交，内阁府 9 月发布科学技術関係予算集计，暂定额 10 兆 9,983 亿日元、约合 4,730 亿元人民币，含新设「强く豊かな日本」投资枠）按常驻约定不编号补录。后续关注：美国新财年拨款动向、英国秋季预算案（通常 10-11 月）、GII 2026 主报告指标。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-09-28）。检索覆盖 OECD/美国 NSF-NCSES/UNESCO UIS/Eurostat/UNCTAD/中国及美、欧、英、日财政源；韩国、德国、法国财政源本周因搜索额度上限未覆盖。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-09-28",
+   "id": "统计雷达/2026-09-28_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-09-28（周度综述 · 覆盖：2026-09-21 至 09-28）",
+   "type": "统计雷达"
+  }
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND专家视角] Recursive Self-Improvement and Automated AI Research and Development",
+     "url": "https://www.rand.org/pubs/perspectives/PEA5068-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[斯坦福HAI] Can AI Be Slowed Down? Stanford HAI Experts Weigh the Risks, Rules and Race Ahead",
+     "url": "https://hai.stanford.edu/news/can-ai-be-slowed-down-stanford-hai-experts-weigh-the-risks-rules-and-race-ahead"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] Frontier Red Team AI models may be capable of self-replicating without access to a datacenter",
+     "url": "https://www.anthropic.com/research/self-replicating-ai"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] Strengthening our defenses against distillation attacks",
+     "url": "https://www.anthropic.com/research/distillation-defenses"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives",
+     "url": "https://arxiv.org/abs/2609.39601"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Scaling Agentic Data for Long-Horizon Terminal Intelligence",
+     "url": "https://arxiv.org/abs/2610.13166"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] T3lescope: Arbitrary-Resolution High-Fidelity Generative Surface Reconstruction from Images",
+     "url": "https://arxiv.org/abs/2610.03308"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] ARCS: Towards Precise Text-to-SQL via Structured Disambiguation",
+     "url": "https://arxiv.org/abs/2610.09396"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Relevance Does Not Imply Applicability: Experience Activation for Personal GUI Agents",
+     "url": "https://arxiv.org/abs/2609.33304"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Thinking Inertia: LLMs Keep Thinking When Told Not To",
+     "url": "https://arxiv.org/abs/2610.11765"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] SpatialASM: Internalizing Active Mentalization for Spatial Reasoning",
+     "url": "https://arxiv.org/abs/2610.13832"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Systematic Multi-Agent Vision-and-Language Navigation: Formulation, Benchmark, and Method",
+     "url": "https://arxiv.org/abs/2609.35965"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Multi-Stream Attention Residuals",
+     "url": "https://arxiv.org/abs/2610.13630"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Humanity's Sixth Sense: Benchmarking Intuitive Visual Reasoning in Multimodal Models",
+     "url": "https://arxiv.org/abs/2610.08966"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Mental-Models for Multi-Agent Systems",
+     "url": "https://arxiv.org/abs/2610.12453"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] BudgetPix: Compute-Adaptive Tokenization for Pixel-Space Image Diffusion",
+     "url": "https://arxiv.org/abs/2610.12307"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Clinician use of language models diverges from how the models are evaluated",
+     "url": "https://arxiv.org/abs/2610.11069"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Video-Conditioned Generative Joint 2D-3D Hand Motion Recovery",
+     "url": "https://arxiv.org/abs/2610.10512"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Few-Step Generation via Data-Space Iteration",
+     "url": "https://arxiv.org/abs/2610.12102"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] OCP Global Summit: Amid Ecosystem Adoption, NVIDIA Opens Vera Rubin Architecture to Help Scale AI Factories Worldwide",
+     "url": "https://blogs.nvidia.com/blog/ocp-global-summit-vera-rubin-scale-ai-factories/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[微软研究院] Simulating student learning for better AI tutoring",
+     "url": "https://www.microsoft.com/en-us/research/blog/simulating-student-learning-for-better-ai-tutoring/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] Comments to NIST Regarding Modernizing the National Vulnerability Database in the Age of AI",
+     "url": "https://itif.org/publications/2026/10/12/comments-to-nist-modernizing-nvd-age-of-ai/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OECDAI] Investors Matter for the Future of Trustworthy AI. Are they ready?",
+     "url": "https://wp.oecd.ai/investors-matter-for-the-future-of-trustworthy-ai-are-they-ready/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Shaping global governance of AI agents",
+     "url": "https://www.brookings.edu/articles/shaping-global-governance-of-ai-agents/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] What the Trump administration’s recent guidance on school discipline gets wrong",
+     "url": "https://www.brookings.edu/articles/what-the-trump-administrations-recent-guidance-on-school-discipline-gets-wrong/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] As AI leaders call for slowdown, children need a voice",
+     "url": "https://www.brookings.edu/articles/as-ai-leaders-call-for-slowdown-children-need-a-voice/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] OpenAI Fires Three Safety Researchers",
+     "url": "https://thezvi.wordpress.com/2026/10/12/openai-fires-three-safety-researchers/"
+    },
+    {
+     "k": "h",
+     "t": "工作论文 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] When Does Randomized Oversight Align AI Agents That Can Conceal? -- by Joshua S. Gans, Richard T. Holden",
+     "url": "https://www.nber.org/papers/w35878#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] How Knowledge Crosses Borders: Evidence from Semiconductor Manufacturing -- by Pinelopi K. Goldberg, Réka Juhász, Giulia Lo Forte, Jeff Thurk",
+     "url": "https://www.nber.org/papers/w35879#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Industrial Policy via the IPO Market -- by Zhiguo He, Yiming Qian, Xi Sun, Wang Renxuan",
+     "url": "https://www.nber.org/papers/w35889#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Measurement Error in Self-Reported Data on Stigmatized Behavior: Experimental Evidence on Intimate Partner Violence -- by Jorge M. Agüero, Ursula T. Aldana, Erica M. Field, Veronica Frisancho, Ignacio Rodriguez Hurtado, Javier Romero",
+     "url": "https://www.nber.org/papers/w35891#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Estimating the Impact of Targeted Public Policies with Limited Data -- by Kelly M. Jones, Mayra Pineda-Torres",
+     "url": "https://www.nber.org/papers/w35894#fromrss"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] From academic lab to spinoff: How opportunity beliefs evolve from individual to venture during technology-market matching",
+     "url": "https://doi.org/10.1016/j.respol.2026.105585"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Dynamic platform strategies in an interconnected ecosystem: Navigating standards and complements in the emerging smart home ecosystem",
+     "url": "https://doi.org/10.1016/j.respol.2026.105609"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Informetrics] Presentation styles in academic videos: Unveiling their relationships with scholarly impact and research novelty",
+     "url": "https://doi.org/10.1016/j.joi.2026.101873"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] AI-generated language remains systematically distinguishable from human communication",
+     "url": "https://doi.org/10.1073/pnas.2531748123"
+    }
+   ],
+   "date": "2026-10-13",
+   "id": "产业动态/2026-10-13",
+   "title": "📰 每日简报 2026-10-13",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-10-13（日更快检 · 覆盖：2026-10-11 至 10-13）\n临近：《2025年全国科技经费投入统计公报》已超往年发布窗口（上年度版 2025-09-29 发布）仍未发布，发布即收；英国秋季预算案 10/28 发布，研发资金安排届时落地。"
+    },
+    {
+     "k": "p",
+     "t": "窗口内各源无新发布，仅 0 条。"
+    },
+    {
+     "k": "p",
+     "t": "WIPO\n自动监控脚本今日运行失败（exit code 1，连续第三日），本节由检索补位，窗口内无新条目；GII 2026 主报告（9/29）已见前报，不重复。"
+    },
+    {
+     "k": "p",
+     "t": "OECD\n无新发布；Blue Sky 论坛（9/14-16）会后成果页暂无更新。"
+    },
+    {
+     "k": "p",
+     "t": "美国 NSF\nNCSES 窗口内无新数据发布；下一项例行发布为 BERD 调查 2024 年度数据（10/29）。"
+    },
+    {
+     "k": "p",
+     "t": "欧盟 Eurostat\n无新发布；R&D 支出 2024 年度数据 9 月已更新，下轮新闻发布 12/3。"
+    },
+    {
+     "k": "p",
+     "t": "中国\n《2025 全国科技经费投入统计公报》截至检索未见官方发布（统计局公开目录最新仍为 2024 年度版）。"
+    },
+    {
+     "k": "p",
+     "t": "联合国\nUNESCO UIS 窗口内无新发布（2026 R&D 数据发布为 3 月，属窗口外）。"
+    },
+    {
+     "k": "p",
+     "t": "科技财政与预算\n美国 FY2027 持续决议（CR）维持至 12/11，窗口内无新拨款动作；日本（概算要求 8/28、内阁府汇总 9/9，均窗口外）、欧盟（Horizon 2026-27 工作方案修正案 9/29 通过，窗口外）无窗口内条目。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO（今日脚本异常 exit code 1，由网络检索补位）+ 网络检索（检索时间 2026-10-13）。对某条想展开（指标口径/数据获取），回复编号即可。\n⚠️ 运维提示：WIPO 监控脚本已连续第三日失败（exit code 1），各节由检索补位；建议排查脚本本身或上游数据源。\n⚠️ 运维提示（补）：外群推送官方脚本的云盘 .venv 仍不可用（pyvenv.cfg 未实体化，Errno 11），本次按 10/11 先例改用本地 anaconda Python 走同一 webhook，推送成功（code=0）；建议手动实体化云盘 .venv 目录后恢复官方脚本。"
+    }
+   ],
+   "date": "2026-10-13",
+   "id": "统计雷达/2026-10-13_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-10-13（日更快检 · 覆盖：2026-10-11 至 10-13）",
+   "type": "统计雷达"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "Anthropic发布首幅完整天空紫外地图案例报告：多智能体科研补全三分之一天区"
+    },
+    {
+     "k": "p",
+     "t": "2026年10月8日，Anthropic在其科学研究栏目发布案例报告《天空缺失的地图》（The missing map of the sky），由约翰斯·霍普金斯大学天体物理学家、Anthropic研究员Brice Ménard撰写，记录其与Claude Science协作完成人类首幅完整天空紫外波段地图的过程。报告显示，由于大气臭氧层吸收紫外线，紫外观测必须依赖太空望远镜，过去50年NASA的GALEX等任务仅覆盖约三分之二天空且刻意跳过银河系盘面等亮星区域；Claude Science通过编排多智能体团队完成数据采集、跨仪器定标、分辨率统一与坐标对齐，并利用机器学习补全技术对从未被观测的约三分之一天空给出预测，经留出区域验证误差约10%。最终地图叠加了由欧空局Gaia卫星数据推算的超过1亿颗恒星的紫外贡献，逐像素标注实测或预测来源并附不确定性图层，既可用于教学也可用于后续研究。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点\n（一）项目填补了天文学五十年的数据空白，核心技术手段是补全。GALEX任务2003至2013年间以约3.8万次独立观测覆盖约三分之二天空，但为保护探测器刻意避开了亮星密集区域；合并NASA的Swift、韩国的FIMS/SPEAR等数据后仍有大量缺口。Claude先学习已有紫外数据与可见光、红外、射电等其他波段观测的关系，再把该关系外推到无紫外数据的区域，逐点估计亮度并给出置信度。\n（二）多智能体协作完成了传统上需数周人工校准的工作。智能体团队先检索下载公开紫外巡天数据，再逐巡天做内部一致性处理，重点去除亮星眩光；随后跨仪器互定标、统一分辨率与坐标系后拼接成图。Ménard只给出高层指令并负责审阅，Claude负责编排并行任务，两者以数日节奏交替推进，先后产出十余个版本。\n（三）补全质量用留出法验证，误差约10%。团队把已有紫外数据的区域人为挖空，让模型在不接触真实值的情况下补全，多轮迭代后估计值与真实紫外测量误差约10%，肉眼几乎不可分辨。报告认为这一验证方式构成了预测结果可信度的基础。\n（四）人工审阅捕获了智能体互审漏掉的图像级瑕疵。Ménard在检查最暗天区时发现残留的圆形痕迹，系GALEX单次观测脚印与地球大气紫外辉光未完全扣除所致；该问题已通过两轮智能体互审而未被发现，经人工指出后，Claude回溯并修正了全部约3.8万次观测的辉光扣除，数小时处理完成。报告以此说明人机互补的审阅结构在现阶段不可替代。\n（五）最终产物是科研资源与教育工具，也是AI降低科研机会成本的样本。完成的地图呈现了年轻恒星周围的尘埃云、大质量恒星爆发吹出的气体泡环、贯穿天区的尘埃纤维及大小麦哲伦云等结构。报告指出，此类价值清晰但长期无人认领的基础性工作，正是模型能力可以显著降低启动门槛的环节。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示\n（一）AI for Science的落地路径在于把无人认领的基础性工作变为可交付成果。补全天空紫外地图这类项目技术难度中等、价值明确，但以往因工作量与发表回报不匹配长期搁置；案例显示前沿模型可把边际成本降到研究人员愿意启动的水平。我国天文学及各学科同样存在大量待清理、待拼接、待标准化的数据资产，可参照同类模式系统盘点并组织攻关。\n（二）多智能体科研的质控仍依赖人类审阅兜底，人机分工设计是当前要点。两轮智能体互审漏检与人工一眼识别的对比表明，图像级瑕疵在自动化审阅中仍有盲区；人类高层审阅加机器并行执行是现阶段可靠的配置。这对国内科研智能体产品的质检流程设计有直接参照意义，不能把互审机制当作完整质量保证。\n（三）留出法验证应成为AI辅助科研成果发布的通行标准。报告用人为挖空已有数据区域检验补全精度，使模型输出置于可量化误差之下；没有此类验证，预测性成果无法与实证数据区分，成果发布的公信力难以建立。国内AI科研平台与机构成果发布规范应把可复现的验证设计列为必备要件。\n（四）对科技统计与科研政策研究而言，这是科研产出形态变化的观察样本。该项目的产出物是地图、数据图层与可交互产品而非论文，团队构成是跨机构研究员与模型的协作，过程以人机交替迭代完成。此类新形态产出的测度、归因与评价方式，是科研统计体系需要提前研究的问题，也关系到科研成果认定与激励制度的适配。"
+    }
+   ],
+   "date": "2026-10-13",
+   "id": "观察与思考/2026-10-13_Hermes_deepseek-v4-pro_Anthropic发布首幅完整天空紫外地图案例报告",
+   "title": "Anthropic发布首幅完整天空紫外地图案例报告：多智能体科研补全三分之一天区",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "CSIS发布得州半导体生态报告：持久优势取决于执行，对华成熟制程竞争成显性风险"
+    },
+    {
+     "k": "p",
+     "t": "2026年10月7日，美国战略与国际研究中心（CSIS）发布研究报告《把得州半导体生态推向新高度》（Moving the Texas Semiconductor Ecosystem to the Next Level，作者Hideki Tomoshige与Bailey Crane，附PDF下载）。报告在2022年芯片与科学法案、2023年得州芯片法案叠加落地的背景下，从基础设施、制度资产与激励、价值链、研发设计、材料设备、制造、封测、劳动力八个层面系统评估得州半导体生态的构成与升级条件，并给出四点核心结论。报告判断：得州半导体的复兴是公共采购、州级机构建设、大学投入与私营扩张长期叠加的结果，而非市场自发形成；该州已具备生态多数要素，但能否把当前投资潮转化为持久比较优势，取决于电网与水、州与联邦协调、大学产业协作、供应商整合与劳动力五项执行条件，并面临中国成熟制程产能冲击的竞争风险。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点\n（一）得州优势的第一层是物理基础设施，但电网可靠性仍是硬约束。三星在建新厂单座面积约相当于11个足球场，得州能源产量约占全美四分之一；现代晶圆厂每小时耗电最高可达100兆瓦时，能源成本占生产成本最高三成，水资源上单厂日均用水约500万加仑，三星泰勒园区计划回用75%的用水。2021年冬季风暴曾导致三星、恩智浦、英飞凌奥斯汀产线停产，电网稳定与水资源将随数据中心扩张而更加紧张。\n（二）制度资产层面，得州已形成联邦与州双层叠加的激励体系。联邦层面，芯片与科学法案提供390亿美元补贴与25%的制造设备投资税收抵免，其中得州获得直接补贴超过80亿美元；州层面，2023年得州芯片法案投入14亿美元，设立得州半导体创新基金与创新联盟，基金实际拨款6.983亿美元，截至8月25日已宣布32笔资助、约占总额82%。历史积淀同样关键：1987年Sematech总部选址奥斯汀（五年5亿美元联邦资金）、1983至1991年的MCC项目奠定了奥斯汀的研发地位。\n（三）产业链广度是核心竞争力，先进封装与材料设备环节正在补齐。得州电子研究所2022年由得州大学奥斯汀分校发起，获州拨款4.4亿美元与DARPA 8.4亿美元资助，聚焦3D异构集成与先进封装，合作方包括AMD、英特尔、美光、应用材料、雷神等；GlobalWafers正在谢尔曼建设美国首个300毫米大硅片量产厂，已投35亿美元、获CHIPS补贴4.06亿美元；三星泰勒配套封装设施获CHIPS资助最高64亿美元，目标把2.5D与3D封装迁回本土。\n（四）数据中心爆发带来独特需求侧机会，但地理邻近不等于生态整合。报告援引预测称得州到2030年将成为美国最大数据中心市场：谷歌宣布2027年前投入400亿美元（其在全美各州的最大单笔投资），星际之门项目旗舰园区位于阿比林，费米美国在阿马里洛建设11吉瓦园区，微软、Meta、Anthropic均有在建项目。但数据中心芯片经全球供应链采购，得州既有产能主要面向汽车、工业与国防市场，机会在于把下游AI投资转化为与设计、先进封装、研发、制造的强联结。\n（五）劳动力体系与对华竞争是报告列出的两大风险。得州半导体制造就业约占全美19.4万人的16%，达拉斯县与特拉维斯县各有超过1万人从业；奥斯汀社区学院STARS项目已毕业2856人，超过90%为在岗员工且培训期间领取全额工资。报告同时指出，得州在模拟与混合信号等基础芯片上的专长使其暴露于中国工业政策之下，北京正公开以低成本基础芯片冲击汽车与功率半导体市场，中国成熟制程产能被列入四大风险之一。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示\n（一）美国半导体政策重心正从联邦单点补贴转向州级生态整合，对华竞争成为其公开的评价锚点。报告把中国成熟制程产能冲击写入核心风险清单，说明美方已把对华竞争内化为本土生态建设的评价标准；得州模式显示州政府作为产业政策实施主体的动员效率不可低估，对评估美各州产业政策工具箱的力度与节奏有直接参考价值。\n（二）数据中心就地拉动是AI算力竞争的下一个形态，值得持续跟踪。得州试图把AI基础设施投资与本地晶圆产能、封测能力对接，把地理邻近转化为供应链邻近，与传统全球化采购逻辑不同。若该模式跑通，美国先进封装、化合物半导体等环节的回流速度可能快于预期，跟踪得州封测与晶圆材料产能的实际爬坡数据比跟踪政策宣示更重要。\n（三）先进封装作为芯片竞争中心领域的地位再次得到确认。报告明确把先进封装称为性能密集型芯片竞争的中心领域，并以州立机构TIE解决单家企业难以自建的共享基础设施问题；这与我国先进封装公共平台的建设逻辑同构，封装正在从配套环节上升为芯片性能与供应链自主的主战场，研发投入与标准布局需要同等重视。\n（四）带薪在岗培训加学分终身贯通是可直接借鉴的人才制度组合。STARS项目的核心设计是在岗员工带全薪培训、企业承担学费、社区学院学分贯通本科与研究生路径，既解决产能爬坡用工瓶颈又降低流失。我国先进制造园区在技师培养上可借鉴企业付费、州基金配套、学分学历贯通的制度组合，作为产业政策与人才政策衔接的抓手。"
+    }
+   ],
+   "date": "2026-10-13",
+   "id": "观察与思考/2026-10-13_Hermes_deepseek-v4-pro_CSIS发布得州半导体生态报告：持久优势取决于执行与对华竞争",
+   "title": "CSIS发布得州半导体生态报告：持久优势取决于执行，对华成熟制程竞争成显性风险",
+   "type": "观察与思考"
+  }
+ ]
+}

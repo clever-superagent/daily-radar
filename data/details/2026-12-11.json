@@ -1,0 +1,692 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "政府法规·美国 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "介绍出口管理条例对叙利亚国家组别的修订。",
+     "t": "[Commerce Department] 出口管理条例下叙利亚国家组别地位的修订（Revisions to Syria's Country Group Status Under the Export Administration Regulations）",
+     "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "微塑料环境健康影响研究面临基础性挑战。",
+     "t": "[GAO] 微塑料：环境与健康影响研究面临基础性挑战（Microplastics: Research on Environmental and Health Effects Faces Foundational Challenges）",
+     "url": "https://www.gao.gov/products/gao-27-109010"
+    },
+    {
+     "k": "item",
+     "sub": "NSF研究基础设施项目在预算内但部分延误。",
+     "t": "[GAO] 国家科学基金会：研究基础设施项目仍在预算内但部分面临延误（National Science Foundation: Research Infrastructure Projects Remain Within Budget but Some Face Delays）",
+     "url": "https://www.gao.gov/products/gao-27-108862"
+    },
+    {
+     "k": "item",
+     "sub": "今日天文图片展示天炉座中的星系。",
+     "t": "[NASA] APOD：2026年12月11日——天炉座中的星系（APOD: 2026 December 11 – Galaxies in the Furnace）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍旋转方向相反的双生气旋现象。",
+     "t": "[NASA] 双生气旋，旋转相反（Twin Cyclones, Opposite Spin）",
+     "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/"
+    },
+    {
+     "k": "item",
+     "sub": "超过1000名NASA志愿者合著了科学论文。",
+     "t": "[NASA] 逾1000名NASA志愿者参与合著科学论文（More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers）",
+     "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA空间站研究助力未来月球火星基础设施。",
+     "t": "[NASA] NASA空间站研究推进未来月球与火星基础设施（NASA’s Space Station Research Advances Future Moon, Mars Infrastructure）",
+     "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍意大利大使馆展出的复制版宇航服。",
+     "t": "[NASA] 意大利大使馆的复制版宇航服（Replica Spacesuit at Embassy of Italy）",
+     "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "介绍PostgreSQL中受治理的智能体记忆架构设计。",
+     "t": "[HF精选] PostgreSQL中活的、受治理的智能体记忆（后图RAG）——连续时间衰减信号、概念叠加与自审计本体（Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies）",
+     "url": "https://arxiv.org/abs/2612.14093"
+    },
+    {
+     "k": "item",
+     "sub": "探讨智能体能否自动化AI研究并从头训练语言模型。",
+     "t": "[arXiv] [cs.AI] Mini-Frontier-Lab：智能体能否自动化AI研究并从零训练语言模型？（[cs.AI] Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?）",
+     "url": "http://arxiv.org/abs/2612.17333v1"
+    },
+    {
+     "k": "item",
+     "sub": "研究自动化仓库多机器人协调的布局优化。",
+     "t": "[arXiv] [cs.AI] 自动化仓库多机器人协调的多目标布局优化（[cs.AI] Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse）",
+     "url": "http://arxiv.org/abs/2612.17322v1"
+    },
+    {
+     "k": "item",
+     "sub": "提出多变量预测的审计框架。",
+     "t": "[arXiv] [cs.AI] 多变量预测中预测影响、潜在定位与通道耦合的审计框架（[cs.AI] An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting）",
+     "url": "http://arxiv.org/abs/2612.17169v1"
+    },
+    {
+     "k": "item",
+     "sub": "介绍人类架构、AI辅助、人类审计的MoE推理验证案例。",
+     "t": "[arXiv] [cs.AI] 从氛围编程到验证编程：nano-vLLM中MoE推理支持的人类架构、AI辅助、人类审计验证案例研究（[cs.AI] From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM）",
+     "url": "http://arxiv.org/abs/2612.16993v1"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (11)"
+    },
+    {
+     "k": "item",
+     "sub": "文章讨论对旧金山的投资。",
+     "t": "[OpenAI] 投资旧金山（Investing in San Francisco）",
+     "url": "https://openai.com/index/investing-in-san-francisco-housing"
+    },
+    {
+     "k": "item",
+     "sub": "文章向人权捍卫者致敬。",
+     "t": "[OpenAI] 致敬人权捍卫者（Honoring human rights defenders）",
+     "url": "https://openai.com/index/honoring-human-rights-defenders"
+    },
+    {
+     "k": "item",
+     "sub": "为澳大利亚用户提供补充隐私信息。",
+     "t": "[OpenAI] 面向澳大利亚用户的补充隐私信息（Additional privacy information for Australian users）",
+     "url": "https://openai.com/policies/au-privacy-information"
+    },
+    {
+     "k": "item",
+     "sub": "介绍利用AI重建分子结构的方法。",
+     "t": "[OpenAI] 用AI重建分子结构（Reconstructing molecular structures with AI）",
+     "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    },
+    {
+     "k": "item",
+     "sub": "介绍面向真实音频的准确稳健转录技术。",
+     "t": "[DeepMind] 为真实世界音频提供准确稳健的转录（Accurate, robust transcription for real-world audio）",
+     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍AlphaFold Kinome绘制细胞内部线路图。",
+     "t": "[DeepMind] AlphaFold Kinome：绘制细胞内部线路图（AlphaFold Kinome: Mapping the internal wiring of the cell）",
+     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍SynthID检测器的最新更新。",
+     "t": "[GoogleAI] SynthID检测器的新更新（New updates to SynthID Detector）",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    },
+    {
+     "k": "item",
+     "sub": "Playground扩展至更多国家和语言。",
+     "t": "[GoogleAI] Playground正向全球更多国家和语言扩展（Playground is expanding to more countries and languages around the world.）",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+    },
+    {
+     "k": "item",
+     "sub": "Search Live为语音对话增加视觉回应功能。",
+     "t": "[GoogleAI] Search Live为语音对话新增视觉回应（Search Live adds new visual responses for your voice conversations.）",
+     "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍与农场局合作支持美国农民的工作。",
+     "t": "[GoogleAI] 我们与农场局合作支持美国农民（Our work with the Farm Bureau to support U.S. farmers）",
+     "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
+    },
+    {
+     "k": "item",
+     "sub": "微软在NeurIPS 2026展示塑造AI未来的研究。",
+     "t": "[微软研究院] 塑造AI未来的研究：微软亮相NeurIPS 2026（Research Shaping the Future of AI: Microsoft at NeurIPS 2026）",
+     "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (25)"
+    },
+    {
+     "k": "item",
+     "sub": "文章称中国第二轮冲击正对美国产业构成攻击。",
+     "t": "[ITIF] 第二次中国“冲击”是对美国产业的攻击（The Second China “Shock” Is an Attack on US Industry）",
+     "url": "https://www.policyarena.org/p/the-second-china-shock-is-an-attack"
+    },
+    {
+     "k": "item",
+     "sub": "文章认为国会是推动无人驾驶汽车普及的关键。",
+     "t": "[ITIF] 国会掌握着在全美解锁无人驾驶汽车的钥匙（Congress Holds the Keys to Unlocking Driverless Cars Across America）",
+     "url": "https://datainnovation.org/2026/12/congress-holds-the-keys-to-unlocking-driverless-cars-across-america/"
+    },
+    {
+     "k": "item",
+     "sub": "呼吁国会通过CVSA法案保护美国汽车产业。",
+     "t": "[ITIF] 国会应通过CVSA以保护美国重要汽车产业（Congress Should Pass the CVSA to Safeguard America’s Vital Automotive Industry）",
+     "url": "https://itif.org/publications/2026/12/09/congress-should-pass-the-cvsa-to-safeguard-america-s-vital-automotive-industry/"
+    },
+    {
+     "k": "item",
+     "sub": "文章警告中国竞争使美国陷入困境。",
+     "t": "[ITIF] 特朗普，接电话！中国人正在抢你的午餐，美国有麻烦了（Donald Trump, Call Your Office! The Chinese Are Eating Your Lunch. America’s In Trouble.）",
+     "url": "https://itif.org/publications/2026/12/09/trump-call-your-office-chinese-are-eating-your-lunch-americas-in-trouble/"
+    },
+    {
+     "k": "item",
+     "sub": "AI芯片出口管制被纳入国防法案，议员批评相关股权交易。",
+     "t": "[CSET] AI芯片出口管制被加入国防法案，距可能停摆仅剩数日；议员抨击特朗普股权交易（AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals）",
+     "url": "https://cset.georgetown.edu/article/ai-chip-export-controls-added-to-defense-bill-with-days-before-possible-shutdown-lawmakers-whack-trump-equity-deals/"
+    },
+    {
+     "k": "item",
+     "sub": "非官方重制事件凸显用户权利保护的必要性。",
+     "t": "[EFF] 《侠盗猎车手6》的非官方“重制”凸显加强用户权利的必要（Unofficial “Recomps” of Grand Theft Auto 6 Spotlight the Need For Stronger User Rights）",
+     "url": "https://www.eff.org/deeplinks/2026/12/unofficial-recomps-grand-theft-auto-6-spotlight-need-stronger-user-rights"
+    },
+    {
+     "k": "item",
+     "sub": "EFF致力于捍卫在线发布维修指南的权利。",
+     "t": "[EFF] EFF为在线发布维修指南的权利而战（EFF Fights for the Right to Post Repair Guides Online）",
+     "url": "https://www.eff.org/deeplinks/2026/12/eff-fights-right-post-repair-guides-online"
+    },
+    {
+     "k": "item",
+     "sub": "文章建议国会借鉴1980年代视频隐私法经验。",
+     "t": "[EFF] 国会可从1980年代通过的一部视频隐私法中汲取教训（Congress Can Learn Lessons From a Video Privacy Law Passed in the 1980s）",
+     "url": "https://www.eff.org/deeplinks/2026/12/congress-can-learn-lessons-video-privacy-law-passed-1980s"
+    },
+    {
+     "k": "item",
+     "sub": "介绍AI在灾害应对中的应用。",
+     "t": "[麦肯锡] 让AI在灾难来袭时发挥作用（Putting AI to work when disaster strikes）",
+     "url": "https://www.mckinsey.com/capabilities/tech-and-ai/how-we-help-clients/putting-ai-to-work-when-disaster-strikes"
+    },
+    {
+     "k": "item",
+     "sub": "研究大规模地方宽带扩展对家庭采用的影响。",
+     "t": "[RAND研究报告] 从宽带部署到家庭采用：来自大规模地方扩展的证据（From Broadband Deployment to Household Adoption: Evidence from Large Local Expansions）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5168-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "探讨前沿AI实验室如何降低内部风险并保持信任。",
+     "t": "[RAND研究报告] 降低前沿AI实验室的内部风险：在保护关键资产的同时维护生产力与信任（Reducing Insider Risk at Frontier AI Labs: Safeguarding Critical Assets While Preserving Workforce Productivity and Trust）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5162-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "探讨瑞典总体防御理念在英国的务实应用。",
+     "t": "[RAND专家视角] 加强英国国家韧性与战备：瑞典总体防御概念与政策的务实应用（Strengthening UK national resilience and warfighting readiness: Pragmatic applications of Swedish Total Defence concepts and policies）",
+     "url": "https://www.rand.org/pubs/perspectives/PEA5523-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "文章探讨如何理解AI能力的加速发展。",
+     "t": "[Anthropic研究] 理解AI能力的加速（Understanding the acceleration in AI capabilities）",
+     "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+    },
+    {
+     "k": "item",
+     "sub": "呼吁AI与科技公司加强防御外国对手攻击。",
+     "t": "[CSIS] 外国对手正瞄准AI与科技公司，是时候加固防御了（Foreign Adversaries Are Targeting AI and Tech Companies. It’s Time to Shore Up Defenses）",
+     "url": "https://www.csis.org/analysis/foreign-adversaries-are-targeting-ai-and-tech-companies-its-time-shore-defenses"
+    },
+    {
+     "k": "item",
+     "sub": "文章探讨索马里2027年选举能否举行。",
+     "t": "[CSIS] 索马里选举定于2027年，会如期举行吗？（Somalia’s Elections Are Set for 2027. Will They Happen?）",
+     "url": "https://www.csis.org/analysis/somalias-elections-are-set-2027-will-they-happen"
+    },
+    {
+     "k": "item",
+     "sub": "主张重新启用《国防生产法》中的自愿协议工具。",
+     "t": "[CSIS] 自愿协议：重拾《国防生产法》的一项工具（Voluntary Agreements: Reclaiming a Tool of the Defense Production Act）",
+     "url": "https://www.csis.org/analysis/voluntary-agreements-reclaiming-tool-defense-production-act"
+    },
+    {
+     "k": "item",
+     "sub": "回顾英国国家网络行动计划并主张着眼未来。",
+     "t": "[CSIS] 英国国家网络行动计划回顾：是时候向前看了（The UK National Cyber Action Plan Looks Back: It’s Time to Look Ahead）",
+     "url": "https://www.csis.org/analysis/uk-national-cyber-action-plan-looks-back-its-time-look-ahead"
+    },
+    {
+     "k": "item",
+     "sub": "分析解放军武器对联合作战信息支援的战术支援。",
+     "t": "[CASI] 解放军武器对联合作战信息支援力量的战术支援（PLA Arms’ Tactical Support to Joint Warfighting Information Support Force）",
+     "url": "https://www.airuniversity.af.edu/CASI/Display/Article/4637877/pla-arms-tactical-support-to-joint-warfighting-information-support-force/"
+    },
+    {
+     "k": "item",
+     "sub": "分析中国空军2025年自我塑造的形象。",
+     "t": "[CASI] 中国空军在2025年为自身描绘的形象（The Image that the PLAAF Drew for Itself in 2025）",
+     "url": "https://www.airuniversity.af.edu/CASI/Display/Article/4630204/the-image-that-the-plaaf-drew-for-itself-in-2025/"
+    },
+    {
+     "k": "item",
+     "sub": "文章讨论红色机器人与小型化趋势。",
+     "t": "[CASI] TFTC——红色机器人与小型化（TFTC- Red Robotics and Miniaturization）",
+     "url": "https://www.airuniversity.af.edu/CASI/Display/Article/4633861/tftc-red-robotics-and-miniaturization/"
+    },
+    {
+     "k": "item",
+     "sub": "分析中国自力更生中的“卡脖子”技术弱点。",
+     "t": "[CASI] 自力更生的阿喀琉斯之踵：中国的“卡脖子”技术（The Achilles’ Heel of Self-Reliance: China’s “Chokepoint” Technologies）",
+     "url": "https://www.airuniversity.af.edu/CASI/Display/Article/4628786/the-achilles-heel-of-self-reliance-chinas-chokepoint-technologies/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨下一代前沿AI数据中心的选址与建设。",
+     "t": "[布鲁金斯] 国内、海外、海底还是轨道？建设下一代前沿AI数据中心（Home, abroad, undersea, or orbit? Building the next generation of frontier AI data centers）",
+     "url": "https://www.brookings.edu/articles/home-abroad-undersea-or-orbit-building-the-next-generation-of-frontier-ai-data-centers/"
+    },
+    {
+     "k": "item",
+     "sub": "文章梳理11场全球经济辩论。",
+     "t": "[布鲁金斯] 11场全球经济辩论（The 11 global economic debates）",
+     "url": "https://www.brookings.edu/articles/the-11-global-economic-debates/"
+    },
+    {
+     "k": "item",
+     "sub": "研究如何衡量美国劳动力市场收入不稳定性。",
+     "t": "[布鲁金斯] 衡量美国劳动力市场的收入不稳定性（Measuring income instability in the US labor market）",
+     "url": "https://www.brookings.edu/articles/measuring-income-instability-in-the-us-labor-market/"
+    },
+    {
+     "k": "item",
+     "sub": "记录北京深圳见闻，回顾美中关系并展望未来。",
+     "t": "[布鲁金斯] 北京与深圳实地笔记：美中关系这一年及未来走向（Fieldnotes from Beijing and Shenzhen: The year in US-China relations and what comes next）",
+     "url": "https://www.brookings.edu/articles/fieldnotes-from-beijing-and-shenzhen-the-year-in-us-china-relations-and-what-comes-next/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "AI系列第198期介绍密码学入门。",
+     "t": "[Zvi] AI #198：密码学入门（AI #198: Introduction to Cryptography）",
+     "url": "https://thezvi.wordpress.com/2026/12/10/ai-198-introduction-to-cryptography/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "提出AI时代战略管理研究中循规溯因探究框架。",
+     "t": "[Strategic Management Journal] 战略管理研究中的溯因推理：AI时代循规探究的框架（Abduction in strategic management research: A framework for disciplined inquiry in the <scp>AI</scp> era）",
+     "url": "https://doi.org/10.1002/smj.70149"
+    },
+    {
+     "k": "item",
+     "sub": "探讨争议议题上遵循科学与促进审议的取舍。",
+     "t": "[Journal of Management Studies] 遵循科学还是促进审议？关于争议议题的参与式学术（Follow the Science or Foster Deliberation? Engaged Scholarship on Contested Issues）",
+     "url": "https://doi.org/10.1111/joms.70192"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (8)"
+    },
+    {
+     "k": "item",
+     "sub": "用文本嵌入减少生物医学专利论文配对中的姓名歧义。",
+     "t": "[Scientometrics] 生物医学科学中的专利—论文配对：利用文本嵌入减少姓名歧义（Patent–publication pairs in the biomedical sciences: reducing name ambiguities using text embeddings）",
+     "url": "https://doi.org/10.1007/s11192-026-05910-9"
+    },
+    {
+     "k": "item",
+     "sub": "研究发现感知评审偏见越强越支持引入抽签制。",
+     "t": "[Quantitative Science Studies] 对资助同行评审偏见的个人感知与对引入抽签制的开放态度强烈相关（Individual perception of bias in grant peer review strongly associated with openness towards the introduction of lotteries）",
+     "url": "https://doi.org/10.1162/qss.a.522"
+    },
+    {
+     "k": "item",
+     "sub": "正向遗传互作影响更大却在文献中被低估。",
+     "t": "[Quantitative Science Studies] 怪异联系的强度：正向遗传互作科学影响更大但文献中代表性不足（The strength of weird ties: Positive genetic interactions have greater scientific impact but are underrepresented in the literature）",
+     "url": "https://doi.org/10.1162/qss.a.519"
+    },
+    {
+     "k": "item",
+     "sub": "发布覆盖1.5万种期刊编委会构成的数据集。",
+     "t": "[Quantitative Science Studies] Open Editors Plus：涵盖15000种学术期刊编委会构成的综合数据集（Open Editors Plus: A comprehensive data set of editorial board composition across 15,000 academic journals）",
+     "url": "https://doi.org/10.1162/qss.a.521"
+    },
+    {
+     "k": "item",
+     "sub": "研究女性在科技关键研究专长中的分层与整合变迁。",
+     "t": "[Quantitative Science Studies] 科学与工程领域女性关键研究专长的分层与整合随时间的变化（Stratification and integration in the key research specialty of women in science and engineering, over time）",
+     "url": "https://doi.org/10.1162/qss.a.520"
+    },
+    {
+     "k": "item",
+     "sub": "机器鸟研究揭示扑翼可增强俯仰稳定性。",
+     "t": "[Proceedings of the National Academy of Sciences] 扑翼增强俯仰稳定性：来自机器鸟的启示（Flapping wings amplify pitch stability: Insights from a robotic bird）",
+     "url": "https://doi.org/10.1073/pnas.2614647123"
+    },
+    {
+     "k": "item",
+     "sub": "新颖性驱动的探索者进入推动创新集体加速。",
+     "t": "[Proceedings of the National Academy of Sciences] 新颖性驱动的探索者进入推动创新的集体加速（Novelty-driven explorer entry fuels the collective acceleration of innovation）",
+     "url": "https://doi.org/10.1073/pnas.2610358123"
+    },
+    {
+     "k": "item",
+     "sub": "提出大语言模型中面向集体智能的联邦注意力机制。",
+     "t": "[Proceedings of the National Academy of Sciences] 大语言模型中面向集体智能的联邦注意力（Federated attention for collective intelligence in large language models）",
+     "url": "https://doi.org/10.1073/pnas.2623763123"
+    }
+   ],
+   "date": "2026-12-11",
+   "id": "产业动态/2026-12-11",
+   "title": "📰 每日简报 2026-12-11",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-12-11（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "「创新与科技政策」"
+    },
+    {
+     "k": "p",
+     "t": "1. Review of Economic Studies｜承诺增长：就业目标与企业动态\n英文标题：Committing to Grow: Employment Targets and Firm Dynamics\n作者：Ufuk Akcigit, Harun Alp, André Diegmann, Nicolas Serrano-Velarde\n摘要：政府强制就业目标如何影响企业与宏观？模型显示惩罚机制使低生产率企业退出、其余企业超效率扩员并投资提产；东德私有化1.8万份就业承诺合同数据支持该预测。就业目标短期降失业、提福利，但扭曲劳动力配置、削弱投资激励，长期福利无净收益。\n点评：东德私有化合同数据罕见，\"短期降失业、长期伤增长\"的结论可对照我国就业与产业政策评估。\n链接：https://doi.org/10.1093/restud/rdag137"
+    },
+    {
+     "k": "p",
+     "t": "2. The Journal of Technology Transfer｜从AI创造到AI应用：地缘政治风险暴露如何重塑企业技术战略\n英文标题：From AI creation to application: how geopolitical risk exposure reshapes firms' technological strategies\n作者：Yang Huang, Fujuan Zhang, Shuiquan Jiang, Chengkun Liu 等\n摘要：地缘政治风险暴露（GRE）如何改写企业AI布局？用2011–2024年中国上市公司数据，以股价对中国地缘政治风险指数的敏感性测GRE、AI专利测创造、财报附注AI项目测应用。发现GRE抑制AI创造、促进AI应用，企业出现短期至中期\"从造到用\"的战略再平衡。\n点评：中国上市公司微观证据直击\"自主创造还是落地应用\"之争，股价敏感性风险暴露测度可推广。\n链接：https://doi.org/10.1007/s10961-026-10422-y"
+    },
+    {
+     "k": "p",
+     "t": "3. Scientometrics｜大模型增强的创新体制分类：专利计量预见混合框架\n英文标题：LLM-augmented innovation regime classification: a hybrid framework for patentometric foresight\n作者：Serhat Burmaoglu, Ozcan Saritas, Karahan Kara\n摘要：作者提出三层混合框架改进\"创新体制\"分类：对4.1万件绿氢专利（2005–2024）计算7项专利计量指标，按八体制方案百分位锚定判定，再用Qwen2.5-3B校准38.9%规则层无法归类的样本。马尔可夫分析显示\"新兴轨道\"是长期主导吸引态，体制标签可预测后续专利量、信息熵与语义漂移。\n点评：把大模型嵌进专利计量流水线而非替代，绿氢实测可迁移到任何新兴技术领域的路线图监测。\n链接：https://doi.org/10.1007/s11192-026-05928-z"
+    },
+    {
+     "k": "p",
+     "t": "「AI 经济学与 AI for Science」"
+    },
+    {
+     "k": "p",
+     "t": "4. Management Science｜\"叙事型AI优势\"？AI辅助早期创新评价的田野实验\n英文标题：The Narrative AI Advantage? A Field Experiment on AI-Augmented Evaluations of Early-Stage Innovations\n作者：Jacqueline N. Lane, Léonard Boussioux, Charles Ayoubi, Ying Hao Chen 等\n摘要：228名评审筛48份真实创新方案，对比纯人工、黑箱大模型推荐、推荐附叙事解释三种模式，以专家基准检验决策质量：黑箱推荐提高决策质量，叙事解释却不——评审人过度采纳拒绝建议、显著增加假阴性，机制是叙事用说服文本替代独立核验，压抑有益的人工否决。\n点评：反直觉：AI解释反而降低筛选质量，对科研评审、项目遴选的人机分工设计有直接警示。\n链接：https://doi.org/10.1287/mnsc.2024.07984"
+    },
+    {
+     "k": "p",
+     "t": "5. Proceedings of the National Academy of Sciences｜人机混合社会的创造力与多样性权衡\n英文标题：Hybrid human–AI societies balance creativity and diversity\n作者：Shota Shiiku, Raja Marjieh, Thomas L. Griffiths, Manuel Anglada-Tort 等\n摘要：1473名人类与8590个AI智能体在网络实验中多轮迭代传递故事：纯AI群体创造力最高但丧失多样性，纯人类相反，人机混合群体创造力与多样性兼得。语义分析显示优势源于互补生成策略——人类保结构、AI注入新意；接触AI内容还会改变人类行为。\n点评：1473人加8590个AI体的规模罕见，为\"AI增强集体智能\"给出实验范式与边界条件。\n链接：https://doi.org/10.1073/pnas.2610278123"
+    },
+    {
+     "k": "p",
+     "t": "「科学学与科技统计（科研评价）」"
+    },
+    {
+     "k": "p",
+     "t": "6. Scientometrics｜用多智能体大模型识别论文的跨学科整合\n英文标题：Identifying interdisciplinary integration in research articles with multi-agent large language models\n作者：Xumu Jiang, Alireza Abbasi, Yu Zhang, Wenjie Zhang\n摘要：期刊级学科标签难以捕捉单篇论文内部真实的跨学科整合。作者提出多智能体大模型框架：从题录字段初始指派，分阶段内容评估逐句细化，合成论文级学科构成。与期刊级标签差异明显，人工专家标注评估显示其一致度显著高于嵌入法、零样本与单遍大模型分类基线。\n点评：交叉学科测度从期刊级下沉到论文级，多智能体流程可复用于交叉学科布局与评审。\n链接：https://doi.org/10.1007/s11192-026-05902-9"
+    },
+    {
+     "k": "p",
+     "t": "7. Quantitative Science Studies｜评审偏见感知与对资助抽签制的态度强相关\n英文标题：Individual perception of bias in grant peer review strongly associated with openness towards the introduction of lotteries\n作者：Christophe Heger\n摘要：基于德国大学与科研机构科学家代表性样本，调查基金同行评审偏见感知与对资助抽签制的态度。发现偏见感知非常普遍、对抽签制开放态度总体罕见，但感知偏见越强者越支持抽签制，关联显著且幅度可观，为\"评审偏见→替代分配机制\"的规范论证补上实证一环。\n点评：资助抽签制争论的第一手调查证据，可对照我国基金评审改革与负责任科研评价。\n链接：https://doi.org/10.1162/qss.a.522"
+    },
+    {
+     "k": "p",
+     "t": "8. Proceedings of the National Academy of Sciences｜基金评审还能区分科学卓越吗？\n英文标题：Can grant evaluation still distinguish scientific excellence?\n作者：Martin Bulla, James Wilsdon, Peter Mikula\n摘要：分析欧盟玛丽·居里博士后奖学金评分：2025年征集申请量增64.6%、约20%评分≥95%，分数急剧压缩，时点与AI辅助写作吻合；先筛意向书的人类前沿科学计划（HFSP）项目则跨年稳定。作者给出三条可检验预测：带明确评分量表、AI工具广泛扩散的资助计划压缩最强。\n点评：直击AI时代科研评价分辨率难题，Wilsdon是负责任指标领军者，三条预测可拿我国基金数据验证。\n链接：https://doi.org/10.1073/pnas.2623433123"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-12-11",
+   "id": "文献概览/2026-12-11_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-12-11（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-12-11（日更快检 · 覆盖：2026-12-09 至 12-11）"
+    },
+    {
+     "k": "p",
+     "t": "临近：OECD 与 Google、Ipsos 联合开展的首份《全球 AI 经济调查》今日在伦敦发布（62 国、覆盖全球 GDP 九成以上，北京时间 19:30 发布会），AI 采用率与生产率影响的新数据源，明日跟进。"
+    },
+    {
+     "k": "p",
+     "t": "欧盟 Eurostat\n1. Eurostat《R&D 支出》2025 年初轮数据（12/8 发布，上期预告项、现已上线）：欧盟研发支出估计 4220 亿欧元，同比 +3%（2024 年 4084 亿）；研发强度 2.2% 与上年持平、较 2015 年仅 +0.1 个百分点；达 3% 目标六国：瑞典 3.5%、奥地利 3.4%、比利时与芬兰 3.3%、丹麦与德国 3.1%。点评：总量十年 +63% 但强度停滞，\"3% 俱乐部\"名单稳定，欧盟口径基准年度例行更新。链接：https://ec.europa.eu/eurostat/statistics-explained/index.php?title=R%26D_expenditure"
+    },
+    {
+     "k": "p",
+     "t": "美国 NSF（NCSES）\n2. NCSES《年度企业调查 2025（数据年 2024）》数据表（NSF 27-311，12/9，上期预告项）：1-9 人小微企业研发、创新、技术与知识产权年度数据第八轮。点评：与 BERD 互补的小微企业口径，补全美企研发全景。链接：https://ncses.nsf.gov/pubs/nsf27311\n3. NCSES《联邦资助研发中心博士后调查》FY2025（12/7 发布，上期预告\"未见\"项已上线）：FFRDC 博士后规模、资助来源与领域分布。点评：美国研究系统博士后人力机构级口径，与研究生/博士后综合调查互补，人才监测素材。链接：https://www.publicnow.com/view/49D01E7D9CD94157591F299AE1D69C4BEF6DB5B3"
+    },
+    {
+     "k": "p",
+     "t": "OECD\n4. OECD《全球投资展望》创刊号（12/10）：2025 年全球新宣布 FDI 项目 1.4 万亿美元（较疫前高近五成）；战略领域宣布投资十年增至 3 倍以上、占全球承诺约半数，但实际股权投资同期 -79%，2026 年战略承诺额预计 -24%；半导体 FDI 份额中国约 43%→3%、美国 9%→50%（2016-2019 对比 2021-2025）。点评：OECD 新数据源，资本层监测半导体/电池/数据中心投资迁移的量化基线。链接：https://www.oecd.org/en/about/news/press-releases/2026/12/foreign-investment-announcements-in-strategic-sectors-surged-but-actual-flows-are-falling-short.html"
+    },
+    {
+     "k": "p",
+     "t": "科技财政与预算\n5. 美国《2027 财年进一步延续拨款法案》：众院 12/9 以 344:74 通过（H.R.1520），政府运转延至 2027-03-19，仅立法分支、军事建设与退伍军人两部获全年拨款；参院 12/10 对其自拟综合包（H.R.2913）结束辩论表决 45:50 未达 60 票，今晚午夜为停摆期限。金额要点：延续现行拨款水平、无新额。点评：NSF/DOE/NASA 继续按 CR 水平运转，FY2027 科研拨款落地再延后；两院版本均大体维持现水平，并含军事网络与 AI 研发增资。链接：https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch"
+    },
+    {
+     "k": "p",
+     "t": "其他：WIPO 窗口内 0 条（监控正常）；EIA《短期能源展望》12 月版已于 12/8 发布（上期临近已预告，属窗口外不另列号）；中国、日本、联合国窗口内未见新发布（日本 FY2026 初算与 8 月末 FY2027 概算要求均已收）。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-12-11）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-12-11",
+   "id": "统计雷达/2026-12-11_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-12-11（日更快检 · 覆盖：2026-12-09 至 12-11）",
+   "type": "统计雷达"
+  },
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "国防授权法审议文本捆绑五项涉华芯片法案商务部斥性质极其恶劣"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年12月8日，美国国会众议院军事委员会主席罗杰斯公布2027财年国防授权法案审议文本，将五项涉华芯片与人工智能管制法案的主要内容捆绑其中，相关法案可能在今年底前正式成法。12月10日，商务部新闻发言人就此答记者问，表示强烈不满、坚决反对，指出相关法案胁迫第三方配合美对华设限、性质极其恶劣，如美方一意孤行，中方必将坚决反制。本文梳理事件要点，并从立法冲刺窗口、盟国豁免安排、反制工具储备几个方面分析其影响。"
+    },
+    {
+     "k": "h",
+     "t": "一、事件要点"
+    },
+    {
+     "k": "p",
+     "t": "（一）众议院军委会12月8日公布审议文本，五项涉华法案捆绑进入国防授权立法通道。经参众两院军事委员会领导层协商，众议院军委会主席罗杰斯（Mike Rogers）公布2027财年国防授权法案审议文本，纳入硬件技术控制多边协同法案（MATCH Act）、人工智能出口监督法（AI OVERWATCH Act）、远程访问安全法（Remote Access Security Act）、芯片安全法（Chip Security Act）与阻止大规模对抗性蒸馏活动法案（BLADE Act）等五项涉华法案的主要内容，管制范围覆盖芯片出口、海外代工、远程算力获取与模型蒸馏等多个环节，美方称法案可能在今年底前正式成法。"
+    },
+    {
+     "k": "p",
+     "t": "（二）审议文本对三星、SK海力士在华既有工厂设置豁免安排。据韩联社等报道，审议文本为韩国企业三星电子、SK海力士在华既有工厂提供豁免，两家企业此前获得的许可安排得以延续。显示美方在整体收紧对华管制的同时，对盟国存量投资采取安抚性处理，避免一刀切立法冲击韩方供应链利益。"
+    },
+    {
+     "k": "p",
+     "t": "（三）商务部12月10日答记者问严正表态，明确保留反制权利。商务部新闻发言人表示，美方相关法案计划进一步加严芯片和算力对华出口管制，胁迫第三方配合美对华设限，性质极其恶劣；中方对此强烈不满、坚决反对，敦促美方各方政治力量遵守国际经贸规则，如果美方一意孤行，中方必将采取坚决措施予以反制。发言人同时指出，此前立法过程中上述法案不仅在美国国内引起极大争议，还遭到其他有关国家和地区的强烈反对。"
+    },
+    {
+     "k": "h",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）年底前是法案成法的关键窗口，行政与立法双轨收紧叠加，宜逐项评估五法案对我产业的实际影响。五法案若成法，将把现行行政管制措施上升为立法约束，涉及芯片出口、海外代工、远程算力与模型蒸馏的管制条款可能长期化，我方宜按法案分项测算对半导体设备、先进制程代工、算力获取与模型训练各环节的影响，并对明年管制强度作进一步加码的情景预案。"
+    },
+    {
+     "k": "p",
+     "t": "（二）盟国豁免条款显示美方以存量豁免换取配合的立法策略，宜跟踪豁免范围与盟国执行节奏。三星、SK海力士在华工厂豁免是美方安抚韩方的关键设计，但豁免仅限于存量设施，扩产与升级受限。宜持续跟踪盟国企业对华产能的实际调整、韩国等盟国立法配合度变化，识别对华供应链体系中的可利用空间与断点。"
+    },
+    {
+     "k": "p",
+     "t": "（三）中方点名五法案并预告反制，稀土等关键矿物管制工具仍处于储备状态。商务部表态将坚决反制，与此前对美镓、锗、锑出口禁令暂停至1月27日的时间安排形成对照，显示中方反制工具与谈判节奏之间存在联动。后续宜密切跟踪法案成法进度与中方反制落点时点，为相关产业争取应对窗口。"
+    },
+    {
+     "k": "p",
+     "t": "来源：商务部网站答记者问，2026年12月10日，https://www.mofcom.gov.cn/syxwfb/art/2026/art_09639d088d6d4d9dab089b023ba1134c.html ；韩联社报道，2026年12月9日，https://www.yna.co.kr/view/AKR20261209118500009?input=1195m ；Inside AI Policy报道，2026年12月10日，https://insideaipolicy.com/ai-daily-news/strengthened-ai-export-control-measures-included-massive-annual-defense-policy-bill"
+    }
+   ],
+   "date": "2026-12-11",
+   "id": "观察与思考/2026-12-11_Hermes_deepseek-v4-pro_国防授权法审议文本捆绑五项涉华芯片法案商务部斥性质极其恶劣",
+   "title": "国防授权法审议文本捆绑五项涉华芯片法案商务部斥性质极其恶劣",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "美国会提出TRACE法案拟对下载中国AI模型者实名登记"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年12月9日，美国国会众议院两党议员联名提出TRACE法案，拟将金融行业了解你的客户（KYC）机制引入人工智能模型分发领域，要求网络平台对上传和下载中国人工智能工具的人员实行实名登记。12月10日，外交部发言人毛宁就此回应，指出不应泛化国家安全概念、任意出台各种措施打压其他国家，呼吁各国就人工智能治理加强合作。本文梳理事件要点，并从管制对象从芯片向模型用户延伸、开源生态合规成本传导、对我模型出海渠道的影响几个方面分析其潜在冲击。"
+    },
+    {
+     "k": "h",
+     "t": "一、事件要点"
+    },
+    {
+     "k": "p",
+     "t": "（一）两党议员12月9日联名提出TRACE法案，要求开源平台对上传下载中国AI模型者实名登记。法案由民主党众议员戈特海默（Josh Gottheimer）与共和党众议员穆伦纳尔（John Moolenaar，众议院美中战略竞争特别委员会主席）联合提出，草案共11页，核心思路是将金融行业的了解你的客户机制（Know Your Customer，KYC）引入人工智能模型分发环节：要求Hugging Face、GitHub等平台对上传或下载特定中国人工智能模型的人员提前收集并保存姓名、所在国等信息，个人模型上传者还须提供身份证件，规则制定与执法由美国商务部负责。法案全文尚未正式对外公布。"
+    },
+    {
+     "k": "p",
+     "t": "（二）立法理由指向网络安全，声称中国政府支持的黑客利用开源人工智能工具攻击美国目标。戈特海默表示，提出该法案是因为有中国政府支持的黑客已经在利用开源人工智能工具攻击美国目标；穆伦纳尔称，平台若托管中国模型，就必须说明谁在使用；美方通稿以开源工具为例，称匿名下载使使用者难以追踪。法案所涉模型为开源社区广泛使用的前沿模型，若获通过，匿名下载与镜像分发等开源社区通行做法将受到直接冲击，开源社区已出现强烈反弹。"
+    },
+    {
+     "k": "p",
+     "t": "（三）中方12月10日作出回应，指出美方不应泛化国家安全概念。外交部发言人毛宁在例行记者会上表示，不应泛化国家安全概念，任意出台各种措施打压其他国家；世界各国应就人工智能治理加强合作，而不是以意识形态划线。"
+    },
+    {
+     "k": "h",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）美国对华科技管制链条正从硬件出口延伸到模型分发与使用环节，开源模型被纳入国家安全审查范畴。继出口管制、实体清单与远程算力新规之后，立法层面开始管控开源模型的下载者身份，管制对象从物项转向用户，显示美方将中国开源模型的高全球采用率视为必须处置的战略问题。我国开源模型的全球分发渠道面临登记、审查与合规成本上升的前景。"
+    },
+    {
+     "k": "p",
+     "t": "（二）实名登记义务向平台传导，将抬高中国模型海外采用的门槛。该法案把合规义务加载在Hugging Face、GitHub等托管平台之上，海外企业与开发者选用中国开源模型将新增身份暴露顾虑与法律不确定性，企业级用户观望情绪可能上升。宜跟踪法案文本正式公布后的条款细节与平台合规政策变化，评估对国内开源模型海外下载量与生态共建的真实影响。"
+    },
+    {
+     "k": "p",
+     "t": "（三）该法案与反蒸馏立法、企业使用披露等动向形成组合拳，显示美方正系统性压缩中国AI技术的全球传播通道。宜将TRACE法案与阻止大规模对抗性蒸馏活动法案、白宫考虑中的企业披露要求合并研判，对模型出海合规预案、开源社区沟通机制与第三方市场的跟进风险提前布局，避免被动应对。"
+    },
+    {
+     "k": "p",
+     "t": "来源：中国网（转载中国新闻社报道），2026年12月10日，http://news.china.com.cn/2026-12/10/content_118808370.shtml ；阿根廷Infobae网站（转载法新社报道），https://www.infobae.com/america/agencias/2026/12/10/pekin-censura-el-plan-de-washington-para-registrar-a-usuarios-de-herramientas-chinas-de-ia/ ；Tao.media科技报道，https://www.tao.media/trace-act-would-impose-identity-checks-on-covered-ai-model-uploads-and-downloads/"
+    }
+   ],
+   "date": "2026-12-11",
+   "id": "观察与思考/2026-12-11_Hermes_deepseek-v4-pro_美国会提出TRACE法案拟对下载中国AI模型者实名登记",
+   "title": "美国会提出TRACE法案拟对下载中国AI模型者实名登记",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "荣鼎研判中国AI模型开放便宜够用三重优势同步衰减"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年12月10日，美国荣鼎集团（Rhodium Group，美国独立经济研究机构，长期以数据测算跟踪中美经贸与科技议题）发布由分析师Ciel Qi与Endeavour Tian主笔的《凛冬将至：中国AI模型的优势正在消退》（Winter Is Coming: The Diminishing Edge of Chinese AI Models）。报告认为，中国人工智能模型曾以开放权重、低成本与够用性能三项优势赢得包括美国企业在内的全球采用，但美国远程算力新规、反蒸馏措施、美方前沿实验室降价与中国国内监管收紧正使三项优势同步衰减，中国模型已跌出全球排行榜前十，行业整合在所难免。为此，报告向美国提出的政策倡议，重点强调要维持对华算力管制与反蒸馏压力，同时警惕美国政策转向或中国国产芯片放量两个变量提前结束优势窗口。本文梳理报告核心观点，并从开源路线可持续性、国产算力替代的真实成本、行业整合与国家支持排序几个方面对我国人工智能竞争研判提供重要借鉴。"
+    },
+    {
+     "k": "h",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）报告判定中国AI模型的全球竞争力建立在开放、便宜、够用三项优势的组合之上，且三项优势正在同步衰减。报告概括，中国模型以宽松许可的开放权重、低成本与够用性能三者的组合（系报告用语，原文open, cheap, and good enough）获得全球采用：2025年1月至2026年1月全球新建开源模型中，中国模型在Hugging Face平台的下载量超过包括美国在内的任何国家；企业侧，Cursor以月之暗面Kimi K2.5为基础构建专用编程模型Composer 2，某AI助手公司将大部分工作负载从Claude迁至DeepSeek后推理成本下降约90%，Coinbase称内部AI开支几近减半。但报告援引基准测试机构Artificial Analysis的榜单指出，截至12月10日全球前十模型已无中国模型身影，12月3日发布的MiniMax M4排在第11位，月之暗面Kimi K3.1 Pro紧随其后；而在10月底该榜单调整统计口径前，Kimi K3.1 Pro首发即列第4，今年夏季其上一代K3曾超过Anthropic的Claude Opus 4.8升至第3。12月9日公布的一份中国本土榜单中，M4为中国模型排名最高者，但在整体榜单中仅列第10。"
+    },
+    {
+     "k": "p",
+     "t": "（二）开放优势受到内外双向挤压：美方以数据透明度与反蒸馏技术升级正面竞争，中国监管收紧则压缩开放权重发布空间。报告显示，在开源领域中国模型仍保持性能领先，在Artificial Analysis人工智能指数上Kimi K3.1 Pro与MiniMax M4得分47，领先英伟达Nemotron的14分与谷歌Gemma的5分，但差距正在收窄，亚马逊新发布的Ergo已获38分；英伟达随权重公开训练数据，中国头部开发者则极少披露训练数据，或成为大型企业选型的考量因素。美方反蒸馏措施的收紧已见效果：Anthropic称新方法使蒸馏者采集的数据量下降90%至99%，OpenAI称攻击成功率已降至1%以下，月之暗面据报转而蒸馏谷歌与Meta的模型，月之暗面与Z.ai据报已放缓或推迟新一代模型发布。美国进步研究所10月报告估算，若无蒸馏，美国领先优势将从6.5个月翻倍至13个月；DeepSeek研究员同月得出类似结论，认为差距将从3至6个月扩大至9个月。与此同时，中国10月公布的技术出口目录修订草案拟禁止涉先进人工智能进攻性网络能力的技术出口，开源发布可能构成技术出口行为；DeepSeek已表示，除非红线分析显示有足够安全边际，可能不再发布模型权重。"
+    },
+    {
+     "k": "p",
+     "t": "（三）成本优势被美方降价与自身涨价双向侵蚀，算力约束推高国产化替代的真实代价。报告指出，美国前沿实验室已开始反超中国模型的价格优势：OpenAI于9月发布的GPT-6单位任务成本低于主要中国模型，其50%的降价归因于缓存与推理环节的改进，而这类成本优化实验依赖美国企业更充裕的算力。中国侧，11月远程算力新规后国产芯片替代提速：MiniMax首席执行官闫俊杰11月20日宣布加速采用华为与阿里芯片，腾讯考虑将2027年300亿元人民币英伟达采购预算的一半转向国产，但供给瓶颈显著，华为轮值董事长徐直军承认昇腾产量难以满足国内需求，DeepSeek 9月订购的16万片昇腾950DT芯片交付需一年以上；受高带宽存储器约束，华为AI算力产能或仅及英伟达的4%，英伟达B300峰值算力约相当于昇腾950系列的7倍。推理环节的经济账同样承压，报告援引DeepSeek V4.1 Flash的部署数据显示，昇腾950非高峰时段收入约17.6美元每加速器小时，比英伟达Blackwell的47.5美元低约63%；训练工作流向国产加速器迁移预计需3至6个月，将拖慢新模型发布节奏。"
+    },
+    {
+     "k": "p",
+     "t": "（四）资金端同步收紧加速行业洗牌，报告推演整合三条路径并判断DeepSeek已成为国家支持的首选对象。报告显示，11月初中国证券监管机构据报要求投行暂停首次公开募股与大规模再融资，月之暗面与DeepSeek上市前景受阻，科创50指数自6月底已下跌40%；DeepSeek第二轮1055亿元人民币融资中国家资本占比27%，远高于首轮的2%，国家人工智能产业投资基金两轮均参投并握有其他投资者没有的投票权，而该基金600亿元规模全部来自国家集成电路产业投资基金三期，尚不及DeepSeek一轮融资规模；上海市委书记陈吉宁去职后，上海国资此前支持的MiniMax最近两轮上市前融资与StepFun面临监管审视，StepFun据报已暂停上市计划。报告据此推演行业整合的三条路径：实验室合并、被大型科技企业吸收、国家选择重点资助对象，并判断无论何种路径，最终将形成竞争主体明显减少的格局，模型间的价格与开放竞争压力随之下降。"
+    },
+    {
+     "k": "p",
+     "t": "（五）报告判断优势窗口并非永久，解冻取决于美国政策转向或国产芯片放量两个变量，且当前美方政策压力仍在加码。报告认为，若特朗普政府以交易方式向中国企业许可美国超大规模云厂商的远程算力，即使按最有利于中国的场景，美国仍将保持3倍的已装机算力优势；同时白宫据报正考虑要求企业公开披露是否使用中国模型，Cursor开发商Anysphere在众议院美中战略竞争特别委员会与众议院国土安全委员会调查后已表示将逐步停用中国模型，显示企业侧的合规与声誉压力同步上升。报告同时提示，中国开发商已开始探索将数据中心租约转移至第三方再租回等规避路径，但新规下的尽职调查义务使此类安排更易被识破。"
+    },
+    {
+     "k": "h",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）我国模型出海的开放权重路线面临制度性收紧，宜分层评估开源策略的合规风险。美方对使用中国模型的披露要求、对中国开源模型的登记立法方向与我方技术出口目录修订形成同向压力，开放权重发布在两端都开始触碰红线。宜对我开源模型按能力分层建立发布评估机制，对具备网络攻防等敏感能力的模型预设出口审查通道，同时对训练数据透明度不足带来的国际审查风险提前布局。"
+    },
+    {
+     "k": "p",
+     "t": "（二）国产算力替代的真实经济账是模型竞争力的关键变量，宜以推理侧先行、效率优先对冲规模差距。报告给出的63%单卡收入差、7倍峰值算力差与3至6个月适配周期提示，国产算力约束下模型成本优势难以依靠堆叠硬件维持，DeepSeek开源昇腾推理框架、腾讯转向国产芯片的工程经验值得推广；算力效率与推理成本优化应成为与模型性能并重的政策支持方向。"
+    },
+    {
+     "k": "p",
+     "t": "（三）资本与国资支持格局生变，警惕整合过度导致创新生态收缩。报告判断中国将出现竞争主体明显减少的整合期，国家资金排序、地方国资风险偏好转变是直接诱因。宜在政策设计中保持多元主体竞争格局，避免单一国家冠军路径挤压中小实验室的差异化创新空间，同时关注地方国资审查波及面扩大对人工智能初创企业融资环境的影响。"
+    },
+    {
+     "k": "p",
+     "t": "（四）榜单名次与蒸馏依赖度已成为美方研判我AI进展的两项高频工具，宜建立对应的自有监测口径。报告以Artificial Analysis榜单和反蒸馏效果数据支撑其结论，我方宜以复杂推理任务等更贴近应用的口径跟踪模型差距，客观评估美方反蒸馏措施对我模型训练方法学的实际影响，避免以单一通用榜单名次作为竞争力研判依据。"
+    },
+    {
+     "k": "p",
+     "t": "来源：美国荣鼎集团（Rhodium Group），Winter Is Coming: The Diminishing Edge of Chinese AI Models，2026年12月10日发布，https://rhg.com/research/winter-is-coming-the-diminishing-edge-of-chinese-ai-models/ ；消费者新闻与商业频道（CNBC）报道，https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
+    }
+   ],
+   "date": "2026-12-11",
+   "id": "观察与思考/2026-12-11_Hermes_deepseek-v4-pro_荣鼎研判中国AI模型开放便宜够用三重优势同步衰减",
+   "title": "荣鼎研判中国AI模型开放便宜够用三重优势同步衰减",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "【企业金融日课｜周五·监测复盘日】2026年12月11日"
+    },
+    {
+     "k": "p",
+     "t": "本周算力链钱流快讯五条（链接均已核验，源文件已存06资料目录）：\n一、三星145亿美元现金收购美国数据中心冷却龙头Modexus Solutions（每股267.35美元，三星史上最大并购，预计2027年中完成）：https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth\n二、CoreWeave融资组合落定（12月7日）：Jane Street接盘30亿美元股权加权证发行（股价60美元、较12月4日收盘溢价25%），另签43亿美元延迟提取贷款，公司称逾95亿美元资本组合覆盖在手订单至2027年：https://coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027\n三、Applied Digital子公司发行14.9亿美元高级担保票据（息票8.5%、2031年到期、发行价95.607）：https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/form8-k.htm\n四、腾讯战投领投光计算芯片公司奇算光启超5亿元天使+轮（红杉联合领投，天使系列累计近10亿，创始人出自潘建伟团队）：https://i.iheima.com/article-405337.html\n五、Anthropic将于12月21日开盘前纳入纳斯达克100指数：摩根大通估仅此一项带来逾120亿美元被动配置需求，Evercore目标价160美元；12月10日收116.20美元、市值约1.58万亿美元：https://www.163.com/dy/article/LDQVQL3E0519D4UH.html"
+    },
+    {
+     "k": "p",
+     "t": "复盘引导：本周一至周四未推送素材，复盘以今日五条为骨架、挂回上月两锚（11月25日PitchBook季报：算力链VC单季融资263亿美元创新高而笔数反降；11月26日英伟达10-K：952亿供应承诺、270亿云承诺、227亿租约）。把五条连成\"芯片—散热—数据中心—上市后\"的钱流链条写三行总结：钱从哪来、往哪去、哪一环定价最贵。自问：Applied Digital以8.5%息票借长债、CoreWeave溢价发股发权证，若2027年算力需求退潮，债务环与股权环哪个先被重新定价？"
+    }
+   ],
+   "date": "2026-12-11",
+   "id": "金融日课/2026-12-11_Hermes_deepseek-v4-pro_日课",
+   "title": "【企业金融日课｜周五·监测复盘日】2026年12月11日",
+   "type": "金融日课"
+  }
+ ]
+}

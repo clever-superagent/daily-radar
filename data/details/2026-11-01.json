@@ -1,0 +1,82 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CNAS] Behind the Front Line",
+     "url": "https://www.cnas.org/publications/reports/behind-the-front-line"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CNAS] The Russia Stability Tracker",
+     "url": "https://www.cnas.org/publications/reports/the-russia-stability-tracker-sep26"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Fast Following: Military Emulation and Twenty-First-Century Transformation",
+     "url": "https://www.csis.org/analysis/fast-following-military-emulation-and-twenty-first-century-transformation"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NASA] APOD: 2026 October 31 – Night on a Spooky Planet",
+     "url": "https://science.nasa.gov/image-article/apod-2026-october-31-night-on-a-spooky-planet/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Hutchins Center Fiscal Impact Measure",
+     "url": "https://www.brookings.edu/articles/hutchins-center-fiscal-impact-measure/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Science and Public Policy] Path dependence and digital-economy gaps in South Africa’s science, technology and innovation indicator system",
+     "url": "https://doi.org/10.1093/scipol/scag092"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Science and Public Policy] Understanding regulatory preferences for GMOs and nanotechnology in USA, Israel, and Germany",
+     "url": "https://doi.org/10.1093/scipol/scag091"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Science and Public Policy] When R&amp;D workforce expansion does not translate into innovation capability: evidence from Türkiye’s Technopark ecosystem",
+     "url": "https://doi.org/10.1093/scipol/scag087"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Science and Public Policy] The strategic rhetorics of research and technology organizations (RTOs): a comparative analysis of dominant discourses",
+     "url": "https://doi.org/10.1093/scipol/scag093"
+    }
+   ],
+   "date": "2026-11-01",
+   "id": "产业动态/2026-11-01",
+   "title": "📰 每日简报 2026-11-01",
+   "type": "产业动态"
+  }
+ ]
+}

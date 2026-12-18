@@ -1,0 +1,58 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "产业发布 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Benefit Street Partners answers questions faster with Codex",
+     "url": "https://openai.com/index/benefit-street-partners"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] RTX Spark Ignites Global Celebration as New Windows PCs Arrive",
+     "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-windows-laptops-celebration/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] Leaked Anthropic Draft AI Regulatory Bill Is Unacceptable and Troubling",
+     "url": "https://thezvi.wordpress.com/2026/10/17/leaked-anthropic-draft-ai-regulatory-bill-is-unacceptable-and-troubling/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Economics of Innovation and New Technology] Cohesion funds and regional patenting: inventive capacity in innovation systems under construction",
+     "url": "https://doi.org/10.1080/10438599.2026.2750888"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Strategic Management Journal] A platform for change? Core component innovations, complementor adaptation, and multihoming in platform‐based ecosystems",
+     "url": "https://doi.org/10.1002/smj.70136"
+    }
+   ],
+   "date": "2026-10-18",
+   "id": "产业动态/2026-10-18",
+   "title": "📰 每日简报 2026-10-18",
+   "type": "产业动态"
+  }
+ ]
+}

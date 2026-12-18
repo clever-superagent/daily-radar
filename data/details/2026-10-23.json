@@ -1,0 +1,314 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (8)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Towards a new framework for nuclear deterrence in Europe: European perceptions of Russian nuclear policy and the role of the UK and France in NATO's nuclear posture",
+     "url": "https://www.rand.org/pubs/research_reports/RRA3964-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND专家视角] Response to Request for Information on Securing the United States Bulk-Power System",
+     "url": "https://www.rand.org/pubs/perspectives/PEA5394-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] LLMs are making formal software verification feasible at a much larger scale",
+     "url": "https://www.anthropic.com/research/formal-verification"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CNAS] Charting the New Nuclear Age",
+     "url": "https://www.cnas.org/publications/reports/charting-the-new-nuclear-age"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Will AI Concerns Become a New Source of Terrorism?",
+     "url": "https://www.csis.org/analysis/will-ai-concerns-become-new-source-terrorism"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Throttling Starlink Is a Disaster for Ukraine and the United States",
+     "url": "https://www.csis.org/analysis/throttling-starlink-disaster-ukraine-and-united-states"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Sustaining South Africa’s Progress in the Next Phase of the HIV Fight",
+     "url": "https://www.csis.org/analysis/sustaining-south-africas-progress-next-phase-hiv-fight"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Risk to Refugee Return",
+     "url": "https://www.csis.org/analysis/risk-refugee-return"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] MMedAgent-Plus: Scaling Multimodal Medical Agents across Modalities, Tasks and Workflows",
+     "url": "https://arxiv.org/abs/2610.27233"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Same Simulation, Different Evidence: Where Retrieved Tool Output Costs LLM Agents Accuracy",
+     "url": "https://arxiv.org/abs/2610.26836"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Bridged Self-Distillation for On-Policy Learning",
+     "url": "https://arxiv.org/abs/2610.26397"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Stratified Sparse Attention: Reducing the Sparse-to-Dense Gap at Extreme Sparsity",
+     "url": "https://arxiv.org/abs/2610.28441"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] StyleStream 2.0: Fast and Controllable Streaming Voice Style Conversion",
+     "url": "https://arxiv.org/abs/2610.28940"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] FrontierCS 2: A Benchmark for Computer Science R&D",
+     "url": "https://arxiv.org/abs/2610.29932"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Language Models Learn to Improve Language Models",
+     "url": "https://arxiv.org/abs/2610.23344"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] VerifierBench: Benchmarking the Generation of Executable Verifiers for LLM Agents",
+     "url": "https://arxiv.org/abs/2610.28679"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Looped Uniform Diffusion Language Models",
+     "url": "https://arxiv.org/abs/2610.30066"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] RoboCasa-Shift: Stage-Aware Robustness Evaluation of Vision-Language-Action Policies in Long-Horizon Household Manipulation",
+     "url": "https://arxiv.org/abs/2610.27861"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Exploring The Empirical Privacy Landscape of Synthetic Data",
+     "url": "https://arxiv.org/abs/2610.22659"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Hidden Messages Between Diffusion Language Model Agents: Causal Evidence for Latent Communication",
+     "url": "https://arxiv.org/abs/2610.28905"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] DiffResearch: Accelerating Deep Research with Diffusion Language Models",
+     "url": "https://arxiv.org/abs/2610.28909"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Quant-Arena: Benchmarking LLM Agents for Quantitative Trading Research",
+     "url": "https://arxiv.org/abs/2610.30113"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] ToM2Vec: Continuous Theory-of-Mind Tokens for Multi-Agent Coordination",
+     "url": "https://arxiv.org/abs/2610.29934"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (13)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Build more responsive apps with the Decisions API",
+     "url": "https://openai.com/index/decisions-api"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] What FDE means at OpenAI",
+     "url": "https://openai.com/index/forward-deployed-engineering-means"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Uber brings ChatGPT Work to all employees with OpenAI",
+     "url": "https://openai.com/index/uber-chatgpt-work-rollout"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[DeepMind] Beyond tree cover: mapping the world’s forest types",
+     "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] NVIDIA Unveils Minerva to Bring End-to-End Observability for AI Factories",
+     "url": "https://blogs.nvidia.com/blog/minerva-platform-infrastructure/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Cloud Deployment Incoming: ‘Call of Duty: Modern Warfare 4’ Arrives on GeForce NOW",
+     "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-call-of-duty-modern-warfare-4/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Leading European Financial Services Organizations Embrace Open Models to Build Proprietary Intelligence",
+     "url": "https://blogs.nvidia.com/blog/european-financial-services-organizations-open-models-proprietary-intelligence/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] NVIDIA Cosmos Opens New Tools to Train, Evaluate and Deploy World Models",
+     "url": "https://blogs.nvidia.com/blog/cosmos-open-train-evaluate-deploy-world-models/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] How Companies Are Using NVIDIA DSX to Break the Power Bottleneck",
+     "url": "https://blogs.nvidia.com/blog/dsx-power/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] NVIDIA Transforms European Retail, From Digital Discovery to Physical Operations",
+     "url": "https://blogs.nvidia.com/blog/european-retail-open-models-robotics/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Pioneers Across Europe Deploy NVIDIA Earth-2 Open Models to Power Real-World Weather and Climate Prediction",
+     "url": "https://blogs.nvidia.com/blog/europe-earth-2-open-models-weather-climate-prediction/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] NVIDIA Open Models Power a New Wave of European Public Sector Projects",
+     "url": "https://blogs.nvidia.com/blog/european-public-sector-open-models/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[微软研究院] Flint-interactive: A language for creating interactive data visualizations",
+     "url": "https://www.microsoft.com/en-us/research/blog/flint-interactive-a-language-for-creating-interactive-data-visualizations/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Canadians Are Running Out Of Time To Oppose The Dangerous C-22 Surveillance Bill",
+     "url": "https://www.eff.org/deeplinks/2026/10/canadians-are-running-out-time-oppose-dangerous-c-22-surveillance-bill"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] Focus, scale, fund: The AI playbook CPG leaders are missing",
+     "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/focus-scale-fund-the-ai-playbook-cpg-leaders-are-missing"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Cut demand or cut supply? Rethinking climate policy",
+     "url": "https://www.brookings.edu/articles/cut-demand-or-cut-supply-rethinking-climate-policy/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] AI #191: The Hackening Begins",
+     "url": "https://thezvi.wordpress.com/2026/10/22/ai-191-the-hackening-begins/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Differentiation from mentors and the gender productivity gap in research: Evidence from electrical engineering",
+     "url": "https://doi.org/10.1016/j.respol.2026.105653"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Review of Economics and Statistics] Blended Finance and Female Entrepreneurship",
+     "url": "https://doi.org/10.1162/rest.a.1875"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Management Science] From Bytes to Bites: Examining the Online and Offline Spillover Impacts of Online Food Delivery Platform Subscriptions",
+     "url": "https://doi.org/10.1287/mnsc.2025.00954"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] From authenticity ecosystems to human–AI hybrid societies",
+     "url": "https://doi.org/10.1073/pnas.2631482123"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] HAP40 functions as a proteostasis regulator by controlling huntingtin interactions and its release into the extracellular space",
+     "url": "https://doi.org/10.1073/pnas.2611301123"
+    }
+   ],
+   "date": "2026-10-23",
+   "id": "产业动态/2026-10-23",
+   "title": "📰 每日简报 2026-10-23",
+   "type": "产业动态"
+  }
+ ]
+}

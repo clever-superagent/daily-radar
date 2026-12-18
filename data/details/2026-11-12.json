@@ -1,0 +1,328 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "美国政府·机构 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "天文每日一图展示小星系NGC 4449的巨大影响。",
+     "t": "[NASA] APOD：2026年11月11日——NGC 4449：小星系，大影响（APOD: 2026 November 11 – NGC 4449: Small Galaxy, Big Impact）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-november-11-ngc-4449-small-galaxy-big-impact/"
+    },
+    {
+     "k": "item",
+     "sub": "报道水流涌入纳瓦霍水库的情况。",
+     "t": "[NASA] 水流涌入纳瓦霍水库（Water Surges Into Navajo Reservoir）",
+     "url": "https://science.nasa.gov/earth/earth-observatory/water-surges-into-navajo-reservoir/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "介绍LEASH方案以保障具身智能机器人的安全。",
+     "t": "[HF精选] LEASH：在具身智能机器人中保障安全（LEASH: Stay Safe in Agentic Robotics）",
+     "url": "https://arxiv.org/abs/2611.14115"
+    },
+    {
+     "k": "item",
+     "sub": "探讨记忆增强型VLA策略中存在的时序捷径问题。",
+     "t": "[HF精选] 你的机器人记忆只是一个时钟吗？记忆增强型VLA策略中的时间捷径（Is Your Robot's Memory Just a Clock? Temporal Shortcuts in Memory-Augmented VLA Policies）",
+     "url": "https://arxiv.org/abs/2611.14488"
+    },
+    {
+     "k": "item",
+     "sub": "基于TRACE框架构建立法草案反腐败自动化AI助手。",
+     "t": "[arXiv] [cs.AI] 基于TRACE框架的立法草案反腐败专业自动化AI助手（[cs.AI] An AI Assistant for Automating Anti-Corruption Expertise of Draft Legislation Based on the TRACE Framework）",
+     "url": "http://arxiv.org/abs/2611.14244v1"
+    },
+    {
+     "k": "item",
+     "sub": "构建并评估面向应急场景的离线急救助手HandsOnAid。",
+     "t": "[arXiv] [cs.AI] HandsOnAid：构建并评估面向应急场景的离线急救助手（[cs.AI] HandsOnAid: Building and Evaluating an Offline First-Aid Assistant for Emergency Response Scenarios）",
+     "url": "http://arxiv.org/abs/2611.14059v1"
+    },
+    {
+     "k": "item",
+     "sub": "审计AI辅助中美社会科学研究中存在的偏见问题。",
+     "t": "[arXiv] [cs.CY] AI能成为“无国界研究者”吗？审计中美相关AI辅助社会科学研究中的偏见（[cs.CY] Can AI be a 'Researcher Without Borders'? Auditing Bias in AI-Assisted Social Science Research about China and the US）",
+     "url": "http://arxiv.org/abs/2611.14288v1"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (9)"
+    },
+    {
+     "k": "item",
+     "sub": "ChatGPT Plus为退伍军人及现役军人提供专属服务。",
+     "t": "[OpenAI] ChatGPT Plus面向退伍军人和军人（ChatGPT Plus for veterans and servicemembers）",
+     "url": "https://openai.com/index/chatgpt-plus-for-veterans"
+    },
+    {
+     "k": "item",
+     "sub": "JioStar首席架构师分享五亿用户规模下的AI发现实践。",
+     "t": "[OpenAI] JioStar首席架构师谈五亿用户规模的AI发现（JioStar’s chief architect on AI discovery at 500M-user scale）",
+     "url": "https://openai.com/index/jiostar-vijay-seshadri"
+    },
+    {
+     "k": "item",
+     "sub": "新加坡航空利用OpenAI技术升级旅行和工作体验。",
+     "t": "[OpenAI] 新加坡航空借助OpenAI技术提升旅行与办公体验（Singapore Airlines elevates travel & work with OpenAI technology）",
+     "url": "https://openai.com/index/singapore-airlines-travel-work"
+    },
+    {
+     "k": "item",
+     "sub": "Cogent与OpenAI合作构建企业网络防御工厂。",
+     "t": "[OpenAI] Cogent与OpenAI为企业打造网络防御工厂（Cogent and OpenAI build cyber defense factories for enterprises）",
+     "url": "https://openai.com/index/cogent-security"
+    },
+    {
+     "k": "item",
+     "sub": "AlphaGenome 2解读细胞读取DNA机制以助理解疾病。",
+     "t": "[DeepMind] AlphaGenome 2：解读细胞如何读取DNA以更好理解疾病（AlphaGenome 2: Deciphering how cells read DNA to better understand disease）",
+     "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
+    },
+    {
+     "k": "item",
+     "sub": "Gemini决策API提供快速且校准的多模态决策能力。",
+     "t": "[GoogleAI] Gemini决策API：快速、校准的多模态决策（Gemini Decisions API: Fast, calibrated multimodal decisions）",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+    },
+    {
+     "k": "item",
+     "sub": "Tabletop提供可定制协作空间供群体规划与娱乐。",
+     "t": "[GoogleAI] 体验Tabletop：可定制协作空间，助群体共同规划、娱乐与协作（Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.）",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍Esther Mahlangu博士的艺术成就与文化遗产。",
+     "t": "[GoogleAI] 体验Esther Mahlangu博士的艺术与遗产（Experience the art and legacy of Dr. Esther Mahlangu）",
+     "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍AI助力回收商将混合废物转化为可再利用材料。",
+     "t": "[NVIDIA] AI如何帮助回收商将混合废物转化为可再利用材料（How AI Helps Recyclers Turn Mixed Waste Into Reusable Material）",
+     "url": "https://blogs.nvidia.com/blog/ai-recycling-startups/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (8)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨间谍活动与AI交织下战略过度反应带来的风险。",
+     "t": "[CSET] 间谍活动、人工智能与战略过度反应的风险（Espionage, AI, and the Risks of Strategic Overreaction）",
+     "url": "https://cset.georgetown.edu/article/espionage-ai-and-the-risks-of-strategic-overreaction/"
+    },
+    {
+     "k": "item",
+     "sub": "间谍丑闻暴露出特朗普对华政策存在内在矛盾。",
+     "t": "[CSET] 间谍丑闻凸显特朗普对华政策的内在矛盾（Spy scandal highlights contradictions at heart of Trump’s China policy）",
+     "url": "https://cset.georgetown.edu/article/spy-scandal-highlights-contradictions-at-heart-of-trumps-china-policy/"
+    },
+    {
+     "k": "item",
+     "sub": "报道被指为中国间谍并与英伟达CEO有染的黄爱丽丝。",
+     "t": "[CSET] 涉嫌与英伟达CEO有染的中国间谍黄爱丽丝的虚幻人生（The phantom life of Alice Huang, alleged Chinese spy who had affair with Nvidia CEO）",
+     "url": "https://cset.georgetown.edu/article/the-phantom-life-of-alice-huang-alleged-chinese-spy-who-had-affair-with-nvidia-ceo/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍联邦医疗保险开展的人工智能实验项目。",
+     "t": "[EFF] 🤕 联邦医疗保险的AI实验 | EFFector 38.20（🤕 Medicare's AI Experiment | EFFector 38.20）",
+     "url": "https://www.eff.org/deeplinks/2026/11/medicares-ai-experiment-effector-3820"
+    },
+    {
+     "k": "item",
+     "sub": "对机构信任开展诊断性评估并加以拆解分析。",
+     "t": "[RAND研究报告] 拆解信任：机构信任的诊断性评估（Trust Unpacked: A diagnostic assessment of institutional trust）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5389-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "探讨人工智能造成伤害时的责任归属问题。",
+     "t": "[斯坦福HAI] AI造成伤害时谁应负责？（Who is Responsible When AI Causes Harm?）",
+     "url": "https://hai.stanford.edu/news/who-is-responsible-when-ai-causes-harm"
+    },
+    {
+     "k": "item",
+     "sub": "利用可穿戴设备构建CKM风险画像以提供个性化指导。",
+     "t": "[GoogleResearch] 2026年11月11日 利用可穿戴设备实现心血管-肾脏-代谢（CKM）风险画像以提供个性化指导 健康与生物科学·机器智能（November 11, 2026 Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching Health & Bioscience · Machine Intelligence）",
+     "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/"
+    },
+    {
+     "k": "item",
+     "sub": "通过国别案例研究探讨加强海外港口以维护美国利益。",
+     "t": "[CSIS] 战略海岸：加强海外港口基础设施以维护美国经济与安全利益（国别案例研究）（Strategic Shores: Strengthening Overseas Port Infrastructure to Safeguard U.S. Economic and Security Interests (Country Case Studies)）",
+     "url": "https://www.csis.org/analysis/strategic-shores-strengthening-overseas-port-infrastructure-safeguard-us-economic-and"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "发布Fable与Mythos 5.2的系统卡说明。",
+     "t": "[Zvi] Fable与Mythos 5.2：系统卡（Fable and Mythos 5.2: The System Card）",
+     "url": "https://thezvi.wordpress.com/2026/11/11/fable-and-mythos-5-2-the-system-card/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "量化医学研究中未被发现的严重学术不端行为。",
+     "t": "[Research Policy] 量化医学研究中未被发现的严重不端行为（Quantifying undetected severe misconduct in medical research）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105660"
+    },
+    {
+     "k": "item",
+     "sub": "探讨消费者偏好如何塑造创新智能产品的需求。",
+     "t": "[Economics of Innovation and New Technology] 消费者偏好在塑造创新智能产品需求中的作用（Role of consumer preferences in shaping demand for innovative and smart products）",
+     "url": "https://doi.org/10.1080/10438599.2026.2760885"
+    },
+    {
+     "k": "item",
+     "sub": "用组态分析考察文化与制度对创新的综合影响。",
+     "t": "[Economics of Innovation and New Technology] 整体超越部分：文化与制度对创新影响的组态分析（The whole beyond the parts: a configurational analysis of cultural and institutional effects on innovation） 📰 每日简报 2026-11-12（2 条新）",
+     "url": "https://doi.org/10.1080/10438599.2026.2761594"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "好奇号博客记录第5063至5069火星日的岩石与碎屑相关活动。",
+     "t": "[NASA] 好奇号博客，第5063-5069火星日：岩石与碎屑（Curiosity Blog, Sols 5063-5069 Rocks and Chips）",
+     "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5063-5069-rocks-and-chips/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "文章讨论是否签署改革科研评价的倡议，并分析其利弊。",
+     "t": "[Journal of Informetrics] 签还是不签改革科研评价的倡议：利弊讨论（To sign or not to sign initiatives to reform research evaluation: A discussion of the pros and cons） 📰 每日简报 2026-11-12（6 条新）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101872"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "梳理中国在杀伤链与杀伤网方面的研究情况。",
+     "t": "[CASI] 探讨中国关于杀伤链与杀伤网的研究（Exploring PRC Research on Kill Chains and Kill Webs）",
+     "url": "https://www.airuniversity.af.edu/CASI/Display/Article/4528498/exploring-prc-research-on-kill-chains-and-kill-webs/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍中国压制敌防空战术及相关条令内容。",
+     "t": "[CASI] 中国的压制敌防空战术与条令（China&#39;s SEAD Tactics &amp; Doctrine）",
+     "url": "https://www.airuniversity.af.edu/CASI/Display/Article/4517735/chinas-sead-tactics-doctrine/"
+    },
+    {
+     "k": "item",
+     "sub": "分析中国对隐身技术的认知及其对防御和自主研发的影响。",
+     "t": "[CASI] 中国对隐身的认知：塑造对美能力防御与自主发展（Chinese Perceptions of Stealth: Shaping Defense Against U.S. Capabilities and Indigenous Developments）",
+     "url": "https://www.airuniversity.af.edu/CASI/Display/Article/4500883/chinese-perceptions-of-stealth-shaping-defense-against-us-capabilities-and-indi/"
+    },
+    {
+     "k": "item",
+     "sub": "概述中国军事航空、太空与导弹力量发展趋势。",
+     "t": "[CASI] 解放军空天力量：中国军事航空、太空与导弹力量趋势入门 第五版（PLA Aerospace Power: A Primer on Trends in China’s Military Air, Space, and Missile Forces 5th Edition）",
+     "url": "https://www.airuniversity.af.edu/CASI/Display/Article/4500489/pla-aerospace-power-a-primer-on-trends-in-chinas-military-air-space-and-missile/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍法律战相关概念与实践。",
+     "t": "[CASI] ITOW：法律战（ITOW: Legal Warfare）",
+     "url": "https://www.airuniversity.af.edu/CASI/Display/Article/4464024/itow-legal-warfare/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨第二炮兵战役科学相关内容。",
+     "t": "[CASI] ITOW：第二炮兵战役科学（ITOW: Science of Second Artillery Campaigns）",
+     "url": "https://www.airuniversity.af.edu/CASI/Display/Article/4411340/itow-science-of-second-artillery-campaigns/"
+    }
+   ],
+   "date": "2026-11-12",
+   "id": "产业动态/2026-11-12",
+   "title": "📰 每日简报 2026-11-12",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "谷歌DeepMind发布AlphaGenome 2：细胞状态条件化DNA模型使因果变异检出率翻倍"
+    },
+    {
+     "k": "p",
+     "t": "谷歌DeepMind于2026年11月11日发布78页技术论文AlphaGenome 2（论文稿，未经同行评审）。模型以100万碱基对DNA序列加目标细胞状态为输入，预测基因表达、染色质可及性等多模态调控输出，在1.07亿人类单细胞表达谱上训练。论文报告因果变异检出率较上一代近翻倍、增强子与基因连接达最优，并发布682万个变异的预计算评分资源。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）条件化架构是性能跃升的关键。模型把组织、细胞类型、细胞状态编码为条件嵌入，在编码器、Transformer塔与解码器全链路调制序列表征，消融实验显示增益主要来自这一设计。对GTEx 49个组织的基因表达差异预测，中位数皮尔逊相关系数由0.61提至0.71，跨组织方差解释比例由41%提至53%。"
+    },
+    {
+     "k": "p",
+     "t": "（二）单细胞因果变异检出率翻倍。TenK10K队列28种免疫细胞的单细胞表达数量性状位点（sc-eQTL）基准上，90%精度下因果变异召回率由16%提至30%，效应方向预测由23%提至43%；肠病队列IBDverse方向预测由31%提至45%。提升集中于高精度区间；可及染色质之外的变异预测仍接近随机。"
+    },
+    {
+     "k": "p",
+     "t": "（三）零样本泛化至未见细胞状态。后训练阶段把1.07亿个单细胞表达谱（68个组织）对齐到条件空间，推理时从新测单细胞数据直接推断条件嵌入。该路径在147个训练分割评价组与20个未见数据集上均优于在目标数据上微调；对未见帕金森病队列的染色质QTL方向预测曲线下面积达0.892。"
+    },
+    {
+     "k": "p",
+     "t": "（四）跨模态填补与增强子基因连接达最优。在184条留出表观基因组轨道上，模型于166条优于基线Avocado，稀有峰预测提升1.7至2.9倍；仅凭单细胞数据可为9类原代免疫细胞填补H3K27ac并注释增强子。增强子与基因连接在星形胶质细胞CRISPR干扰基准上AUPRC达0.72，在MYC位点把6个经验证增强子中的5个排进前7，并建成覆盖640种细胞状态的连接图谱。"
+    },
+    {
+     "k": "p",
+     "t": "（五）面向全基因组关联研究（GWAS）的解释资源规模化落地。对682万个变异在510种条件下预计算效应评分，对精细定位eQTL富集约280倍；28个性状中17个定位到符合已知生物学的细胞类型，如前列腺癌对应腔上皮细胞、房颤对应心肌细胞，效应方向与罕见变异功能缺失证据一致率75%。论文承认高精度下召回率仍低，瞬态与疾病状态训练不足。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）单细胞图谱正由观测数据库转化为变异效应预测引擎，模型层能力成为新的竞争位点。人类细胞图谱（Human Cell Atlas）等全球公共数据投入由此可直接产出生物学结论。我国单细胞数据积累体量可观，但把图谱训练为序列到功能基础模型的能力仍集中于美国少数头部实验室，这类模型层代差比数据规模差距更难追赶，应作为AI for Science布局的持续监测点。"
+    },
+    {
+     "k": "p",
+     "t": "（二）中心训练、边缘使用的科研基础设施模式正在固化。模型凭几十个细胞的新测数据即可迁移，推理以接口开放给长尾实验室。这一分工与高端算力管制叠加，可能形成新的科研依附；国内公共科研平台宜集中算力、开放推理接口，避免分散重复训练同类基础模型。"
+    },
+    {
+     "k": "p",
+     "t": "（三）计算预测逼近实验验证的替代前沿，须严守研究与临床边界。模型复现了染色质构象捕获、CRISPR干扰等耗时实验的结论，但明确声明未经临床验证。AI变异解读会成为靶点发现与遗传病诊断的加速器，也可能成为误判来源；应区分计算提示与实验确认的证据等级，防止未验证输出进入临床决策。"
+    },
+    {
+     "k": "p",
+     "t": "（四）大模型参与科研全流程的披露规范出现旗舰样本。论文声明使用Gemini 4 Argon参与分析设计与文稿起草，作者逐项核验并承担全部责任。AI已从科研工具变为科研合作者，成果署名、可复现性与问责边界将决定新一轮科研范式的可信度，可作为观察中外科研规范接轨的切口。"
+    },
+    {
+     "k": "p",
+     "t": "原文链接：\nhttps://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/\n论文PDF：https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf"
+    }
+   ],
+   "date": "2026-11-12",
+   "id": "观察与思考/2026-11-12_Hermes_deepseek-v4-pro_谷歌发布AlphaGenome2细胞状态DNA序列模型",
+   "title": "谷歌DeepMind发布AlphaGenome 2：细胞状态条件化DNA模型使因果变异检出率翻倍",
+   "type": "观察与思考"
+  }
+ ]
+}

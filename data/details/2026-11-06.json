@@ -1,0 +1,530 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "美国政府·机构 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "专利积压削减措施可能危及审查员留存和审查质量。",
+     "t": "[GAO] 美国专利商标局：专利积压削减措施危及审查员留存与审查质量（U.S. Patent and Trademark Office: Patent Backlog Reduction Efforts Pose Risks to Examiner Retention and Examination Quality）",
+     "url": "https://www.gao.gov/products/gao-27-108491"
+    },
+    {
+     "k": "item",
+     "sub": "以中西部城市灯光为主题的图文内容。",
+     "t": "[NASA] 中西部城市之光（Midwestern City Lights）",
+     "url": "https://www.nasa.gov/image-article/midwestern-city-lights/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA宇航员将回应佛罗里达学生的提问。",
+     "t": "[NASA] NASA宇航员将回答佛罗里达学生提问（NASA Astronauts to Answer Questions from Florida Students）",
+     "url": "https://www.nasa.gov/learning-resources/nasa-astronauts-to-answer-questions-from-florida-students-2/"
+    },
+    {
+     "k": "item",
+     "sub": "哈勃通过恒星研究揭示银河系演化历史。",
+     "t": "[NASA] 哈勃从恒星中解读银河系历史（Hubble Learns Galactic History From Stars）",
+     "url": "https://science.nasa.gov/missions/hubble/hubble-learns-galactic-history-from-stars/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "提出面向光学AI数据中心网络的预测性控制平面Halley。",
+     "t": "[HF精选] Halley：面向光学AI数据中心网络的预测性控制平面（Halley: A Predictive Control Plane for Optical AI Data Center Networks）",
+     "url": "https://arxiv.org/abs/2611.04408"
+    },
+    {
+     "k": "item",
+     "sub": "提出描述大模型推理能耗的SIMPLE法则。",
+     "t": "[HF精选] LLM推理能耗的SIMPLE法则（The SIMPLE Law for Energy Cost of LLM Inference）",
+     "url": "https://arxiv.org/abs/2611.03330"
+    },
+    {
+     "k": "item",
+     "sub": "HERIT通过缓解时间偏差推动汉字历史文本英译。",
+     "t": "[HF精选] HERIT：缓解时间偏差，实现汉字到英语历史翻译的全球访问（HERIT: Enabling Global Access to Hanja-to-English Historical Translation by Mitigating Temporal Bias）",
+     "url": "https://arxiv.org/abs/2611.04949"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (11)"
+    },
+    {
+     "k": "item",
+     "sub": "介绍GPT-6 Cyber在对齐网络安全智能体方面的进展。",
+     "t": "[OpenAI] GPT-6 Cyber：推进对齐网络安全智能体的前沿（GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents）",
+     "url": "https://openai.com/index/introducing-gpt-6-cyber"
+    },
+    {
+     "k": "item",
+     "sub": "Merge利用OpenAI技术开发产品和业务工具。",
+     "t": "[OpenAI] Merge借助OpenAI技术打造产品与业务工具（Merge builds product and business tools with OpenAI technology）",
+     "url": "https://openai.com/index/merge-builds-with-openai"
+    },
+    {
+     "k": "item",
+     "sub": "提出负责任AI基础设施建设的新标准。",
+     "t": "[OpenAI] 为负责任AI基础设施树立新标准（Setting a new standard for responsible AI infrastructure）",
+     "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure"
+    },
+    {
+     "k": "item",
+     "sub": "Flipsnack借助转化优化增加产品注册用户。",
+     "t": "[OpenAI] Flipsnack通过转化优化提升产品注册量（Flipsnack grows product signups with conversion optimization）",
+     "url": "https://openai.com/ads/customers/flipsnack"
+    },
+    {
+     "k": "item",
+     "sub": "Gemini Omni 1.2 Flash主打快速、低成本与更长片段。",
+     "t": "[DeepMind] Gemini Omni 1.2 Flash：快速低成本且支持更长片段（Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips）",
+     "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/"
+    },
+    {
+     "k": "item",
+     "sub": "Gemini Omni 1.2 Flash主打快速、低成本与更长片段。",
+     "t": "[GoogleAI] Gemini Omni 1.2 Flash：快速低成本且支持更长片段（Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips）",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
+    },
+    {
+     "k": "item",
+     "sub": "Vera同时实现最高吞吐量和最快智能体表现。",
+     "t": "[NVIDIA] Vera兼得两者之长：最高吞吐量与最快智能体（Vera Delivers the Best of Both Worlds: Highest Throughput and Fastest Agents）",
+     "url": "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍Chris Alexiuk借助开放模型简化AI应用。",
+     "t": "[NVIDIA] 开放权重奇才：Chris Alexiuk用开放模型让AI变简单（The Wizard of Open Weights: Chris Alexiuk Makes AI Easy With Open Models）",
+     "url": "https://blogs.nvidia.com/blog/nvidia-life-chris-alexiuk/"
+    },
+    {
+     "k": "item",
+     "sub": "阐述全栈协同设计如何解决AI内存挑战。",
+     "t": "[NVIDIA] 榨干每一字节的性能：全栈协同设计如何破解AI内存难题（More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge）",
+     "url": "https://blogs.nvidia.com/blog/memory-full-stack-codesign/"
+    },
+    {
+     "k": "item",
+     "sub": "《霍格沃茨之遗》在GeForce NOW迎来DLSS 5升级。",
+     "t": "[NVIDIA] 《霍格沃茨之遗》在GeForce NOW获NVIDIA DLSS 5魔法升级（‘Hogwarts Legacy’ Gets a Magical NVIDIA DLSS 5 Upgrade on GeForce NOW）",
+     "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-hogwarts-legacy-dlss-5/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍用PDD Kit形式化验证智能体编写的全栈Web应用。",
+     "t": "[微软研究院] 用PDD Kit形式化验证智能体编写的全栈Web应用（Formally verifying agent-written full-stack web apps with PDD Kit）",
+     "url": "https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (10)"
+    },
+    {
+     "k": "item",
+     "sub": "回顾萨克拉门托在数字权利领域的进展与挫折。",
+     "t": "[EFF] 反思萨克拉门托的数字权利得失（Reflecting on Digital Rights Wins and Losses in Sacramento）",
+     "url": "https://www.eff.org/deeplinks/2026/11/reflecting-digital-rights-wins-and-losses-sacramento"
+    },
+    {
+     "k": "item",
+     "sub": "EFF邀请公众参与纪念亚伦·斯沃茨的活动。",
+     "t": "[EFF] 加入EFF共同纪念亚伦·斯沃茨的一生（Join EFF to Celebrate the Life of Aaron Swartz）",
+     "url": "https://www.eff.org/deeplinks/2026/11/join-eff-celebrate-life-aaron-swartz"
+    },
+    {
+     "k": "item",
+     "sub": "探讨合作伙伴生态如何推动AI业务增长。",
+     "t": "[麦肯锡] 重塑渠道：合作伙伴生态如何助推AI增长？（Reinventing the channel: How can your partner ecosystem fuel AI growth?）",
+     "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/reinventing-the-channel-how-can-your-partner-ecosystem-fuel-ai-growth"
+    },
+    {
+     "k": "item",
+     "sub": "分析AI帮助拉美保险业实现增长的方式。",
+     "t": "[麦肯锡] AI如何助力释放拉美保险业增长潜力（How AI can help unlock insurance growth in Latin America）",
+     "url": "https://www.mckinsey.com/industries/financial-services/our-insights/how-ai-can-help-unlock-insurance-growth-in-latin-america"
+    },
+    {
+     "k": "item",
+     "sub": "对UKRI全额经济成本政策变化进行建模分析。",
+     "t": "[RAND研究报告] 建模UKRI全额经济成本政策的变化（Modelling changes to UKRI's Full Economic Costing policy）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA3839-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "介绍研究者如何用Claude推动科学发现。",
+     "t": "[Anthropic研究] AI助力科学发现：研究者如何使用Claude（AI for scientific discovery: How researchers use Claude）",
+     "url": "https://www.anthropic.com/research/how-researchers-use-claude"
+    },
+    {
+     "k": "item",
+     "sub": "利用可穿戴传感器检测高血压迹象的研究。",
+     "t": "[GoogleResearch] 2026年11月5日 用可穿戴传感器检测高血压迹象 健康与生物科学·机器智能（November 5, 2026 Detecting signs of hypertension using wearable sensors Health & Bioscience · Machine Intelligence）",
+     "url": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/"
+    },
+    {
+     "k": "item",
+     "sub": "黎巴嫩转型面临危机，亟需紧急调整。",
+     "t": "[CSIS] 黎巴嫩岌岌可危的转型：亟需紧急重置（Lebanon’s Imperiled Transition: The Need for an Urgent Reset）",
+     "url": "https://www.csis.org/analysis/lebanons-imperiled-transition-need-urgent-reset"
+    },
+    {
+     "k": "item",
+     "sub": "对选举结果及后续影响的思考。",
+     "t": "[CSIS] 选举后的思考（Post-Election Thoughts）",
+     "url": "https://www.csis.org/analysis/post-election-thoughts"
+    },
+    {
+     "k": "item",
+     "sub": "探讨如何为下一场危机做好准备。",
+     "t": "[CSIS] 为下一次危机做准备（Preparing for the Next Crisis）",
+     "url": "https://www.csis.org/analysis/preparing-next-crisis"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨AI进展可能大幅加速的趋势。",
+     "t": "[Zvi] AI第193期：进展或将大幅加速（AI #193: Progress May Dramatically Accelerate）",
+     "url": "https://thezvi.wordpress.com/2026/11/05/ai-193-progress-may-dramatically-accelerate/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "研究大小企业云技术使用情况与增长率的差异。",
+     "t": "[Research Policy] 扩展至云端：大小企业的云技术使用与增长率（Scaling up to the cloud: Cloud technology use and growth rates in small and large firms）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105644"
+    },
+    {
+     "k": "item",
+     "sub": "探讨技术强制监管如何改变汽车发明的地理分布。",
+     "t": "[Research Policy] 音乐变，舞步亦须变：技术强制监管与汽车发明地理格局的变迁（When the music changes, so must your dance: Technology-forcing regulation and the shifting geography of automotive invention）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105655"
+    },
+    {
+     "k": "item",
+     "sub": "基于匹配雇主-雇员数据解释工会岗位薪酬更高现象。",
+     "t": "[The Quarterly Journal of Economics] 工会岗位为何薪酬更高？来自匹配雇主-雇员数据的新证据（Why Do Union Jobs Pay More? New Evidence from Matched Employer-Employee Data）",
+     "url": "https://doi.org/10.1093/qje/qjag054"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "分析个人数据管理对市场竞争和福利的影响。",
+     "t": "[Management Science] 个人数据管理对竞争与福利的影响（The Effects of Personal Data Management on Competition and Welfare）",
+     "url": "https://doi.org/10.1287/mnsc.2024.08024"
+    },
+    {
+     "k": "item",
+     "sub": "考察美国企业协作工作管理技术与管理强度的关系。",
+     "t": "[Management Science] 美国企业中的协作工作管理技术与管理强度：一项考察（Collaborative Work Management Technologies and Managerial Intensity in U.S. Corporations: An Examination）",
+     "url": "https://doi.org/10.1287/mnsc.2023.04127"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (13)"
+    },
+    {
+     "k": "item",
+     "sub": "提出证据约束的LLM推理框架用于检测技术演化与断裂。",
+     "t": "[Scientometrics] 证据约束的LLM推理框架：新兴技术演化与断裂检测（Evidence-constrained LLM reasoning framework: emerging technology evolution and rupture detection）",
+     "url": "https://doi.org/10.1007/s11192-026-05835-3"
+    },
+    {
+     "k": "item",
+     "sub": "探讨研究资助中跨项目互动如何放大科研可能性。",
+     "t": "[Quantitative Science Studies] 探索研究资助中的跨项目互动：“放大可能性”（Exploring Cross-Grant Interactions in Research Funding: \"Amplifying What Is Possible\"）",
+     "url": "https://doi.org/10.1162/qss.a.518"
+    },
+    {
+     "k": "item",
+     "sub": "提出借助Overton衡量机构政策参与的多层次框架。",
+     "t": "[Quantitative Science Studies] 从科学到政策：借助Overton衡量机构政策参与的多层次框架（From science to policy: A multilevel framework for measuring institutional policy engagement through Overton）",
+     "url": "https://doi.org/10.1162/qss.a.516"
+    },
+    {
+     "k": "item",
+     "sub": "正向遗传互作科学影响更大却在文献中被低估。",
+     "t": "[Quantitative Science Studies] 奇特联系的力量：正向遗传互作科学影响更大但文献中代表性不足（The strength of weird ties: positive genetic interactions have greater scientific impact but are under-represented in the literature）",
+     "url": "https://doi.org/10.1162/qss.a.519"
+    },
+    {
+     "k": "item",
+     "sub": "研究个人写作风格是否加剧科技领域性别差距。",
+     "t": "[Quantitative Science Studies] 探究个人写作风格对科技领域性别差距的影响（Investigating individual writing style as a contributor to gender gaps in science and technology）",
+     "url": "https://doi.org/10.1162/qss.a.512"
+    },
+    {
+     "k": "item",
+     "sub": "以22年文献计量数据刻画克罗地亚临床医学特征。",
+     "t": "[Quantitative Science Studies] 克罗地亚临床医学的特征：一项22年文献计量研究（Characteristics of Croatian clinical medicine: a 22-year bibliometric study）",
+     "url": "https://doi.org/10.1162/qss.a.514"
+    },
+    {
+     "k": "item",
+     "sub": "德国研究者对资助抽签制度的潜力持乐观态度。",
+     "t": "[Quantitative Science Studies] 高期望？德国研究者对资助抽签潜力持乐观态度（Great Expectations? Researchers in Germany are Optimistic about the Potential of Grant Lotteries）",
+     "url": "https://doi.org/10.1162/qss.a.517"
+    },
+    {
+     "k": "item",
+     "sub": "分析美国联邦机构研究者层面资助的分配情况。",
+     "t": "[Quantitative Science Studies] 美国联邦机构研究者层面资助分配的分布（Distribution of Researcher-Level Funding Allocation from US Federal Agencies）",
+     "url": "https://doi.org/10.1162/qss.a.511"
+    },
+    {
+     "k": "item",
+     "sub": "发布覆盖1.5万种期刊编委会构成的大型数据集。",
+     "t": "[Quantitative Science Studies] Open Editors Plus：涵盖1.5万种学术期刊编委会构成的大型数据集（Open Editors Plus: A Comprehensive Dataset of Editorial Board Composition Across 15,000 Academic Journals）",
+     "url": "https://doi.org/10.1162/qss.a.521"
+    },
+    {
+     "k": "item",
+     "sub": "考察女性在科学与工程重点研究领域的阶层化与整合演变。",
+     "t": "[Quantitative Science Studies] 科学与工程领域女性重点研究专业的阶层化与整合随时间演变（Stratification and Integration in the Key Research Specialty of Women in Science and Engineering, Over Time）",
+     "url": "https://doi.org/10.1162/qss.a.520"
+    },
+    {
+     "k": "item",
+     "sub": "从国家层面分析印尼期刊与出版商的出版格局。",
+     "t": "[Quantitative Science Studies] 印尼期刊出版格局：期刊与出版商特征的国家层面分析（The landscape of Indonesian journal publishing: A country-level analysis of journal and publisher characteristics）",
+     "url": "https://doi.org/10.1162/qss.a.515"
+    },
+    {
+     "k": "item",
+     "sub": "研究性别化合作网络如何影响学者间的冲突。",
+     "t": "[Quantitative Science Studies] 性别化合作网络及其对学者间冲突的影响（Gendered collaboration networks and their consequences on conflicts between academics）",
+     "url": "https://doi.org/10.1162/qss.a.513"
+    },
+    {
+     "k": "item",
+     "sub": "用BERTopic和相邻年份链接揭示战略知识演化轨迹。",
+     "t": "[Journal of Informetrics] 用BERTopic揭示战略知识演化模式：通过透明相邻年份链接构建语义—时间轨迹（Revealing patterns of strategic knowledge evolution with BERTopic: Semantic–temporal trajectories via transparent adjacent-year linking in strategic management）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101868"
+    }
+   ],
+   "date": "2026-11-06",
+   "id": "产业动态/2026-11-06",
+   "title": "📰 每日简报 2026-11-06",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-11-06（日更快检 · 覆盖：2026-11-04 ~ 11-06）"
+    },
+    {
+     "k": "p",
+     "t": "临近：美国 EIA《短期能源展望》（STEO）11/10 更新（数据中心/AI 用电基线）；NCSES 研究生与博士后调查（Fall 2025）11/18、高校 R&D（HERD，FY2025）11/24 接续；UNESCO UIS 2026 全球 R&D 数据刷新预计本月内落地，尚未见发布。"
+    },
+    {
+     "k": "p",
+     "t": "美国 NSF：\n1. NCSES（美国国家科学基金会国家科学与工程统计中心）《州政府机构 R&D 支出较 FY2024 增长 4%》InfoBrief（NSF 27-304，配套数据表 NSF 27-302）/ 2026-11-05 发布，FY2025 年度 / 各州政府机构 R&D 支出 35 亿美元、同比 +4.3%；经通胀调整后 27 亿美元、仅 +1.3%；联邦对各州 R&D 支持下降 3.1%，为 2018 年以来首次回落。州内执行 7.85 亿美元（纽约独占 36%）、外部委托 27 亿美元；健康类占 42% 居首。/ 点评：州级盘子小但结构信号足：联邦对州 R&D 支持 2018 年来首次回落；分州分职能明细可作美国联邦—州研发财权结构的小切口样本。/ 链接：https://ncses.nsf.gov/pubs/nsf27304"
+    },
+    {
+     "k": "p",
+     "t": "科技财政与预算：\n2. 法国 国民议会 2027 财政法案（PLF 2027）收入部分 11/2 遭全票否决、法案转入参议院程序，议会频道 LCP 11/5 梳理后续日程 / 研究使命（MIRES，研究与高教跨部使命）2027 预算较 2026 年增加 5 亿欧元（政府听证口径），其中科研与技术发展约 84 亿欧元；原定 11/17 全会表决。/ 点评：法国预算连续两年陷入一读否决僵局，研究经费确定性风险延续，直接影响明年法国 GBAORD 与研发强度测算基线；参议院阶段与是否动用 49.3 条值得盯。/ 链接：https://lcp.fr/dossiers/budget-2027-440523"
+    },
+    {
+     "k": "p",
+     "t": "其余各源（WIPO/OECD/美国 DOE 与 EIA/UNESCO UIS/Eurostat/中国/联合国及美英日德韩财政源）窗口内无确凿新条目：Eurostat《R&D expenditure》下轮更新排期 12/2；日本补正预算检索因搜索后端异常未获结果（内阁决定通常在 11 月下旬，届时再查）。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-11-06）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-11-06",
+   "id": "统计雷达/2026-11-06_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-11-06（日更快检 · 覆盖：2026-11-04 ~ 11-06）",
+   "type": "统计雷达"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "Anthropic量化科学界AI使用行为 现有AI能力广泛普及可使部分学科产出翻倍"
+    },
+    {
+     "k": "p",
+     "t": "Anthropic公司经济团队2026年11月5日发布研究报告《AI用于科学发现：研究者如何使用Claude》。报告以隐私保护方法分析2026年8月2日至9月30日期间20.7万个Claude与Claude Code研究会话，并结合528名科学家的调查，刻画AI在科学领域各学科、各研究任务中的实际使用分布。主要结论：科学家使用AI集中于数据分析和写作，创意生成与数据采集使用不足；计算机科学、统计等学科使用强度最高，健康与实验物理科学使用偏低；AI使用与其理论胜任度高度匹配。报告测算，现有AI能力若被广泛采用，可使部分学科研究产出翻倍；若AI能承担全部非体力研究工作，计算机科学与统计产出最多可增15倍，实验学科受物理瓶颈约束增3至4倍。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）AI使用在学科间呈显著梯队分化。按各领域研究者人数标准化，计算机科学、数学、统计等形式科学使用Claude最多，健康与以实验室为基础的物理科学使用最少；学科使用强度与该领域AI任务胜任度高度一致，AI能胜任任务越多的领域使用越密集。"
+    },
+    {
+     "k": "p",
+     "t": "（二）研究者用AI最多做数据分析与写作，最少做创意生成。数据分析占Claude全部会话约三分之一、占Claude Code近一半；而在随附调查中，科学家把创意生成与数据采集列为对科学发现最重要的任务。通用工具与科学核心需求之间存在错位，专用工具可以部分弥合：Claude Science中创意生成类任务占比约为Claude的两倍，蛋白质互作机制建模等专业任务出现频率达5.6倍。"
+    },
+    {
+     "k": "p",
+     "t": "（三）AI使用与其理论胜任度相互强化。AI理论胜任度前20%的任务，实际使用量是研究者时间投入所预示水平的2至4倍；后20%任务（含多数体力实验工作）几乎无人使用。52%的研究会话产出文字成果，21%产出技术成果；生物学是唯一技术成果多于文字成果的学科。"
+    },
+    {
+     "k": "p",
+     "t": "（四）情景测算显示AI对研究产出的放大空间巨大。以现有能力广泛采用为基准情景，AI可承担一项新研究27%至52%的研究者时间（中位数38%），对应加速比从艺术学的1.35倍到统计学的2.02倍；若AI承担全部非体力工作，计算机科学82%的非体力研究者时间可自动化，产出最多增15倍，化学、生物等实验学科受物理瓶颈约束仅增3至4倍。约40%的AI活跃使用者预计2030年前AI能独立完成整个研究项目。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）AI for Science的短期红利集中在可编码学科。当前AI对科学发现的实际贡献集中在计算与数据分析密集型环节，实验科学仍受物理操作瓶颈制约。这提示各国布局：短期红利在计算机科学、统计、生物信息等可计算领域，实验科学自动化（机器人实验室、自动化平台）才是突破瓶颈的关键投资方向。"
+    },
+    {
+     "k": "p",
+     "t": "（二）通用工具与科学核心需求错位是产品与政策机会。科学家认为最重要的创意生成环节恰是AI使用最薄弱的环节，专用科学AI工具已显示弥合效应。对我国而言，发展面向科研场景的专用智能体工具，把假设提出与创意生成纳入AI辅助科研能力建设，可能比单纯堆算力更能提升研究系统的实际效率。"
+    },
+    {
+     "k": "p",
+     "t": "（三）时间节约向产出增长的转化依赖组织与激励变革。15倍潜在增幅是上限情景，现实转化取决于科研组织是否把节约的时间重新配置到研究活动、评审与晋升制度是否承认AI辅助产出。若无配套改革，效率红利将被申请竞争与行政负担吸收，这与我国科研人员减负改革面临的是同一类问题。"
+    },
+    {
+     "k": "p",
+     "t": "（四）为中美AI for Science的竞速提供量化标尺。报告揭示的美国科研界AI采纳强度、任务分布与潜在加速比，可作为衡量我国AI for Science落地程度的对照系。我国在数据密集学科具备算力与人才优势，若能优先把AI嵌入数据分析与写作等已验证的高频环节，并加速实验科学自动化平台建设，有望在部分学科实现更快的产出增速。"
+    }
+   ],
+   "date": "2026-11-06",
+   "id": "观察与思考/2026-11-06_Hermes_deepseek-v4-pro_研究者如何用Claude做科学发现",
+   "title": "Anthropic量化科学界AI使用行为 现有AI能力广泛普及可使部分学科产出翻倍",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "美国专利商标局急进削减积压引发审查员高流失与审查质量双重风险"
+    },
+    {
+     "k": "p",
+     "t": "美国国会政府问责署（GAO，Government Accountability Office）2026年11月5日发布报告《美国专利商标局：专利积压削减措施危及审查员留存与审查质量》（GAO-27-108491，共44页）。报告指出，美国专利商标局（USPTO，United States Patent and Trademark Office）未审查专利申请积压于2025年1月升至约83.8万件，该局2025年9月提出将积压降至59.9万件以下但未设时限；其以加码审查产出、压缩培训、部署人工智能检索工具为主要手段的削减策略，正引发审查员流失率上升与审查质量下滑的双重风险。报告核心判断是：若不把流失率压回低位，2031年前积压目标难以实现，以产出换积压的策略不可持续。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）积压虽有下降但申请人等待时间不降反升。积压从2025年1月83.8万件峰值降至2026年8月约75.6万件，但申请人等待最终专利性决定的时间较2025年1月增加11%；平均首次审查意见周期20.6个月、全程周期29个月，多数申请在进入审查前排队约18个月。积压上升发生在年申请量稳定在约60万件的背景下，说明矛盾不在需求而在审查能力。"
+    },
+    {
+     "k": "p",
+     "t": "（二）流失率是决定能否达标的关键变量。审查员流失率从2020财年的2.9%升至2025财年的7.6%，2026年8月的12个月平均流失率仍为7.6%。GAO基于2020至2025财年数据建立三种情景模型：即使按历史最高产出（每人每年70.32件首次审查意见）并维持平均招聘，也只有在流失率降至2.93%低位时才可能在2029财年达标；若维持7.6%的高流失率，积压将持续膨胀，2031财年达约97万至118万件。"
+    },
+    {
+     "k": "p",
+     "t": "（三）以产出换积压的手段不可持续且伤及质量。USPTO 2026财年绩效计划要求审查员产出较2025财年提高5%，审查员工会估算相当于每人每年增加两周以上工作量；2025年3月起取消每人每年25小时的专题培训时间，新审查员岗前培训由16周压缩至8周，申请人会谈限时1小时。审查员工会及前官员认为，这些措施推高流失并削弱审查员跟进科技前沿的能力。"
+    },
+    {
+     "k": "p",
+     "t": "（四）人工智能审查工具尚未见效，质量反馈机制同时被搁置。Similarity Search检索工具结果不完整，审查员仍需人工全量检索；人工智能检索自动试点已于2026年6月1日终止。同时，USPTO自2024年起未再发布内外部质量调查结果，公共专利咨询委员会2025年1月至2026年8月仅开会两次，质量审查结果不再用于培训。该局拒绝向GAO提供审查相关信息，亦未对报告建议作出回应。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）专利审查效率与质量的失衡是科技竞争的基础设施隐患。生物技术（8.9%）、计算机架构软件与信息安全（8.7%）等技术中心流失率居前，半导体技术中心亦达7.5%，恰是中美竞争最激烈的领域。审查迟缓与质量下滑将拖慢技术确权和资本形成，这是观察美国创新制度自我损耗的一个窗口。"
+    },
+    {
+     "k": "p",
+     "t": "（二）人工智能赋能政府科技治理存在期望与现实的落差。USPTO把人工智能检索作为积压削减的重要支点，但工具不成熟反增审查员负担。这说明AI在专业审查场景的部署须以领域知识和人工验证为配套，单纯以效率指标驱动的工具推广可能适得其反，对我国知识产权审查和科研项目评审中的AI应用是有参照价值的警示。"
+    },
+    {
+     "k": "p",
+     "t": "（三）人才留存机制比短期产出指标更决定制度效能。报告显示即使产出上修、招聘加码，流失不解决则目标落空。审查员培训周期2至4年，以取消培训、压缩弹性工作换短期产出的做法本质是透支专业人力资本。科技人才队伍建设的启示在于：考核改革必须与留人机制同步设计，指标达标不能以专业能力流失为代价。"
+    },
+    {
+     "k": "p",
+     "t": "（四）对我国专利审查与创新政策的直接参照。我国专利审查同样面临申请量高位与质量提升的双重任务。USPTO的教训提示，压周期要建立在审查力量扩大与工具成熟之上，并保持质量调查、外部监督等信息反馈渠道畅通，防止指标达标而质量隐性滑坡。"
+    }
+   ],
+   "date": "2026-11-06",
+   "id": "观察与思考/2026-11-06_Hermes_deepseek-v4-pro_美国专利商标局积压削减危及审查员留存与质量",
+   "title": "美国专利商标局急进削减积压引发审查员高流失与审查质量双重风险",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "英国全额经济成本资助比例调整研究发布 提高比例并非大学科研财政的万能药"
+    },
+    {
+     "k": "p",
+     "t": "兰德公司欧洲分部（RAND Europe）2026年11月5日发布研究报告《建模UKRI全额经济成本政策的变化》（约40页），该研究由英国科研与创新署（UKRI，UK Research and Innovation）与英国科学、创新与技术部（DSIT，Department for Science, Innovation and Technology）联合牵头的元科学单元委托。报告以快速证据审查、机构访谈与经济理论模型，考察调整UKRI全额经济成本（FEC，Full Economic Costing）资助比例（现行80%）对英国高校与研究系统的影响。核心判断是：在总预算不变的前提下，无论上调还是下调资助比例，都会以不同方式损害研究系统的能力与多样性；提高资助比例并非解决高校财政可持续问题的万能药，甚至可能加剧经费集中。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）80%名义成本覆盖与约69%实际成本回收之间存在结构性缺口。英国高校在申请中普遍低估研究真实成本，2021/22学年研究理事会经费平均实际成本回收率仅69%，各机构组别从71%到59%不等，无一达到80%水平；缺口部分依赖国际学生学费盈余交叉补贴，研究密集型高校的交叉补贴约占其盈余的四分之一，这一模式对外部冲击极为脆弱。"
+    },
+    {
+     "k": "p",
+     "t": "（二）提高资助比例将减少可资助项目并加剧集中。在固定预算下，比例上调意味着单项成本上升、可资助项目减少，申请成功率下降、竞争加剧，经费进一步向少数研究密集型高校集中，伦敦与英格兰东南部的地域集中度上升，早期职业研究者获得资助的机会减少，研究人才多样性受损。"
+    },
+    {
+     "k": "p",
+     "t": "（三）下调资助比例会把成本转嫁高校并劝退弱势机构。比例下调使政府用同额预算资助更多项目，表面上提升资金杠杆率，但较小或研究强度低的高校因无力覆盖更高比例成本可能放弃申请，形成机构层面的退出临界点，同样削弱系统多样性与区域科研能力。"
+    },
+    {
+     "k": "p",
+     "t": "（四）研究密集型高校对比例变化的反应呈非弹性。顶尖研究型高校对FEC比例不敏感，因为获得UKRI资助带来的声誉、排名与吸引国际学生等非财务收益远超增量成本；即使比例下调，这些高校仍会继续申请，而其他高校的参与更多取决于财务承受力与研究成本。"
+    },
+    {
+     "k": "p",
+     "t": "（五）比例与成本回收之间并非线性传导。提高资助比例未必等比例减轻高校负担，高校可能进一步低报成本或加大配套承诺以提升中标率，系统存在多重对冲机制，二阶效应难以估计。报告强调其结论是可供参照的合理模型而非确定性评估，全面影响评估尚需覆盖全行业的证据收集。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）科研资助比例是牵动整个创新系统结构的政策杠杆。英国案例显示，一项看似技术性的成本分摊参数，实际影响经费集中度、学科结构、区域布局与人才梯队。我国中央财政科研项目对高校成本补偿的比例设定与间接费用政策调整，同样需要系统化的事前影响建模，而非就比例谈比例。"
+    },
+    {
+     "k": "p",
+     "t": "（二）一流机构的非弹性行为对政策设计有双重含义。顶尖机构出于声誉动机愿意亏本做研究，意味着政府可以较低成本撬动其科研产出；但同时也提示，若靠提高补偿比例改善普通高校财政，政策红利会不成比例地流向头部机构，反而固化马太效应。政策工具选择上，调整非限定性稳定支持可能比调比例更直接。"
+    },
+    {
+     "k": "p",
+     "t": "（三）财政可持续与科研能力多样性的张力具有普遍性。英国高校研究长期亏损却仍扩大研究规模，靠国际学生盈余交叉补贴，这一模式在生源波动下极其脆弱。我国高校科研经费同样存在重项目竞争、轻稳定支持的结构问题，可持续的科研财政体系需要稳定的基数经费与合理的成本补偿双轮驱动。"
+    },
+    {
+     "k": "p",
+     "t": "（四）为我国科研资助政策的事前评估提供范本。英国元科学单元以快速证据审查加经济模型加系统图的方式评估资助参数调整的系统影响。我国科技资源配置改革同样涉及间接费用、稳定支持比例等参数调整，可借鉴这一事前影响评估模式，避免参数调整的连锁效应在政策出台后才显现。"
+    }
+   ],
+   "date": "2026-11-06",
+   "id": "观察与思考/2026-11-06_Hermes_deepseek-v4-pro_英国全额经济成本政策变化建模研究",
+   "title": "英国全额经济成本资助比例调整研究发布 提高比例并非大学科研财政的万能药",
+   "type": "观察与思考"
+  }
+ ]
+}

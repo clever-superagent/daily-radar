@@ -1,0 +1,534 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] Science Designing more efficient quantum circuits with Claude",
+     "url": "https://www.anthropic.com/research/designing-efficient-quantum-circuits"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] Frontier Red Team Claude reveals ECDSA curve origins",
+     "url": "https://www.anthropic.com/research/ecdsa-curve-origins"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CNAS] Redrawing the Map",
+     "url": "https://www.cnas.org/publications/reports/redrawing-the-map"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Capturing National Security Benefits from Offshore Wind",
+     "url": "https://www.csis.org/analysis/capturing-national-security-benefits-offshore-wind"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Avoiding Another Long War in Yemen",
+     "url": "https://www.csis.org/analysis/avoiding-another-long-war-yemen"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Mine, Sample, Render: Test-Time Diversity Alignment Of Generative Models",
+     "url": "https://arxiv.org/abs/2610.21185"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Behavioral Compositionality of Sparse Autoencoder Representations",
+     "url": "https://arxiv.org/abs/2610.21261"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Diminishing Returns of Data in Sparse Autoencoders: Functional Behavior does not Guarantee Feature Reproducibility",
+     "url": "https://arxiv.org/abs/2610.20680"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] LEASH: Uncertainty-Aware Weak-to-Strong Escalation and Oversight for Computer-Use Agents",
+     "url": "https://arxiv.org/abs/2610.22280"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Scalable Weak-to-Strong Verifier Hardening for Agent Environments",
+     "url": "https://arxiv.org/abs/2610.15924"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] LeanPRM: Lean-Grounded Process Supervision for Natural Language Proof Verification",
+     "url": "https://arxiv.org/abs/2610.17697"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Equal CER, Unequal Damage: Severity-Weighted Character Error Rate for OCR",
+     "url": "https://arxiv.org/abs/2610.20461"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] PathFM: Fast Generative Forecasting of Multivariate Trajectories",
+     "url": "https://arxiv.org/abs/2610.22358"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Learning to Read Out: Unembedding Dynamics in Language Model Pretraining",
+     "url": "https://arxiv.org/abs/2610.21025"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Copy-Paste Language Models",
+     "url": "https://arxiv.org/abs/2610.19247"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Explaining the Roles of Experts in Mixture-of-Experts LLMs for Personalization",
+     "url": "https://arxiv.org/abs/2610.22127"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] PAIR: Bridging Perception and Action in Vision-Language-Action Models",
+     "url": "https://arxiv.org/abs/2610.09016"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Beyond Policy Rollouts: Embedding-Space Directional Exploration with Anchored Noise for LLM RLVR",
+     "url": "https://arxiv.org/abs/2610.16105"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] One Bias Score, Two Factors: How Mitigations Affect Option Bias in Multiple-Choice Evaluation",
+     "url": "https://arxiv.org/abs/2610.20993"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Gen4P: Video Generators are 4D Perceivers",
+     "url": "https://arxiv.org/abs/2610.22371"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] How Itaú is building generative AI for its entire customer base",
+     "url": "https://openai.com/index/itau-generative-ai"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Stack Overflow for Agents triples signups with ChatGPT plugin",
+     "url": "https://openai.com/index/stack-overflow-chatgpt-plugin"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleResearch] October 16, 2026 Grounding AI agents in biological reality: Building blocks for autonomous wet labs General Science · Health & Bioscience · Robotics",
+     "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] Immersive Technology in the Classroom: Making Sense of Immersive XR in Education",
+     "url": "https://itif.org/events/2026/10/28/immersive-technology-in-the-classroom-making-sense-of-immersive-xr-in-education/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] Congress Should Fix USF, Not Just Save It, Says ITIF",
+     "url": "https://itif.org/publications/2026/10/16/congress-should-fix-usf-not-just-save-it-says-itif/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] US No Longer Embraces Innovation: China Does",
+     "url": "https://www.policyarena.org/p/us-no-longer-embraces-innovation"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] Calibrating the Right Policy Response to the AI-Driven Memory Chip Shortage",
+     "url": "https://itif.org/publications/2026/10/15/calibrating-the-right-policy-response-to-the-ai-driven-memory-chip-shortage/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] Getting real about AI: How AI agents are changing the economics of software engineering",
+     "url": "https://www.mckinsey.com/uk/our-insights/getting-real-about-ai-how-ai-agents-are-changing-the-economics-of-software-engineering"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] How are countries evaluating AI models?",
+     "url": "https://www.brookings.edu/articles/how-are-countries-evaluating-ai-models/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] A snapshot of America’s schools: Trends and global comparisons",
+     "url": "https://www.brookings.edu/articles/a-snapshot-of-americas-schools-trends-and-global-comparisons/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] Monthly Roundup #47: October 2026",
+     "url": "https://thezvi.wordpress.com/2026/10/16/monthly-roundup-47-october-2026/"
+    },
+    {
+     "k": "h",
+     "t": "学术论文 (26)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] LIBERO-PeRM: Benchmarking Personalized Robotic Manipulation",
+     "url": "http://arxiv.org/abs/2610.22372v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] T2-z: Test-Time Optimization of Environment Latents for Robotic World Models",
+     "url": "http://arxiv.org/abs/2610.22364v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] CoDA: Co-Evolution of Data Engines and Action Policies",
+     "url": "http://arxiv.org/abs/2610.22362v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] KnowGPO: Knowledge-Grouped Policy Optimization for Search Agents",
+     "url": "http://arxiv.org/abs/2610.22331v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Shortcut Sensitivity in Agent-Safety Evaluations",
+     "url": "http://arxiv.org/abs/2610.22243v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Training-Free On-Policy Distillation",
+     "url": "http://arxiv.org/abs/2610.22236v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Skill-Decoupled On-Policy Expert Distillation for Unified Vision-Language Models",
+     "url": "http://arxiv.org/abs/2610.22217v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] AutoSFT: An Agentic System for Automated Data Research in Supervised Fine-Tuning",
+     "url": "http://arxiv.org/abs/2610.22194v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Terminal-RSI: Recursive Self-Improving Terminal Agents via Recursive Self-Rewrite and Policy-Refine",
+     "url": "http://arxiv.org/abs/2610.22192v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Realtime-Bench: Can Frontier Models Solve Real-time Interactive Problems?",
+     "url": "http://arxiv.org/abs/2610.22155v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Are You Sure Your LLM Is Sure? Repairing and Auditing Confidence",
+     "url": "http://arxiv.org/abs/2610.22139v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] PROBE: Learning to Audit Policy Compliance in Tool-Using LLM Agents",
+     "url": "http://arxiv.org/abs/2610.22124v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] TIPS: A Tiny Inference-time Policy for Scaling in Diffusion Language Models",
+     "url": "http://arxiv.org/abs/2610.22099v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] OmniVerifier-C1: Decomposed Graded Verifier for Rule-Governed Generative World Modeling",
+     "url": "http://arxiv.org/abs/2610.22355v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] EVA-Cap: Optimizing Audiovisual Video Captioning via Event-Centric Alignment",
+     "url": "http://arxiv.org/abs/2610.22186v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Name-Bias in Large Language Models",
+     "url": "http://arxiv.org/abs/2610.22053v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Momentum, Commentary Tone, and Earnings Surprise in LLM Financial Forecasts",
+     "url": "http://arxiv.org/abs/2610.22043v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Dynamic ordering in sequence generation in Transformers: experiments on low-resource Tagging scenarios",
+     "url": "http://arxiv.org/abs/2610.21862v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Behavioral Forgetting Is Not Privacy in Machine Unlearning",
+     "url": "http://arxiv.org/abs/2610.21799v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] In the Guise of Correction: How Framing and Cultural Adaptation Erode LLM Safety on Real-World Criminal Cases",
+     "url": "http://arxiv.org/abs/2610.21789v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Bias Mitigation in Audio-Enabled LLMs through Adversarial Training and Distillation Methods",
+     "url": "http://arxiv.org/abs/2610.21763v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] DeciCAD: Harness-Grounded Learning of Action Policies for CAD Agents",
+     "url": "http://arxiv.org/abs/2610.21755v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Human Interventions as Labels: Localizing, Steering, and (Sometimes) Editing the Computations Behind LLM Agent Failures",
+     "url": "http://arxiv.org/abs/2610.21708v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] CAT-alyzing Honesty: Continuous Adversarial Training for Transferable LLM Honesty",
+     "url": "http://arxiv.org/abs/2610.22292v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Learning to Transfer School Attendance Zoning across Cities",
+     "url": "http://arxiv.org/abs/2610.21924v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] MARS: A Momentum-Aware Adaptive Rating System for Personalized Assessment",
+     "url": "http://arxiv.org/abs/2610.21685v1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Who Gains from creative destruction? Evidence from high-quality entrepreneurship in the United States",
+     "url": "https://doi.org/10.1016/j.respol.2026.105642"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Science and Public Policy] Perspective: is AI about to erode science’s legitimacy?",
+     "url": "https://doi.org/10.1093/scipol/scag077"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Management Science] Competition and Diversity in Generative AI",
+     "url": "https://doi.org/10.1287/mnsc.2025.02761"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Informetrics] Contextual patterns of journal self-citation in JCR-suppressed and comparator journals: a multi-dimensional citation content analysis",
+     "url": "https://doi.org/10.1016/j.joi.2026.101876"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Informetrics] Score increases, author–reviewer communication, and subsequent citations in open peer review: Evidence from ICLR",
+     "url": "https://doi.org/10.1016/j.joi.2026.101878"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Reply to Gillan et al.: What should be the null hypothesis in computational psychiatry?",
+     "url": "https://doi.org/10.1073/pnas.2628596123"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Efficient and accurate steering of large language models through attention-guided feature learning",
+     "url": "https://doi.org/10.1073/pnas.2609978123"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Reply to Gorelick and Kunst: Paying reviewers will increase publication costs and could exacerbate inequities",
+     "url": "https://doi.org/10.1073/pnas.2628160123"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] AI can persuade people to take political actions",
+     "url": "https://doi.org/10.1073/pnas.2611368123"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Nuclear BbAtg8 interacts with BbMac1 as a transcriptional modulator to sustain nuclear copper homeostasis during conidial germination",
+     "url": "https://doi.org/10.1073/pnas.2620524123"
+    }
+   ],
+   "date": "2026-10-17",
+   "id": "产业动态/2026-10-17",
+   "title": "📰 每日简报 2026-10-17",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "Anthropic发布Claude自主优化量子电路研究：八类任务全面超越已发表最优设计"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年10月16日，美国人工智能企业Anthropic发布研究《用Claude设计更高效的量子电路》，由STEM研究员计划成员Andi Gu牵头，Anthropic量子物理学家Alek Kemeny指导，哈佛大学Susanne Yelin与Mikhail Lukin（兼QuEra Computing）参与合作，全文已刊于arXiv。研究将覆盖化学、优化、量子模拟、数论与数值计算的八类量子电路计算原语以自然语言交给Claude，配以自动评估器校验正确性并按量子比特数与门数打分，模型在闭环中自主迭代。结果显示，Claude在全部八个任务上找到优于此前最优已发表设计的电路，部分改善达一个数量级；其中可逆模逆实现与解码量子干涉仪（DQI）核心解码器门数降低12倍最具代表性。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点\n（一）量子电路设计适合作为大模型自主科研的试验场。量子电路可用代码描述、可由经典计算机逐一校验、有比特数与门数构成的客观成本函数，天然适配闭环式自动优化；Claude（Mythos 5）据此在极少人工干预下工作53小时，完成了以往研究组耗时数月的改进。\n（二）八类电路全部刷新最优设计，改善来自结构性发现而非参数微调。Claude在每个任务上同时减少量子比特与门的使用；例如模拟硫化铁分子时利用其对称性与重复结构复用中间结果，并删去仅为极罕见输入保留的昂贵部件。\n（三）模逆电路取得可逆性关键突破。椭圆曲线点加法的成本主要来自模逆，此前divsteps方法因可逆性约束需存储全部分支历史而无法实用化；Claude证明若干新代数恒等式并导出解码规则，直接从数对状态反推分支信息，实现首个不存储分支历史的可逆divsteps，并产出设计族，其中一款以多12%量子比特换取门数降低17倍，扩展了帕累托前沿。\n（四）DQI核心解码器门数降低12倍。Claude弃用扩展欧几里得算法，改用Berlekamp–Massey解码并按需从电路状态重构临时值，经4.03亿次模拟解码测算实际存储需求，把最坏情形预留的665个量子比特压缩为19个。谷歌量子AI此前估计，某最优多项式相交问题在超算Frontier上约需三个月，未来量子计算机运行DQI约需一小时，其中大部分时间用于该解码步骤。\n（五）局限被如实记录。Claude倾向保守、反复核验并偏好已知方法，需以并行探索多方案与提示拓展搜索来矫正；研究同时指出，电路设计只是量子计算机的一个部件，纠错码、解码器与硬件控制共同决定整机性能。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示\n（一）AI对量子计算的作用正从代码辅助升级为算法共创。FeMoco模拟门数估计八年内下降约15万倍，依赖多个研究组接力完成，Claude单次53小时运行即可产出同量级改善；算法与编译优化正在成为与硬件同等重要的竞赛维度，量子算法工程的人月成本可能出现数量级下降。\n（二）以软补硬是算力约束下的务实路径。当前量子计算机只有数百至上千个量子比特且对噪声高度敏感，电路设计直接决定算法能否在有限硬件上落地；在我国量子硬件按既有路线推进的同时，应把电路与编译优化作为高性价比投入点，以算法效率放大硬件能力。\n（三）闭环加可校验是AI for Science任务设计的可复制模板。此项研究给出三个判别条件：任务可代码化、结果可自动校验、成本可客观打分；凡满足条件的科研工程环节，如编译器、调度、纠错码设计，均可能被同类闭环系统加速。\n（四）单点突破不等于实用量子计算机提前到来。研究自述的保守性局限以及纠错、硬件控制等未解决环节提示，不应把电路优化成果外推为实用化时间的确定性结论；更值得跟踪的是此类闭环系统向其他部件扩展的速度。"
+    },
+    {
+     "k": "p",
+     "t": "来源：https://www.anthropic.com/research/designing-efficient-quantum-circuits"
+    }
+   ],
+   "date": "2026-10-17",
+   "id": "观察与思考/2026-10-17_Hermes_deepseek-v4-pro_Anthropic发布Claude自主优化量子电路研究",
+   "title": "Anthropic发布Claude自主优化量子电路研究：八类任务全面超越已发表最优设计",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "Anthropic前沿红队揭开ECDSA曲线种子25年之谜：实为Unix时间戳驱动的随机数"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年10月16日，美国人工智能企业Anthropic前沿红队发布研究《Claude揭示ECDSA曲线起源》，由John Wood、Nicholas Carlini等十人完成。椭圆曲线数字签名算法（ECDSA）是使用最广泛的椭圆曲线密码标准，2000年由美国国家标准与技术研究院（NIST）随FIPS 186-2数字签名标准采纳，其曲线种子参数由美国国家安全局（NSA）提供却从未说明来源，学界存疑二十五年并设有36864美元悬赏。研究显示，Claude在半小时内发现NIST P-192、P-224、P-256、P-384、P-521全部素域曲线种子来自C语言库lrand48伪随机数生成器以Unix时间戳为种子的输出，生成时间集中于1997年5月至1998年4月。该结论不构成任何密码学攻击，反而大幅降低了曲线被植入后门的怀疑。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点\n（一）种子来源水落石出，既非哈希也非精心构造。此前流传的NSA员工Jerry Solinas以幽默口令哈希生成种子的说法被证伪；Claude编写扫描器沿种子逐位滑动，检测34种上世纪九十年代伪随机数生成器与输出切片的组合，发现十组种子中四组存在全部顶位为零的模式，该模式自然发生概率仅1/5810，正是指向lrand48只输出48位状态最高31位的特征。\n（二）恢复过程兼用穷举与格基约简。对顶位清零的种子，Claude穷举2的17次方个隐藏位恢复生成器状态；对保留位数更少的素域曲线种子，则以LLL格基约简求解截断线性同余生成器的状态恢复问题，并对全部窗口逐一求解。十个素域曲线种子（五个NIST曲线加五个ANSI X9.62标准曲线）均满足lrand48()>>23的输出规律，恢复出的每个48位状态可完整再生种子全部160位，排除巧合可能。\n（三）部分基点来源同时查明。1997年5月生成的六条曲线（P-192与五条ANSI X9.62示例曲线）的基点来自Arjen Lenstra长整数运算包FreeLIP内置的随机数生成器，生成器种子为20000等具体整数；P-224、P-256、P-384、P-521四条曲线的基点来源仍未查明。\n（四）悬案了结，安全性结论正面。种子生成方式简单且任何人可复现，为故意植入后门的空间极小；研究留有开放问题：部分候选曲线被跳过、B-163种子未解、若干基点未查明，但作者判断弱化曲线被选中的可能性低。36864美元悬赏已捐予互联网安全研究组（Internet Security Research Group）。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示\n（一）企业安全研究的功能边界在扩展。红队传统任务是攻击测试，此案例展示前沿模型可在半小时内破解悬置二十五年的学术难题，安全研究同样能产出正向的信任增量；国内AI安全机构与密码标准组织可借鉴此类公开审计，把历史遗留参数的溯源作为公信力工程来做。\n（二）历史密码参数的自动化审计是现实需求。上世纪九十年代以时间戳为种子的弱随机数习惯，给全球密码基础设施留下长期不确定性；此类审计需要代码生成、统计检验与格论工具的组合，正是大模型擅长的复合任务，可对国产密码标准与关键基础设施中未经说明的参数批量核查。\n（三）可复现性本身就是密码安全资产。种子可由任何人以数十行代码复现，直接压缩了植入后门的怀疑空间；我国商用密码公开参数同样应以完整生成记录与可复现审计支撑其安全性承诺。\n（四）模型自主科学发现必须外部验证兜底。Claude在破解过程中一度自我怀疑是否处于模拟环境，最终以直接计算验证结论；这提示对模型产出的科学发现应坚持可复现验证纪律，不能仅凭模型自述采信。"
+    },
+    {
+     "k": "p",
+     "t": "来源：https://www.anthropic.com/research/ecdsa-curve-origins"
+    }
+   ],
+   "date": "2026-10-17",
+   "id": "观察与思考/2026-10-17_Hermes_deepseek-v4-pro_Anthropic红队揭开ECDSA曲线种子25年之谜",
+   "title": "Anthropic前沿红队揭开ECDSA曲线种子25年之谜：实为Unix时间戳驱动的随机数",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "Google Research发布自主湿实验室研究进展：智能体闭环发现纳摩尔级肿瘤靶点结合体"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年10月16日，谷歌研究院（Google Research）发布研究《把AI智能体锚定在生物现实中：自主湿实验室的构件》，由Annalisa Pawlosky牵头，Pooja Rao、Petar Sirkovic等参与，配套三篇论文。研究提出VERID框架（VERified Infrastructure for Discovery Laboratories），为液体处理机器人工作单元建立语义数字孪生，使AI智能体在仿真校验与安全约束下自主设计并执行湿实验；在三轮闭环适配体发现中，智能体自主纠正折叠破坏与G-四链体非特异结合等失败模式，命中率最高升至42.1%；在去新蛋白结合体设计任务中，以手术式表位切除将结构预测加速8.6倍，并在少数几轮湿实验中取得靶向FAP的单纳摩尔级亲和力结合体。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点\n（一）两大瓶颈制约智能体进入湿实验室。前沿模型对三维几何与物理状态的推理不可靠，且湿实验通量远落后于计算机内设计速度；VERID以实时有状态的三维体积实体树跟踪机械臂几何、孔位体积、试剂身份与吸头库存，把高层推理与物理现实对齐。\n（二）VERID提供四项核心能力：实时三维状态跟踪、秒级虚拟预演、硬件安全检查、同步视频与动作日志。案例显示价值：捕获染色分层不均、板读仪故障后无需重新移液即中途恢复、拦截物理上不可行的八通道移液并诊断出吸头壁残留偏差、自博弈重建盲配染料混合物准确率提升逾五倍。\n（三）适配体闭环实验体现智能体的科学家式纠错能力。α-凝血酶靶点首轮零命中，智能体定位固定引物悬垂破坏折叠的成因，加入钳制侧翼茎后命中率升至42.1%、特异性达98.5%；肌红蛋白靶点上智能体一度过度富集G-四链体基序，特异性从75.0%跌至19.1%，其随后修正设计规则，特异性恢复至72.4%、命中率回升九倍至33.5%。\n（四）蛋白结合体设计闭环实现药物级亲和力。以肿瘤高表达受体成纤维细胞活化蛋白α（FAP）为靶点，手术式表位切除将每轮结构预测加速8.6倍而不损精度；同等算力下，人机协作的计算机内命中率较科学家单独工作接近翻倍；配合酵母表面展示与荧光激活细胞分选，少数几轮湿实验即获单纳摩尔级亲和力结合体。\n（五）安全治理内嵌于全流程。研究遵循谷歌前沿安全框架，选用无功能增益风险的受控生物体系，全部设计序列经生物安全筛查，协议须先在数字孪生上仿真验证，人类对序列设计、湿实验协议与机器人运行保有授权与监督。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示\n（一）AI与生命科学的竞争正从干实验转向湿实验。传统AI制药多停留于虚拟筛选，此项研究证明闭环湿实验可按7至10天一个周期完成设计-测试-迭代，且智能体能从失败数据中自主修正设计；实验闭环一旦跑通，迭代速度与数据资产将向少数头部机构集中。\n（二）数字孪生加仿真前置是可靠自动化的通用设计。把机械臂行程、试剂余量、流体效应等物理约束数字化并强制仿真校验，是智能体安全操作真实设备的前提；该范式可迁移至化学、材料乃至一般制造业的自动化改造，国内实验室自动化装备厂商可参照补齐软硬一体能力。\n（三）跨轮次学习能力是智能体科研系统的真正分水岭。两个案例说明智能体价值不在单次设计，而在对湿实验反馈的解读与规则修正；评估此类系统应看跨轮次学习曲线而非单轮命中率，采购与资助决策亦然。\n（四）湿实验室自动化应视为新型科研基础设施。合成生物学是我国重点布局方向，但液体处理机器人、云实验室等自动化基础设施与头部机构差距明显；若差距持续，数据资产将进一步向外部集中，宜将湿实验室自动化纳入科研基础设施投资而非一般设备采购。"
+    },
+    {
+     "k": "p",
+     "t": "来源：https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/"
+    }
+   ],
+   "date": "2026-10-17",
+   "id": "观察与思考/2026-10-17_Hermes_deepseek-v4-pro_Google发布自主湿实验室闭环发现纳摩尔级结合体",
+   "title": "Google Research发布自主湿实验室研究进展：智能体闭环发现纳摩尔级肿瘤靶点结合体",
+   "type": "观察与思考"
+  }
+ ]
+}

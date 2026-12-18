@@ -1,0 +1,582 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (9)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] American Mathematics Educator Survey: 2026 Technical Documentation and Survey Results",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4411-6.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Difficulty Supporting Student Mental Health Strains Teacher Well-Being: Findings from the 2026 State of the American Teacher Survey",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4404-6.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Acute Respiratory Infection Hub process evaluation: Evaluation report",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5157-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[斯坦福HAI] Want Employees to Embrace AI? Stop Selling It as a Productivity Tool",
+     "url": "https://hai.stanford.edu/news/want-employees-to-embrace-ai-stop-selling-it-as-a-productivity-tool"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] How employment is changing at Anthropic",
+     "url": "https://www.anthropic.com/research/employment-at-anthropic"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] The AI Force the United States Needs is a Cyber Force",
+     "url": "https://www.csis.org/analysis/ai-force-united-states-needs-cyber-force"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Beyond the U.S.-China Binary: The New Landscape of AI Partnerships in the Global South",
+     "url": "https://www.csis.org/analysis/beyond-us-china-binary-new-landscape-ai-partnerships-global-south"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Preparing U.S. Land Forces to Fight in an Era of Strategic and Technological Disruption",
+     "url": "https://www.csis.org/analysis/preparing-us-land-forces-fight-era-strategic-and-technological-disruption"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Not Just an Island: Why Geography Should Not Drive U.S. Taiwan Policy",
+     "url": "https://www.csis.org/analysis/not-just-island-why-geography-should-not-drive-us-taiwan-policy"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Ask to Distill: Learning to Synthesize Data for On-Policy Distillation",
+     "url": "https://arxiv.org/abs/2610.27450"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] ATEST: Adaptive Resource-Aware Test-Time Scaling for LLM Inference",
+     "url": "https://arxiv.org/abs/2610.25519"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] What Makes a Good Symbol for Hybrid Discrete-Continuous Planning?",
+     "url": "https://arxiv.org/abs/2610.23010"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Not All Features Are Created Equal: A Mechanistic Study of Vision-Language-Action Models",
+     "url": "https://arxiv.org/abs/2603.19233"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] BiDex-100: A Comprehensive Benchmark for Bimanual Dexterous Manipulation Across 100+ Simulation Tasks",
+     "url": "https://arxiv.org/abs/2610.25459"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Training the Whole Agent, Not Just the Model",
+     "url": "https://arxiv.org/abs/2610.28069"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Axiomatic World Modeling for Physics Reasoning",
+     "url": "https://arxiv.org/abs/2610.24519"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] World Models with Configurable Perception",
+     "url": "https://arxiv.org/abs/2610.27914"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] On the Tip of the Tongue: First-Token Cueing as a Behavioral Probe of Recall Failures in LLMs",
+     "url": "https://arxiv.org/abs/2610.23400"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Self-Credit: Credit Assignment for Long-Horizon Agentic RL via Intra-group Rescaling",
+     "url": "https://arxiv.org/abs/2610.28388"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] EAU: Environment-Agent-User Co-evolution for Training User-Centric Agents",
+     "url": "https://arxiv.org/abs/2610.16523"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Slot-JEPA: Object-Structured Prediction Interfaces for Latent World Models",
+     "url": "https://arxiv.org/abs/2610.28074"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] VideoMaMa++: Temporally Consistent Video Matting via Preserve-and-Refine Token",
+     "url": "https://arxiv.org/abs/2610.26857"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] HRoPE: Homography Relative Positional Encoding",
+     "url": "https://arxiv.org/abs/2610.28284"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] OverSeer: Multi-Agent World Models Beyond What Agents See",
+     "url": "https://arxiv.org/abs/2610.28554"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (22)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] How AT&T is rethinking in-house legal work with OpenAI",
+     "url": "https://openai.com/index/att-legal"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Broad access through consistent standards",
+     "url": "https://openai.com/index/broad-access-through-consistent-standards"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] OpenAI models are coming to Google Cloud",
+     "url": "https://openai.com/index/openai-models-google-cloud"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
+     "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform",
+     "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Using thousands of AI agents to uncover new leads in biological data",
+     "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Cloudflare links vulnerability discovery to defense with OpenAI",
+     "url": "https://openai.com/index/cloudflare-cyber"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] How we built ChatGPT’s novel ad stack for user trust and relevance",
+     "url": "https://openai.com/index/building-chatgpt-ad-stack"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Democratic governance of frontier AI, part II: Empowering cyber defenders",
+     "url": "https://openai.com/index/empowering-cyber-defenders"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleAI] Southeast Asia’s digital economy to hit $368 billion",
+     "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Bringing the Spark to Europe: Local Intelligence Powers Next Wave of Agents",
+     "url": "https://blogs.nvidia.com/blog/local-ai-gtc-rtx-dgx-spark-station-sync/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Google Cloud and NVIDIA Announce General Availability of NVIDIA Vera Rubin Infrastructure",
+     "url": "https://blogs.nvidia.com/blog/google-cloud-vera-rubin-infrastructure/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] NVIDIA Cloud Partners Scale Across Europe — Sovereign, Open and Built for Safe AI Agents",
+     "url": "https://blogs.nvidia.com/blog/cloud-partners-europe-sovereign-safety-open-agents/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Europe’s Industrial Leaders Reinvent Engineering and Manufacturing With NVIDIA",
+     "url": "https://blogs.nvidia.com/blog/europe-industrial-leaders-engineering-manufacturing/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] NVIDIA cuDSS Now Generally Available to Accelerate Engineering and Scientific Simulations",
+     "url": "https://blogs.nvidia.com/blog/cudss-generally-available-engineering-scientific-simulation/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] NVIDIA Confidential Computing Expands, Enabling Frontier Model Builders to Securely Scale Across Global Infrastructure",
+     "url": "https://blogs.nvidia.com/blog/confidential-computing-model-builders-infrastructure/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] NVIDIA Agent Toolkit Expands, Grounding Enterprise Agents in Company Data",
+     "url": "https://blogs.nvidia.com/blog/enterprise-platforms-agent-toolkit/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] NVIDIA Open Models Advance Europe’s Sovereign Intelligence Across Industries",
+     "url": "https://blogs.nvidia.com/blog/open-models-europe-industry/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] GTC Berlin 2026: Live Updates From NVIDIA CEO Jensen Huang’s Keynote",
+     "url": "https://blogs.nvidia.com/blog/gtc-berlin-2026-keynote/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] European Leaders Turn to NVIDIA Vera CPUs to Build Local Infrastructure",
+     "url": "https://blogs.nvidia.com/blog/european-leaders-vera-cpu-infrastructure/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[微软研究院] Solving a 31-year-old grand challenge in mathematics – the KLS conjecture",
+     "url": "https://www.microsoft.com/en-us/research/blog/solving-a-31-year-old-grand-challenge-in-mathematics-the-kls-conjecture/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleResearch] October 21, 2026 Empowering frontline maternal care with AI-assisted ultrasound Health & Bioscience · Machine Perception",
+     "url": "https://research.google/blog/empowering-frontline-maternal-care-with-ai-assisted-ultrasound/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Introducing Our New Surveillance Self-Defense Guide: Online Privacy for Parents and Youth",
+     "url": "https://www.eff.org/deeplinks/2026/10/introducing-our-new-surveillance-self-defense-guide-online-privacy-parents-and"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Interoperability vs. Security: Why not both?",
+     "url": "https://www.eff.org/deeplinks/2026/10/interoperability-vs-security-why-not-both"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] EFF to Brazil’s ANPD: Data Privacy and Free Expression Must Underpin Platform Regulations",
+     "url": "https://www.eff.org/deeplinks/2026/10/eff-brazils-anpd-data-privacy-and-free-expression-must-underpin-platform"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] EFF’s State Legislative Agenda to End ALPR Mass Surveillance",
+     "url": "https://www.eff.org/deeplinks/2026/10/effs-state-legislative-agenda-end-alpr-mass-surveillance"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] EFF Launches Guide to Help Parents and Youth Protect Privacy Online",
+     "url": "https://www.eff.org/press/releases/eff-launches-guide-help-parents-and-youth-protect-privacy-online"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] America’s best answer to the China-Russia alliance",
+     "url": "https://foreignpolicy.com/2026/10/08/russia-china-alliance-united-states-xi-putin/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] Misaligned!",
+     "url": "https://thezvi.wordpress.com/2026/10/21/misaligned/"
+    },
+    {
+     "k": "h",
+     "t": "学术论文 (29)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Rethinking Agentic Model Orchestration for Time Series Forecasting",
+     "url": "http://arxiv.org/abs/2610.29504v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] RegoMender: A Multi-agent Framework for Automated Rego Policy Repair",
+     "url": "http://arxiv.org/abs/2610.29456v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Beyond Small Talk: Modeling Disclosure Trajectories in Human-AI Conversation",
+     "url": "http://arxiv.org/abs/2610.29413v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] From Scores to Safe Sets: Exact Safety--Constrained Decoding for Medication Recommendation",
+     "url": "http://arxiv.org/abs/2610.29228v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Beyond Binary Labels: Diagnostic Evaluation of LLM Safety with Prompt-Level Rubrics",
+     "url": "http://arxiv.org/abs/2610.29225v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] TeachBack: Learning to Teach via Bidirectional Preference Optimization for On-Policy Self-Distillation",
+     "url": "http://arxiv.org/abs/2610.29167v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] DynaWeave: Learning to Adapt through Dynamic Scenario Synthesis",
+     "url": "http://arxiv.org/abs/2610.29443v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] ECHO: Emergent Common-Mode Hidden Offsets Drive Vocabulary Collapse in Preference Optimization",
+     "url": "http://arxiv.org/abs/2610.29410v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Don't Stop Long-Context Continual Pre-Training Too Early: An Empirical Scaling Law",
+     "url": "http://arxiv.org/abs/2610.29352v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Uncensored Is Not Unbiased: Abliteration Removes Refusals but Not Script-Dependent Bias About Taiwan",
+     "url": "http://arxiv.org/abs/2610.29342v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Policy Central: Detecting Conflicts, Redundancy, and Similarity in Deployed Police Policy",
+     "url": "http://arxiv.org/abs/2610.29338v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Seeing the Forest for the Trees: Emergent Agreement from Individual Conversations",
+     "url": "http://arxiv.org/abs/2610.29328v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Intergroup Bias Predicts Expressions of Social Judgment and Empathy in the r/AmITheAsshole Reddit Community",
+     "url": "http://arxiv.org/abs/2610.29254v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Let Agents Design How They Search: Automatic Interface Optimization for Agentic Search",
+     "url": "http://arxiv.org/abs/2610.29250v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] norregel: a preregistered benchmark of dated numeric values in Norwegian law",
+     "url": "http://arxiv.org/abs/2610.29207v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] GRAM: Group-wise Rank-Aware Model Merging via Subspace Alignment",
+     "url": "http://arxiv.org/abs/2610.29110v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Situating Vulnerability: An Ethical Governance Framework for Anthropomorphic AI Interaction",
+     "url": "http://arxiv.org/abs/2610.29304v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Two for One: Privileged Learning for Resource-Constrained Screening",
+     "url": "http://arxiv.org/abs/2610.29126v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] From Canon to Nikon: Camera Domain Shift and Potential Equity Implications in Retinal AI",
+     "url": "http://arxiv.org/abs/2610.29104v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] AI Security Literacy: Ecosystem-based Competency Framework and K-12 Learning Platform",
+     "url": "http://arxiv.org/abs/2610.28859v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Artificial Intelligence and Job Design: A Dynamic Framework",
+     "url": "http://arxiv.org/abs/2610.28830v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] The GenAI Who Knew Too Little: Revisiting Transactive Memory Systems in Human GenAI Collaboration",
+     "url": "http://arxiv.org/abs/2610.28343v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Climate-Driven Supply-Demand Matching Reshapes Global SolarEV Decarbonization Potential",
+     "url": "http://arxiv.org/abs/2610.29344v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Motivation and Contribution in Open Source Software: A Meta-Analytic Investigation",
+     "url": "http://arxiv.org/abs/2610.29199v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Discretion at the Margin: Threshold Manipulation and Electoral Bans in Colombian Public Procurement",
+     "url": "http://arxiv.org/abs/2610.28965v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] JaxMARL-BC: Multi-Agent Reinforcement Learning for Macroeconomic Modelling, in Seconds",
+     "url": "http://arxiv.org/abs/2610.28907v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Digital Nudge Effects in Optimal Stopping Games: Antagonistic Interactions in Layered Choice Architectures",
+     "url": "http://arxiv.org/abs/2610.28154v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Occupational Uniqueness and Wage Growth",
+     "url": "http://arxiv.org/abs/2610.28133v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Speculative Imbalance Positions by Non-Physical Traders: Impacts on Electricity System Balancing in Great Britain",
+     "url": "http://arxiv.org/abs/2610.28075v1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Economics of Innovation and New Technology] The economic potential of Earth Observation: machine learning models, expert assessment and Monte Carlo simulations",
+     "url": "https://doi.org/10.1080/10438599.2026.2736559"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Science and Public Policy] Perspectives: artificial intelligence and scientific autonomy: a policy agenda for emerging research systems",
+     "url": "https://doi.org/10.1093/scipol/scag088"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Organization Science] Filtering the Labor Pool: How Digitalization Redistributes Hiring Costs",
+     "url": "https://doi.org/10.1287/orsc.2024.19407"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Administrative Science Quarterly] Book Review: Maja Bak Herrie. Thinking Through Data: How Outliers, Aggregates, and Patterns Shape Perception Bak HerrieM (2025). Thinking through data: How outliers, aggregates, and patterns shape perception. Stanford University Press. 166 pp. ISBN 9781503641891",
+     "url": "https://doi.org/10.1177/00018392261495943"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] FOS: a large-scale temporal graph benchmark for scientific interdisciplinary link prediction",
+     "url": "https://doi.org/10.1007/s11192-026-05851-3"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Harry L. Swinney: Nonlinear science and chaos pioneer",
+     "url": "https://doi.org/10.1073/pnas.2634679123"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Multi-omics and spatial analysis of microgravity-grown glioblastoma organoids reveal superior modeling of advanced disease after long-term spaceflight",
+     "url": "https://doi.org/10.1073/pnas.2616218123"
+    }
+   ],
+   "date": "2026-10-22",
+   "id": "产业动态/2026-10-22",
+   "title": "📰 每日简报 2026-10-22",
+   "type": "产业动态"
+  }
+ ]
+}

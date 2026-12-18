@@ -1,0 +1,116 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "美国政府·机构 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "NASA设立100万美元奖金，面向学生开展月球基地设计挑战赛。",
+     "t": "[NASA] NASA宣布向学生提供100万美元月球基地挑战赛奖金（NASA Announces $1 Million to Students for Moon Base Challenge）",
+     "url": "https://www.nasa.gov/news-release/nasa-announces-1-million-to-students-for-moon-base-challenge/"
+    },
+    {
+     "k": "item",
+     "sub": "2026年11月8日天文图片展示一颗大型火流星。",
+     "t": "[NASA] 每日天文一图：2026年11月8日——大型火流星（APOD: 2026 November 8 – Major Fireball Meteor）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-november-8-major-fireball-meteor/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "OECD企业网络安全领域的AI采用率在2021至2025年间增长逾一倍。",
+     "t": "[ITIF] 本周事实：2021至2025年OECD企业网络安全AI采用率翻倍以上（Fact of the Week: AI Adoption for Cybersecurity More Than Doubled Across OECD Enterprises Between 2021 and 2025）",
+     "url": "https://itif.org/publications/2026/11/09/fact-of-the-week-ai-adoption-for-cybersecurity-more-than-doubled-oecd-enterprises-2021-2025/"
+    },
+    {
+     "k": "item",
+     "sub": "报告聚焦弹药采购与2027财年国防预算的关系。",
+     "t": "[CNAS] 弹药采购与2027财年国防预算（Munitions Procurement and the Fiscal Year 2027 Defense Budget）",
+     "url": "https://www.cnas.org/publications/reports/munitions-procurement-and-the-fiscal-year-2027-defense-budget"
+    }
+   ],
+   "date": "2026-11-08",
+   "id": "产业动态/2026-11-08",
+   "title": "📰 每日简报 2026-11-08",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-11-08（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "创新与科技政策"
+    },
+    {
+     "k": "p",
+     "t": "1. The Journal of Technology Transfer｜解码产学联动的黑箱：顶尖科学人才的影响\n英文标题：Decoding the black box of science-industry linkages: the influence of top scientific talent\n作者：Wenhao Sun、Zhenyu Wu、Xianzhe Jin\n摘要：用2006—2018年298个中国城市面板数据，以国家级人才计划入选者界定顶尖人才，基于三螺旋框架研究其对城市创新的影响，并以明清进士数量作工具变量。发现顶尖人才存量越大的城市创新越强，机制是技术引进与产学研合作两条渠道；制度欠发达地区人才作用更强，跨界桥梁角色更关键。\n点评：中国城市×顶尖人才×创新绩效，直击科技人才与区域创新线；\"落后地区作用更强\"对人才政策有抓手。\n链接：https://doi.org/10.1007/s10961-026-10399-8"
+    },
+    {
+     "k": "p",
+     "t": "科学学与科技统计"
+    },
+    {
+     "k": "p",
+     "t": "2. Scientometrics｜概念分歧分析：用大语言模型比对研究者的概念用语与其精选文献\n英文标题：Conceptual divergence analysis: LLM-assisted mapping of a researcher's conceptual vocabulary against their curated literature\n作者：Jina Lee、Zhuofan Li\n摘要：提出\"概念分歧分析\"（CDA）流水线：用大语言模型加检索增强生成，把研究者手稿中理论术语的用法与其自建文献库相对照，定位个体与目标文献的概念差异。在两个约三千篇的文献库上演示，能揭示术语跨学科传统的含义差异；全流程开源、免安装可试。\n点评：科学计量从引用结构延伸到个体概念词汇层面，开源可复现，对 AI for Science 与科技统计线都有借鉴。\n链接：https://doi.org/10.1007/s11192-026-05883-9"
+    },
+    {
+     "k": "p",
+     "t": "公共经济学与财政政策"
+    },
+    {
+     "k": "p",
+     "t": "3. Review of Economic Studies｜异质性主体新凯恩斯（HANK）模型中的最优政策规则\n英文标题：Optimal Policy Rules in HANK\n作者：Alisdair McKay、Christian K. Wolf\n摘要：在含名义刚性和异质性家庭的商业周期模型中刻画最优政策规则，工具是短期利率与一次性转移支付。发现只盯产出与通胀的央行，最优利率规则与教科书新凯恩斯模型完全相同；即便纳入分配目标，利率规则也几乎不变；财政转移累进性强，更适合对冲周期波动的分配冲击。\n点评：顶刊给出财政-货币分工新论据：分配目标交给财政转移、货币专注总量，可作政策讨论的理论支点。\n链接：https://doi.org/10.1093/restud/rdag069"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-11-08",
+   "id": "文献概览/2026-11-08_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-11-08（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-11-08（日更快检 · 覆盖：2026-11-06 ~ 11-08）"
+    },
+    {
+     "k": "p",
+     "t": "临近：OECD 技术报告《评估网络安全创新前沿：基于科学产出与技术发明的测度》11/9 发布；美国 EIA《短期能源展望》11/10 更新（数据中心/AI 用电基线）；德国联邦 2027 预算 11/12 调整会、11 月底议会表决；NCSES 研究生与博士后（Fall 2025）11/18、高校 R&D（HERD，FY2025）11/24 接续；UNESCO UIS 2026 全球 R&D 数据刷新本月内仍未落地。"
+    },
+    {
+     "k": "p",
+     "t": "OECD：\n1. OECD《Digital Economy and Society Outlook 2026》（数字经济与社会展望 2026）/ 11/5 发布（此前两期窗口漏报，今日核出补收）/ ICT 行业 2025 年估计增长 5%；AI 算力风投从 2024 年 545 亿美元增至 2025 年 1239 亿美元，占当年 AI 风投总额近半；2025 年企业 AI 采用率 20%（大企业 52%）；新增隐私增强技术（PET，Privacy-Enhancing Technologies）创新指标——论文 2015–2025 增至 20 倍、开源仓库约 13 倍、专利 2015–2022 近 4 倍 / 点评：AI 算力投资首次获旗舰级定量监测，PET 指标体系首测成形，是数字经济技术监测线的高价值新数据源 / 链接：https://www.oecd.org/en/publications/oecd-digital-economy-and-society-outlook-2026_022ed474-en.html"
+    },
+    {
+     "k": "p",
+     "t": "欧盟 Eurostat：\n2. Eurostat《R&D expenditure》11 月数据提取 / 2024 年终数据：欧盟 R&D 经费 4080 亿欧元（人均 909 欧元、现价同比 +4.6%），研发强度 2.26%（2023 年 2.25%）；企业部门执行占 GDP 1.50%；对照——韩国 5.13%、日本 3.48%、美国 3.44%、中国 2.69% / 点评：欧盟 2024 年终数落地（此前仅记排期未收）；其中国 2.69% 与我国公报 2024 口径吻合（2025 已升至 2.80%），强度比较基线补全 / 链接：https://ec.europa.eu/eurostat/statistics-explained/index.php?title=R%26D_expenditure"
+    },
+    {
+     "k": "p",
+     "t": "窗口内其余各源无确凿新条目：WIPO 0 条；NSF NCSES 下一例行发布 11/18；DOE/EIA 下期 11/10；中国国家统计局窗口内无科技统计发布；UNCTAD/UNSD 无新发布（UNCTAD《Science, Technology and Innovation in the Age of AI》技术统计报告经核为 2026 年 6 月发布、窗口外不收）；科技财政维度美国仍处延续决议期（12/11 到期）、日本补正预算检索后端异常未获结果（内阁决定预计 11 月下旬）、英韩预算案前两期已收。今日补录 2 条。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-11-08）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-11-08",
+   "id": "统计雷达/2026-11-08_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-11-08（日更快检 · 覆盖：2026-11-06 ~ 11-08）",
+   "type": "统计雷达"
+  }
+ ]
+}

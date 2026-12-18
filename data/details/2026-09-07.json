@@ -1,0 +1,70 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "arXiv精选 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Iris: Climbing to the Search Frontier",
+     "url": "https://arxiv.org/abs/2609.04304"
+    }
+   ],
+   "date": "2026-09-07",
+   "id": "产业动态/2026-09-07",
+   "title": "📰 每日简报 2026-09-07",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-09-07（覆盖：WIPO 监控段 2026-07-09～09-07 + OECD / NSF-NCSES / UNESCO UIS / Eurostat / 中国 / UNCTAD 检索段）"
+    },
+    {
+     "k": "p",
+     "t": "说明：本期4周窗口（8月10日～9月7日）内确凿可编号的新发布仅1条；上期（9月4日）已收的 WIPO GII 2026 发布预告、NCSES 微型企业研发分析（8/17）、Eurostat GBARD 2025 数据（8/7）本期不重复编号。其余为各源窗口状态与窗口外高价值提示。"
+    },
+    {
+     "k": "p",
+     "t": "WIPO\n监控窗口内新闻稿新发布0条（解析20条均为已收录）。近期发布临近：9月8日（明天）先发全球百强科技集群排名、9月29日发布GII 2026主报告（预告上期已收）；建议集群排名上线当日即核对我国城市集群位次变化，9月29日后取数入库。"
+    },
+    {
+     "k": "p",
+     "t": "美国 NSF（NCSES）\n1. 美国国家科学基金会国家科学与工程统计中心（NSF NCSES）《R&D Spending at Federally Funded R&D Centers Holds Steady in FY 2025》（NSF 26-322）：2026年8月20日发布，2025财年数据。\n点评：41家联邦资助研发中心（FFRDC）2025财年研发支出318亿美元、名义增速不足1%，联邦资金占98.4%，延续十年扩张后明显趋平；这是联邦系统内研发投入的连续年度口径，可与我国科研机构R&D经费做结构对照。\n链接：https://ncses.nsf.gov/pubs/nsf26322"
+    },
+    {
+     "k": "p",
+     "t": "OECD\n近4周无STI统计新发布。MSTI（主要科技指标）下次更新已改期至2027年3月31日，2026年9月版次缺席——国际可比R&D数据将现约一年空窗，做跨国比较与引OECD口径时注意版本时点。\n窗口外提示：OECD-欧盟联合的ReICO（研究创新人才观测站）2026版更新发布于2026年6月，超4周未编号——首次纳入按职业统计的专业STEM劳动力测度（2017-2024年S&E专业人员占就业比重由3.2%升至3.7%），更新指标400余个，涉及研发人员国际测度口径时值得参照。\n链接：https://www.oecd.org/en/data/insights/statistical-releases/2026/06/the-research-and-innovation-workforce-continues-to-expand-across-the-oecd.html"
+    },
+    {
+     "k": "p",
+     "t": "欧盟 Eurostat\n窗口内无新条目（GBARD 2025数据上期已收）。窗口外提示：欧盟委员会《European Innovation Scoreboard 2026》（欧洲创新记分牌）7月9日发布，超4周未编号——32项指标覆盖欧盟27国及13个邻国、11个全球竞争者，首次纳入格鲁吉亚，EU创新绩效较2019年累计提升11.6个百分点；作为科技强国综合指数对标口径，如需要点提炼或数据表可回复索取。\n链接：https://research-and-innovation.ec.europa.eu/knowledge-publications-tools-and-data/publications/all-publications/european-innovation-scoreboard-2026_en"
+    },
+    {
+     "k": "p",
+     "t": "中国\n近4周无科技统计新发布（国家统计局月度宏观数据为常规发布，不含R&D分项）。2025年度《全国科技经费投入统计公报》尚未刊发（2024年度版发布于2025年9月29日），按惯例预计9月下旬至10月上旬发布，届时收录2025年R&D经费、投入强度及分执行主体分项数据。"
+    },
+    {
+     "k": "p",
+     "t": "UNESCO UIS\n无窗口内新发布。R&D（SDG 9.5）最新数据为2026年2月发布（含2024参考年），下轮数据更新预计2026年11月。"
+    },
+    {
+     "k": "p",
+     "t": "联合国 UNCTAD\n窗口外提示：《Science, Technology and Innovation in the Age of AI》（AI时代的科学、技术与创新：技术与统计报告，UNCTAD/DTL/TIKD/2026/1，日内瓦2026）PDF已上线——主题为AI浪潮下的STI统计与测度，与她AGI课题直接相关；报告吸收至2026年4月CSTD第29届会议讨论，确切发布日期未能核实，按规则未编号收录，需要可展开内容要点。\n链接：https://unctad.org/system/files/official-document/dtltikd2026d1_en.pdf"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO（2026-07-09 至 2026-09-07，新0条）+ 网络检索（检索时间 2026-09-07）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-09-07",
+   "id": "统计雷达/2026-09-07_Hermes_deepseek-v4-flash_科技统计雷达",
+   "title": "科技统计雷达 · 2026-09-07（覆盖：WIPO 监控段 2026-07-09～09-07 + OECD / NSF-NCSES / UNESCO UIS",
+   "type": "统计雷达"
+  }
+ ]
+}

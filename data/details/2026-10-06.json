@@ -1,0 +1,696 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (10)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] The Emerging Digital Battleground: The Critical Factors That Produce Advantage in the U.S.-China Competition for Digital Networks",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4569-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Inpatient Hospital Upcoding in California Among Fully Insured Commercial and Medicare Advantage Stays Between 2018 and 2023",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5012-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Infinite Potential—Insights On Artificial Intelligence Loss of Control Across Five Scenarios: After-Action Report from a Sequence of Day After Artificial General Intelligence Exercises",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4767-3.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Assessing Chinese and U.S. Technology Diffusion Capacity",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4571-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Infinite Potential—Insights from the European Games: After-Action Report from a Sequence of Day After Artificial General Intelligence Exercises",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4767-2.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Mapping Complex Legislation: Applying the RAND U.S. Code Analysis Tool to the One Big Beautiful Bill Act",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4392-3.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Space Intelligence: The Foundation of Space Superiority",
+     "url": "https://www.csis.org/analysis/space-intelligence-foundation-space-superiority"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] The Economic Engine of Enduring Space Power",
+     "url": "https://www.csis.org/analysis/economic-engine-enduring-space-power"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Trump’s Space Superiority Executive Order: The Stressors That Will Shape Deep Space Development",
+     "url": "https://www.csis.org/analysis/trumps-space-superiority-executive-order-stressors-will-shape-deep-space-development"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] What Is Space Superiority?",
+     "url": "https://www.csis.org/analysis/what-space-superiority"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] ASCENT: Online Test-Time Training of Long-Horizon Agents via Self-Distillation of Verified Experience",
+     "url": "https://arxiv.org/abs/2610.05303"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] PaLoRA: Paced Low-Rank Adaptation for Continual Learning",
+     "url": "https://arxiv.org/abs/2610.04226"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] PluginRSI: Recursive Improvement of Agent Harnesses with Reusable Plugins",
+     "url": "https://arxiv.org/abs/2609.32423"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] OSWorld-Pro: Process-based Evaluation for Computer Use Agents",
+     "url": "https://arxiv.org/abs/2609.24890"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Prism: Dynamic Sparse Attention for Native 2K Joint Video-Audio Generation Model Training",
+     "url": "https://arxiv.org/abs/2610.05416"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Rethinking Long-Video Efficiency: A Joint Allocation Perspective on Frames, Pixels, and Front-End Latency",
+     "url": "https://arxiv.org/abs/2610.04318"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] PointWAM: 3D World Action Modeling for Dexterous Robotic Manipulation",
+     "url": "https://arxiv.org/abs/2610.02840"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] CUAWright: A Minimal Unified Interface for Digital Agents",
+     "url": "https://arxiv.org/abs/2610.04116"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] JEPA-TTT: Persistent Test-Time Training of Latent World Models for Planning under Dynamics Shifts",
+     "url": "https://arxiv.org/abs/2610.00722"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] WM-VLM: Probing Internal World Models for Interleaved Visual-Textual Reasoning",
+     "url": "https://arxiv.org/abs/2609.34826"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Improving Atomic-Fact Recall via Focused Views in Unstructured Knowledge Editing",
+     "url": "https://arxiv.org/abs/2610.02772"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Self-Supervised Scaling of Terminal Environments for Scientific Domains",
+     "url": "https://arxiv.org/abs/2610.02710"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] The Extender: A Log-Structured Transformer",
+     "url": "https://arxiv.org/abs/2609.32759"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] EyeRobot 2.0: Active Gaze for Precise Manipulation without Wrist Cameras",
+     "url": "https://arxiv.org/abs/2610.03710"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] 4DCodeBench: Benchmarking Agents on Inverse Graphics of Dynamic Scenes",
+     "url": "https://arxiv.org/abs/2610.03715"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Our approach to EU text provenance rules",
+     "url": "https://openai.com/index/eu-text-provenance"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Building advertising for the way people use AI",
+     "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] From Scan to Treatment Plan, AI Helps Close Breast Cancer’s Deadliest Gaps",
+     "url": "https://blogs.nvidia.com/blog/ai-breast-cancer-startups/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleResearch] October 5, 2026 Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle Education Innovation · General Science · Machine Intelligence · Natural Language Processing",
+     "url": "https://research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] Fact of the Week: AI Infrastructure Could Draw $10.3 Trillion in U.S. Investment Through 2032",
+     "url": "https://itif.org/publications/2026/10/05/ai-infrastructure-could-draw-trillions-in-us-investment-through-2032/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSET] The Triumph of Tech-Fueled Propaganda",
+     "url": "https://cset.georgetown.edu/article/the-triumph-of-tech-fueled-propaganda/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] Scaling AI inference",
+     "url": "https://www.mckinsey.com/industries/semiconductors/our-insights/scaling-ai-inference"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] AI is changing work. Now it has to change the organization",
+     "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/ai-is-changing-work-now-it-has-to-change-the-organization"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Addressing ‘insider’ AI agents with Camille Stewart Gloster | The TechTank Podcast",
+     "url": "https://www.brookings.edu/articles/addressing-insider-ai-agents-with-camille-stewart-gloster-the-techtank-podcast/"
+    },
+    {
+     "k": "h",
+     "t": "工作论文 (11)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Inference for Regression with Clustered or Spatially Correlated Data I: Framework and Clustering -- by A. Colin Cameron, Douglas L. Miller",
+     "url": "https://www.nber.org/papers/w35800#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Inference for Regression with Clustered or Spatially Correlated Data II: Spatial Correlation -- by A. Colin Cameron, Douglas L. Miller",
+     "url": "https://www.nber.org/papers/w35801#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Large Language Models as Voting Mechanisms -- by Raša Karapandža, Yaw Nyarko",
+     "url": "https://www.nber.org/papers/w35839#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Taxing Entrepreneurial Wealth: Evidence from Norway, 2021–2025 -- by Marius A. K. Ring",
+     "url": "https://www.nber.org/papers/w35854#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Physicians' Occupational Licensing and the Quantity-Quality Trade-off -- by Juan Pablo Atal, Tomás Larroucau, Pablo Muñoz, Cristóbal Otero",
+     "url": "https://www.nber.org/papers/w35855#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Which Workers Left the Labor Force Post-COVID Recession and Why?: Filing, Tax Credit Take-Up, and Labor Force Engagement by Occupation -- by Andrew C. Barr, Laura Kawano, Bruce Sacerdote, Michael Stevens",
+     "url": "https://www.nber.org/papers/w35856#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Capital-Skill Complementarity Beyond Firm Boundaries -- by Gert Bijnens, Anders Humlum, Stijn Vanormelingen",
+     "url": "https://www.nber.org/papers/w35857#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] How Heavily Are PhD Students Offloading Their Scientific Writing to AI? Evidence from US STEM PhD Dissertations -- by Daniel P. Gross, Dror Shvadron, Hansen Zhang",
+     "url": "https://www.nber.org/papers/w35859#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Labor Supply and Wages over the Life Cycle: Human Capital and Disability Benefits -- by Richard Blundell, Monica Costa-Dias, Graham Mazeine, Costas Meghir, Tom Waters",
+     "url": "https://www.nber.org/papers/w35861#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Financing the AI Buildout -- by Stijn Van Nieuwerburgh",
+     "url": "https://www.nber.org/papers/w35865#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Aligning Platform and User Incentives in Social Media Age Restrictions -- by Leonardo Bursztyn, Rafael Jiménez-Durán, Aaron Leonard, Filip Milojević, Christopher Roth",
+     "url": "https://www.nber.org/papers/w35870#fromrss"
+    },
+    {
+     "k": "h",
+     "t": "学术论文 (41)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] BiasFlow: Geometric Monitoring and Backbone Regularization for Spurious Feature Reliance",
+     "url": "http://arxiv.org/abs/2610.06846v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Recursive Video In-Context Learning for Agentic Robot",
+     "url": "http://arxiv.org/abs/2610.06843v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] TasteVal: Measuring the Experimental Research Taste of AI Systems Against Human Experts",
+     "url": "http://arxiv.org/abs/2610.06824v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Sharpen Without Search: On-Policy Distillation of Sequence-Level Power Distribution",
+     "url": "http://arxiv.org/abs/2610.06804v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] BazaarBench: Delegation Safety in Decentralized C2C Marketplaces Run by LLM Agents",
+     "url": "http://arxiv.org/abs/2610.06748v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Closing the Context Gap: Activation Alignment for Tabular In-Context Learning",
+     "url": "http://arxiv.org/abs/2610.06679v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] SimForcing: Distilling Simulation Motion Priors into Real-Domain Robot World Models",
+     "url": "http://arxiv.org/abs/2610.06598v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Does AI Help Cyber Attackers or Defenders? Evidence from Nonpublic Vulnerabilities and Subsequent Attacks",
+     "url": "http://arxiv.org/abs/2610.06584v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Signature-Based Feature Learning for Human Activity Recognition: A Reproducible Machine Learning Study of Representation, Depth, and Model Choice",
+     "url": "http://arxiv.org/abs/2610.06553v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] ANT: A Multi-Granularity Network Traffic Dataset and Benchmark for Agents Behavior Auditing",
+     "url": "http://arxiv.org/abs/2610.06514v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] AgentPrivArena: Evaluating and Auditing Real-world AI Agent Privacy",
+     "url": "http://arxiv.org/abs/2610.06454v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Multimodal Safety Evaluation Should Measure Controllability Beyond Classification",
+     "url": "http://arxiv.org/abs/2610.06452v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Domain adaptation of Russian ModernBERT for long legal documents",
+     "url": "http://arxiv.org/abs/2610.06715v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] SAFE-MR: Evidence Sufficiency Learning for Selective Multimodal Rumor Detection",
+     "url": "http://arxiv.org/abs/2610.06708v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Better Call Reward: Reward Hacking as Strategic Abstention in Legal Reasoning Models",
+     "url": "http://arxiv.org/abs/2610.06439v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] SpatialChain: A Benchmark for Auditing Spatial Reasoning Faithfulness in VLMs",
+     "url": "http://arxiv.org/abs/2610.06413v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Breaking Bureaucracy: Evaluating open-source LLMs for legal document review",
+     "url": "http://arxiv.org/abs/2610.06345v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Mind Perception Influences Perceived AI Companionability",
+     "url": "http://arxiv.org/abs/2610.06681v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] JEV versus LLMs: Accuracy, Cost and Calibration on Seven Political Science Replications",
+     "url": "http://arxiv.org/abs/2610.06625v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Assessing flood-related wellbeing from public discourse in Ireland using large language model as judge, 2012--2025",
+     "url": "http://arxiv.org/abs/2610.06330v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Artificial Intelligence and the New Science of Culture",
+     "url": "http://arxiv.org/abs/2610.06240v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Anosognosia in LLMs: Probing Self-Awareness of Quantized Computational Substrate",
+     "url": "http://arxiv.org/abs/2610.06174v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] AI-Generated Disinformation in the UK: Risk of Harm, Context, and Classification",
+     "url": "http://arxiv.org/abs/2610.06084v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Curriculum Brain: Constructing Curriculum Knowledge Graphs as a Substrate for Cognitive Diagnosis",
+     "url": "http://arxiv.org/abs/2610.05860v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Planetary Geospatial Foundation Models: A New Paradigm for Global Public Health",
+     "url": "http://arxiv.org/abs/2610.05699v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Visual Grounding Safety in Vision-Language Models",
+     "url": "http://arxiv.org/abs/2610.05637v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] AgentDoxx: Agentic Re-identification of Anonymized Text with Web Search",
+     "url": "http://arxiv.org/abs/2610.05586v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] When Does It Become Cheating? Exploring the Roles of Self-Efficacy and the Impostor Phenomenon in Computing Students' Perceptions of Academic Dishonesty",
+     "url": "http://arxiv.org/abs/2610.05579v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Altruism as Infrastructure: Volunteer Moderation in a Bangladeshi Higher Education Facebook Group",
+     "url": "http://arxiv.org/abs/2610.05470v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] From Access to Realized Affordances: University Students' Generative AI Engagement across Linguistic and Sociotechnical Contexts",
+     "url": "http://arxiv.org/abs/2610.05301v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Inductive Claims Extraction at Scale",
+     "url": "http://arxiv.org/abs/2610.05275v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] The Law of DeepSeek",
+     "url": "http://arxiv.org/abs/2610.05238v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Preference vs. Performance: EEG-Based Classification of Learner Engagement in Multimodal Instruction",
+     "url": "http://arxiv.org/abs/2610.05178v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Asymmetric Information in Wage Contracts: Experimental Evidence and Welfare Implications",
+     "url": "http://arxiv.org/abs/2610.06827v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] How Low Can You Go? Validating Administrative Union Records for Substate Estimates of US Union Membership",
+     "url": "http://arxiv.org/abs/2610.06774v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Synthetic Cultural Agents from Aggregate Anchors",
+     "url": "http://arxiv.org/abs/2610.06562v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Administrative Boundary Reforms and Firm Pollution in China: Institutional Path Divergence and Spatial Reallocation of Pollution",
+     "url": "http://arxiv.org/abs/2610.06374v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Random Genetic Variation Links Personality to Earnings and Wealth",
+     "url": "http://arxiv.org/abs/2610.06088v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Seventy Years of Identifying the Phillips Curve and the Policy Rule",
+     "url": "http://arxiv.org/abs/2610.06007v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Who Keeps the Gains from Personal AI Assistants? Seller Adaptation and the Unassisted in a Language-Model Market Simulation",
+     "url": "http://arxiv.org/abs/2610.05823v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] What a Shorter Contest Really Costs: Serial Dependence, Effective Trials, and Evidence from a Rule Change in Professional Esports",
+     "url": "http://arxiv.org/abs/2610.05251v1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] From impact to legitimacy: Communicative responsibility and the governance of research impact",
+     "url": "https://doi.org/10.1016/j.respol.2026.105639"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Towards mission theory: A systematic literature review of its critiques and avenues for progress (2010–2025)",
+     "url": "https://doi.org/10.1016/j.respol.2026.105634"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Economics of Innovation and New Technology] Innovation and firm market performance: effects of balanced embeddedness in licensing networks",
+     "url": "https://doi.org/10.1080/10438599.2026.2740571"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[The Journal of Technology Transfer] A longitudinal and thematic analysis of entrepreneurial university research (1969–2024)",
+     "url": "https://doi.org/10.1007/s10961-026-10392-1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[The Journal of Technology Transfer] Technology export controls and persistent firm innovation: evidence from cross-border technology transfer governance in China",
+     "url": "https://doi.org/10.1007/s10961-026-10394-z"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Management Science] The Rapid Adoption of Generative AI",
+     "url": "https://doi.org/10.1287/mnsc.2025.02523"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Informetrics] Revealing patterns of strategic knowledge evolution with BERTopic: Semantic–temporal trajectories via transparent adjacent-year linking in strategic management",
+     "url": "https://doi.org/10.1016/j.joi.2026.101868"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Informetrics] Building networks of shared research themes in an academic unit by word co-occurrence fingerprinting",
+     "url": "https://doi.org/10.1016/j.joi.2026.101882"
+    }
+   ],
+   "date": "2026-10-06",
+   "id": "产业动态/2026-10-06",
+   "title": "📰 每日简报 2026-10-06",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-10-06（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "数字经济与 AI 经济\n1. Management Science | The Rapid Adoption of Generative AI\n作者：Alexander Bick, Adam Blandin, David J. Deming\n点评：全国代表性调查系列追踪美国生成式 AI 使用普及与强度，提供你关心的 AI 扩散速度与人群结构的基线数据。\n链接：https://doi.org/10.1287/mnsc.2025.02523"
+    },
+    {
+     "k": "p",
+     "t": "2. NBER 工作论文 w35859 | How Heavily Are PhD Students Offloading Their Scientific Writing to AI? Evidence from US STEM PhD Dissertations\n作者：Daniel P. Gross, Dror Shvadron, Hansen Zhang\n点评：近全样本 STEM 博士论文检测：2026 年 29% 论文含 AI 写作，使用者更少进入学术科研岗——AI 或正替代训练科研能力的核心环节。\n链接：https://www.nber.org/papers/w35859"
+    },
+    {
+     "k": "p",
+     "t": "3. NBER 工作论文 w35865 | Financing the AI Buildout\n作者：Stijn Van Nieuwerburgh\n点评：量化美国 AI 基建投资（188GW 约 9 万亿美元、占 GDP 3.2%/年），融资转向租赁与项目债，资本层监测框架的直接素材。\n链接：https://www.nber.org/papers/w35865"
+    },
+    {
+     "k": "p",
+     "t": "AI for Science 与治理\n1. PNAS | The more you automate, the less you see: Hidden pitfalls of autonomous AI scientists\n作者：Ziming Luo, Atoosa Kasirzadeh, Nihar B. Shah\n点评：指出自动化科研流程后关键工作流决策缺乏审查——AI 科学家\"黑箱化\"风险，可直接支撑 AGI 治理与科研 AI 应用的政策讨论。\n链接：https://doi.org/10.1073/pnas.2610214123"
+    },
+    {
+     "k": "p",
+     "t": "2. NBER 工作论文 w35875 | High and Rising Institutional Concentration of Award-Winning Economists\n作者：Richard B. Freeman, Danxia Xie, Hanzhe Zhang, Hanzhang Zhou\n点评：1820 年代以来 18 个领域获奖学者机构分布，经济学是唯一集中度上升的学科——科学学/科技统计视角下人才流动与精英分层的罕见素材。\n链接：https://www.nber.org/papers/w35875"
+    },
+    {
+     "k": "p",
+     "t": "教育财政与人力资本\n1. NBER 工作论文 w35847 | Targeted Acceleration in Middle School Math: Impacts on College Entry, Degree Completion, and STEM\n作者：David Card, Laura Giuliano\n点评：80 分位截断 RD 设计：数学加速计划效应高度依赖非认知技能，高非认知男生 STEM/商科毕业率 +12 个百分点，女生只是学科切换。\n链接：https://www.nber.org/papers/w35847"
+    },
+    {
+     "k": "p",
+     "t": "2. NBER 工作论文 w35851 | Latent Human Capital: How Early Investments in Parents Buffer Against Future Schooling Shocks\n作者：Shruti Jha, John A. List, Rebecca C. Royer, Anya Samek\n点评：育儿项目 RCT + COVID 停课自然实验：效应消失十年后重现，冲击下育儿组分数仅降 0.11 SD（对照组 0.25–0.30）——早期干预的\"隐性人力资本\"。\n链接：https://www.nber.org/papers/w35851"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-10-06",
+   "id": "文献概览/2026-10-06_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-10-06（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-10-06（日更快检 · 覆盖：10-04 00:00 至 10-06 09:15）"
+    },
+    {
+     "k": "p",
+     "t": "临近：中国《2025 年全国科技经费投入统计公报》预期窗口（9 月下旬-10 月上旬）已到，仍未发布（科技部科技统计公开目录最新为 2024 年度版，2025-09-29 发布），持续监测，发布即收。"
+    },
+    {
+     "k": "p",
+     "t": "说明：国庆假期档（10-01~10-05）无存档，本轮窗口内各源确无新条目；以下 2 条为假期档漏检的重要条目，补录并标注原发布日。"
+    },
+    {
+     "k": "p",
+     "t": "欧盟 Eurostat\n1. Eurostat《R&D expenditure》统计文章例行更新 / 9/30 上线（补录），数据抽取时点 2026 年 9 月 / 2024 年度欧盟 GERD 修订：总额 4080 亿欧元（前版 4030 亿）、强度 2.26%（前版 2.24%）；修订后 2024 年较 2023 年（2.25%）由微降转微升 / 点评：\"欧盟研发强度见顶\"的读数被口径修订翻转，国际对比测算须更新基线；下一更新排期 12/3，预计含 2025 年初步数 / 链接：https://ec.europa.eu/eurostat/statistics-explained/index.php?title=R%26D_expenditure"
+    },
+    {
+     "k": "p",
+     "t": "科技财政与预算\n1. 欧盟（欧委会）《Horizon Europe 2026-2027 工作方案修订案》/ 9/29 发布（新闻稿 IP/26/2004，补录）/ 追加 5 亿欧元（约合 39 亿元人民币），2026-2027 两年总额升至约 148 亿欧元；新增两项横向征集：自然受益型经济与社会 2.37 亿欧元、衔接下一框架计划的 Bridging Actions 2027 2.60 亿欧元 / 点评：加码指向生物多样性与\"创新到投资\"衔接，预演 2028-2034 新框架逻辑；同日监测报告（610 亿欧元投入、55% 受益者为新入局者）可作投入结构跟踪基线 / 链接：https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2004"
+    },
+    {
+     "k": "p",
+     "t": "中国\n窗口内无官方统计新发布；《2025 年全国科技经费投入统计公报》待发（见临近）。"
+    },
+    {
+     "k": "p",
+     "t": "各源速览：WIPO 窗口内 0 条；OECD（Blue Sky 论坛会后成果页未检索到更新）、美国 NSF NCSES（下个例行发布：BERD 2024 年数据表 10/29）、UNESCO UIS（下轮 R&D 数据更新预计 11 月）窗口内均无新条目；美国 FY2027 拨款仍处延续决议（H.R. 6500，至 12/11），日本、英国财政源无窗口内新动向（本轮检索配额已用满，联合国 UNCTAD/UNSD 及韩国、德国、法国未单独检索）。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-10-06）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-10-06",
+   "id": "统计雷达/2026-10-06_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-10-06（日更快检 · 覆盖：10-04 00:00 至 10-06 09:15）",
+   "type": "统计雷达"
+  }
+ ]
+}

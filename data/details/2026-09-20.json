@@ -1,0 +1,82 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "产业发布 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Introducing the Australian Youth Safety Blueprint",
+     "url": "https://openai.com/index/australian-youth-safety-blueprint"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] Anthropic Looks At Some Of Its Alignment Problems",
+     "url": "https://thezvi.wordpress.com/2026/09/19/anthropic-looks-at-some-of-its-alignment-problems/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Bridging the gap: A scalable approach to measuring social innovation capacity",
+     "url": "https://doi.org/10.1016/j.respol.2026.105629"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Local implementation of transformative innovation policies: Ambiguities, strategic responses, and intertemporal conflicts",
+     "url": "https://doi.org/10.1016/j.respol.2026.105624"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Public Economics] WFH and productivity: Evidence from the judiciary",
+     "url": "https://doi.org/10.1016/j.jpubeco.2026.105784"
+    }
+   ],
+   "date": "2026-09-20",
+   "id": "产业动态/2026-09-20",
+   "title": "📰 每日简报 2026-09-20",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-09-20（日更快检 · 覆盖：2026-09-18 ~ 09-20）"
+    },
+    {
+     "k": "p",
+     "t": "临近：美国 NSF NCSES 定于 9/24 发布联邦资助研发中心（FFRD）FY2025 研发支出、9/25 发布博士获得者调查（SED）2025 数据；《2025 年全国科技经费投入统计公报》预计 9 月下旬—10 月上旬发布（去年 9/29 发布 2024 年度版），发布即收。"
+    },
+    {
+     "k": "p",
+     "t": "OECD（第四届 Blue Sky Forum 后续）：\n1. 法国《开放科学战略 2026-2033》2026-09-16 发布，于 Blue Sky Forum（9/14-16 巴黎）会期内宣布 / 配套官方开放科学监测（BSO）指标：开放获取发表率从 38% 升至 61%（研究论文 40%→66%，ANR 资助成果 54%→86%），开放科学论文引用优势最高 +19%。以官方监测指标体系评估国家开放科学政策，可作科技统计新指标方向参照（9/18 快检漏收，本轮补录）/ 链接：https://enseignementsup-recherche.gouv.fr/en/launch-french-open-science-strategy-2026-2033-104215"
+    },
+    {
+     "k": "p",
+     "t": "各源速览：WIPO 窗口内 0 条（GII 2026 主报告 9/29 发布，届时跟进）；OECD Blue Sky 会后成果页尚未更新；NSF NCSES、UNESCO UIS、Eurostat、中国各统计源窗口内无新发布（Eurostat R&D 支出条目页更新排期 9/30）；科技财政与预算维度（日本 MEXT、美国国会拨款、欧盟 Horizon Europe/EIC、中国财政科技支出）窗口内无新发布。仅 1 条（补录）。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-09-20）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-09-20",
+   "id": "统计雷达/2026-09-20_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-09-20（日更快检 · 覆盖：2026-09-18 ~ 09-20）",
+   "type": "统计雷达"
+  }
+ ]
+}

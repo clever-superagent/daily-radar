@@ -1,0 +1,830 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] Science How Claude is uplifting biomolecular modeling",
+     "url": "https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Is the U.S. Banking System Ready for a Post-Quantum Future?",
+     "url": "https://www.csis.org/analysis/us-banking-system-ready-post-quantum-future"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] The AI Industry Is Coalescing on “Pacing the Frontier.” Will It Actually Change Anything?",
+     "url": "https://www.csis.org/analysis/ai-industry-coalescing-pacing-frontier-will-it-actually-change-anything"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Building and Using a U.S. Polar Defense Industrial Base",
+     "url": "https://www.csis.org/analysis/building-and-using-us-polar-defense-industrial-base"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Six Charts to Explain the Global Energy Crisis",
+     "url": "https://www.csis.org/analysis/six-charts-explain-global-energy-crisis"
+    },
+    {
+     "k": "h",
+     "t": "政府法规·美国 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Environmental Protection Agency] Rescission of the Greenhouse Gas Findings for Fossil Fuel-Fired Power Plants and Repeal of Regulations for Power Plant Greenhouse Gas Emissions Under Clean Air Act Section 111",
+     "url": "https://www.federalregister.gov/documents/2026/09/17/2026-19072/rescission-of-the-greenhouse-gas-findings-for-fossil-fuel-fired-power-plants-and-repeal-of"
+    },
+    {
+     "k": "h",
+     "t": "欧盟政策 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[欧盟委员会数字战略] EU KIDS Act to restrict social media platforms’ access to children in the EU",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/eu-kids-act-restrict-social-media-platforms-access-children-eu"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[欧盟委员会数字战略] Proposal for EU KIDS Act - 'EU Keeping Internet Digital Spaces Accountable and Trustworthy'",
+     "url": "https://digital-strategy.ec.europa.eu/en/library/proposal-eu-kids-act-eu-keeping-internet-digital-spaces-accountable-and-trustworthy"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (14)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Fingers as Legs: Learning Self-Supported Locomotion and Manipulation with an Anthropomorphic Hand",
+     "url": "https://arxiv.org/abs/2609.17172"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] CERA-MoA: Co-Evolving Routing Mechanisms with Continually Learning LLM Agents",
+     "url": "https://arxiv.org/abs/2609.18779"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Fathom: Per-Query Read Depth for Sparse Decoding over Offloaded KV Caches",
+     "url": "https://arxiv.org/abs/2609.17652"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] In-Context Robot Learning with VLM Agents",
+     "url": "https://arxiv.org/abs/2609.19138"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Assessing nnU-Net Generalization across Brain Tumor Populations in BraTS-GoAT 2026",
+     "url": "https://arxiv.org/abs/2609.15524"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] The Other Half of the Memory Wall: Serving 35B MoEs from SSD with Trained Routing Prediction",
+     "url": "https://arxiv.org/abs/2609.18063"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] PANORAMA: Panoptic Grounded Captioning via Mask Proposal Selection",
+     "url": "https://arxiv.org/abs/2609.19143"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Flattening Every Memory Peak in Long-Context Mixture-of-Experts Training",
+     "url": "https://arxiv.org/abs/2609.14306"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Rethinking Critic Learning in PPO: Understanding and Mitigating Value Flattening",
+     "url": "https://arxiv.org/abs/2609.18708"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Confidence Comes from Experience: Experiential Confidence Estimation from Reasoning to Agents",
+     "url": "https://arxiv.org/abs/2609.17708"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] SpectralShift: Effective Context Window Extension of Gated DeltaNet via Spectral Reparameterization",
+     "url": "https://arxiv.org/abs/2609.14320"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] ActionPiece: Rethinking Action Tokenization for Autoregressive Vision-Language-Action Models",
+     "url": "https://arxiv.org/abs/2609.18487"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] A Zeroth-Order Paradigm for LLM Preference Alignment",
+     "url": "https://arxiv.org/abs/2609.19144"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Zing-0.5: Toward Playable Worlds with Real-Time Joint Action and Text Control",
+     "url": "https://arxiv.org/abs/2609.17909"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] How Cooley is accelerating IPO work with ChatGPT",
+     "url": "https://openai.com/index/cooley-gopublic"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Introducing Astra for Law",
+     "url": "https://openai.com/index/astra-for-law"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleAI] Making global data easier to explore",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-un-data-commons-platform/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Cute Critters Come to the Cloud: ‘Aniimo’ Launches on GeForce NOW",
+     "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-aniimo/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleResearch] September 17, 2026 The future of practice: Enabling teachers to create learning interactives with generative UI Education Innovation · Generative AI · Machine Intelligence",
+     "url": "https://research.google/blog/the-future-of-practice-enabling-teachers-to-create-learning-interactives-with-generative-ui/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] EFF to Lawmakers: Ground AI Cybersecurity Rules in Best Practices",
+     "url": "https://www.eff.org/deeplinks/2026/09/eff-lawmakers-ground-ai-cybersecurity-rules-best-practices"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] California’s “Addictive Feeds” Law Violates Teens’ First Amendment Rights",
+     "url": "https://www.eff.org/deeplinks/2026/09/californias-addictive-feeds-law-violates-teens-first-amendment-rights"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] Europe’s new AI edge? The emerging application layer opportunity",
+     "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/europes-new-ai-edge-the-emerging-application-layer-opportunity"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] Here’s why some US industrial companies achieve higher multiples",
+     "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/heres-why-some-us-industrial-companies-achieve-higher-multiples"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Nuclear credibility in theory and in practice",
+     "url": "https://www.brookings.edu/articles/nuclear-credibility-in-theory-and-in-practice/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Navigating curriculum and culture wars: What happened to public school?",
+     "url": "https://www.brookings.edu/articles/navigating-curriculum-and-culture-wars-what-happened-to-public-school/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Don’t let Syria’s recovery become collateral damage in the Iran-US war",
+     "url": "https://www.justsecurity.org/155798/syrias-recovery-collateral-damage-iran-us-war/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] AI #186: The World Takes Notice",
+     "url": "https://thezvi.wordpress.com/2026/09/17/ai-186-the-world-takes-notice/"
+    },
+    {
+     "k": "h",
+     "t": "学术论文 (50)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Structured Four-Stage Legal Translation: From Natural-Language Traffic Rules to PROLOG",
+     "url": "http://arxiv.org/abs/2609.20334v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] QUALS: Corpus Equilibrium for Universal Forecasting via Pattern Quantization and Learnability Synchronization",
+     "url": "http://arxiv.org/abs/2609.20156v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Local Sparsity Enables Unsupervised LLM Safety Detection",
+     "url": "http://arxiv.org/abs/2609.20129v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Marginal utility, matrix factorization, and the Key-Value (KV) cache: a unified information-economic framework for sovereign geo-mining inference",
+     "url": "http://arxiv.org/abs/2609.20068v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] FCA-Guided Counterfactual Explanations for Multi-Modal Breast Cancer Diagnosis: A Framework Achieving Perfect Validity with Emergent Sparsity",
+     "url": "http://arxiv.org/abs/2609.20067v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Correct Now, Insufficient Later: Auditing Update Sufficiency in Context Compression",
+     "url": "http://arxiv.org/abs/2609.20045v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Governance-as-Code: Translating EU AI Act Technical Requirements into Executable Compliance Pipelines for Generative AI Systems",
+     "url": "http://arxiv.org/abs/2609.20016v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] E-AVI: Evidence-Grounded Multimodal Assessment for Automated Video Interviews",
+     "url": "http://arxiv.org/abs/2609.20001v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] MaskHarness-WAM: Instance-Grounded Harnessing for Long-Horizon Robot Manipulation",
+     "url": "http://arxiv.org/abs/2609.19974v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Learning and Transferring Closed-Loop Robot Software",
+     "url": "http://arxiv.org/abs/2609.19906v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] TRACE: Accountable Agentic Retrieval for Source Discovery in Digital Archives",
+     "url": "http://arxiv.org/abs/2609.19897v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Physical knowledge on historical data matters more than enforcing physical constraints on the forecast",
+     "url": "http://arxiv.org/abs/2609.19871v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Benchmarking LLM Compliance with China AI Generated Content Regulations",
+     "url": "http://arxiv.org/abs/2609.19989v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Learn Before You Judge: Progressive Knowledge-to-Decision Alignment for Explainable Hateful Meme Detection",
+     "url": "http://arxiv.org/abs/2609.19778v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] From Intent to Action: Benchmarking LLM Safety in Vehicle Voice Command Authorization",
+     "url": "http://arxiv.org/abs/2609.19630v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] EconSkills: Studying Skill Transfer and Retrieval for Web Agents on Live Economic Data",
+     "url": "http://arxiv.org/abs/2609.19523v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Safety Beyond the Interface: Detecting Harm via Latent States in Large Language Models",
+     "url": "http://arxiv.org/abs/2609.19472v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] BurnRiSc: Toward Non-Invasive Burnout Screening in Open Source from Public Repository Signals",
+     "url": "http://arxiv.org/abs/2609.19422v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] A Cross-Lingual Acoustic Disease-Alignment Framework for Respiratory Health Assessment from Spontaneous Speech",
+     "url": "http://arxiv.org/abs/2609.19398v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] The Role of Fine-grained Harm Signals in LLM Safety",
+     "url": "http://arxiv.org/abs/2609.19366v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] AUDITPLAN: Commit, Then Answer for Auditable Safety Alignment",
+     "url": "http://arxiv.org/abs/2609.19325v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] A Zeroth-Order Paradigm for LLM Preference Alignment",
+     "url": "http://arxiv.org/abs/2609.19144v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Playing log(N)-Questions over Wikipedia Abstracts: Communication Efficiency Between Paired Frontier Models",
+     "url": "http://arxiv.org/abs/2609.19113v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Detecting Deceptive Recruitment: A Signal-theoretic Machine Learning Framework for Early Identification of Labour Exploitation",
+     "url": "http://arxiv.org/abs/2609.20336v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] AI Should Facilitate Democratic Deliberation at Scale",
+     "url": "http://arxiv.org/abs/2609.20059v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Geopolitical Divisions Across Languages in Large Language Models",
+     "url": "http://arxiv.org/abs/2609.20005v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Before the Arrest: Benchmarking LLMs on Criminal Profiling from Incomplete Evidence",
+     "url": "http://arxiv.org/abs/2609.19965v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Who Decides? Agency and Legitimacy in Digital Educational Systems",
+     "url": "http://arxiv.org/abs/2609.19939v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Reproducibility is not construct validity: LLM measurement of institutionally situated communication",
+     "url": "http://arxiv.org/abs/2609.19866v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Faithful Where It Can Be Checked: Auditing a Reflection Agent Against Its System Prompt in a Randomized Trial",
+     "url": "http://arxiv.org/abs/2609.19635v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Value Faces: Surfacing How Self-Presentation Shifts Across Relationships",
+     "url": "http://arxiv.org/abs/2609.19581v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Funding the runners-up beats a golden ticket",
+     "url": "http://arxiv.org/abs/2609.19552v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Looking Back and Forward: What Teaching Materials Do Not Remember About Instructional Reasoning",
+     "url": "http://arxiv.org/abs/2609.19488v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] From Digital Competence to Demonstrated Digital Capability: Positioning the International Digital Driving License Against DigComp and UNESCO Frameworks",
+     "url": "http://arxiv.org/abs/2609.19406v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] ScienceIDE: Turning World's Scientific Codebase into Agent Learnable Environments",
+     "url": "http://arxiv.org/abs/2609.19134v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Prepared Or Unprepared? Evaluating Healthcare Workforce Readiness for Clinical Adoption of Artificial Intelligence in Nigeria",
+     "url": "http://arxiv.org/abs/2609.19096v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] The AR Fairness Metamodel: A Structured Framework for Fairness Measures",
+     "url": "http://arxiv.org/abs/2609.19234v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] ''Bless his heart... he thought all we did was push a button\": Understanding Worker Challenges with U.S. Election Technology",
+     "url": "http://arxiv.org/abs/2609.19233v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Could Underwater Data Centers Pose a Risk to AI Treaty Verification?",
+     "url": "http://arxiv.org/abs/2609.18824v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Control-Theoretic Content Moderation",
+     "url": "http://arxiv.org/abs/2609.18822v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Evaluating the Health of Open-Source Smart City Platforms",
+     "url": "http://arxiv.org/abs/2609.18801v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Towards stratified sampling for redistricting plans",
+     "url": "http://arxiv.org/abs/2609.18741v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Making Local Government Contracts Legible: A Computational Pipeline for Classifying and Mapping Intergovernmental Service Agreements",
+     "url": "http://arxiv.org/abs/2609.19225v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] \"If I Had to Buy Just ONE: Galaxy S26 Ultra\": Auditing AI-Generated Product Recommendations",
+     "url": "http://arxiv.org/abs/2609.18729v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Tradeable Import Certificates for Strategic Supply Security",
+     "url": "http://arxiv.org/abs/2609.20282v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Who Aggregates Information? Screening, Rent, and the Coexistence of CLOB and AMM Prediction Markets",
+     "url": "http://arxiv.org/abs/2609.20017v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] A Dual-Process Perspective on Nudge Susceptibility in LLM-Based GUI Agents",
+     "url": "http://arxiv.org/abs/2609.19843v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Screening Out the Needy: The Effects of SNAP Work Requirements",
+     "url": "http://arxiv.org/abs/2609.19660v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] The Behavior of Inventories over the Business Cycle: Evidence across Levels of Development",
+     "url": "http://arxiv.org/abs/2609.19455v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] PPML and Heavy-Tailed Trade and Factor Flows: Why Standard Inference Fails and How to Fix It",
+     "url": "http://arxiv.org/abs/2609.18750v1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Toward responsible scientometrics: a lifecycle framework of normative data practices for research evaluation",
+     "url": "https://doi.org/10.1007/s11192-026-05796-7"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Productivity rate metrics for awards and investigators funded by the US National Cancer Institute",
+     "url": "https://doi.org/10.1007/s11192-026-05823-7"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Publication productivity and citation visibility in Turkish gastronomy and culinary arts: a population-level scientometric analysis of academic staff, 2020–2024",
+     "url": "https://doi.org/10.1007/s11192-026-05803-x"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Modeling for the claims clarity of chinese patents: based on multi-level linguistic feature extraction",
+     "url": "https://doi.org/10.1007/s11192-026-05804-w"
+    }
+   ],
+   "date": "2026-09-18",
+   "id": "产业动态/2026-09-18",
+   "title": "📰 每日简报 2026-09-18",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-09-18（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "公共经济学与财政政策\n1. Proceedings of the National Academy of Sciences：Reallocating fossil subsidies via social assistance reduces poverty and preserves emissions cuts\n作者：Xiangjie Chen, Kuishuang Feng, Laixiang Sun, Daniele Malerba 等\n点评：将化石燃料补贴转向社会救助可减贫且不牺牲减排，为补贴改革的分配效应提供跨国实证方案。\n链接：https://doi.org/10.1073/pnas.2606441123"
+    },
+    {
+     "k": "p",
+     "t": "2. Journal of Political Economy：Quota Mechanisms: Finite-Sample Optimality and Robustness\n作者：Ian Ball, Deniz Kattwinkel\n点评：最优传输证出配额机制（如强制成绩曲线）的有限样本误差上界，无转移机制无法改进，招生配额设计可借鉴。\n链接：https://doi.org/10.1086/742716"
+    },
+    {
+     "k": "p",
+     "t": "科学学与科技统计\n3. Scientometrics：Toward responsible scientometrics: a lifecycle framework of normative data practices for research evaluation\n作者：Ying Huang, Weishu Liu, Huizhen Fu, Jing Ma 等\n点评：为科研评价提数据全生命周期规范框架（选源至共享），强调透明可审计，直指科技评价改革实践。\n链接：https://doi.org/10.1007/s11192-026-05796-7"
+    },
+    {
+     "k": "p",
+     "t": "4. Scientometrics：Modeling for the claims clarity of chinese patents: based on multi-level linguistic feature extraction\n作者：Hua He, Kang Peng, Mianqing Wang, Yun Liu 等\n点评：借复审决定构造连续清晰度标签并多层语言特征建模，给出非英语专利体系可扩展的专利质量测度。\n链接：https://doi.org/10.1007/s11192-026-05804-w"
+    },
+    {
+     "k": "p",
+     "t": "数字经济与信息经济学\n5. Management Science：Beyond Value: On the Role of Symmetry in Demand for Information\n作者：Aniol Llorente-Saguer, Santiago Oliveros, Ro'i Zultan\n点评：实验发现人系统性偏好对称信息源，即使不对称源工具价值更高，对信息设计与披露政策有行为经济学启示。\n链接：https://doi.org/10.1287/mnsc.2024.08449"
+    },
+    {
+     "k": "p",
+     "t": "AI for Science\n6. Proceedings of the National Academy of Sciences：FoldaVirus, a knowledge-based icosahedral capsid prediction tool using AlphaFold\n作者：Oscar Rojas Labra, David S. Montoya-Munoz, Nelly Santoyo-Rivera, Jeffrey McDonald 等\n点评：基于AlphaFold的衣壳预测工具，把AI结构预测从单蛋白推进到衣壳组装层面，AI for Science新案例。\n链接：https://doi.org/10.1073/pnas.2613741123"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-09-18",
+   "id": "文献概览/2026-09-18_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-09-18（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-09-18（日更快检 · 覆盖：2026-09-16 ~ 09-18）"
+    },
+    {
+     "k": "p",
+     "t": "临近：美国 NSF NCSES 定于 9/24 发布联邦设施研发调查（FFRD）FY2025 数据、9/25 发布博士获得者调查（SED）2025 学年数据，下周快检重点跟进；《2025 年全国科技经费投入统计公报》预计 9 月下旬—10 月上旬发布（去年 9/29 发布 2024 年度版），发布即收。"
+    },
+    {
+     "k": "p",
+     "t": "OECD：第四届 Blue Sky Forum（STI 数据与指标论坛，9/14-16 巴黎）已闭幕，会后成果尚未发布，持续跟踪会后页面更新。"
+    },
+    {
+     "k": "p",
+     "t": "各源速览：WIPO 窗口内 0 条；NCSES、UNESCO UIS、Eurostat 及中国各统计源窗口内无新发布（Eurostat GBARD 2025 系 8/7 发布、UIS 2026 R&D 数据系 2 月发布，均落窗口外）；科技财政维度各源无窗口内新发布。仅 0 条。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-09-18）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-09-18",
+   "id": "统计雷达/2026-09-18_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-09-18（日更快检 · 覆盖：2026-09-16 ~ 09-18）",
+   "type": "统计雷达"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "Anthropic研究称Claude四周优化30余个开源生物模型提速四倍"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年9月17日，Anthropic发布研究报告《加速开源生物分子模型》并附139页技术报告，宣布其内部通用研究模型Claude在两名只有生物分子建模经验、没有推理优化与内核工程背景的科学家监督下，不到四周时间为36个模型实现、覆盖30余个开源生物分子模型完成推理优化：结构预测模型前向计算平均提速约4.1倍，位级一致输出模式平均提速1.6倍，13个模型配置、1925个模型与靶标对上的界面预测精度变化均无统计显著差异；自研FlashPairformer内核较领域标准内核快1.7至3.2倍；低内存Big模式在单个8卡GPU节点上准确预测超过1万token的分子机器。全部优化代码开源，并联合Adaptyv Bio发起蛋白质设计竞赛，提供最高100万美元Claude额度，对超过5000个设计做湿实验验证。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）Claude为30余个开源模型产出三种模式的优化代码包。Exact模式保证位级一致输出、平均提速1.6倍；Fast模式平均提速4.1倍，最快者Chai-1达6.4倍；Big模式平均提速3.4倍并通过分块计算与跨卡切分降低显存占用。优化覆盖结构预测、蛋白质设计、基因组学与蛋白质语言模型四大类，全部沿用原模型权重运行。"
+    },
+    {
+     "k": "p",
+     "t": "（二）精度变化未被统计检出。在FoldBench-Lite基准上，13个模型配置、1925个模型与靶标对的界面可接受率分别为：默认模式54.8%、Exact模式55.0%、Fast模式54.5%、Big模式54.2%，三种模式的变化量95%置信区间均包含零，与默认模式无统计显著差异。"
+    },
+    {
+     "k": "p",
+     "t": "（三）FlashPairformer内核达到领域新最优。针对AlphaFold3、OpenFold3、Boltz-2等结构预测模型的三角运算耗时，Claude开发的FlashPairformer在AlphaFold3使用的对宽128下，三角注意力与三角乘法分别较领域标准内核快2.7倍与1.7倍；在Protenix v2使用的对宽256下分别快2.9倍与3.2倍，且在所有测试输入规模上均更快。"
+    },
+    {
+     "k": "p",
+     "t": "（四）Big模式在单节点上解锁超大分子机器。在单个8卡GPU节点上，Big模式准确预测了超过1万token的人线粒体复合体I、TRiC伴侣复合体、蛋白酶体与细菌核糖体等结构，其中复合体I与70S核糖体各超过1万token，显著超出此前AlphaFold3准确预测的7663 token规模；并在8张B300上完成最高70320残基的病毒衣壳推断，为已知最大规模的结构预测推断。"
+    },
+    {
+     "k": "p",
+     "t": "（五）蛋白质设计成本下降约两个数量级并同步开源扩散。单个Claude模型配一块H200与24小时、约1100词提示，在16个靶点上取得与早期动用子代理、多花约100倍GPU小时的方案相当的in silico结合评分，GPU与token合计花费约150美元。全部优化代码已开源，与Adaptyv Bio联合竞赛设五道前沿难题，包括GPCR靶点，配套25万美元Modal算力与Twist Bioscience供应的DNA。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）AI for Science正从能力演示走向成本普惠。此前单靶点蛋白设计需约2500个H100 GPU小时，仅少数机构负担得起；成本降低两个数量级后，中小实验室也能开展前沿生物设计，科研算力鸿沟有望部分弥合。这对以人才密度而非算力规模见长的科研体系尤其重要。"
+    },
+    {
+     "k": "p",
+     "t": "（二）以AI优化开源科学工具正在成为新的生态影响力抓手。Claude优化的对象是第三方开源模型，优化成果又回馈开源社区，前沿AI企业由此深度嵌入全球科研基础设施。中国AI企业在开源生态中的贡献方式，可从此类工具层优化获得借鉴。"
+    },
+    {
+     "k": "p",
+     "t": "（三）算法与内核优化可以部分对冲算力硬件约束。Big模式把原本需要多节点并行的任务压缩到单个GPU节点，说明软件层面的效率提升能够缓解高端算力获取受限带来的制约。在出口管制环境下，重视推理优化、内存工程等软件能力建设，是务实且见效快的应对方向。"
+    },
+    {
+     "k": "p",
+     "t": "（四）可复现的精度检验与湿实验验证是AI科研工具落地的信任门槛。报告以1925个模型与靶标对和95%置信区间检验精度变化，并以湿实验竞赛兜底验证，体现AI辅助科学发现必须以严格验证为前提。中国在推广AI科研工具时，应同步建设标准化的精度基准与实验验证机制。"
+    }
+   ],
+   "date": "2026-09-18",
+   "id": "观察与思考/2026-09-18_Hermes_deepseek-v4-pro_Anthropic研究称Claude四周优化30余个开源生物模型提速四倍",
+   "title": "Anthropic研究称Claude四周优化30余个开源生物模型提速四倍",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "欧盟发布KIDS Act提案统一未成年人社交平台准入年龄线"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年9月17日，欧盟委员会通过条例提案EU KIDS Act（欧盟让互联网数字空间负责可信，文号COM(2026) 681 final、2026/0286(COD)），以《数字服务法》第28条和《人工智能法》为基石，为未成年人上网设定欧盟统一规则：禁止15岁以下未成年人自主注册社交网络服务与视频分享平台账户；13至15岁未成年人可由监护人开设功能受限账户；13岁以下不得接触有害的社交网络与视频分享服务。提案同时对社交网络、视频分享平台、在线游戏、AI伴侣、通用对话聊天机器人、软件应用商店六类服务设定安全设计义务，并建立全欧统一的年龄保证框架；条例进入适用12个月后启用快速执法程序，超大型平台须提交合规计划并接受独立审计。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）以15岁与13岁两级门槛取代各国不一的规定。15岁以下未成年人不得在社交网络与视频分享平台自主开设账户；13至15岁可由监护人开通功能受限账户；13岁以下原则上不得接触有害的社交与视频分享服务，仅能由监护人在被认定适龄的视频分享服务上例外开设并监督账户。此前意大利、法国、挪威、希腊、波兰、奥地利、比利时七国已通报各自的年龄限制立法，年龄线从13岁到16岁不等，统一规则意在消除单一市场碎片化。"
+    },
+    {
+     "k": "p",
+     "t": "（二）六类服务承担安全设计义务。禁止以设计诱发未成年人强迫性或过度使用，包括推送通知与无尽信息流；须提供保护核心睡眠时段与在校时间的时间管理工具；推荐系统须以未成年人高度隐私安全为优化目标；默认高隐私高安全设置、限制与陌生人接触、交易前明示经济属性、禁止向未成年人展示可变奖励机制。"
+    },
+    {
+     "k": "p",
+     "t": "（三）AI伴侣与通用对话聊天机器人首次获得专门儿童安全条款。此类系统须防止未成年人形成情感依赖、阻止有害交互，并开展测试与上市后监测，识别和缓解对未成年人安全、健康、基本权利与发展的危害；当其作为社交网络、视频分享平台或在线游戏的功能嵌入时，不得默认自动激活，未成年人可随时退出使用。"
+    },
+    {
+     "k": "p",
+     "t": "（四）全欧统一的年龄保证框架，自我声明不构成合规。年龄保证须满足高准确、可靠、稳健、非侵入、保护隐私与非歧视等标准；年龄验证仅用于执行准入延迟，限于新账户和无法确认持有人已超龄的存量账户；存量账户持有人是否未满15岁，服务商须在条例进入适用后6个月内核查完毕，并配套欧盟年龄验证解决方案。"
+    },
+    {
+     "k": "p",
+     "t": "（五）依托既有法律体系的执法与处罚架构。超大型平台与超大型搜索引擎须向委员会提交合规计划并接受独立审计；对AI伴侣与聊天机器人的违规，依《人工智能法》第99条最高可处全球年营业额的6%罚款，在线游戏违规依《数字服务法》第52条处罚，数据保护违规依《通用数据保护条例》处罚；进入适用12个月后启动快速执法程序，初步结论30天、最终决定90天。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）数字治理正从内容追责前移至准入前置。EU KIDS Act以年龄为准入门槛、以设计义务约束服务形态，是欧盟平台监管从事后追责向事前预防的延续升级。中国未成年人网络保护已确立游戏时长限制等先例，在社交平台准入与成瘾设计规制上可对照其分层设计思路，形成适配本土的制度方案。"
+    },
+    {
+     "k": "p",
+     "t": "（二）把情感依赖写入AI治理，安全边界从内容扩展到关系。对AI伴侣类产品的专门规制说明，欧盟认为AI与未成年人之间的拟人关系本身即构成需要治理的风险源。中国AI陪伴与虚拟角色产品用户增长迅速，情感依赖、沉迷设计与未成年人保护的合规要求将趋严，相关企业宜提前对标。"
+    },
+    {
+     "k": "p",
+     "t": "（三）强制年龄保证正在催生一个由规则创造的市场。提案使年龄验证成为法定刚需，并依托欧盟数字身份框架发展欧盟年龄验证解决方案，为身份服务商与安全设计解决方案创造了明确市场空间。这是监管创造产业的典型路径，中国推进数字身份与适龄内容分级时，可借鉴其以标准牵引市场的做法。"
+    },
+    {
+     "k": "p",
+     "t": "（四）以统一规则换取单一市场红利，是制度型开放的监管样本。七国各自立法、年龄线不一已推高合规成本，欧盟用一部条例统一标准并向非欧服务商同等适用，把合规负担转化为单一市场准入的确定性。中国平台企业出海欧洲时，应把此类规则视为常态化合规成本而非临时壁垒。"
+    }
+   ],
+   "date": "2026-09-18",
+   "id": "观察与思考/2026-09-18_Hermes_deepseek-v4-pro_欧盟发布KIDSAct提案统一未成年人社交平台准入年龄线",
+   "title": "欧盟发布KIDS Act提案统一未成年人社交平台准入年龄线",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "麦肯锡报告欧洲AI应用层融资升至美国水平四成"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年9月17日，麦肯锡公司与欧洲科技企业网络Boardwave在伦敦发布联合报告《欧洲的新AI优势？正在兴起的应用层机会》（39页），基于Dealroom、PitchBook、Gain等数据源对2018年至2026年上半年欧美风险投资的专有测算，以及对30余位欧洲科技创始人、首席执行官、投资者和生态人士的访谈。报告认为，随着企业AI重心从模型试验转向业务流程再造，欧洲公司凭借在复杂、强监管、碎片化环境中积累的深度经验，有望在AI应用层竞争中获得新的优势地位。数据显示，欧洲应用层AI初创企业融资额与美国同类的比率已从2018年的11%升至2026年上半年的44%。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）欧洲总体融资仍处追赶位势，AI应用层差距快速收窄。2025年1月至2026年6月，全球风险投资总额为8350亿欧元，其中北美占71%、欧洲占10%、亚洲占16%。但欧洲应用层AI初创企业融资已达到美国同类水平的44%，较2018年的11%显著抬升，构成报告核心判断的数据支撑。"
+    },
+    {
+     "k": "p",
+     "t": "（二）垂直行业AI应用是欧洲增长最快的板块。开发面向特定行业的垂直AI应用的欧洲初创企业，2026年上半年融资额达到美国同类企业的67%，2018年仅为9%。报告认为，欧洲在制造业、能源、医疗等传统优势产业中的深厚行业知识，是其垂直AI应用快速追赶的基础。"
+    },
+    {
+     "k": "p",
+     "t": "（三）四项结构性因素支撑欧洲势头。一是AI人才流动出现反转，海外欧洲人才回流；二是高校技术商业化更加主动；三是产业巨头对AI初创开展战略参投；四是主权资本与耐心资本供给增加。四者叠加，共同强化区域创新生态。"
+    },
+    {
+     "k": "p",
+     "t": "（四）新兴欧洲AI企业普遍作出三项战略选择。将产品深度嵌入企业核心系统与复杂工作流，深耕欧洲传统优势工业生态，并从一开始就采取全球多市场布局，以业务的特定性换取规模化能力。"
+    },
+    {
+     "k": "p",
+     "t": "（五）高绩效企业依赖五项运营实践。以AI加速研发节奏、采用以客户采用为中心的上市方式、实施基于价值的商业模式、以AI使能内部运营，并部署以AI为核心、含全员技能升级的人才战略。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）应用层是下一阶段AI价值兑现的主战场。模型能力竞争趋于收敛后，价值增量向行业应用迁移；欧洲应用层融资五年间从11%追至44%，说明行业知识、场景数据与工程整合能力正成为决定性变量。中国制造业门类齐全、政务与金融场景纵深大，具备发展AI应用层的天然条件，政策资源宜从通用模型向行业应用倾斜。"
+    },
+    {
+     "k": "p",
+     "t": "（二）系统嵌入是应用层护城河。报告强调应用层胜出者须嵌入企业核心系统与工作流，本质是以流程重构换取用户黏性与数据闭环。这提示AI应用竞争正从模型能力比拼转向流程改造与数据主权之争，中国企业在企业服务领域的集成与交付能力可以转化为应用层优势。"
+    },
+    {
+     "k": "p",
+     "t": "（三）人才回流、高校商业化与耐心资本是政策可发力的组合拳。欧洲的追赶并非仅靠市场自发，四项结构性因素中至少三项有明确政策含义：引才回流机制、高校成果转化激励、主权基金与耐心资本投向。应用层繁荣需要人才、技术与资本政策协同，而非单一环节补贴。"
+    },
+    {
+     "k": "p",
+     "t": "（四）对比口径提示冷静评估。欧洲应用层追赶势头真实，但欧洲总体融资仅占全球10%，与美国71%的绝对差距仍然悬殊，且44%与67%均为相对比率。观察此类报告时，应同时关注绝对规模与增速结构，避免以相对比率替代总量判断。"
+    }
+   ],
+   "date": "2026-09-18",
+   "id": "观察与思考/2026-09-18_Hermes_deepseek-v4-pro_麦肯锡报告欧洲AI应用层融资升至美国水平四成",
+   "title": "麦肯锡报告欧洲AI应用层融资升至美国水平四成",
+   "type": "观察与思考"
+  }
+ ]
+}

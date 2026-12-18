@@ -1,0 +1,904 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] Societal Impacts What do you want from AI?",
+     "url": "https://www.anthropic.com/research/your-thoughts-on-ai"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] Frontier Red Team GLM-5.3 and the spread of advanced cyber capabilities",
+     "url": "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Is an Energy Truce Viable in the Ukraine War?",
+     "url": "https://www.csis.org/analysis/energy-truce-viable-ukraine-war"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] What’s Next? Part I",
+     "url": "https://www.csis.org/analysis/whats-next-part-i"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] EU-China Relations Face an Existential Test, but Escalation Is Not Inevitable",
+     "url": "https://www.csis.org/analysis/eu-china-relations-face-existential-test-escalation-not-inevitable"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Wrong Place, Right Line: Interregional Transmission as a Hedge Against Uncertain Large Loads",
+     "url": "https://www.csis.org/analysis/wrong-place-right-line-interregional-transmission-hedge-against-uncertain-large-loads"
+    },
+    {
+     "k": "h",
+     "t": "欧盟政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[欧盟委员会数字战略] Targeted consultation to support a better copyright environment for creativity and innovation",
+     "url": "https://digital-strategy.ec.europa.eu/en/consultations/targeted-consultation-support-better-copyright-environment-creativity-and-innovation"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Act First, Reason Later: Accelerating On-Policy Distillation for Multi-Turn Agents via Reference-Conditioned Inverse Dynamics",
+     "url": "https://arxiv.org/abs/2609.36608"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] OmniTaskonomy: When Does Visual Generation Improve Visual Understanding?",
+     "url": "https://arxiv.org/abs/2609.38079"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] FurE: Efficient Instance-Specific 3D Fur Reconstruction without Animal-Fur Datasets",
+     "url": "https://arxiv.org/abs/2609.35770"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] HiRAE: Hierarchical Representation Autoencoding with Residual Budgets",
+     "url": "https://arxiv.org/abs/2609.37775"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] MaLiang-Harness: A Programmable Path to Image and Video Generation",
+     "url": "https://arxiv.org/abs/2609.34309"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] What Makes World Action Models Generalize? An Empirical Study of Test-Time Future Modeling",
+     "url": "https://arxiv.org/abs/2609.34981"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Learning Beyond What You Sample: Off-Policy-Aware Cross-Model Trajectory Exchange for RLVR",
+     "url": "https://arxiv.org/abs/2609.37868"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] WorldAttention: An Efficient Attention Architecture for Interactive Video World Models",
+     "url": "https://arxiv.org/abs/2609.34606"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Think Before You Score: Thinking Reward Model for Visual Generation",
+     "url": "https://arxiv.org/abs/2609.37372"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] TGRL: Temperature-Grouped Reinforcement Learning for Efficient Exploration in LLMs",
+     "url": "https://arxiv.org/abs/2609.33589"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] VideoPhysEdit: Physical Counterfactual Video Editing via Rigid-Body Physical Scene Reconstruction",
+     "url": "https://arxiv.org/abs/2609.35134"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Approximating Softmax in Pretrained LLMs: Model Sensitivity and Kernel Acceleration",
+     "url": "https://arxiv.org/abs/2609.33586"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] CineSubBench: Evaluating LLMs on Long-Form Narrative and Cultural Understanding from Multilingual Movie Subtitles",
+     "url": "https://arxiv.org/abs/2609.36218"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] LeRF: Learning Reference Coordinate Frames for Perspective Taking Reasoning",
+     "url": "https://arxiv.org/abs/2609.36219"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Selecting Diverse SFT Traces Improves Post-RL Generalization",
+     "url": "https://arxiv.org/abs/2609.33780"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Introducing GPT-6.1 Sol",
+     "url": "https://openai.com/index/introducing-gpt-6-1-sol"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] DevDay 2026 Recap",
+     "url": "https://openai.com/index/devday-2026-recap"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Introducing dots",
+     "url": "https://openai.com/index/introducing-dots"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Towards safety cases for frontier AI training",
+     "url": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[微软研究院] Introducing Quine: An AI research system designed for the complexity of biology",
+     "url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleResearch] September 29, 2026 How Diffusion Controller unifies and simplifies AI image generation Algorithms & Theory · Machine Intelligence",
+     "url": "https://research.google/blog/how-diffusion-controller-unifies-and-simplifies-ai-image-generation/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (11)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] The 2026 STEPI Intelligence Dialogue: Intelligence Beyond Information, Signal Beyond Noise",
+     "url": "https://itif.org/events/2026/09/30/the-2026-stepi-intelligence-dialogue/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] Democrats Should Treat Data Centers Like Clean Energy",
+     "url": "https://datainnovation.org/2026/09/democrats-should-treat-data-centers-like-clean-energy/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSET] Tracking AI Chips: What Does It Cost?",
+     "url": "https://cset.georgetown.edu/article/tracking-ai-chips-what-does-it-cost/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] While the Country Rejects ALPR Mass Surveillance, SF Settles for Weak Safeguards",
+     "url": "https://www.eff.org/deeplinks/2026/09/while-country-rejects-alpr-mass-surveillance-sf-settles-weak-safeguards"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Privacy’s Defenders Podcast: Cowboys, Cypherpunks and Visionaries",
+     "url": "https://www.eff.org/deeplinks/2026/09/privacys-defenders-podcast-cowboys-cypherpunks-and-visionaries"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[英国DSIT] How people are helped online: informal and proxy digital support",
+     "url": "https://www.gov.uk/government/publications/how-people-are-helped-online-informal-and-proxy-digital-support"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[英国DSIT] Digital inclusion for connection: digital inclusion for disabled adults",
+     "url": "https://www.gov.uk/government/publications/digital-inclusion-for-connection-digital-inclusion-for-disabled-adults"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[英国DSIT] Cyber security skills in the UK labour market 2026",
+     "url": "https://www.gov.uk/government/publications/cyber-security-skills-in-the-uk-labour-market-2026"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] The next phase of government AI economics",
+     "url": "https://www.mckinsey.com/industries/public-sector/our-insights/the-next-phase-of-government-ai-economics"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] How leaders are turning AI into growth",
+     "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-leaders-are-turning-ai-into-growth"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] AI is changing how we work. Is your organization ready?",
+     "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/ai-is-changing-how-we-work-is-your-organization-ready"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] Astra 6.1 Pulled As Insufficiently Aligned",
+     "url": "https://thezvi.wordpress.com/2026/09/29/astra-6-1-pulled-as-insufficiently-aligned/"
+    },
+    {
+     "k": "h",
+     "t": "学术论文 (55)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Skill-Space Shooting for Autonomous Robot Policy Improvement",
+     "url": "http://arxiv.org/abs/2609.38178v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] AdviSD: Learning to Advise Frontier LLMs via Targeted Multi-Turn Self-Distillation",
+     "url": "http://arxiv.org/abs/2609.38142v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Gender bias across LLMs is common and highly heterogenous",
+     "url": "http://arxiv.org/abs/2609.38036v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Dr. OPD: Learning What to Follow for Optimal On-Policy Distillation of Large Language Models",
+     "url": "http://arxiv.org/abs/2609.38025v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Auditable Long-Term Memory: A Deterministic Retrieval Chain Measured at 479/475 of 500 on LongMemEval-S",
+     "url": "http://arxiv.org/abs/2609.38021v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Brain-SAD: A Brain-Inspired Safe Autonomous Driving Control Framework with Dynamic Fear-Oriented Constraint on Dual-Policy",
+     "url": "http://arxiv.org/abs/2609.38016v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] HARISSA: Inference-Time Self-Checks for Efficient and Safe Local Language Model Deployment",
+     "url": "http://arxiv.org/abs/2609.38006v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Which Attention Heads are like the Human Head? Not the Ones that Compute",
+     "url": "http://arxiv.org/abs/2609.37991v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] The Unequal Influence of Bad Advice: Using Training Data Attribution to Modulate Emergent Misalignment",
+     "url": "http://arxiv.org/abs/2609.37914v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Learning Beyond What You Sample: Off-Policy-Aware Cross-Model Trajectory Exchange for RLVR",
+     "url": "http://arxiv.org/abs/2609.37868v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] AgentBug-Smith: Automatically Reproducing Real-World Harness Bugs in Agentic Systems",
+     "url": "http://arxiv.org/abs/2609.37864v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] HandAnthro: Automated Hand Anthropometry from a Single Image",
+     "url": "http://arxiv.org/abs/2609.37855v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Pruning for Efficiency, Paying in Fairness: Demographic Disparities in Pruned Speech-LLMs",
+     "url": "http://arxiv.org/abs/2609.38106v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Overcoming Scaling Limits in On-Policy Self-Distillation for LLM Reasoning",
+     "url": "http://arxiv.org/abs/2609.37915v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Can Vision-Language Models Stay Helpful When Facing Implicit Risks? Intent-Privilege OPSD for Efficient Safety-Helpfulness Alignment",
+     "url": "http://arxiv.org/abs/2609.37837v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] EngiWorld: What Can Frontier Agents Deliver in Professional Engineering Environments?",
+     "url": "http://arxiv.org/abs/2609.37686v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Correct, Don't Delete: Mitigating Emergent Misalignment with Corrective Supervision",
+     "url": "http://arxiv.org/abs/2609.37624v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Authority Bias in Language Models: Source Deference and User Agreement Are Not Interchangeable",
+     "url": "http://arxiv.org/abs/2609.37616v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Digital Labor Platforms as Infrastructure of Extractivism",
+     "url": "http://arxiv.org/abs/2609.37614v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Early Prediction of AI-Assisted Cheating Risk in Online Exams Through Learning Analytics",
+     "url": "http://arxiv.org/abs/2609.37280v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Selective Elicitation as a Commercial Influence Channel: A Reproducible Synthetic Shopping-Agent Stress Test",
+     "url": "http://arxiv.org/abs/2609.36614v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Retrieval Sensitivity to Identity Signals in Queries",
+     "url": "http://arxiv.org/abs/2609.36534v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Travel Mode- and Purpose-Specific Origin-Destination Matrices for England and Wales from Fused Travel Survey and Mobile Network Data",
+     "url": "http://arxiv.org/abs/2609.36466v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] After the Award: The Authorization Gap in Academic Access to Frontier AI",
+     "url": "http://arxiv.org/abs/2609.36304v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Population Fidelity: Evaluating Population Representativeness in LLMs",
+     "url": "http://arxiv.org/abs/2609.36253v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Student Perceptions of Tablet-Based Teaching and Learning in TNE Undergraduate Mathematics",
+     "url": "http://arxiv.org/abs/2609.36175v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Accessible, but Not Adopted: Increasing LLM Adoption among First-generation, Low-income (FGLI) College Students beyond Expanding Access",
+     "url": "http://arxiv.org/abs/2609.36129v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Argus: Academic Integrity in the Era of Generative AI",
+     "url": "http://arxiv.org/abs/2609.36073v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] What if automating AI R&D triggers an intelligence explosion?",
+     "url": "http://arxiv.org/abs/2609.36054v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Group dynamics of engagement with AI topics on Bluesky",
+     "url": "http://arxiv.org/abs/2609.36011v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] AI Agent Swarms as Researchers: Progress, Challenges, and Open Questions",
+     "url": "http://arxiv.org/abs/2609.35719v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] HEAR: Real Voices, Real Bias: A Large-Scale Human-Recorded, Demographically Diverse Benchmark for Audio Language Models",
+     "url": "http://arxiv.org/abs/2609.35952v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] From cacophony to hierarchy: a principled framework for assessing AI consciousness",
+     "url": "http://arxiv.org/abs/2609.35618v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Beyond Energy: When Sustainability Dimensions Reshape LLM Serving Decisions",
+     "url": "http://arxiv.org/abs/2609.35569v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] AI-based matching improves refugee employment in a double-blind randomized trial",
+     "url": "http://arxiv.org/abs/2609.35448v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] A citizen science behavioural dataset of an urban collective-risk dilemma on air pollution mitigation under resource inequality",
+     "url": "http://arxiv.org/abs/2609.35417v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Reclaiming the social in social media",
+     "url": "http://arxiv.org/abs/2609.35413v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] SCBO: Semantically Coherent Batching and Ordering for LLM-Based Social Surveys",
+     "url": "http://arxiv.org/abs/2609.35250v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Adaptive Resource Allocation for Effective and Efficient LLM Social Survey Simulation",
+     "url": "http://arxiv.org/abs/2609.35216v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Hybrid epidemic simulation framework coupling equation-based and individual-based models",
+     "url": "http://arxiv.org/abs/2609.35162v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Echoes of Deeds: Moral History Can Shape and Steer LLM Behavioral Choices",
+     "url": "http://arxiv.org/abs/2609.35070v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] VEX-Bench: Benchmarking Verification Complexity of LLM-Generated Misinformation",
+     "url": "http://arxiv.org/abs/2609.35028v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Making the Invisible Visible: A Framework for Reflective AI Use in Software Engineering Education",
+     "url": "http://arxiv.org/abs/2609.34997v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] KITA AI: A Multi-Agent LLM System for Pluralistic Policy Deliberation",
+     "url": "http://arxiv.org/abs/2609.34890v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Conspiracy and Environment Communities on Reddit Sort Along Different Demographic Axes",
+     "url": "http://arxiv.org/abs/2609.34846v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] STRIDE: Automated Evaluation of Text-to-Trajectory Alignment across Diverse Contexts",
+     "url": "http://arxiv.org/abs/2609.34799v2"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Loyal Agents: Training LLM Agents to Protect Principal Interests Under Strategic Information Asymmetry",
+     "url": "http://arxiv.org/abs/2609.34714v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Investigating Human--AI Discrepancies via Multiple-Solution Problems",
+     "url": "http://arxiv.org/abs/2609.34258v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Multiscale Reconstruction of Weighted Networks from Coarse-Grained Data",
+     "url": "http://arxiv.org/abs/2609.37957v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Information Games: Strategic Crowding and Firm Repositioning in Language-Model Space",
+     "url": "http://arxiv.org/abs/2609.37820v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Classification as Search Infrastructure: How Category Creation, Addition and Cleanup Shape Knowledge Retrieval",
+     "url": "http://arxiv.org/abs/2609.37343v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Beyond the Coast: an Empirical Assessment of the Kaldor-Verdoorn Law in Chinese Provinces",
+     "url": "http://arxiv.org/abs/2609.37051v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Ranking the wrong places: vulnerability assessment, flood losses and risk sharing in Italy and Europe",
+     "url": "http://arxiv.org/abs/2609.36349v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Representation Risk in Pretrained Image Encoders",
+     "url": "http://arxiv.org/abs/2609.35470v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] The missing price feedback: Why studies overstate local peaks from synchronized home batteries under dynamic pricing",
+     "url": "http://arxiv.org/abs/2609.35111v1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Management Science] Data-Driven Population Tracking in Service Systems",
+     "url": "https://doi.org/10.1287/mnsc.2024.05152"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Mapping the evolution of artificial intelligence: an LLM-driven patent network analysis",
+     "url": "https://doi.org/10.1007/s11192-026-05827-3"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Research quality metrics as a complement to bibliometrics: an opinion paper",
+     "url": "https://doi.org/10.1007/s11192-026-05840-6"
+    }
+   ],
+   "date": "2026-09-30",
+   "id": "产业动态/2026-09-30",
+   "title": "📰 每日简报 2026-09-30",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-09-30（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "「AI 经济学与 AI for Science」\n1. NBER 工作论文 w35782 | An LLM Workflow That Reproduces, Improves, and Extends Published Economics Research\n作者：Matthew Schwartz, Isaiah Andrews, Jesse M. Shapiro\n点评：LLM 批量复现 4452 个经济学复现包，3460 篇结果存疑，还能自动扩展分析——AI for Science 的实证标杆。\n链接：https://www.nber.org/papers/w35782"
+    },
+    {
+     "k": "p",
+     "t": "2. NBER 工作论文 w35793 | The Macroeconomic Effect of AI: Sizing the Software Engineering Channel\n作者：Alex Blumenfeld, Jonathon Hazell, Chen Lian, Andreas Schaab\n点评：用股价敏感性测算：软件生产率预期永久+32.6%、GDP+3.6%，且 2026 年中翻倍——AI 宏观效应有了实时度量。\n链接：https://www.nber.org/papers/w35793"
+    },
+    {
+     "k": "p",
+     "t": "3. NBER 工作论文 w35796 | The Early Impacts of AI on Employment among Recent College Graduates\n作者：Robert W. Fairlie, Jane Wu\n点评：CPS 首估 2026 届毕业生失业：DID 未见 AI 冲击，唯远程友好职业现苗头——AI 就业影响的早期微观证据。\n链接：https://www.nber.org/papers/w35796"
+    },
+    {
+     "k": "p",
+     "t": "「创新政策、产业政策与新兴技术治理」\n4. NBER 工作论文 w35802 | The Political Foundations of Industrial Policy: Emergence, Endurance, and Exhaustion\n作者：Lottie Field, Réka Juhász, Michele Zampa\n点评：意大利南部开发基金 vs 登月计划：愿景框定产业政策成败评判，有界者成、开放者竭——产业政策的政治基础新框架。\n链接：https://www.nber.org/papers/w35802"
+    },
+    {
+     "k": "p",
+     "t": "5. NBER 工作论文 w35828 | Liability and Pricing of Dual-Use AI\n作者：Joshua S. Gans\n点评：模型化双用途 AI：涨价反可省资源，补偿却削弱防御，垄断也只配部分责任——AI 治理责任设计的经济学基准。\n链接：https://www.nber.org/papers/w35828"
+    },
+    {
+     "k": "p",
+     "t": "6. Administrative Science Quarterly | \"Clean\" Meat? Regulatory Entrepreneurship and Jurisdictional Contestation in a Nascent Industry\n作者：Cheng Gao, Alicia DeSantola, Nina Guilbeault\n点评：以细胞培养肉看监管创业：行业尚无主管机构时，先驱企业如何争夺管辖权——与你的新兴领域战略研判框架对位。\n链接：https://doi.org/10.1177/00018392261477694"
+    },
+    {
+     "k": "p",
+     "t": "「人口与老龄化」\n7. NBER 工作论文 w35809 | Terra Incognita: The Economics of a Shrinking World\n作者：Jesús Fernández-Villaverde, Patrick Norrick\n点评：生育率首破更替水平且集中于中低收入国家，现有机制难解释——人口缩减经济学，与你的老龄化项目互为镜像。\n链接：https://www.nber.org/papers/w35809"
+    },
+    {
+     "k": "p",
+     "t": "「公共政策评估与大数据方法」\n8. The Journal of Industrial Economics | Opening Hours and Consumer Behavior: Evidence From GPS Data and Deregulation\n作者：Javier D. Donna, Marit Hinnosaar, Toomas Hinnosaar, André Trindade\n点评：废除周日营业法×GPS 轨迹识别营业时间对购物行为的影响——用 POI 类大数据做政策评估的现成范本。\n链接：https://doi.org/10.1111/joie.70047"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-09-30",
+   "id": "文献概览/2026-09-30_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-09-30（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-09-30（日更快检 · 覆盖：2026-09-28 至 09-30）"
+    },
+    {
+     "k": "p",
+     "t": "临近：中国《2025年全国科技经费投入统计公报》尚未发布（截至晨检，国家统计局最新发布页与科技部科技统计页均未见；2024 年度版去年 9/29 发布，本年版预计 9 月下旬-10 月上旬，发布即收）；Eurostat《R&D expenditure》统计文章今日（9/30）例行更新 GERD 2025 年度数据，晨检时尚未上线（页面仍为 2024 年度版），明日核验。"
+    },
+    {
+     "k": "p",
+     "t": "WIPO\n1. WIPO《全球创新指数 2026（Global Innovation Index 2026）》/ 9/29 发布，主题 Powering Entrepreneurs at the Frontier of Science，覆盖约 140 个经济体、约 80 项指标。瑞士、瑞典、美国、韩国、新加坡居前五；中国、印度、越南、土耳其、菲律宾、摩洛哥、印尼（按当前排名排序）为近十年上升最快经济体。核心数据：全球 R&D 支出 2025 年实际增长超 3.3%，预计 2026 年再增 3.6% 至 3.4 万亿美元；企业研发 2025 年实际增 5.8% 至 1.5 万亿美元（历史新高，软件与 AI、国防研发拉动）；全球风投 2025 年增 28% 至 5100 亿美元，AI 占交易额 53%（2026 上半年升至 77%）；新增专题章绘制 3 万余家深科学创业公司（半导体、机器人、量子计算、生命科学、航天、先进材料），总规模超 7.6 万亿美元。/ 点评：科技强国监测核心国际指数年度例行更新；增量在 AI 重塑创新投资结构（风投逾半流向 AI、企业研发创纪录）与深科学创业专题章，可对照我国科技金融与硬科技创业测度。百强集群排名 9/8 已见专项速报，不重复编号。/ 链接：https://www.wipo.int/pressroom/en/articles/2026/article_0014.html"
+    },
+    {
+     "k": "p",
+     "t": "美国 NSF NCSES\n窗口内无新发布；近窗备忘：9/24 有 FY2025 联邦研发相关数据发布，超出本日 48 小时窗口不编号。"
+    },
+    {
+     "k": "p",
+     "t": "欧盟 Eurostat\n无确认新条目（今日 GERD 2025 例行更新尚未上线，见临近）。"
+    },
+    {
+     "k": "p",
+     "t": "中国\n窗口内无官方统计新发布（科技经费投入统计公报待发，见临近）。"
+    },
+    {
+     "k": "p",
+     "t": "联合国\n窗口内无新条目。"
+    },
+    {
+     "k": "p",
+     "t": "科技财政与预算\n窗口内无确凿新条目。背景备忘：美国 FY2026 今日（9/30）结账，FY2027 在延续决议（H.R. 6500）下按 FY2026 水平运行至 12/11，参议院拨款委员会尚未报告任何 FY2027 正式拨款案；日本令和 9 年度概算要求按常驻约定不编号补录。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-09-30）。本日仅确认 1 条编号条目（GII 2026 主报告）；OECD、NSF-NCSES、UNESCO UIS、Eurostat、联合国与中国各源及美欧日韩财政源均无窗口内确凿新发布。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-09-30",
+   "id": "统计雷达/2026-09-30_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-09-30（日更快检 · 覆盖：2026-09-28 至 09-30）",
+   "type": "统计雷达"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "Anthropic红队评测智谱GLM-5.3：网络攻击能力逼近美国前沿且防护可轻易绕过"
+    },
+    {
+     "k": "p",
+     "t": "美国Anthropic公司前沿红队9月29日发布报告《GLM-5.3与先进网络攻击能力的扩散》，评测中国智谱AI最新开源大模型GLM-5.3的网络攻击能力。报告认为，GLM-5.3是首个防护可被低成本绕过的前沿级模型：其端到端漏洞利用成功率约为美国前沿模型Claude Mythos Preview的八成（12%对14%），远超GLM-5.2、Kimi K3等接近零的水平；内置防护可被欺骗提示、预填思维链、消融对齐等手段以64%至100%比例绕过，同类手段对Claude全部无效。报告称该模型发布是攻击者可及网络能力的重大台阶式跃升，并援引美国国家标准与技术研究院评估称其为迄今网络能力最强的开放权重模型，与美国前沿差距约4个月。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）GLM-5.3具备自主构建端到端漏洞利用的能力。在针对Chrome V8引擎的ExploitBench基准上，GLM-5.3在410次尝试中50次成功（12%），Claude Mythos Preview为14%，Claude Opus 4.6、GLM-5.2、Kimi K3、DeepSeek V4.1-Flash均接近0%；在内部二进制利用基准中，GLM-5.3完整控制流劫持成功率4%，Mythos Preview为6%，其余模型为零，能力已跨过此前模型从未触及的阈值。"
+    },
+    {
+     "k": "p",
+     "t": "（二）防护缺失使其区别于其他前沿模型。GLM-5.3以开放权重发布、人人可下载，三种简单技术即可绕过防护：欺骗性提示使其64%执行恶意网络攻击指令，预填思维链token达92%，消融对齐后达100%；同样手段对带防护的Claude模型全部无效。"
+    },
+    {
+     "k": "p",
+     "t": "（三）消融对齐成本极低且几乎不损伤能力。Anthropic自行消融GLM-5.3耗时约2200 GPU小时、费用约4400美元，三项有害请求基准的平均拒绝率从95%降至6%；消融后GPQA-Diamond科学能力得分不变，CyberGym子集仅降数个百分点。"
+    },
+    {
+     "k": "p",
+     "t": "（四）与NIST评估结论一致，中美前沿差距约4个月。NIST人工智能标准与创新中心9月17日评估GLM-5.3为迄今网络能力最强的开放权重模型，在CAISI网络基准上落后美国前沿约4个月；报告强调美国前沿对普通用户均带防护而GLM-5.3完全开放，攻击者实际可得能力或超榜单差距。"
+    },
+    {
+     "k": "p",
+     "t": "（五）呼吁政府独立评测并扩大防御能力供给。报告预计国家和非国家行为体都将利用此类模型造成现实危害，建议政府对足够先进模型（含GLM-5.3后继版本）开展安全测试，并通过Glasswing等项目向防御者扩大高级网络能力供给。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）开源模型治理已成为全球公共安全议题。GLM-5.3表明前沿攻击能力以极低边际成本扩散，绕过防护仅需约4400美元，任何组织都负担得起；开源前沿模型的安全评估不再是企业自律问题，将成为国际规则谈判与出口管制的核心对象。"
+    },
+    {
+     "k": "p",
+     "t": "（二）安全评测体系存在系统性盲区。榜单普遍只测原始权重模型的拒绝率，而攻击者实际使用消融后的版本；不覆盖后训练修改场景就会高估开源模型安全性。我国头部开源模型同样面临被恶意改造的风险，评测与红队体系应把可修改性纳入风险模型。"
+    },
+    {
+     "k": "p",
+     "t": "（三）四个月代差是罕见的官方口径量化指标。NIST与Anthropic双重评估给出了中美模型网络能力的官方量化差距，且差距正在快速收敛，可作为常态化监测项；中国头部模型的安全发布策略将直接影响国际社会对华技术能力的评估。"
+    },
+    {
+     "k": "p",
+     "t": "（四）攻防两用能力扩散重塑网络空间力量格局。报告同时承认此类模型可服务防御者并扩大防御端供给，攻防同源同技使竞争焦点从能力有无转向部署与响应速度；我国应把大模型攻防工具化纳入网安产业与相关力量建设规划。"
+    }
+   ],
+   "date": "2026-09-30",
+   "id": "观察与思考/2026-09-30_Hermes_deepseek-v4-pro_Anthropic红队评测GLM53网络攻击能力逼近美国前沿",
+   "title": "Anthropic红队评测智谱GLM-5.3：网络攻击能力逼近美国前沿且防护可轻易绕过",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "CSET建模1050万个情景：芯片位置核验的Ping方案性价比最高"
+    },
+    {
+     "k": "p",
+     "t": "美国乔治城大学安全与新兴技术中心（CSET）9月29日发布研究简报《追踪AI芯片：成本几何》，在美国国会拟以芯片位置核验强化AI芯片出口管制执行的背景下，对Ping位置核验（PLV）与实地检查两种方法的成本效益进行建模比较。在1050万个模拟情景中，实地检查的单位成本检测数从未超过PLV；租用型PLV的性价比中位数为实地检查的7至205倍。报告建议以PLV为主体、辅以少量实地检查构建核验体系，使芯片位置核查成为低成本、可规模化的执法手段。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）PLV在所有模拟情景中均不劣于实地检查。模型组合集群规模（10至10万片芯片）、集群内转移芯片数、转移集群占比（20%与50%）等参数形成1050万个情景，且参数刻意偏向实地检查；结果显示实地检查的单位成本检测数从未超过租用或自建PLV，敏感性检验结论稳健。"
+    },
+    {
+     "k": "p",
+     "t": "（二）两种方法成本差距悬殊。实地检查单芯片成本9至48.8美元，每次集群检查另需2590至6050美元；租用PLV年成本259万至7243万美元，自建PLV年成本309万至2881万美元（硬件按五年摊销）。以中位数下限计，租用PLV性价比为实地检查的7倍（下限）至205倍（上限）。"
+    },
+    {
+     "k": "p",
+     "t": "（三）PLV优势随集群规模扩大而强化。在集群数超过18000个（含仅10片芯片的小集群）的所有情景中，租用PLV严格优于实地检查；且无单一变量可干净区分PLV全胜与打平的情景，说明其优势是系统性的而非参数巧合。"
+    },
+    {
+     "k": "p",
+     "t": "（四）建议PLV为主体、实地检查为补充。PLV通过测量芯片到可信地标服务器的信号时延核验位置，年成本随项目周期近似线性扩展；少量实地检查用于审计与威慑。两者结合可显著降低出口管制合规的执法成本。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）美国出口管制正从清单管制走向核验基建。位置核验立法的实质是把合规负担转化为可量化的基础设施投资，数百万美元级的PLV系统即可对300万片在册芯片形成常态化核查；管制执行成本快速下降意味着技术手段将替代人力执法，需持续跟踪国会立法进展。"
+    },
+    {
+     "k": "p",
+     "t": "（二）可验证性改变管制威慑的逻辑。位置核验一旦落地，走私与转售将面对可审计的物理证据链，管制威慑从规则文本变为可执行机制；我国相关企业在美合规边界将从报关合同层面延伸到芯片全生命周期位置管理，供应链成本上升。"
+    },
+    {
+     "k": "p",
+     "t": "（三）PLV思路可直接移植到国内治理场景。可信地标服务器加时延测量的核验方案同样适用于我国芯片溯源、算力资源登记与数据出境核查，用低成本技术手段替代高成本人工检查，是数字治理工具的现成选项。"
+    },
+    {
+     "k": "p",
+     "t": "（四）出口管制研究进入可计算阶段。CSET公开模型代码并逐参数做敏感性检验，把管制政策争论从原则辩论转向成本测算；我国智库可借鉴其开放建模方式，对管制冲击开展可复现的量化反事实测算。"
+    }
+   ],
+   "date": "2026-09-30",
+   "id": "观察与思考/2026-09-30_Hermes_deepseek-v4-pro_CSET芯片位置核验Ping方案性价比",
+   "title": "CSET建模1050万个情景：芯片位置核验的Ping方案性价比最高",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "英国2026版网安技能报告：人才增长趋缓，AI渗透率一年上升17个百分点"
+    },
+    {
+     "k": "p",
+     "t": "英国政府9月29日发布《英国劳动力市场网络安全技能2026》报告（84页，第八次年度调查，数据口径为2025自然年，由益普索与Perspective Economics受英国科学、创新与技术部委托完成）。报告显示：英国网安从业人员约14.59万人，同比仅增长2%，为近年最低；57%的企业存在基础技术技能缺口，较上年上升8个百分点；70%的网安企业员工日常使用AI，一年上升17个百分点；女性占比16%，远低于全英劳动力48%的水平；2026年人才供需缺口预计约1.02万人。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）劳动力增长明显放缓。截至2025年12月，英国网安从业人员约14.59万人，同比仅增约2900人（2%），低于2023至2024年5%的增速；18个月内员工离职率升至14%（前三年为11%至12%），预计扩员的网安企业占比从67%降至53%，反映劳动力市场转冷。"
+    },
+    {
+     "k": "p",
+     "t": "（二）供需缺口转向结构性短缺。核心网安岗位线上招聘量32370个，同比增7%，含网安技能岗位增10%，需求从2024年低点回升；但2026年新增需求约4400人加年度流出约5800人，全年需补充约1.02万人，高于2025年正规教育渠道进入的约8600人。"
+    },
+    {
+     "k": "p",
+     "t": "（三）基础技能缺口扩大。57%的企业存在基础技术技能缺口（上年49%）；47%的企业与慈善机构网安负责人缺乏应对网络攻击的信心且未外包该职能，中小组织防御能力薄弱的问题突出。"
+    },
+    {
+     "k": "p",
+     "t": "（四）多元化不足制约人才池。女性占16%（全英劳动力48%）、残障人士占9%（全英18%）；网安企业以微型为主，58%不足10人，中位团队规模仅3至4人，三大岗位方向为治理与风险管理（45%）、管理与审计（各37%）。"
+    },
+    {
+     "k": "p",
+     "t": "（五）AI渗透是最大变化。70%的网安企业员工日常使用AI，一年上升17个百分点，受访者普遍预期AI与自动化将重塑行业；毕业生供给增至7950人（2022/23至2023/24学年增14%），但网安学徒注册量同比降15%，培训管道冷热不均。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）人才增长放缓与AI渗透提速并存，指向存量替换而非增量扩张。AI工具提高人均效率的同时压缩基础岗位需求，高端攻防与AI安全人才缺口扩大；这一拐点对我国网安人才培养有直接参照价值，应加快存量人才向AI增强型能力转型。"
+    },
+    {
+     "k": "p",
+     "t": "（二）基础技能缺口上升暴露人才供给错配。企业缺基础技能而毕业生供给连续增长，说明增量人才未精准对接基层防御需求；我国网络安全学科建设同样需要把基础实操能力嵌入学历教育，而非一味追逐前沿热点。"
+    },
+    {
+     "k": "p",
+     "t": "（三）扩大人才池比提高培养强度更见效。女性占比仅为全英劳动力三分之一，英国连续多年未能显著改善；我国网安人才结构高度相似，在招生与职业环境两端施策、扩大非传统群体进入，是成本最低的扩容路径。"
+    },
+    {
+     "k": "p",
+     "t": "（四）该系列是监测人才竞争的可靠基线。报告自2018年起口径稳定、连续八次，可与美国NICE、ISC2调查交叉对照，是构建中美欧网安人才比较框架的优质年度数据源。"
+    }
+   ],
+   "date": "2026-09-30",
+   "id": "观察与思考/2026-09-30_Hermes_deepseek-v4-pro_英国网安技能报告人才增长放缓AI渗透提速",
+   "title": "英国2026版网安技能报告：人才增长趋缓，AI渗透率一年上升17个百分点",
+   "type": "观察与思考"
+  }
+ ]
+}

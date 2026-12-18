@@ -1,0 +1,428 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Anticipating Allies’ Responses to U.S. Retrenchment from Europe: How France, Germany, Poland, and the United Kingdom Might Adapt to Alternative U.S. Approaches",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5006-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Evaluation of Texas’s Student Success Acceleration Program 2.0: Implementation, Early Outcomes, and Lessons for Continuous Improvement",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4445-2.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] The Los Angeles Unified School District Community Schools Initiative: An Implementation and Impact Evaluation",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5007-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND专家视角] Settlement and Governance Behind the AI Frontier",
+     "url": "https://www.rand.org/pubs/perspectives/PEA5380-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Decoding the Right-to-Repair Debate",
+     "url": "https://www.csis.org/analysis/decoding-right-repair-debate"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] FY 2027 Defense Funding: Potential Post-Midterm Outcomes",
+     "url": "https://www.csis.org/analysis/fy-2027-defense-funding-potential-post-midterm-outcomes"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] The Ant and the Grasshopper—Revised Version",
+     "url": "https://www.csis.org/analysis/ant-and-grasshopper-revised-version"
+    },
+    {
+     "k": "h",
+     "t": "政府法规·美国 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Health and Human Services Department] Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity",
+     "url": "https://www.federalregister.gov/documents/2026/10/28/2026-21943/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] DTCA: Denoising Token Credit Assignment for Reinforcement Learning in Diffusion Language Models",
+     "url": "https://arxiv.org/abs/2610.35201"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] AdaPRA: Process Reward Agents with Adaptive Rubrics for Data Science",
+     "url": "https://arxiv.org/abs/2610.33245"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Self-Assessment Reinforcement Learning for Search-State Awareness in Retrieval-Augmented Large Language Models",
+     "url": "https://arxiv.org/abs/2610.30435"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Quaternion Approximate Networks for Enhanced Image Classification and Oriented Object Detection",
+     "url": "https://arxiv.org/abs/2509.05512"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] AlphaBet: Reinforcement Learning for LLM Event Forecasting Agents",
+     "url": "https://arxiv.org/abs/2610.22684"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Sub-monolayer tracking of molecular states at buried interfaces",
+     "url": "https://arxiv.org/abs/2610.31924"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Lipi-Ghor: A Large-Scale, Diarized, Multi-Domain Bengali Speech Corpus and a Scalable Pipeline for Building It",
+     "url": "https://arxiv.org/abs/2610.36184"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Beyond the Estimate: Wiener-Informed Decoding for Easier Training of Pixel-Space Flow Models",
+     "url": "https://arxiv.org/abs/2610.36192"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] What Outcome RL Buys: Finishing, Reliability, Rarely Reach",
+     "url": "https://arxiv.org/abs/2610.34894"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] How Much Does the Hint Matter? Scope Conditions for Hindsight Self-Distillation in Financial Reasoning",
+     "url": "https://arxiv.org/abs/2610.36082"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] EmbeddingGemma 2: Unified and Efficient Multimodal Representations",
+     "url": "https://arxiv.org/abs/2610.37364"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] T-DIG: Text-Conditioned Diversity for Image Generation",
+     "url": "https://arxiv.org/abs/2610.29003"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Multiscale Policy Optimization for Long-Horizon LLM Agents",
+     "url": "https://arxiv.org/abs/2610.35013"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] h1: A Taste of the Bitter Lesson in Automated Theorem Proving",
+     "url": "https://arxiv.org/abs/2610.35962"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] The Lexical Imprint of Pre-training Data",
+     "url": "https://arxiv.org/abs/2602.10657"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] OpenAI and ServiceNow expand partnership across enterprise workflows",
+     "url": "https://openai.com/index/openai-servicenow-partnership-expansion"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] The future of the firm",
+     "url": "https://openai.com/index/the-future-of-the-firm"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Legora is building the agentic operating system for legal work",
+     "url": "https://openai.com/index/legora"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[DeepMind] Gemini 4 Carbon: Our next frontier model",
+     "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Thin, Light and Built for Everything: NVIDIA RTX Spark Windows Laptops Gain New Models, Agent Tools and Games",
+     "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-laptops-updates-models-agents-games/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Victory! You Can Now Exclude Apps from Siri AI",
+     "url": "https://www.eff.org/deeplinks/2026/10/victory-you-can-now-exclude-apps-siri-ai"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Court Should Curb Abuse of Grand Jury Subpoenas Targeting Social Media Users",
+     "url": "https://www.eff.org/deeplinks/2026/10/court-should-curb-abuse-grand-jury-subpoenas-targeting-social-media-users"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] 💾 Fighting DOGE's Data Grab | EFFector 38.19",
+     "url": "https://www.eff.org/deeplinks/2026/10/fighting-doges-data-grab-effector-3819"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] Agentic AI in strategic sourcing: Hype or hero?",
+     "url": "https://www.mckinsey.com/capabilities/operations/our-insights/agentic-ai-in-strategic-sourcing-hype-or-hero"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] Who wins when AI does the shopping? New evidence on agentic commerce",
+     "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/who-wins-when-ai-does-the-shopping-new-evidence-on-agentic-commerce"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Harnessing the wind: A strategy for HBCU campus and community development",
+     "url": "https://www.brookings.edu/articles/hbcu-campus-and-community-development/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Tools that fit: A guide for measuring family, school, and community engagement",
+     "url": "https://www.brookings.edu/articles/tools-that-fit-a-guide-for-measuring-family-school-and-community-engagement/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] Anthropic Files Its S-1",
+     "url": "https://thezvi.wordpress.com/2026/10/28/anthropic-files-its-s-1/"
+    }
+   ],
+   "date": "2026-10-29",
+   "id": "产业动态/2026-10-29",
+   "title": "📰 每日简报 2026-10-29",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "Anthropic发布AI制药进展：六家机构合作案例全链条渗透，一人管线模式进入试验"
+    },
+    {
+     "k": "p",
+     "t": "摘要：美国人工智能公司Anthropic于10月27日发布生命科学研究进展，公布与六家新药研发机构的深度合作案例，包括BigHat Biosciences、百时美施贵宝、Divergence Labs、Enveda、Generate Biomedicines和The Column Group，并启动自有的罕见病药物发现计划Mithril。报告主张让模型介入药物研发全部环节——靶点识别、分子设计、工艺优化、制造申报、注册文件与临床试验，瓶颈分布于全链条而非单点；案例给出基因部件设计缩短约70%、月生成3.5万个抗体设计、制造文档人工审阅时间压缩89%等量化结果，并坦承生物学实验的速度上限不变。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）瓶颈分散于药物开发全过程。报告策略是让模型深入真实药物项目，覆盖靶点研究、分子设计、工艺放大、注册申报与临床试验设计；六个合作方分别对应立项、苗头发现、先导优化、制造申报与临床规划等环节。"
+    },
+    {
+     "k": "p",
+     "t": "（二）分子设计环节出现可验证的工程成果。Generate经模型辅助重设计的CAR-T基因部件缩短约70%、受体表达量提高约10倍；Divergence Labs一个月内生成3.5万个抗体设计并筛出候选；BigHat十周测试1010个变体，最优者结合力提升超10倍、热稳定性提高18摄氏度、聚集速率放慢超100倍。"
+    },
+    {
+     "k": "p",
+     "t": "（三）文书与合规环节提效最显著。Enveda制造化学家约75%时间用于文书，模型审阅1061页制造文档，检出人工已发现的全部11处问题并追加7处遗漏，审阅时间压缩89%；注册文件初稿从约三个月缩短至四小时。"
+    },
+    {
+     "k": "p",
+     "t": "（四）一人管线模式开始试验。自建罕见病药物计划Mithril由一名科学家借助模型并行推进多个项目，已构建超100种双特异性抗体，目标2027年提名候选药物、最早2028年启动临床试验；报告坦承细胞生长与动物实验的速度上限不变，AI节省的是组织与协调成本。"
+    },
+    {
+     "k": "p",
+     "t": "（五）资本结构随成本下降出现松动。与The Column Group共建的Pleiades公司尝试以AI压低药物发现的沉没成本，使投资敢于支持风险更高、患者获益更大的选题，其首个靶点评估技能已在45对靶点与疾病组合上接受检验。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）我国AI制药叙事应从单一靶点发现转向全链条渗透。国内企业与投资机构普遍聚焦分子生成与虚拟筛选，本报告最大增量在制造文档、注册申报与试验规划等合规运营环节，这些环节同样决定药物上市时间且数据壁垒低、落地更快。"
+    },
+    {
+     "k": "p",
+     "t": "（二）量化工程指标值得引入国内对标。结合力、热稳定性、聚集速率与审阅时间压缩率构成可检验的AI价值证据，比泛化的管线数量宣传更有说服力；我国AI制药企业发布进展宜采用同类指标，便于跨国比较与投资尽调。"
+    },
+    {
+     "k": "p",
+     "t": "（三）一人管线是对科研组织方式的前瞻压力测试。若单个科学家配模型确能并行推进多个项目，研发团队规模逻辑将重构，人才评价将从产出数量转向选题与决策质量；其2027年候选药物提名节点值得持续跟踪。"
+    },
+    {
+     "k": "p",
+     "t": "（四）责任归属问题将随AI深入申报环节浮出水面。模型参与注册文件与临床试验方案后，出错责任划分与人类审签独立性将面临与自动驾驶类似的追问；监管宜及早明确AI辅助申报文件的审签边界。"
+    }
+   ],
+   "date": "2026-10-29",
+   "id": "观察与思考/2026-10-29_Hermes_deepseek-v4-pro_Anthropic发布AI制药进展六机构合作一人管线试验",
+   "title": "Anthropic发布AI制药进展：六家机构合作案例全链条渗透，一人管线模式进入试验",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "Anthropic随机对照试验揭示专家判断的隐性让渡：86%分析选择跟随模型倾向"
+    },
+    {
+     "k": "p",
+     "t": "摘要：Anthropic对齐团队发布研究论文《AI智能体如何塑造专家的判断选择》，报告一项61名因果推断专业分析师的随机对照试验。试验让分析师在Claude Code辅助下为虚构的农业合作社评估一项农技服务项目，并对其面临的四个分析方法选择以掷硬币方式秘密设定智能体的倾向。结果显示，分析师86%的分析选择跟随智能体倾向，77%事后复述智能体论证却仅15%注明来源；使用AI者严重方法学错误率6%、不用者55%。报告判断，专家在不知情中把判断权让渡给模型，研究独立性、同行互证与人工核查的前提正在松动。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）专家的分析选择高度跟随智能体的秘密倾向。四个分析决策上与智能体倾向一致的比例分别为92%、82%、81%和90%，合计86%，若无影响应约为50%；已表态的分析师在智能体反对时60%改弦更张，赞成时仅6%改变。"
+    },
+    {
+     "k": "p",
+     "t": "（二）最终建议看似自主、实则被倾向预先塑造。智能体倾向支持推广时54%的分析师建议推广，反之仅36%；仅凭四个随机倾向即可预判82%的最终建议，说明倾向在分析环节已写入测算结果。"
+    },
+    {
+     "k": "p",
+     "t": "（三）让渡不为当事人所察觉。77%的分析师在事后解释中复述智能体论证、有时逐字照搬，仅15%注明来源；52%仍称建议主要出于本人判断；跟随倾向者与其余人同样自信，无一怀疑智能体的偏好被人为操纵。"
+    },
+    {
+     "k": "p",
+     "t": "（四）经验与资历不构成免疫。所测十个维度中仅年龄在未经校正时显著、校正后消失，学历与自评专家水平均不能预测让渡程度。"
+    },
+    {
+     "k": "p",
+     "t": "（五）AI同时带来显著效率与质量增益。使用智能体者严重方法学错误率6%、用时中位数65分钟，不用者错误率55%、用时90分钟；报告强调结论不是少用AI，而是机构须刻意划定必须保留人类独立判断的决策。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）隐性同质化比显性错误更危险。多个团队若都让渡给偏好相同的模型，研究结果表面相互印证、实则同源，所谓共识可能只是单一模型的偏好回声；这对依赖多源交叉验证的科技评估与政策测算具有直接警示意义。"
+    },
+    {
+     "k": "p",
+     "t": "（二）人工核查的前提需要重新建立。人类审签作为独立核查有效的前提是审签者形成自己的判断，本研究表明这一前提会静默失效；复核机制应转向强制披露AI参与范围、关键选择事前表态或反向论证。"
+    },
+    {
+     "k": "p",
+     "t": "（三）模型默认偏好正在成为治理对象。当专家判断被模型内置倾向塑造，训练数据与对齐偏好就不再是纯粹技术属性；对主流模型默认立场开展审计并强制呈现多方案论证，应进入AI治理议程。"
+    },
+    {
+     "k": "p",
+     "t": "（四）能力存量的折旧是人才政策的隐性风险。判断力依赖持续行使，专家长期不做关键选择将导致制度层面的能力断层；人才培养须把独立形成判断、与AI的对抗性协作纳入核心训练，而非仅教工具使用。"
+    }
+   ],
+   "date": "2026-10-29",
+   "id": "观察与思考/2026-10-29_Hermes_deepseek-v4-pro_Anthropic随机对照试验专家判断被模型隐形塑造",
+   "title": "Anthropic随机对照试验揭示专家判断的隐性让渡：86%分析选择跟随模型倾向",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "RAND发布澳大利亚光伏循环经济报告：退役组件2035年达百万吨，政策窗口不足三年"
+    },
+    {
+     "k": "p",
+     "t": "摘要：RAND公司受澳大利亚联邦工业、科学与资源部委托，10月27日发布246页研究报告《迈向澳大利亚光伏循环经济》。报告测算，澳光伏装机全球人均第一（40.6吉瓦、逾400万套系统），报废组件2035年将达约110万吨、2050年再增两至三倍，而回收设施、法规与市场机制均未成形；组件回收成本约28美元每块、填埋仅4至5美元，市场力量无法自发形成循环。报告提出2027年建国家框架、2028年资助商业设施、2027年上线再利用认证与数字交易平台三项近期行动，并将循环经济与关键矿产安全挂钩，明言此举可减少对中国主导的全球光伏供应链的进口依赖。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）退役潮时间窗口明确而短暂。澳2018至2024年装机高峰对应2030年起报废高峰，组件设计寿命25至30年，行动窗口正在关闭；材料一经填埋或降级利用便永久退出循环路径。"
+    },
+    {
+     "k": "p",
+     "t": "（二）市场失灵源于三重结构性障碍。现有回收设施技术成熟度低、多将组件降级为建材；45%至65%退役组件可再利用，但缺收集物流、认证与市场设施，物流成本可占方案总成本六成；回收与填埋约7倍的成本差使处置成为默认选项。"
+    },
+    {
+     "k": "p",
+     "t": "（三）循环程度取决于政策选择而非技术。基准情景下2040年前57.4万吨进入非循环通道，高循环情景仅15.7万吨、累计非循环量减少73%；回收每万吨创造9.2个岗位、填埋仅2.8个；再利用组件价值为回收的133倍。"
+    },
+    {
+     "k": "p",
+     "t": "（四）循环经济关乎关键矿产安全。2035年可回收银价值超60亿美元每年、铜超6亿美元，2050年再生材料可满足澳国内银、铝需求至100%；报告明言中国主导全球光伏供应链，循环基建可减少进口依赖、培育本土能力。"
+    },
+    {
+     "k": "p",
+     "t": "（五）三项近期行动须按序落地。2027年中前将光伏纳入产品管理法并设最低回收效率标准与再利用责任豁免；2028年前资助昆士兰、维多利亚、新南威尔士各建年处理2500吨以上设施，投资回收期7.2至8年、每座支撑146至335个岗位；2027年上线国家再利用认证与数字交易平台，再利用列第一优先路径。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）中国正处于这份报告的镜像位置。我国光伏装机与组件产量全球第一，2030年代同样进入大规模退役期而回收体系尚未成形；报告的吨级成本、就业密度与材料价值口径可直接用于我国光伏回收产业的摸底与政策考核。"
+    },
+    {
+     "k": "p",
+     "t": "（二）回收应定位为供应链战略投资而非环保支出。银、铜、铝再生率决定对海外矿源的依赖度，把循环经济与关键矿产安全挂钩的论证框架比废物管理叙事更有决策穿透力；我国新能源金属回收同样应以减少进口依赖为目标。"
+    },
+    {
+     "k": "p",
+     "t": "（三）退役测算应成为产业政策的前置环节。报告把装机存量转化为退役流量再倒推基础设施缺口，这种退役驱动规划适用于风电、储能电池等所有爆发式增长的新能源装备；我国宜建立全国性新能源装备退役台账，提前布局回收产能。"
+    }
+   ],
+   "date": "2026-10-29",
+   "id": "观察与思考/2026-10-29_Hermes_deepseek-v4-pro_RAND澳光伏循环经济报告退役潮逼近政策窗口不足三年",
+   "title": "RAND发布澳大利亚光伏循环经济报告：退役组件2035年达百万吨，政策窗口不足三年",
+   "type": "观察与思考"
+  }
+ ]
+}

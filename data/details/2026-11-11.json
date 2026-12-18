@@ -1,0 +1,614 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "审视釜山会议一年后中国稀土承诺的履行情况。",
+     "t": "[CSIS] 釜山会议一年后：中国履行稀土承诺了吗？（One Year After Busan: Has China Kept Its Rare Earth Promises?）",
+     "url": "https://www.csis.org/analysis/one-year-after-busan-has-china-kept-its-rare-earth-promises"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "NASA邀请公众参与旅行者1号一光日纪念活动。",
+     "t": "[NASA] NASA邀请媒体与公众参与旅行者1号一光日活动（NASA Invites Media, Public to Join Voyager 1 One-Light Day Activities）",
+     "url": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-join-voyager-1-one-light-day-activities/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA将在休斯敦迎接第74远征队宇航员返回。",
+     "t": "[NASA] NASA将在休斯敦航天中心迎接第74远征队宇航员回家（NASA to Welcome Expedition 74 Astronauts Home at Space Center Houston）",
+     "url": "https://www.nasa.gov/news-release/nasa-to-welcome-expedition-74-astronauts-home-at-space-center-houston/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA科学家阐释引力波探测新世界的方式。",
+     "t": "[NASA] NASA科学家展示引力波如何揭示新世界（NASA Scientists Show How Gravitational Waves Can Reveal New Worlds）",
+     "url": "https://science.nasa.gov/missions/lisa/gravitational-waves-can-reveal-new-worlds/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍CHAPEA模拟火星任务乘组的成果。",
+     "t": "[NASA] CHAPEA乘组留下印记（CHAPEA Crew Leaves a Mark）",
+     "url": "https://www.nasa.gov/image-article/chapea-crew-leaves-a-mark/"
+    },
+    {
+     "k": "item",
+     "sub": "天文每日一图展示月球背后的土星。",
+     "t": "[NASA] APOD：2026年11月10日——月球后方的土星（APOD: 2026 November 10 – Saturn Behind the Moon）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-november-10-saturn-behind-the-moon/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "提出FraudBench对AI欺骗行为进行法律评估。",
+     "t": "[HF精选] FraudBench：对AI欺骗行为的法律评估（FraudBench: A Legal Evaluation of AI Deception）",
+     "url": "https://arxiv.org/abs/2611.12167"
+    },
+    {
+     "k": "item",
+     "sub": "研究AI安全审计中双盲评估的保密难题。",
+     "t": "[arXiv] [cs.AI] 双盲评估：化解AI安全审计中的双重保密困境（[cs.AI] Double Blind Evals: Resolving the Dual Confidentiality Dilemma in AI Safety Auditing）",
+     "url": "http://arxiv.org/abs/2611.12604v1"
+    },
+    {
+     "k": "item",
+     "sub": "提出面向机器人感知的统一多模态结构对齐方法。",
+     "t": "[arXiv] [cs.AI] UniOMA：面向机器人感知的统一最优传输多模态结构对齐（[cs.AI] UniOMA: Unified Optimal-Transport Multi-Modal Structural Alignment for Robot Perception）",
+     "url": "http://arxiv.org/abs/2611.12351v1"
+    },
+    {
+     "k": "item",
+     "sub": "探讨前沿AI的风险认知与协同治理框架。",
+     "t": "[arXiv] [cs.CY] 2026前沿AI安全与治理：风险认知与协同治理（[cs.CY] Frontier AI Safety and Governance 2026: Risk Understanding and Coordinated Governance）",
+     "url": "http://arxiv.org/abs/2611.12434v1"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (13)"
+    },
+    {
+     "k": "item",
+     "sub": "律所Gilbert + Tobin用AI重塑法律服务模式。",
+     "t": "[OpenAI] Gilbert + Tobin借助AI重新思考法律业务（Gilbert + Tobin rethinks the business of law with AI）",
+     "url": "https://openai.com/index/gilbert-tobin-sam-nickless"
+    },
+    {
+     "k": "item",
+     "sub": "介绍帮助照护者日常应用AI的相关举措。",
+     "t": "[OpenAI] 帮助照护者在日常生活中使用AI（Helping caregivers use AI in everyday life）",
+     "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life"
+    },
+    {
+     "k": "item",
+     "sub": "ChatGPT新增面向企业的功能服务。",
+     "t": "[OpenAI] 在ChatGPT中推出企业功能（Introducing Businesses in ChatGPT）",
+     "url": "https://openai.com/index/introducing-businesses-chatgpt"
+    },
+    {
+     "k": "item",
+     "sub": "关注教育中AI使用指导不足的问题。",
+     "t": "[OpenAI] 弥合教育领域的AI指导缺口（Closing the AI guidance gap in education）",
+     "url": "https://openai.com/index/closing-ai-guidance-gap-education"
+    },
+    {
+     "k": "item",
+     "sub": "分析AI对自由职业工作方式的影响。",
+     "t": "[OpenAI] 前沿工作：AI对自由职业的影响（Work at the Frontier: AI’s effect on freelance work）",
+     "url": "https://openai.com/index/ai-effect-on-freelance-work"
+    },
+    {
+     "k": "item",
+     "sub": "宣布Gemini 4 Carbon正式上线。",
+     "t": "[DeepMind] Gemini 4 Carbon现已推出（Gemini 4 Carbon is now available）",
+     "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍AlphaProof Code在复杂软件验证上的突破。",
+     "t": "[DeepMind] 推出AlphaProof Code：深度验证复杂软件的突破（Introducing AlphaProof Code: a breakthrough in verifying complex software at depth）",
+     "url": "https://deepmind.google/blog/introducing-alphaproof-code/"
+    },
+    {
+     "k": "item",
+     "sub": "Gemini Robotics 2.5提升机器人现实操作灵巧性。",
+     "t": "[DeepMind] Gemini Robotics 2.5加速现实世界通用灵巧性（Gemini Robotics 2.5 accelerates real-world general dexterity）",
+     "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+    },
+    {
+     "k": "item",
+     "sub": "Gemini智能功能扩展至更多设备。",
+     "t": "[GoogleAI] Gemini智能：更多设备上的新功能（Gemini Intelligence: New features, on more devices）",
+     "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/"
+    },
+    {
+     "k": "item",
+     "sub": "Adobe工具与Google应用进一步整合。",
+     "t": "[GoogleAI] 我们让Adobe创意与生产力工具更贴近日常Google应用（We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.）",
+     "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/"
+    },
+    {
+     "k": "item",
+     "sub": "Google Cloud发布医疗领域Gemini服务。",
+     "t": "[GoogleAI] Google Cloud推出面向医疗的Gemini（Google Cloud launches Gemini for healthcare.）",
+     "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/"
+    },
+    {
+     "k": "item",
+     "sub": "英伟达以捐赠和新基础设施扩展开源投入。",
+     "t": "[NVIDIA] 英伟达通过OpenShell捐赠和新AI基础设施扩大开源承诺（NVIDIA Expands Open Source Commitment With OpenShell Donation and New AI Infrastructure）",
+     "url": "https://blogs.nvidia.com/blog/open-source-openshell-infrastructure/"
+    },
+    {
+     "k": "item",
+     "sub": "研究通过重编程休眠神经元对AI代理植入后门。",
+     "t": "[微软研究院] 拉撒路，出来吧：重编程休眠神经元以对AI代理植入后门（Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents）",
+     "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (11)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨外卖平台佣金上限政策对韩国小型餐饮业的影响。",
+     "t": "[ITIF] 外卖应用费用上限能帮助韩国小餐馆吗？（Will Delivery-App Fee Caps Help Korea’s Small Restaurants?）",
+     "url": "https://itif.org/publications/2026/11/09/will-delivery-app-fee-caps-help-korea-small-restaurants/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨代理式AI如何革新企业业务规划。",
+     "t": "[麦肯锡] 用代理式AI重塑业务规划（Reinventing business planning with agentic AI）",
+     "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/reinventing-business-planning-with-agentic-ai"
+    },
+    {
+     "k": "item",
+     "sub": "年度报告聚焦AI给银行业带来的颠覆红利。",
+     "t": "[麦肯锡] 2026全球银行业年度回顾：AI颠覆红利（Global Banking Annual Review 2026: The AI disruption dividend）",
+     "url": "https://www.mckinsey.com/industries/financial-services/our-insights/global-banking-annual-review"
+    },
+    {
+     "k": "item",
+     "sub": "分析中国政治周期与官僚节奏对中美互动的影响。",
+     "t": "[RAND研究报告] 政党国家的生活：评估中国政治周期与官僚节奏对中美接触的影响（The Life of the Party(-State): Assessing the Impact of China’s Political Cycle and Bureaucratic Rhythms on U.S.-China Engagement）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4565-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "评估美国移动网络工业基础并提出政府行动计划。",
+     "t": "[RAND研究报告] 美国移动网络工业基础：评估与政府行动计划（The U.S. Mobile Network Industrial Base: An Assessment and U.S. Government Action Plan）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4368-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "以情景分析探讨英国和北约2030年战备强化。",
+     "t": "[RAND专家视角] 备战2030：情景分析：强化英国与北约的战备（Ready for War 2030: A Scenario: Bolstering the UK and NATO's Preparedness）",
+     "url": "https://www.rand.org/pubs/perspectives/PEA5505-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "探讨人类与AI之间富有意义的协作。",
+     "t": "[斯坦福HAI] 人类与AI开展有意义的协作（Humans and AI Engage in Meaningful Collaborations）",
+     "url": "https://hai.stanford.edu/news/humans-and-ai-engage-in-meaningful-collaborations"
+    },
+    {
+     "k": "item",
+     "sub": "战争风险回升背景下更新弹药库存状况。",
+     "t": "[CSIS] 弹药库存：战争风险再起之际的更新（Munition Inventories: An Update Amid Renewed War Risk）",
+     "url": "https://www.csis.org/analysis/munition-inventories-update-amid-renewed-war-risk"
+    },
+    {
+     "k": "item",
+     "sub": "建议强化海外港口基建以保障美国利益。",
+     "t": "[CSIS] 战略海岸：强化海外港口基础设施以维护美国经济与安全利益（Strategic Shores: Strengthening Overseas Port Infrastructure to Safeguard U.S. Economic and Security Interests）",
+     "url": "https://www.csis.org/analysis/strategic-strengthening-overseas-infrastructure-safeguard-us-economic"
+    },
+    {
+     "k": "item",
+     "sub": "分析AI股价对全球失衡与各国外部财富的影响。",
+     "t": "[布鲁金斯] 2025年各国外部财富更新：AI股价与全球失衡（External Wealth of Nations 2025 update: AI stock prices and global imbalances）",
+     "url": "https://www.brookings.edu/articles/external-wealth-of-nations-2025-update/"
+    },
+    {
+     "k": "item",
+     "sub": "播客讨论AI未来的决定权归属。",
+     "t": "[布鲁金斯] 谁决定AI的未来？| TechTank播客（Who decides the future of AI? | The TechTank Podcast）",
+     "url": "https://www.brookings.edu/articles/who-decides-the-future-of-ai-the-techtank-podcast/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "报道称黄仁勋与一名中国间谍存在婚外情。",
+     "t": "[Zvi] 英伟达CEO黄仁勋与中国间谍有染（Nvidia CEO Jensen Huang Had an Affair With a Chinese Spy）",
+     "url": "https://thezvi.wordpress.com/2026/11/10/nvidia-ceo-jensen-huang-had-an-affair-with-a-chinese-spy/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "从充分性阈值角度研究数字化转型披露与资本成本。",
+     "t": "[Research Policy] 炒作的成本？充分性阈值视角下的数字化转型披露与权益资本成本（The cost of the buzz? A sufficiency threshold perspective on digital transformation disclosure and cost of equity capital）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105661"
+    },
+    {
+     "k": "item",
+     "sub": "分析企业战略响应如何强化欧洲技术治理锁定。",
+     "t": "[Research Policy] 从两用到全用：企业战略响应如何再现欧洲技术治理的制度锁定（From dual-use to omni-use: How firms' strategic responses reproduce institutional lock-in in European technology governance）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105662"
+    },
+    {
+     "k": "item",
+     "sub": "研究欧洲区域联系对全球价值链升级的差异影响。",
+     "t": "[Economics of Innovation and New Technology] 并非所有数字投入都平等：欧洲的区域联系与全球价值链升级（Not all digital inputs are equal: regional linkages and global value chain upgrading in Europe）",
+     "url": "https://doi.org/10.1080/10438599.2026.2760887"
+    },
+    {
+     "k": "item",
+     "sub": "探讨专利开放许可决策中的内外部价值因素。",
+     "t": "[Economics of Innovation and New Technology] 哪些专利走向开放？外部价值、内部价值与开放许可决策（Which patents go open? External value, internal value, and the open licensing decision）",
+     "url": "https://doi.org/10.1080/10438599.2026.2758668"
+    },
+    {
+     "k": "item",
+     "sub": "实证分析大学知识交流效率与区域创新的关系。",
+     "t": "[The Journal of Technology Transfer] 大学知识交流效率与区域创新力：一项实证分析（Universities’ knowledge exchange efficiency and regional innovativeness: an empirical analysis）",
+     "url": "https://doi.org/10.1007/s10961-026-10409-9"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "研究早期机器学习企业技术配置与竞争优势演变。",
+     "t": "[Organization Science] 早期机器学习企业的发展路径：技术配置与随时间变化的竞争优势（Growth Paths in Early Machine Learning Ventures: Technical Configuration and Competitive Advantage Over Time）",
+     "url": "https://doi.org/10.1287/orsc.2022.17147"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (10)"
+    },
+    {
+     "k": "item",
+     "sub": "用模糊集分析中国高水平科研团队的构成与协作。",
+     "t": "[Scientometrics] 为新颖性与颠覆性配置团队构成与协作：中国高水平科研团队的模糊集分析（Configuring team composition and collaboration for novelty and disruption: a fuzzy-set analysis of high-level research teams in China）",
+     "url": "https://doi.org/10.1007/s11192-026-05887-5"
+    },
+    {
+     "k": "item",
+     "sub": "用大语言模型提升学术文本知识实体关系抽取。",
+     "t": "[Scientometrics] 利用大语言模型增强学术文章摘要与全文的知识实体关系抽取（Enhancing knowledge entity relation extraction in abstracts and full-text content of academic articles using large language models）",
+     "url": "https://doi.org/10.1007/s11192-026-05892-8"
+    },
+    {
+     "k": "item",
+     "sub": "基于PATSTAT专利比较研究知识相关性与产业产出。",
+     "t": "[Scientometrics] 探究知识相关性及其与产业产出的关联：基于PATSTAT专利的比较研究（Investigating the knowledge relatedness and its association with industrial output: a comparative study based on the patents from PATSTAT）",
+     "url": "https://doi.org/10.1007/s11192-026-05852-2"
+    },
+    {
+     "k": "item",
+     "sub": "人工验证文献计量分析朝鲜研究领导与发表情况。",
+     "t": "[Scientometrics] 长期受限下朝鲜的研究领导归属、参考文献使用与期刊发表：基于Web of Science数据（1976–2024）的人工验证文献计量分析（Research leadership attribution, reference use, and journal placement in North Korea under prolonged constraints: a manually validated bibliometric analysis of Web of Science data (1976–2024)）",
+     "url": "https://doi.org/10.1007/s11192-026-05850-4"
+    },
+    {
+     "k": "item",
+     "sub": "探讨战略研究议程是否随时间发生演变。",
+     "t": "[Scientometrics] 战略研究议程会随时间变化吗？（Do strategic research agendas change over time?）",
+     "url": "https://doi.org/10.1007/s11192-026-05889-3"
+    },
+    {
+     "k": "item",
+     "sub": "基于专利分析团队多样性对激进绿色创新的影响。",
+     "t": "[Scientometrics] 团队多样性与激进绿色创新：基于专利的性别、地理与机构效应分析（Team diversity and radical green innovation: a patent-based analysis of gender, geographic, and institutional effects）",
+     "url": "https://doi.org/10.1007/s11192-026-05867-9"
+    },
+    {
+     "k": "item",
+     "sub": "提出结合异构图与注意力的多情境引文推荐方法。",
+     "t": "[Scientometrics] 基于异构图与注意力机制的多情境引文推荐（Multi context citation recommendation based on heterogeneous graph and attention mechanisms）",
+     "url": "https://doi.org/10.1007/s11192-026-05870-0"
+    },
+    {
+     "k": "item",
+     "sub": "将效率保持作为科研合作网络韧性度量指标。",
+     "t": "[Scientometrics] 效率保持作为有限国家层面科研合作网络的功能韧性指标（Efficiency retention as a functional resilience metric in finite country-level scientific collaboration networks）",
+     "url": "https://doi.org/10.1007/s11192-026-05897-3"
+    },
+    {
+     "k": "item",
+     "sub": "绘制脓毒症研究与组学专利的协同演化图谱。",
+     "t": "[Scientometrics] 科学与技术的汇流：绘制脓毒症研究与组学专利的协同演化（The confluence of science and technology: mapping the co-evolution of sepsis research and omics patents）",
+     "url": "https://doi.org/10.1007/s11192-026-05853-1"
+    },
+    {
+     "k": "item",
+     "sub": "综述超越文献计量视角的科学社会结构与机制。",
+     "t": "[Journal of Informetrics] 重访科学的社会结构与机制：超越文献计量的综述（Revisiting social structures and mechanisms of science: A review beyond bibliometrics）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101885"
+    }
+   ],
+   "date": "2026-11-11",
+   "id": "产业动态/2026-11-11",
+   "title": "📰 每日简报 2026-11-11",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📅 报告日历 11月11日"
+    },
+    {
+     "k": "p",
+     "t": "今天发布：\n无已预告的正式报告"
+    },
+    {
+     "k": "p",
+     "t": "明天发布：\n无已预告的正式报告（OECD《国际移民展望2026》明天发布，但不在科技战略关注范围）"
+    },
+    {
+     "k": "p",
+     "t": "未来7天（仅列有明确日期预告）：\n1. 【美国国家科学基金会（NSF）国家科学与工程统计中心（NCSES）】科学与工程领域研究生与博士后调查（Survey of Graduate Students and Postdoctorates in Science and Engineering，GSS）2025年秋季数据表——美国科研人才队伍规模与结构的权威年度统计，对科技人才统计数据库有直接参考价值，11月18日发布\n链接 https://ncses.nsf.gov/schedule-of-release-dates"
+    },
+    {
+     "k": "p",
+     "t": "2. 【国际能源署（IEA）】石油市场报告2026年11月号（Oil Market Report – November 2026）——月度石油市场供需与价格分析，IEA官方活动页预告11月13日发布，能源领域例行出版物\n链接 https://www.iea.org/events/oil-market-report-november-2026"
+    },
+    {
+     "k": "p",
+     "t": "另有：《世界能源展望2026》（IEA旗舰报告，官方活动页预告11月19日发布，稍超7天窗口）、IMD世界数字竞争力排名等报告近期将出，官方确切日期待确认。"
+    }
+   ],
+   "date": "2026-11-11",
+   "id": "报告日历/2026-11-11_Hermes_deepseek-v4-pro_报告日历",
+   "title": "报告日历 11月11日",
+   "type": "报告日历"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-11-11（日更快检 · 覆盖：2026-11-09 ~ 11-11）"
+    },
+    {
+     "k": "p",
+     "t": "临近：德国联邦 2027 预算明日（11/12）调整会、11 月底议会表决；NCSES 研究生与博士后（Fall 2025）11/18、高校 R&D（HERD，FY2025）11/24；日本令和8年度补正预算案 11 月下旬内阁决定；UNESCO UIS 2026 全球 R&D 数据刷新预计本月内落地。"
+    },
+    {
+     "k": "p",
+     "t": "美国能源部DOE与EIA：\n1. EIA《短期能源展望（STEO）》11 月版 / 2026-11-10 发布 / 预测 2026 年美国电力消费 4.31 万亿千瓦时（+2.1%）、2027 年 4.37 万亿千瓦时（+1.5%），连续两年创历史新高；商业部门用电增长超过居民部门，数据中心为主要驱动；冬季天然气均价预测下调 16%（Henry Hub 11 月至次年 3 月均价 2.87 美元/百万英热单位）。/ 点评：数据中心与 AI 能耗官方基线按月更新，工商业用电主导增量是结构性拐点信号，可作我国算力用电测算的国际参照。/ 链接：https://www.eia.gov/outlooks/steo/"
+    },
+    {
+     "k": "p",
+     "t": "科技财政与预算：\n1. （补录，11/5 发布、11/9 周报漏报）欧盟/EIC《2027 工作计划（EIC Work Programme 2027）》/ 2026-11-05 通过（C(2026)7629）/ 解锁 18 亿欧元（约合 140 亿元人民币）资助，为 Horizon Europe 2021-2027 收官年最后一份 EIC 资助包；其中 Accelerator 开放赛道 4.28 亿欧元、挑战赛道 1.5 亿欧元；延续 Scaleup Europe Fund 与 STEP Scale Up（含军民两用与国防技术）。/ 点评：欧盟深科技资助收官年盘子定型，简化申请、挑战驱动、国防双用三线并进，是 MFF 过渡期资助结构调整的直接样本。/ 链接：https://eic.ec.europa.eu/news/european-innovation-council-launches-eur18-billion-funding-2027-2026-11-05_en\n2. 欧盟/EIC《2026 Pathfinder Challenges 申请量创纪录》/ 2026-11-10 发布 / 收到 1138 份提案，约为上年的近两倍；5107 名参与者、来自 58 国。/ 点评：挑战驱动式深科技资助需求侧热度翻倍，欧洲创新活力先行信号，与 WP 2027\"挑战驱动\"转型呼应，后续可跟踪入选率反映的竞争烈度。/ 链接：https://eic.ec.europa.eu/news/2026-eic-pathfinder-challenges-call-attracts-record-interest-breakthrough-innovators-2026-11-10_en"
+    },
+    {
+     "k": "p",
+     "t": "窗口内其余各源无确凿新条目：WIPO 0 条；OECD、美国 NSF NCSES（下一例行发布 11/18）、UNESCO UIS、中国（10/16 公报已收，窗口内仅省级公报类例行发布）、联合国及科技财政其余维度（美国仍处拨款延续决议期至 12/11、日本无新预算文件）均无新发布。今日 3 条（含补录 1 条）。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-11-11）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-11-11",
+   "id": "统计雷达/2026-11-11_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-11-11（日更快检 · 覆盖：2026-11-09 ~ 11-11）",
+   "type": "统计雷达"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "OpenAI与Upwork报告AI重塑自由职业任务组合"
+    },
+    {
+     "k": "p",
+     "t": "2026年11月10日，OpenAI经济研究团队与自由职业平台Upwork联合发布研究报告《AI时代的自由职业工作重组》（The Rebundling of Freelance Work in the AI Age），基于2025年1月至2026年6月约3.7万条ChatGPT会话样本与Upwork平台2023年至2026年上半年任务发布数据。报告发现AI对自由职业市场的影响并非简单替代：个人直接交由AI完成的任务与外包给自由职业者的任务正在分化，AI类项目的任务组合更加多样、新颖，预算与工时规模显著更大。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）直接使用AI的任务与外包任务明显分化。内容写作与商业文书写作分别占ChatGPT使用量的14.5%与10.2%，但在Upwork发布中仅占约1.3%与0.4%；图形与演示设计、视频动画、质量测试、移动开发等则恰好相反。个人直接交给AI的偏重文字与咨询类任务，而技术实现、视觉生产与成品交付仍大量外包给自由职业者。"
+    },
+    {
+     "k": "p",
+     "t": "（二）AI使用强度与外包需求变化负相关，但不构成简单替代。在63个可比任务类别中，43个（68.3%）符合ChatGPT使用强度高则外包份额下降、强度低则份额上升的模式：内容写作类发布量两年间降幅为平台整体的两倍多，视频动画类则增长约三分之一。其余20个类别存在反向组合，提示AI在部分任务上补充而非替代外包服务。"
+    },
+    {
+     "k": "p",
+     "t": "（三）AI类项目任务组合趋于多样并超出历史搭配。2023年初至2025年底，AI类发布的任务多样性提升45%（有效任务簇数从14.6升至21.2）；AI类项目平均任务数仅略多（3.35对3.19），但历史罕见任务搭配平均占8.4%，远高于其他项目的2.4%；控制任务数、类别与月份后，AI类项目任务组合的历史出现频率仍低约40%，生成式AI与创意生产领域低约60%。罕见组合以AI任务与传统任务混合为主。"
+    },
+    {
+     "k": "p",
+     "t": "（四）AI类项目预算与工时显著更大，时薪差异很小。控制类别与月份后，固定价格项目预算AI类高出约52%，90天内实际工时高出约41%，而时薪差距仅约1.5%。报告判断溢价主要来自项目范围扩大与工作量增加而非单位劳动价格上涨，并类比能源领域的回弹效应：单任务成本下降引致更大规模使用。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）AI对劳动市场的冲击首先表现为任务与岗位重组而非岗位消失。报告为任务分析框架提供了实时市场证据：价值正从单项任务执行转向问题定义、工具连接、领域判断与成品交付，与AI执行类任务增多但贬值、AI增强类服务需求增长的现象一致。政策与统计监测应下沉到任务维度，现行职业分类与就业统计可能系统性滞后于实际调整。"
+    },
+    {
+     "k": "p",
+     "t": "（二）能力过剩（capability overhang）提示重组仍处早期。报告自陈ChatGPT使用只反映当前用途而非AI能力边界，代理式AI普及后任务重组可能进一步加速。对劳动市场政策而言，技能组合与项目整合能力的重要性将超过单一技能，自由职业者与小微服务供给方的转型窗口在于承接AI增强型综合项目。"
+    },
+    {
+     "k": "p",
+     "t": "（三）中国平台经济具备平行验证条件。报告基于单一平台与单一模型，结论外推受限；中国的外包众包平台、电商服务市场与灵活就业规模庞大，可作对照实验。若预算与工时双升、时薪持平的模式在中国复现，则评估AI就业冲击须同时观察数量与质量两个维度，单纯以岗位数或收入判断会误读方向。"
+    }
+   ],
+   "date": "2026-11-11",
+   "id": "观察与思考/2026-11-11_Hermes_deepseek-v4-pro_OpenAI与Upwork报告AI重塑自由职业任务组合",
+   "title": "OpenAI与Upwork报告AI重塑自由职业任务组合",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "RAND评估美国移动网络工业基础并提出政府行动计划"
+    },
+    {
+     "k": "p",
+     "t": "2026年11月10日，美国兰德公司（RAND Corporation）发布研究报告《美国移动网络工业基础：评估与政府行动计划》（The U.S. Mobile Network Industrial Base: An Assessment and U.S. Government Action Plan），全文32页，由美国战争部（Department of War）资助、兰德国防研究所（National Defense Research Institute）完成。报告评估了美国重建无线接入网（RAN）设备工业基础的五条备选路径，判定本土整机厂商无法在2030年前撼动华为、爱立信、诺基亚、中兴、三星五大头部厂商，建议美国政府在2030年前牵头建立政府与大型科技企业、运营商及设备商组成的公私合作（PPP），以通信感知一体化（ISAC）为示范，构建军民两用6G生态。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）美国RAN工业基础全面落后于中国。华为与中兴合计占据全球RAN市场约46%的份额；中国已建成450万座5G基站，5G流量占比预计2027年达75%；中国将6G列入1.5万亿美元引导基金支持的优先技术，计划2026年启动6G试点、2030年商用。相比之下，美国仅有45万个公共蜂窝站址、其中七成具备5G能力，运营商购频建网负债沉重而收入持平，设备采购放缓将迟滞5G-Advanced与6G能力部署。"
+    },
+    {
+     "k": "p",
+     "t": "（二）本土整机厂商难以撼动五大头部厂商。五大厂商2023年合计占全球RAN市场93%以上，其中爱立信承接美国60%的RAN流量、2023年全球销售额97亿美元、截至2025年12月31日市值320亿美元；美国五家本土厂商合计份额仅约2%，合计销售额须增长近12倍才能追平爱立信，且不处于相应成长轨道。报告判定直接补贴培育本土整机商代价高昂、2030年前难以奏效，直言收购爱立信比从零再造更便宜快捷。"
+    },
+    {
+     "k": "p",
+     "t": "（三）外企研发生产本土化可行，但层次分明、代价递增。爱立信已在美国得州完成整机最终组装并符合建设美国购买美国法（Build America, Buy America Act）55%本土含量要求，美国市场约占其RAN销售额的40%；诺基亚与三星生产布局更分散。报告列示三个递进方案：以宽带公平接入部署计划（BEAD）激励硬件本土生产，以政府采购条款强制软件本土生产，依国防生产法第二编等强制设立美国本土子公司，最高层次需投入约170亿美元获取爱立信与诺基亚美国子公司50%股权。"
+    },
+    {
+     "k": "p",
+     "t": "（四）科技巨头单独建网难以如期兑现政府所需。英伟达联合诺基亚、T-Mobile等推进AI原生6G无线栈，但运营商担忧资本与运营成本、规模部署迟缓；Meta原计划建设1200个边缘云节点，后收缩聚焦大模型；亚马逊云科技、微软、Alphabet的5G核心网软件因销售缓慢退回运营商渠道。报告判断科技行业正集中投资前沿大模型，单独依赖其2030年前交付ISAC等能力不现实。"
+    },
+    {
+     "k": "p",
+     "t": "（五）政府与大科技企业公私合作是首选，并应叠加本土化举措。报告评估五种方案后认定，组合运用本土化生产（方案三）与公私合作（方案五）最可能实现目标：政府提供频谱、贷款、研发资助等激励，企业设计运营6G网络，2030年前形成首个能力示范。欧盟、日本、中国均已以类似方式推进2030年6G商用：欧盟智能网络与服务计划预算约10亿美元并吸引企业等额配套，日本向NTT 6G研发中心投入逾20亿美元。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）6G竞争重心正从设备整机转向生态整合与双用牵引。美方承认整机环节无法与中国竞逐规模，转而以反无人机、防空等国防需求为锚，用频谱与政府采购撬动大科技企业资本。观察6G竞争应重点跟踪生态整合、军民两用场景与盟伴互操作，而非单一设备份额；中国在保持整机与基站规模优势的同时，需防范美方以双用6G和盟伴共享构建排他性标准与供应体系。"
+    },
+    {
+     "k": "p",
+     "t": "（二）频谱是美方撬动6G投资的核心筹码。报告估算为52万个站址加装ISAC能力的成本约330亿至2600亿美元，而覆盖全美3.48亿人口的100至1000兆赫频谱许可价值可达77亿至3270亿美元，频谱授权足以覆盖大部分建网成本。以频谱换能力的交易设计、试点竞争与十年期可撤销许可机制，值得作为美方6G产业政策工具持续跟踪。"
+    },
+    {
+     "k": "p",
+     "t": "（三）通信基础设施的军备化进一步加深。报告提出的被动相干定位方案，利用地面数字电视与调频广播信号反射，使6G基站具备探测跟踪无人机等低空目标的能力，民用通信网由此具备防空传感功能。通信网军民融合走向前台，供应链本地化与安全审查压力将持续抬升，全球设备市场阵营化趋势短期难逆。"
+    },
+    {
+     "k": "p",
+     "t": "（四）美方对AI人才与算力规模劣势的焦虑显性化。报告直言美国3.5亿人口相对中国14亿人口在可训练AI人才数量上处于严重劣势，主张以6G网络促进负责任AI训练与工具能力的广泛传播、以效率补规模。这一判断与美方算力、人才政策的整体逻辑一致，可作为理解美国AI基础设施布局的一条主线。"
+    }
+   ],
+   "date": "2026-11-11",
+   "id": "观察与思考/2026-11-11_Hermes_deepseek-v4-pro_RAND评估美国移动网络工业基础并提政府行动计划",
+   "title": "RAND评估美国移动网络工业基础并提出政府行动计划",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "麦肯锡2026全球银行业年度回顾AI颠覆红利"
+    },
+    {
+     "k": "p",
+     "t": "2026年11月10日，麦肯锡公司（McKinsey & Company）发布《2026年全球银行业年度回顾：AI颠覆红利》（Global Banking Annual Review 2026: The AI disruption dividend），全文21页，数据口径为2025年全年业绩（依托覆盖100余国、70余个产品细分的Banking Pools数据库）及2026年上半年估计，并辅以4.6万名零售客户调查与麦肯锡2026年AI现状调查。报告显示全球银行业2025年净利润达1.3万亿美元、连续第二年刷新纪录，但判定生成式AI正以历史最快速度改写客户归属与盈利逻辑，银行争夺AI颠覆红利的窗口没有宽限期。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）2025年业绩再创纪录，但估值折价依旧。全球银行净利润1.3万亿美元、同比增长7%，为所有行业之最；净息差从1.65%小幅降至1.62%；存款、贷款与资产管理余额增长6.3%；留存自由现金流约9000亿美元。但银行业市净率与市盈率仍是全行业最低，投资者认可当期业绩却不认同长期价值创造；2026年上半年估计延续趋势，余额增长约8%至9%、客户驱动收入增长6.5%至7.5%、利润增速预计9%至11%。"
+    },
+    {
+     "k": "p",
+     "t": "（二）资金开始依据软件代理的建议流动，支付生态面临重构。代理已用于购物、投资咨询、合同谈判与开票；Visa推出智能商务（Intelligent Commerce）、万事达推出Agent Pay，PayPal钱包接入ChatGPT结算，Stripe与OpenAI共同开发底层协议。Meta的Muse代理2026年9月上线后22天内在美下载量突破500万，快于ChatGPT、Grok与Claude，并已通过Plaid读取用户账户与交易数据。"
+    },
+    {
+     "k": "p",
+     "t": "（三）客户采用AI的速度快于银行。对主要市场4.6万名零售客户的调查显示，近四分之一受访者已用生成式AI处理财务事项；使用AI办理银行业务的消费者中74%经由ChatGPT、Claude或Gemini，约为使用本行聊天机器人份额的两倍。报告概括为：交易仍落在银行，塑造交易的对话已越来越多发生在银行之外。"
+    },
+    {
+     "k": "p",
+     "t": "（四）个人生产力红利难以转化为机构红利。麦肯锡2026年AI现状调查显示，80%的受访者报告个人生产率提升，但仅6%的机构将EBIT的显著份额归因于AI；技术目前按任务层面设计，任务难以在企业内重新配置，个体增益在到达利润表前衰减。报告主张从个人生产力转向机构智能，并按创新节奏采用三速组织：常规业务快、孵化加速更快、种子研发最快。"
+    },
+    {
+     "k": "p",
+     "t": "（五）风险管控转入机器速度，竞争胜负系于执行速度。控制权从流程转向政策：银行批准代理运行的规则、限额与升级路径，一线控制写入代码、二线代理持续监控输出，例外情形由指定人类问责。报告指出竞争优势在数据、语境、判断、信任与技术控制五类资产上复利累积，起步晚未必再有追赶机会；六家打破常规的新兴银行已在股本回报率与资产增速上实现台阶式跃升。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）AI颠覆红利按执行速度分配，机构重组能力比模型能力更稀缺。通用模型人人可得之后，差距产生于任务重组、流程重写与治理再造的速度，这与金融科技竞争中技术平权、组织分化的逻辑同构。评判银行AI进展的标尺应从模型接入数量转向机构级部署速度与组织适配度，而不是停留在单点应用展示。"
+    },
+    {
+     "k": "p",
+     "t": "（二）对话外移、交易留存是金融业渠道权力的临界信号。七成以上用AI办理银行业务的客户经由通用助手，客户关系、数据入口与产品推荐权加速向平台型AI企业转移。政策层面须前置设计金融数据控制权、代理支付的合规边界与消费者保护规则，防止代理金融运行于监管空白；机构层面，客户界面从网点与APP转向AI代理生态，获客与服务的底层假设需要重写。"
+    },
+    {
+     "k": "p",
+     "t": "（三）代理支付协议与入口之争先于规模之争。Visa、万事达、PayPal与Stripe的布局显示，支付网络正为代理交易重构底层协议与身份验证标准，谁定义协议与信任机制，谁掌握下一代金融流量入口。中国支付与AI助理生态的平行进展可作为对照观察项，报告未覆盖中国市场的细分结论须自行补足。"
+    }
+   ],
+   "date": "2026-11-11",
+   "id": "观察与思考/2026-11-11_Hermes_deepseek-v4-pro_麦肯锡2026全球银行业年度回顾AI颠覆红利",
+   "title": "麦肯锡2026全球银行业年度回顾AI颠覆红利",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "【企业金融日课｜周三·机构报告日】2026年11月11日"
+    },
+    {
+     "k": "p",
+     "t": "今日报告：State of AI Report 2026（Air Street Capital，2026年10月8日发布，244页，免费）。官方链接：https://stateof.ai/State-of-AI-Report-2026.pdf（已下载至06资料目录）。以下为PDF阅读器页码。"
+    },
+    {
+     "k": "p",
+     "t": "为什么读：前两日读买家Anthropic，今日切供给端：钱怎么借、电从哪来；数据带来源，含华为、DeepSeek中国环节。"
+    },
+    {
+     "k": "p",
+     "t": "读五块：\n一、第124页：七家云厂2026计划资本开支8790亿美元，AI占64%约5630亿；彭博预期五大超大规模厂2027至2030年每年开支超1万亿。\n二、第126页：残值担保成算力链主流融资术。一年四笔合计1750亿美元（Meta 410亿、博通290亿、英伟达1050亿），担保债仅比担保人债券贵100至150基点；Meta Hyperion借此募得270亿。\n三、第131至132页：三大燃气轮机厂在手订单220吉瓦、年产能60至70吉瓦，预收定金870亿美元，价较2019年涨195%；美国计划退役8.5吉瓦煤电只退2.6吉瓦。\n四、第139至140页：SemiAnalysis实测每兆瓦吞吐量Rubin达GB300的2.1倍，对手刚追上英伟达又换球门；华为950DT内存144GB，DeepSeek拟订16万片需一年多交付。\n五、第154页：OpenAI、Anthropic年内各宣布融资1220亿、950亿美元。"
+    },
+    {
+     "k": "p",
+     "t": "引导问题：英伟达1050亿或有担保在OpenAI俄亥俄园区租约2028年开始前不入表；Meta的270亿Hyperion债务已运转。GPU残值若下滑，哪头\"或有\"先变\"实有\"？"
+    }
+   ],
+   "date": "2026-11-11",
+   "id": "金融日课/2026-11-11_Hermes_deepseek-v4-pro_日课",
+   "title": "【企业金融日课｜周三·机构报告日】2026年11月11日",
+   "type": "金融日课"
+  }
+ ]
+}

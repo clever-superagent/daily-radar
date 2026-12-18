@@ -1,0 +1,258 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] Alignment Investigating unintended model actions in our evaluations and internal use",
+     "url": "https://www.anthropic.com/research/investigating-unintended-model-actions"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Understanding the Chinese-Language Media Landscape in Southeast Asia",
+     "url": "https://www.csis.org/analysis/understanding-chinese-language-media-landscape-southeast-asia"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] 25 Years Since the Anthrax Attacks: Where Are We Now?",
+     "url": "https://www.csis.org/analysis/25-years-anthrax-attacks-where-are-we-now"
+    },
+    {
+     "k": "h",
+     "t": "欧盟政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[欧盟委员会数字战略] Commission holds special meeting of Scientific panel on frontier AI safety and risks",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-holds-special-meeting-scientific-panel-frontier-ai-safety-and-risks"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] The Lattice of Transition Laws",
+     "url": "https://arxiv.org/abs/2610.11216"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Behavioral Persistence and Incomplete Functional Transfer of Co-evolved Communication in Evolutionary Robotics",
+     "url": "https://arxiv.org/abs/2609.38527"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Evaluating the Transfer of Co-Evolved Communication from 2D to 3D Simulation",
+     "url": "https://arxiv.org/abs/2610.09280"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Opera: A Verbal Critic Framework for Long-horizon Coding Agents",
+     "url": "https://arxiv.org/abs/2609.33987"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Skill Constellations: Tracing the Supply Chain of Agent Skills on GitHub",
+     "url": "https://arxiv.org/abs/2610.11169"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Predicting Cable Dynamics with Physical Attention Bias",
+     "url": "https://arxiv.org/abs/2610.11975"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] A GPU-Parallel Framework for Heterogeneous Multi-Task Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2606.03335"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Mara Chain: Rethinking Failure as a Stepping Stone for AI System Auto-Evolution",
+     "url": "https://arxiv.org/abs/2609.35855"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Incidental information contaminates patient notes and disrupts clinical reasoning in large language models",
+     "url": "https://arxiv.org/abs/2610.08585"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Frozen Models, Evolving Expertise: Model-Agnostic Learning from Deployment Experience for Multimodal Medical AI",
+     "url": "https://arxiv.org/abs/2610.09146"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Synthesis Through Simulation: Generating Coherent Enterprise Data via Scalable Agent-System Interaction",
+     "url": "https://arxiv.org/abs/2610.10549"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] SpecFold: Folding Multi-Branch Redundancy for Faster Speculative Decoding in Diffusion Language Models",
+     "url": "https://arxiv.org/abs/2610.04875"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] MIRA: A Musical Intent Refinement Agent for Aligning Text-to-Music Generation with User Intent",
+     "url": "https://arxiv.org/abs/2610.10355"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Can AI Agents Make Open-Ended Scientific Discovery? Evidence from Station",
+     "url": "https://arxiv.org/abs/2610.08927"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Pumpire: Unified Benchmark for Metric Distance Estimation",
+     "url": "https://arxiv.org/abs/2610.12423"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Sophos cuts threat investigation time by 96% with OpenAI Daybreak",
+     "url": "https://openai.com/index/sophos"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Asana cuts model costs 76x in browser tests with GPT-6.1 Sol",
+     "url": "https://openai.com/index/asana-browser-agent"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Resisting the Menace of Federal Data Consolidation",
+     "url": "https://www.eff.org/deeplinks/2026/10/resisting-menace-federal-data-consolidation"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Organizing in the Town at Oakland Tech Week",
+     "url": "https://www.eff.org/deeplinks/2026/10/organizing-town-oakland-tech-week"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Turkish Crackdown On LGBTQ+ Organizations Threatens Freedom of Expression and Association",
+     "url": "https://www.eff.org/deeplinks/2026/10/turkish-crackdown-lgbtq-organizations-threatens-freedom-expression-and-association"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] For CPG companies, agentic AI’s real payoff is growth",
+     "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/for-cpg-companies-agentic-ais-real-payoff-is-growth"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Rethinking the purpose of education systems transformation",
+     "url": "https://www.brookings.edu/articles/rethinking-purpose-education-systems-transformation/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Why South Korea and Ukraine are fighting over two prisoners of war",
+     "url": "https://time.com/article/2026/10/09/south-korea-ukraine-diplomatic-crisis-north-korean-prisoners-of-war-zelensky/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] New Math from OpenAI",
+     "url": "https://thezvi.wordpress.com/2026/10/09/new-math-from-openai/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Economics of Innovation and New Technology] There are different shades of green: heterogeneous environmental innovations and their effects on firm performance",
+     "url": "https://doi.org/10.1080/10438599.2026.2741340"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Organization Science] Worker Repositioning and Technological Change: Evidence from an Online Labor Market",
+     "url": "https://doi.org/10.1287/orsc.2025.20566"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Reply to Roff: Ecological readiness must evolve with AI",
+     "url": "https://doi.org/10.1073/pnas.2627861123"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Quantum Fisher information and photon statistics from shift current shot noise",
+     "url": "https://doi.org/10.1073/pnas.2611254123"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Reproducibility of social science research using aggregate statistics with noise infused for differential privacy",
+     "url": "https://doi.org/10.1073/pnas.2605550123"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Multiple-oxygen isotope constraints on aerobic respiration and gross primary productivity",
+     "url": "https://doi.org/10.1073/pnas.2619911123"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Ecology must shape AI before AI reshapes ecology",
+     "url": "https://doi.org/10.1073/pnas.2619925123"
+    }
+   ],
+   "date": "2026-10-10",
+   "id": "产业动态/2026-10-10",
+   "title": "📰 每日简报 2026-10-10",
+   "type": "产业动态"
+  }
+ ]
+}

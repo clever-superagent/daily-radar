@@ -1,0 +1,392 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "美国政府·机构 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "介绍参与阿尔忒弥斯计划的凯蒂·斯派塞。",
+     "t": "[NASA] 我是阿尔忒弥斯：凯蒂·斯派塞（I Am Artemis Katie Spicer）",
+     "url": "https://www.nasa.gov/missions/artemis/i-am-artemis-katie-spicer/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA肯尼迪航天中心上空出现心形景象。",
+     "t": "[NASA] NASA肯尼迪上空的心形云（Heart in the Sky at NASA Kennedy）",
+     "url": "https://www.nasa.gov/image-article/heart-in-the-sky-at-nasa-kennedy/"
+    },
+    {
+     "k": "item",
+     "sub": "公布NASA艾姆斯研究中心2026年11月月度之星。",
+     "t": "[NASA] NASA艾姆斯2026年11月月度之星（NASA Ames Stars of the Month: November 2026）",
+     "url": "https://www.nasa.gov/general/nasa-ames-stars-of-the-month-november-2026/"
+    },
+    {
+     "k": "item",
+     "sub": "哈勃望远镜为罗曼太空望远镜提供目标样本。",
+     "t": "[NASA] NASA哈勃为罗曼望远镜提供宇宙目标样本（NASA’s Hubble Offers Cosmic Sampler of Targets for Roman）",
+     "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-offers-cosmic-sampler-of-targets-for-roman/"
+    },
+    {
+     "k": "item",
+     "sub": "以NASA镜头记录奋进号航天飞机迁往洛杉矶。",
+     "t": "[NASA] 透过NASA镜头：记录航天飞机奋进号迁往洛杉矶（Through NASA’s Lens: Capturing Space Shuttle Endeavour’s Move to LA）",
+     "url": "https://www.nasa.gov/centers-and-facilities/armstrong/through-nasas-lens-capturing-space-shuttle-endeavours-move-to-la/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "研究视觉语言模型中存在的潜意识学习现象。",
+     "t": "[HF精选] 视觉语言模型中的潜意识学习（Subliminal Learning in Vision-Language Models）",
+     "url": "https://arxiv.org/abs/2611.08538"
+    },
+    {
+     "k": "item",
+     "sub": "提出基准评估AI代理网页抓取的合规性。",
+     "t": "[HF精选] ScrapeBench：评估AI代理网页抓取的合法合规性（ScrapeBench: Evaluating Legal Compliance of AI Agents in Website Scraping）",
+     "url": "https://arxiv.org/abs/2611.11306"
+    },
+    {
+     "k": "item",
+     "sub": "探讨大规模下代理自适应的LLM服务基础设施。",
+     "t": "[HF精选] 演进式基础设施：面向代理自适应的大规模LLM服务（Evolving Infra: Agent-Adaptive LLM Serving at Scale）",
+     "url": "https://arxiv.org/abs/2611.12304"
+    },
+    {
+     "k": "item",
+     "sub": "审计生物医学研究代理的决策溯源问题。",
+     "t": "[HF精选] 从工具状态到科学行动：审计生物医学研究代理的决策溯源（From Tool State to Scientific Action: Auditing Decision Provenance in Biomedical Research Agents）",
+     "url": "https://arxiv.org/abs/2611.01527"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "Amplitude借助OpenAI快速交付产品改进。",
+     "t": "[OpenAI] Amplitude如何借助OpenAI在一两天内交付产品改进（How Amplitude ships product improvements in 1–2 days with OpenAI）",
+     "url": "https://openai.com/business/customer-stories/amplitude"
+    },
+    {
+     "k": "item",
+     "sub": "Gondola团队用Codex开发，实现收入翻倍。",
+     "t": "[OpenAI] Gondola借助Codex扩展团队，收入翻倍（Gondola doubles revenue as its team builds more with Codex）",
+     "url": "https://openai.com/business/customer-stories/gondola"
+    },
+    {
+     "k": "item",
+     "sub": "Holiday Extras用Codex重新思考可开发内容。",
+     "t": "[OpenAI] Holiday Extras借助Codex重新思考可构建之物（Holiday Extras is rethinking what it can build with Codex）",
+     "url": "https://openai.com/business/customer-stories/holidays-extras-codex"
+    },
+    {
+     "k": "item",
+     "sub": "支持关于AI与儿童安全的研究工作。",
+     "t": "[OpenAI] 支持AI与儿童安全相关研究（Supporting research on AI and children’s safety）",
+     "url": "https://openai.com/index/children-first-declaration"
+    },
+    {
+     "k": "item",
+     "sub": "正式发布Gemini 4 Hydrogen模型。",
+     "t": "[DeepMind] 推出Gemini 4 Hydrogen（Introducing Gemini 4 Hydrogen）",
+     "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
+    },
+    {
+     "k": "item",
+     "sub": "谷歌搜索借助Gemini 4 Hydrogen实现升级。",
+     "t": "[GoogleAI] 谷歌搜索借Gemini 4 Hydrogen大幅升级（Google Search gets a major upgrade with Gemini 4 Hydrogen）",
+     "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
+    },
+    {
+     "k": "item",
+     "sub": "《战争黎明IV》即将登陆GeForce NOW。",
+     "t": "[NVIDIA] 云端新黎明：《战锤40K：战争黎明IV》将登陆GeForce NOW（A New Dawn in the Cloud: ‘Warhammer 40,000: Dawn of War IV’ Is Coming to GeForce NOW）",
+     "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-warhammer-dawn-of-war-iv-coming/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (14)"
+    },
+    {
+     "k": "item",
+     "sub": "介绍政策制定者需了解的AI关停机制。",
+     "t": "[CSET] AI紧急关停机制：政策制定者应知之事（AI Kill Switches: What Policymakers Should Know）",
+     "url": "https://cset.georgetown.edu/article/ai-kill-switches-what-policymakers-should-know/"
+    },
+    {
+     "k": "item",
+     "sub": "PayPal高管谈如何证明AI的商业价值。",
+     "t": "[麦肯锡] 证明AI的商业价值：PayPal广告高级副总裁兼总经理马克·格雷特的观点（Proving AI’s business value: Views from PayPal Ads SVP and GM Mark Grether）",
+     "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/proving-ais-business-value-views-from-paypal-ads-svp-and-gm-mark-grether"
+    },
+    {
+     "k": "item",
+     "sub": "探讨在全球贸易关键环节构建韧性。",
+     "t": "[麦肯锡] 全球贸易的软肋：在最关键处构建韧性（The Achilles’ heel of global trade: Building resilience where it matters most）",
+     "url": "https://www.mckinsey.com/mgi/our-research/the-achilles-heel-of-global-trade-building-resilience-where-it-matters-most"
+    },
+    {
+     "k": "item",
+     "sub": "数字人民币仅是中国全球支付网络的一环。",
+     "t": "[大西洋理事会] 数字人民币只是中国扩张中全球支付网络的一部分（The digital yuan is only part of China’s expanding global payments network）",
+     "url": "https://www.atlanticcouncil.org/blogs/econographics/the-digital-yuan-is-only-part-of-chinas-expanding-global-payments-network/"
+    },
+    {
+     "k": "item",
+     "sub": "考察六所高中虚拟企业计划的实施与成本。",
+     "t": "[RAND研究报告] 在高中运营模拟企业：六所学校虚拟企业计划的实施与成本（Running a Simulated Business in High School: The Implementation and Costs of the Virtual Enterprises Program in Six High Schools）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5126-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "以区域对比研究圣莫尼卡近期经济社会趋势。",
+     "t": "[RAND研究报告] 圣莫尼卡近期经济与社会趋势：含区域对比的案例研究（Santa Monica’s Recent Economic and Social Trends: A Case Study with Regional Comparisons）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5222-1-v2.html"
+    },
+    {
+     "k": "item",
+     "sub": "高收入父母更常用AI并鼓励孩子使用。",
+     "t": "[RAND研究报告] 高收入父母更多使用AI并鼓励子女效仿（Higher-Income Parents Use AI More and Encourage Their Children to Do the Same）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4742-5.html"
+    },
+    {
+     "k": "item",
+     "sub": "介绍英国科研文化良好实践交流平台设计。",
+     "t": "[RAND研究报告] 设计英国科研文化良好实践交流平台：共同创建的交付模式（Designing the UK’s Good Practice Exchange for research culture: A co-created delivery model）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4061-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "提供中国科学院相关名录信息。",
+     "t": "[RAND研究报告] 中国科学院名录（Chinese Academy of Sciences Directory）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4687-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "探讨中美关系与全球经济秩序的韧性与改革。",
+     "t": "[CSIS] 韧性与改革：中美关系与全球经济秩序（Resilience and Reform: U.S.-China Relations and the Global Economic Order）",
+     "url": "https://www.csis.org/analysis/resilience-and-reform-us-china-relations-and-global-economic-order"
+    },
+    {
+     "k": "item",
+     "sub": "梳理第120届国会面临的外交政策议题。",
+     "t": "[CSIS] 美国腹地的外交政策：第120届国会的议题（Foreign Policy in the American Heartland: Issues for the 120th Congress）",
+     "url": "https://www.csis.org/analysis/foreign-policy-american-heartland-issues-120th-congress"
+    },
+    {
+     "k": "item",
+     "sub": "评估尼日利亚保护基督徒及中部稳定举措。",
+     "t": "[CSIS] 评估尼日利亚保护基督徒与稳定中部地带的努力（Assessing Nigeria's Efforts to protect Christians and Secure the Middle Belt）",
+     "url": "https://www.csis.org/analysis/assessing-nigerias-efforts-protect-christians-and-secure-middle-belt"
+    },
+    {
+     "k": "item",
+     "sub": "汇总2026年11月11日各州动态。",
+     "t": "[CSIS] 各州周报：2026年11月11日（States Weekly: November 11, 2026）",
+     "url": "https://www.csis.org/analysis/states-weekly-november-11-2026"
+    },
+    {
+     "k": "item",
+     "sub": "呼吁使厄立特里亚与埃塞俄比亚避免战争。",
+     "t": "[布鲁金斯] 让厄立特里亚与埃塞俄比亚远离战争边缘（Pulling Eritrea and Ethiopia back from the brink of war）",
+     "url": "https://www.brookings.edu/articles/pulling-eritrea-and-ethiopia-back-from-the-brink-of-war/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "AI周报第194期，主题为间谍对家伙。",
+     "t": "[Zvi] AI第194期：间谍对家伙（AI #194: Spy Versus Guy）",
+     "url": "https://thezvi.wordpress.com/2026/11/12/ai-194-spy-versus-guy/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "基于北海证据研究中小企业数字采用能力差距。",
+     "t": "[Economics of Innovation and New Technology] 当探索超过利用：方向性能力差距与中小企业数字采用——北海证据（When exploration exceeds exploitation: directional capability gaps and SME digital adoption: evidence from North Sea）",
+     "url": "https://doi.org/10.1080/10438599.2026.2760891"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "研究风险投资在创业劳动力市场的中介作用。",
+     "t": "[Management Science] 重新调配骑师：风险投资在创业劳动力市场的中介作用（Redeploying the Jockeys: The Intermediary Role of Venture Capital in Entrepreneurial Labor Markets）",
+     "url": "https://doi.org/10.1287/mnsc.2023.01626"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "基于期望价值理论开发并验证研究合作量表。",
+     "t": "[Scientometrics] 研究合作量表的开发与验证：期望价值理论视角（Development and validation of the research collaboration scale: an expectancy-value theory approach）",
+     "url": "https://doi.org/10.1007/s11192-026-05871-z"
+    },
+    {
+     "k": "item",
+     "sub": "提出并讨论量子一致性定理。",
+     "t": "[Proceedings of the National Academy of Sciences] 量子一致性定理（The quantum agreement theorem）",
+     "url": "https://doi.org/10.1073/pnas.2613021123"
+    },
+    {
+     "k": "item",
+     "sub": "揭示p38α-MK2轴经核肌动蛋白重塑促卵巢癌进展。",
+     "t": "[Proceedings of the National Academy of Sciences] p38α MAPK–MK2轴驱动化疗介导的核肌动蛋白重塑以促进卵巢癌进展（The p38α MAPK–MK2 axis drives chemotherapy-mediated nuclear actin remodeling to promote ovarian cancer progression）",
+     "url": "https://doi.org/10.1073/pnas.2615905123"
+    }
+   ],
+   "date": "2026-11-13",
+   "id": "产业动态/2026-11-13",
+   "title": "📰 每日简报 2026-11-13",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📅 报告日历 11月13日"
+    },
+    {
+     "k": "p",
+     "t": "今天发布：\n1. 【国际能源署（IEA）】石油市场报告2026年11月号（Oil Market Report – November 2026）——月度全球石油供需、库存与价格权威数据，中东局势下跟踪能源市场的例行必读\n链接 https://www.iea.org/events/oil-market-report-november-2026"
+    },
+    {
+     "k": "p",
+     "t": "明天发布：\n无已预告的正式报告"
+    },
+    {
+     "k": "p",
+     "t": "未来7天（仅列有明确日期预告）：\n1. 【美国国家科学基金会（NSF）国家科学与工程统计中心（NCSES）】科学与工程领域研究生与博士后调查（Survey of Graduate Students and Postdoctorates in Science and Engineering，GSS）2025年秋季数据表——美国科研人才队伍规模与结构的权威年度统计，对科技人才统计数据库有直接参考价值，11月18日发布\n链接 https://ncses.nsf.gov/schedule-of-release-dates"
+    },
+    {
+     "k": "p",
+     "t": "2. 【国际能源署（IEA）】世界能源展望2026（World Energy Outlook 2026）——IEA旗舰报告，中东能源冲突背景下多情景全球能源安全与转型研判，11月19日发布并线上直播\n链接 https://www.iea.org/events/world-energy-outlook-2026"
+    },
+    {
+     "k": "p",
+     "t": "另有：WIPO《Technology SPARK：深科技初创与衍生企业专利分析报告》已定11月26日线上发布（官方预告确认，超出7天窗口）；牛津Insights《政府AI就绪指数》2026版官方表示12月出版，确切日期未公布；OECD《经济展望》12月号官方发布预告尚未出台。"
+    },
+    {
+     "k": "p",
+     "t": "补注：IMD《世界数字与AI排名2026》（World Digital and AI Ranking 2026）已于11月11日发布，IMD官网新闻页与韩国科学技术信息通信部新闻资料均载明该排名正式取代原世界数字竞争力排名；斯坦福AI100第三期报告《AI Goes Mainstream》已于11月10日发布。两项均为近日已出报告，补记以免遗漏。"
+    }
+   ],
+   "date": "2026-11-13",
+   "id": "报告日历/2026-11-13_Hermes_deepseek-v4-pro_报告日历",
+   "title": "报告日历 11月13日",
+   "type": "报告日历"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "CSET解析AI关停机制：干预分六个层级各有主体，政策设计须按事件类型匹配"
+    },
+    {
+     "k": "p",
+     "t": "2026年11月12日，乔治城大学安全与新兴技术中心（CSET）发布政策分析《AI关停机制：政策制定者应知之事》（AI Kill Switches: What Policymakers Should Know）。针对近期美国联邦与州层面相继提出的AI关停机制立法倡议，报告将AI技术栈拆解为网络、应用、智能体框架、模型、芯片、数据中心基础设施六个干预层级，逐一说明各层级的关停动作与可执行主体，比较不同干预在破坏面与技术、政治可行性上的差异，并提出关停命令与事件信息匹配的程序性框架。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点\n（一）关停机制可在技术栈六个层级分别实施，且各有不同的干预所有者。网络层可由域名系统提供商、内容分发网络、互联网服务提供商断网或屏蔽地址；应用层由应用所有者关停应用或封禁账户；智能体框架层可移除智能体对工具的访问权限、删除记忆与上下文文件；模型层可撤销API访问或执行内部关停协议；芯片层由硬件或数据中心运营商关停虚拟机或图形处理器；基础设施层可对机架物理断电。干预所有者未必是技术开发者。\n（二）不同层级干预的破坏面差异悬殊，附带损害随干预面扩大而上升。报告对比指出，断开单一芯片电源与断开整个数据中心电源的波及面截然不同；干预越宽泛，附带破坏与协调成本越大。政策制定者应评估各干预在技术可行性与政治可行性上的差异，优先选择足以终止事件的最小破坏组合。\n（三）不同威胁模型需要不同的关停方案。恶意行为者使用商用部署模型，可通过IP过滤、API限制、框架封禁或芯片断连阻断；而模型部署者不知情的逃逸智能体，可能需要多层级、宽范围、高协调成本的组合关停。事件范围越广，越可能不得不接受更具破坏性的干预。\n（四）关停命令的落地依赖事件信息与干预机制的四步匹配程序。报告提出：确认AI事件源自何处，确定能以最小破坏终止事件的一种或组合干预机制，识别该机制的所有者并建立联系渠道，安排干预效果的评估与核验。报告同时提示，部分立法提案已授权政府官员直接下达关停指令。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示\n（一）关停能力分散于产业链多个主体，立法宣示须配套跨层级响应程序方能落地。干预能力实际掌握在云厂商、域名服务商、芯片与数据中心运营商等手中，政府命令要生效必须穿透多层商业合同；制度设计的关键不在是否设立关停义务，而在建立各层级所有者可联系、可问责的响应机制。\n（二）分级关停框架可与我方模型分级监管和应急响应制度衔接。六层级干预天然对应基础设施、模型、应用三层既有监管对象，可考虑将关停能力纳入大模型服务提供者的安全义务，写入应急响应预案与备案要求，作为分级监管的配套执行手段，而非另设孤立的总体开关制度。\n（三）智能体框架层是治理空白点，值得补位。报告单列智能体框架层级，指出该层是关停智能体的关键节点，可删除记忆、移除工具权限；当前对智能体治理的讨论多聚焦模型与应用两端，对框架与脚手架这一中间层的权责归属关注不足，制度设计应予明确。\n（四）把关停定位为应急兜底而非核心防线。报告反复强调不同事件需要不同机制、宽泛干预代价高昂，隐含判断是关停机制无法替代前置的安全评估与对齐措施；治理设计应避免以事后开关掩盖事前责任，防止关停条款沦为象征性立法。"
+    }
+   ],
+   "date": "2026-11-13",
+   "id": "观察与思考/2026-11-13_Hermes_deepseek-v4-pro_CSET解析AI关停机制六层级",
+   "title": "CSET解析AI关停机制：干预分六个层级各有主体，政策设计须按事件类型匹配",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "兰德欧洲发布中科院名录总报告：50家研究所中29家持续参与中国国防能力建设"
+    },
+    {
+     "k": "p",
+     "t": "2026年11月12日，兰德公司欧洲分部（RAND Europe）发布《中国科学院名录：50家研究所军民联系概览与识别信号》（Chinese Academy of Sciences Directory）总报告，英国外交、联邦与发展事务部资助。报告基于2025年10月至2026年1月收集的公开信息，从国防咨询角色、国防奖项、国防资助、国防实验室、军事技术专利、与国防实体科研合作六个指标对50家中科院研究机构逐所打分，将机构划分为核心国防伙伴、常规国防伙伴、有限国防伙伴、民用机构四类，为外国政府、企业与高校开展对华科技合作尽职调查和出口管制审查提供公开工具。报告认为，中科院与国防体系的联系广泛存在且持续加深，但其性质复杂、透明度有限。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点\n（一）50家研究机构中29家持续参与中国国防能力建设，参与深度差异明显。按规则化分类，2家被列为核心国防伙伴，17家为常规国防伙伴，12家为有限国防伙伴，其余19家归类为民用机构。报告强调，分类仅依据公开证据信号，不代表对具体机构从事军事研究的认定。\n（二）国防联系主要通过资金资助与科研合作两条渠道显现。六项指标中，国防资助（平均3.02分）与国防实体科研合作（平均3.24分）得分最高。50家机构中49家承担过国防实体资助的研究，此类资助2021至2025年年均增长2.4%；全部50家均与国防实体有合作发表，论文由2021年的3064篇增至2025年的4568篇，年均增长10.5%，报告据此判断中科院与中国国防科研生态的融合正在加速。\n（三）先进材料是国防相关活动的集中领域。按英国国家安全与投资法（NSIA）17个敏感行业分类，核心与常规国防伙伴中70%涉及先进材料，全部机构中38%涉及该领域，其次为卫星与航天技术（12%）。机构规模越大国防参与越深，地理区位并非决定因素，核心与常规伙伴既分布于国防工业重镇大连、沈阳、西安，也出现在民用产业发达的深圳、宁波。\n（四）咨询与奖项渠道呈点状分布，直接的军方人事联系少见。234名院所领导中约十分之一曾任国防或两用领域专家委员会职务，其中52%的任职具有国防或两用属性，且集中于航空航天、海洋领域；多数咨询面向科技部、工业和信息化部等民用部门的两用计划，明确指向军委装备发展部的仅有一例（经中国载人航天工程办公室）。227项国防奖项中，军事科学技术进步奖（35%）与国防科学技术进步奖（20%）为主，颁发主体上工业和信息化部与军队大体各半。\n（五）长春光机所军事技术专利领跑，并关联被美制裁的衍生企业。中科院军事技术专利授权量由2020年的22项升至2023年、2024年的各81项，头部类别为军用装备管理维护（62项）、战场通信（46项）、军用车辆（38项）。长春光学精密机械与物理研究所位居榜首，专利聚焦人工智能赋能的图像分析与增强技术在武器防护、测试与感知方面的应用；其衍生企业长光卫星技术股份有限公司运营吉林一号遥感星座，已因向解放军提供地理空间情报支持被美方制裁。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示\n（一）公开数据已足以支撑外方对中方科研机构逐所画像，透明度治理须从被动应对转向主动设计。报告完全依托论文、专利、奖项、人事等公开信息即可完成六指标打分，并指出中科院因缺乏国际审视压力而并无隐藏国防联系的动机，实验室与院所常在公开渠道主动展示国防贡献。我方科研单位在国际视野中的可观察性远超自身认知，对外合作审查预案应以公开信息自我评估为基础。\n（二）外方军民融合风险识别的重点领域高度集中，可据此建立对等的敏感领域清单。先进材料、卫星与航天技术、人工智能是外方标注的三大敏感区，与我方重点布局高度重叠；科研管理与对外合作审查可参照NSIA式行业分类建立我方口径的敏感技术合作清单，形成与外方对话的共同语言。\n（三）报告定位是帮助合作方走向谨慎合作而非全面隔绝，为我方科技外交留出操作空间。兰德欧洲明确提出该工具旨在帮助伙伴达成合规的研究合作，避免因信息不足而放弃有价值的民用科学合作；我方可在对外科技合作中主动提供机构合规信息与民用属性证据，降低外方尽职调查成本，化被动审查为主动透明。\n（四）引用该报告时须注意其口径局限。数据快照截至2026年初且报告声明不再更新；报告亦承认大型机构因论文专利体量大而更易被判定为国防伙伴，规模效应可能抬高部分机构的国防参与度评分。对策研究引用时应标注口径并警惕这一测量偏差。"
+    }
+   ],
+   "date": "2026-11-13",
+   "id": "观察与思考/2026-11-13_Hermes_deepseek-v4-pro_兰德欧洲中科院名录50所29家涉国防",
+   "title": "兰德欧洲发布中科院名录总报告：50家研究所中29家持续参与中国国防能力建设",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "兰德调查显示美国家庭AI使用差距扩大：高收入父母更多使用AI并更鼓励子女效仿"
+    },
+    {
+     "k": "p",
+     "t": "2026年11月12日，兰德公司发布研究报告《高收入父母更多使用AI并鼓励子女效仿》（Higher-Income Parents Use AI More and Encourage Their Children to Do the Same），盖茨基金会资助。研究基于兰德美国生活小组旗下父母小组与青少年小组的四轮全国代表性调查，父母调查于2025年2月和2026年5月开展，青少年调查于2025年5月和2026年5月开展，样本约1000名家长、1800名12至18岁青少年，其中533名青少年与427名家长同户匹配。报告发现，家长自身AI使用及对子女使用AI的鼓励正沿收入线分化，进而传导为青少年学业AI使用的收入差距，且子女感知到的家长态度对其AI使用的影响超过家庭收入等多数因素。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点\n（一）家长AI使用增长最快的是年收入15万美元以上家庭，收入间差距持续扩大。家长因工作或个人用途使用AI的比例由2025年的54%升至2026年的72%；其中年收入15万美元以上家庭达84%，年收入5万美元以下家庭为63%，最高与最低收入家庭之间的使用差距在15个月内由15个百分点扩大至21个百分点。\n（二）高收入家长更鼓励子女在学业中使用AI，鼓励强度也更高。67%的高收入家长鼓励子女做作业时使用AI，低收入家长为45%；17%的最高收入家长鼓励子女在校园规则允许范围内尽可能使用AI，多数家长则倾向将其限定于头脑风暴、检查作业等辅助用途。\n（三）子女AI使用习惯明显追随父母。父母频繁使用AI的青少年中63%报告在至少部分科目的作业中使用AI，父母从不使用AI的青少年中该比例为40%。青少年作业AI使用率的收入差距从无到有：2025年春季高低收入家庭均为39%左右，2026年春季变为57%对43%，差距扩大至14个百分点。\n（四）子女感知到的家长态度是AI使用的最强预测因素之一。在533对同户匹配样本中，感知到家长鼓励的青少年81%在作业中使用AI，感知到劝阻的仅38%；该感知与AI使用的关联强度超过性别、家庭收入、家长对AI危害的认知等所有被考察因素，仅弱于年龄。\n（五）报告提出分层建议，并承认学业后果尚不确定。对学区和州，建议向家庭发送循证提示、在学校设备上设置策略层工具限制学生初做作业时使用通用AI聊天机器人；对家长，建议明确区分AI代做作业与AI辅助思考的界限；对AI开发商，建议开发区分有害认知外包与有益辅助的护栏功能而非一刀切禁用。高收入青少年更高的AI使用最终会扩大还是缩小既有学业差距，报告认为尚无定论。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示\n（一）AI使用差距呈现代际传导特征，数字鸿沟的观测单元应从个体上移至家庭。子女AI使用的最强预测变量是感知到的家长鼓励而非家庭收入本身，说明AI鸿沟不只是接入和技能问题，更是家庭教育策略的传导结果；我国青少年数字素养与AI使用调查应将家长AI素养、亲子使用规则纳入常规测量维度。\n（二）AI正从工具差异演化为学习方式差异，教育公平政策窗口正在收窄。美国高低收入家庭子女作业AI使用率一年内从齐平变为相差14个百分点，扩散速度显著快于以往计算机与互联网的接入扩散；若AI辅助学习确有增益，早期使用差距将以复利方式转化为学业差距，需在普及早期即介入。\n（三）按认知环节分层治理的思路可为我方中小学AI使用指南提供操作性框架。报告反对完全禁止与完全放开两个极端，主张按任务环节区分使用，即初次作答禁用、修改润色可用。这一按学习认知过程而非按人群一刀切的管理思路，比单纯的禁用令更可行，也更易被师生接受。\n（四）AI使用差距可测、可追踪，宜建立中国版监测基线。兰德以四轮面板调查在15个月内捕捉到21个百分点的差距扩大，证明该类差距适合高频追踪；我国已有住户调查与学生调查中若增设AI使用与家长态度模块，即可形成中国版的差距基线与预警机制，为数字鸿沟研究和教育政策评估提供数据支撑。"
+    }
+   ],
+   "date": "2026-11-13",
+   "id": "观察与思考/2026-11-13_Hermes_deepseek-v4-pro_兰德美国家庭AI使用鸿沟扩大",
+   "title": "兰德调查显示美国家庭AI使用差距扩大：高收入父母更多使用AI并更鼓励子女效仿",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "【企业金融日课｜周五·监测复盘日】2026年11月13日"
+    },
+    {
+     "k": "p",
+     "t": "本周钱流快讯五条（链接均已逐一核验）：\n一、Anthropic IPO定价区间落地（11月10日修正版S-1）：发行8.25亿A类股、每股70至78美元，最高募资643.5亿美元，完全稀释估值最高1.405万亿美元；另向AMD、博通、谷歌、美光、微软、英伟达、台积电定向发售260亿美元N类股。报道称11月18日定价、19日纳斯达克挂牌（代码ANT）。官方文件：https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm\n二、Anthropic 34亿美元买燃气轮机（11月9日，据FT）：接盘设备商OnePWR的卡特彼勒订单、共1.7吉瓦重型天然气发电机，据FT称系AI公司迄今最大单笔发电设备直购。https://techcrunch.com/2026/11/09/anthropic-joins-ais-natural-gas-frenzy-buys-3-4b-worth-of-turbines\n三、软银单季亏损71亿美元、过半来自电力设备（11月10日财报）：此前囤下超13吉瓦涡轮机订单、超实际需求近五成，不可退定金大幅减值。https://techcrunch.com/2026/11/12/softbanks-billion-dollar-loss-may-have-put-a-cap-on-ais-natural-gas-ambitions\n四、Rowan Digital Infrastructure新增逾15亿美元融资（11月12日）：6亿定期贷款增额、5.9亿循环信贷、3.55亿信用证，数据中心园区开发平台举债扩张。https://powermag.com/rowan-digital-infrastructure-secures-1-5-billion-in-financing-for-hyperscale-development-platform\n五、Torus获5亿美元成长资本（11月11日，Magnetar领投）：模块化推理设施，单站1至20兆瓦、签约到上线12至16周，表后接电绕开电网排队。https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry"
+    },
+    {
+     "k": "p",
+     "t": "复盘引导：把本周素材连成钱流链条，写三行总结。起点是周一二读的Anthropic（8954亿美元算力承诺、IPO前夜），中段是周三State of AI的供给端（七家云厂8790亿资本开支、1750亿残值担保债、220吉瓦燃气轮机订单），终点是今日五条：钱从哪来（IPO加定向配售约900亿）、往哪去（燃气轮机、数据中心债务、模块化算力）、哪里先漏水（软银电力押注减值）。写完自问一句：若下周三ANT首日破发，链条上哪个环节最先被传导？"
+    },
+    {
+     "k": "p",
+     "t": "注：SEC拦截了修正版S-1的自动下载（其余五篇已存06资料目录），官方原文请浏览器手动保存。"
+    }
+   ],
+   "date": "2026-11-13",
+   "id": "金融日课/2026-11-13_Hermes_deepseek-v4-pro_日课",
+   "title": "【企业金融日课｜周五·监测复盘日】2026年11月13日",
+   "type": "金融日课"
+  }
+ ]
+}

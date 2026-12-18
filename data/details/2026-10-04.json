@@ -1,0 +1,44 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[The Journal of Technology Transfer] Distributed signal production in entrepreneurial ecosystems: evidence from Nigeria, Kenya, and South Africa",
+     "url": "https://doi.org/10.1007/s10961-026-10395-y"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[The Journal of Technology Transfer] Collective sensemaking as a mechanism of sustainable entrepreneurial ecosystem emergence under institutional fragility",
+     "url": "https://doi.org/10.1007/s10961-026-10393-0"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Research on technology evolution analysis method from the problem–solution-effect (PSE) three-dimensional perspective",
+     "url": "https://doi.org/10.1007/s11192-026-05820-w"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Technology scanning: a systematic mapping review using text analytics",
+     "url": "https://doi.org/10.1007/s11192-026-05812-w"
+    }
+   ],
+   "date": "2026-10-04",
+   "id": "产业动态/2026-10-04",
+   "title": "📰 每日简报 2026-10-04",
+   "type": "产业动态"
+  }
+ ]
+}

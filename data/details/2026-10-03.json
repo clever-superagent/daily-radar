@@ -1,0 +1,280 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Sexual Assault and Sexual Harassment in the Coast Guard: Holistic Study and Analysis",
+     "url": "https://www.rand.org/pubs/research_reports/RRA3545-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] AI Data Center Siting on Federal Lands: An Energy View",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5050-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] The State of Global Development: Key Takeaways from UNGA 2026",
+     "url": "https://www.csis.org/analysis/state-global-development-key-takeaways-unga-2026"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Trump’s Greenland Deal: Modest Gains, Lasting Costs",
+     "url": "https://www.csis.org/analysis/trumps-greenland-deal-modest-gains-lasting-costs"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] What Should the U.S. Government Do in Response to the FBI Hack?",
+     "url": "https://www.csis.org/analysis/what-should-us-government-do-response-fbi-hack"
+    },
+    {
+     "k": "h",
+     "t": "政府法规·美国 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Executive Office of the President] Inaugurating the Era of Super Intelligence",
+     "url": "https://www.federalregister.gov/documents/2026/10/02/2026-20321/inaugurating-the-era-of-super-intelligence"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Replacing Large Language Models with Jev Decision Models for Low-Latency Edge Service Orchestration",
+     "url": "https://arxiv.org/abs/2609.22753"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Ego2Act: Evaluating Goal-Directed Manipulation in Egocentric Video Generation",
+     "url": "https://arxiv.org/abs/2610.01092"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] MemFold: Learning Compact Soft Memory for Long-Context Personalization via On-Policy Optimization",
+     "url": "https://arxiv.org/abs/2609.36435"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Video Generation Models: A Survey of Post-Training and Alignment",
+     "url": "https://arxiv.org/abs/2610.00812"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Persona Dosing: Calibrated Activation Steering for Graded Trait Control",
+     "url": "https://arxiv.org/abs/2609.36388"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Transformers Stop Thinking Too Early, and a Tiny LoRA Fixes It",
+     "url": "https://arxiv.org/abs/2609.36585"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Honeycomb: Constant-Size Scene Memory Representation for Video World Models",
+     "url": "https://arxiv.org/abs/2609.37690"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] X-Tree: Tokenizing Reusable Experience for Efficient Agent Generalization",
+     "url": "https://arxiv.org/abs/2609.32993"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] OpenTumorBoard: A Real-World Benchmark of Multidisciplinary Tumor Board Discussion Trajectories",
+     "url": "https://arxiv.org/abs/2609.32810"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Keyword Harnesses Fail Open: A Cheap Diagnostic Ladder for Tool-Use Claims in Small Language Models",
+     "url": "https://arxiv.org/abs/2610.02142"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] ScholarCatalyst: A Benchmark for Retrieving Papers That Inspire New Research",
+     "url": "https://arxiv.org/abs/2610.02202"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] On-Policy or Off-Policy Learning? A Systematic Study of Distillation Dynamics",
+     "url": "https://arxiv.org/abs/2609.35259"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] RLE-Bench: A Qualifying Exam for Coding Agents as Robot Learning Engineers",
+     "url": "https://arxiv.org/abs/2609.34210"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] SemanTok: Predictable Semantic Tokens for Efficient Autoregressive Video Generation",
+     "url": "https://arxiv.org/abs/2610.00686"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Where-OPD: Spatially Guided On-Policy Self-Distillation of MLLMs with Synthetic Scenes",
+     "url": "https://arxiv.org/abs/2610.02117"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] A model guide for the GPT-6 family",
+     "url": "https://openai.com/index/practical-guide-building-gpt-6"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Chatham scales its capital markets expertise with OpenAI",
+     "url": "https://openai.com/index/chatham-financial"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleAI] The latest AI news we announced in September 2026",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] NVIDIA DGX Spark 64GB Gives Developers More Ways to Build and Scale Local AI",
+     "url": "https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleResearch] October 2, 2026 Toward provably private learning from federated data Mobile Systems · Security, Privacy and Abuse Prevention · Software Systems & Engineering",
+     "url": "https://research.google/blog/toward-provably-private-learning-from-federated-data/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (10)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSET] China has cracked down on AI relationships. Is it ahead of the game?",
+     "url": "https://cset.georgetown.edu/article/china-has-cracked-down-on-ai-relationships-is-it-ahead-of-the-game/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSET] What America and China Fear Most About AI",
+     "url": "https://cset.georgetown.edu/article/what-america-and-china-fear-most-about-ai/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Site-Blocking Will Not Defend IP, No Matter the Bill’s Name",
+     "url": "https://www.eff.org/deeplinks/2026/10/site-blocking-will-not-defend-ip-no-matter-bills-name"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Congress Has Another Site-Blocking Bill, And This One Targets VPNs",
+     "url": "https://www.eff.org/deeplinks/2026/10/congress-has-another-site-blocking-bill-and-one-targets-vpns"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Victory! Court Rejects Government Effort to Dismiss Social Media Surveillance Lawsuit",
+     "url": "https://www.eff.org/press/releases/victory-court-rejects-government-effort-dismiss-social-media-surveillance-lawsuit"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Ola Bini Ordered to Leave Ecuador Under Obscure Accusations",
+     "url": "https://www.eff.org/deeplinks/2026/10/ola-bini-ordered-leave-ecuador-under-obscure-accusations"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] Pause, pivot, or accelerate: SaaS in the age of agentic AI",
+     "url": "https://www.mckinsey.com/industries/financial-services/our-insights/pause-pivot-or-accelerate-saas-in-the-age-of-agentic-ai"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] The bank’s digital twin: The future of nonfinancial risk management",
+     "url": "https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/the-banks-digital-twin-the-future-of-nonfinancial-risk-management"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Climate Resilience Starts With Care",
+     "url": "https://www.project-syndicate.org/commentary/leaving-care-out-of-climate-adaptation-plans-will-come-at-a-high-cost-by-caren-grown-2-and-kendall-trelegan-2026-10"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] What is the debasement trade?",
+     "url": "https://www.brookings.edu/articles/what-is-the-debasement-trade/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Strategic Management Journal] When money isn't everything: Identifying stage‐based patterns of entrepreneurial resource acquisition",
+     "url": "https://doi.org/10.1002/smj.70134"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Deep learning of fossil pollen morphology reveals 25,000 y of ecological change in eastern African grasslands",
+     "url": "https://doi.org/10.1073/pnas.2607372123"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] A structure-aware generative AI framework for revealing functional relationships in protein families",
+     "url": "https://doi.org/10.1073/pnas.2536965123"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Convergent innovation of (crypto)vivipary via asymmetric dismantling of seed desiccation and dormancy machinery",
+     "url": "https://doi.org/10.1073/pnas.2602105123"
+    }
+   ],
+   "date": "2026-10-03",
+   "id": "产业动态/2026-10-03",
+   "title": "📰 每日简报 2026-10-03",
+   "type": "产业动态"
+  }
+ ]
+}

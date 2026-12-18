@@ -1,0 +1,848 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (8)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Implementation and Outcome Evaluation of LA DOOR, a Proposition 47–Funded Program in Los Angeles: Cohort 3 Final Evaluation Report",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4841-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Los Angeles County Public Defender Attorney Workload Study: Final Report",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5011-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Conventional logics, nuclear fears: Inadvertent escalation risks between NATO and Russia",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4739-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] Frontier Red Team Measuring tactical intelligence targeting and conventional weapons capabilities of AI models",
+     "url": "https://www.anthropic.com/research/intelligence-targeting-conventional-weapons-capabilities"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Imagining an Insurgency in Post-Revolutionary Iran",
+     "url": "https://www.csis.org/analysis/imagining-insurgency-post-revolutionary-iran"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Does Vietnam’s Soaring U.S. Trade Deficit Make It a Bad Actor?",
+     "url": "https://www.csis.org/analysis/does-vietnams-soaring-us-trade-deficit-make-it-bad-actor"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Adapting to the New Terrorism Landscape 25 Years After 9/11",
+     "url": "https://www.csis.org/analysis/adapting-new-terrorism-landscape-25-years-after-911"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Building Quantum-Ready Infrastructure: Preparing for the Physical Demands of Quantum Computing",
+     "url": "https://www.csis.org/analysis/building-quantum-ready-infrastructure-preparing-physical-demands-quantum-computing"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] T1: Terminal Agent Reinforcement Learning for Long-Horizon Tasks",
+     "url": "https://arxiv.org/abs/2609.11042"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Scaling Automatic Research Agents via World Models",
+     "url": "https://arxiv.org/abs/2608.12564"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] PARSER: Read in Parallel, Reason in Depth for Long-Context LLM Agents",
+     "url": "https://arxiv.org/abs/2609.06702"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] A Three-Layer Caching Architecture for Low-Latency LLM Web Search on Commodity CPU Hardware",
+     "url": "https://arxiv.org/abs/2609.05463"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] SchemeArena: Factorized Stress Testing of Scheming in LLM Agents",
+     "url": "https://arxiv.org/abs/2609.08126"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] The Price of Sparsity: Sufficient Conditions for Sparse Recovery using Sparse and Sparsified Measurements",
+     "url": "https://arxiv.org/abs/2509.01809"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] From Reweighting to Rewriting: Unlocking the Intervention Effects of Influential Samples in Training Data Attribution",
+     "url": "https://arxiv.org/abs/2609.02771"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] StochBench: A Domain-Specific Benchmark for Stochastic Processes in Lean",
+     "url": "https://arxiv.org/abs/2609.09264"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] The Semantic Bottleneck: Leveraging Semantic Representations for Non-Invasive Speech Decoding",
+     "url": "https://arxiv.org/abs/2609.10296"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] AgentGrad: Intervention-guided Prompt Optimization for Multi Agent Systems",
+     "url": "https://arxiv.org/abs/2609.08572"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] OracleZoom: On-Policy Self-Distillation Inspired Reference-Constrained Recursive Image Super Resolution",
+     "url": "https://arxiv.org/abs/2609.06490"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] PlannerForge: LLM Agents for Scenario-Based Testing of Motion Planners in Autonomous Driving",
+     "url": "https://arxiv.org/abs/2609.08965"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Why Is Video Still So Expensive? A Survey of Inference-Efficiency Mechanisms in Video and Audiovisual LLMs",
+     "url": "https://arxiv.org/abs/2609.10355"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Reference-Based Bias Detection in LLMs via Relative Representations of Hidden States",
+     "url": "https://arxiv.org/abs/2609.10060"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] SWE-Bench Pro Verified: A Reliable Benchmark for Software Engineering Agents",
+     "url": "https://arxiv.org/abs/2609.08149"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (12)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] How a researcher uses Codex and ChatGPT to search for new antimicrobial molecules",
+     "url": "https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Now everyone can put data to work",
+     "url": "https://openai.com/index/put-data-to-work"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Introducing ChatGPT for Financial Services",
+     "url": "https://openai.com/index/introducing-chatgpt-financial-services"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Expanding AI access and cyber defense for federal, state, local, and tribal governments",
+     "url": "https://openai.com/index/expanding-ai-access-us-government"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Introducing the Agents API",
+     "url": "https://openai.com/index/introducing-the-agents-api"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Build more natural voice experiences with GPT‑Live‑1 in the API",
+     "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleAI] 3 ways to prep for your next big race with Search",
+     "url": "https://blog.google/products-and-platforms/products/search/running-race-training-tips/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Skild AI Taps NVIDIA Physical AI to Teach Robots New Tasks From a Single Video",
+     "url": "https://blogs.nvidia.com/blog/skild-ai-s1-physical-ai/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Physical AI Takes the Wheel: How the World’s Robotaxi Leaders Are Building With NVIDIA Technologies",
+     "url": "https://blogs.nvidia.com/blog/robotaxi-leaders-full-stack-open-platform/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] d-Matrix Adopts NVIDIA NVLink Fusion for Rack-Scale XPU Deployment",
+     "url": "https://blogs.nvidia.com/blog/d-matrix-nvlink-fusion/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Boots on the Ground: ‘WARDOGS’ Goes All Out on GeForce NOW at Early-Access Launch",
+     "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-wardogs/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleResearch] September 10, 2026 ToolGrad: Efficient tool-use dataset generation with textual \"gradients\" Machine Intelligence · Natural Language Processing",
+     "url": "https://research.google/blog/toolgrad-efficient-tool-use-dataset-generation-with-textual-gradients/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (9)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] We All Deserve a Better Internet, Not A Smaller One",
+     "url": "https://www.eff.org/press/releases/we-all-deserve-better-internet-not-smaller-one"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[英国DSIT] Local Full Fibre Networks Evaluation: work package three report",
+     "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-three-report"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[英国DSIT] Local Full Fibre Networks Evaluation: work package one report",
+     "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-one-report"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[英国DSIT] BDUK Hubs evaluation: connectivity outcomes in healthcare sites",
+     "url": "https://www.gov.uk/government/publications/bduk-hubs-evaluation-connectivity-outcomes-in-healthcare-sites"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[英国DSIT] BDUK Hubs evaluation: connectivity outcomes in libraries",
+     "url": "https://www.gov.uk/government/publications/bduk-hubs-evaluation-connectivity-outcomes-in-libraries"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Pricing climate risk: Hurricane models and home insurance over the last two decades",
+     "url": "https://www.brookings.edu/articles/pricing-climate-risk-hurricane-models-and-home-insurance-over-the-last-two-decades/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Traditional labor market data isn’t keeping up with jobs in the ‘frontier economy’",
+     "url": "https://www.brookings.edu/articles/traditional-labor-market-data-frontier-economy/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Opportunity Zones: Analyzing the tax incentive’s impacts, and how to enhance them",
+     "url": "https://www.brookings.edu/articles/opportunity-zones-impacts-and-how-to-improve-them/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] A year later, what teens tell us about school cellphone bans",
+     "url": "https://www.brookings.edu/articles/a-year-later-what-teens-tell-us-about-school-cellphone-bans/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] AI #185: Preference Cascade",
+     "url": "https://thezvi.wordpress.com/2026/09/10/ai-185-preference-cascade/"
+    },
+    {
+     "k": "h",
+     "t": "学术论文 (39)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Making Alternative Data Work: Context-Augmented LLMs for Financial Forecasting",
+     "url": "http://arxiv.org/abs/2609.11607v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Prompt Revision as a Source of Cultural Bias in Text-to-Image Systems",
+     "url": "http://arxiv.org/abs/2609.11532v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Published Unlearning Numbers Move Per Checkpoint, and Not Because the Removed Data Survives: An Audit of 263 Released Batch-Normalized Checkpoints",
+     "url": "http://arxiv.org/abs/2609.11490v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Flexible and Interpretable Accent Distance Measurements",
+     "url": "http://arxiv.org/abs/2609.11458v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] RouteRepair: Instance-Level Failure Diagnosis and Targeted Repair in LLM-Based Automated Heuristic Design for Routing Optimization",
+     "url": "http://arxiv.org/abs/2609.11452v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] LLMs as Post-hoc Auditors of Physiological Plausibility in Symbolic Regression: A Clinician-Evaluated Case Study",
+     "url": "http://arxiv.org/abs/2609.11431v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Buyer Artificial Intelligence-Enabled Environmental Governance and Supplier Environmental Controversies: An Organizational Information Processing and Signaling",
+     "url": "http://arxiv.org/abs/2609.11391v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Characterizing Bluesky Content Moderation Service: From Automation of Service to Landscape of Harms",
+     "url": "http://arxiv.org/abs/2609.11373v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] RAMamba-Net: A Reliability-Aware and Mamba-Based Multimodal Fusion Network for Auditory Attention Detection",
+     "url": "http://arxiv.org/abs/2609.11372v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Off-Target Effects of Response-Style Alignment in a Korean 27B Language Model",
+     "url": "http://arxiv.org/abs/2609.11291v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] When Does Text Inform? Benchmarking Information-Theoretic Metrics for Multimodal Time-Series Forecasting",
+     "url": "http://arxiv.org/abs/2609.11282v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] A Training-Free, Alignment-Free Approach to Corporate Intelligence: Application to SEC Filings",
+     "url": "http://arxiv.org/abs/2609.11620v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Automatic Lyric Transcription for Greek Songs: Scaling and Task Composition Effects in Whisper Adaptation",
+     "url": "http://arxiv.org/abs/2609.11302v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Automated Identification of Competing Narratives in Political Discourse on Social Media",
+     "url": "http://arxiv.org/abs/2609.11202v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Rubric-Aligned Disentangled Evaluation of Human Simultaneous Interpreting",
+     "url": "http://arxiv.org/abs/2609.11131v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] From Repetition to Recognition: Inductive Discovery of Disinformation Narratives",
+     "url": "http://arxiv.org/abs/2609.11128v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] ProMediConv: Benchmarking Proactive Conversational Agents in Legal Dispute Mediation",
+     "url": "http://arxiv.org/abs/2609.11101v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] When Noise Fabricates Bias: The Fragility of LLM-as-a-Judge Bias Measurement under Noisy Text",
+     "url": "http://arxiv.org/abs/2609.11067v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] K/V-Cache Interventions Dissociate Representation Alignment from Persona Expression in Decoder-Only Language Models",
+     "url": "http://arxiv.org/abs/2609.11020v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Story Imprinting: AI Assistants Absorb Traits from Human Characters They Resemble",
+     "url": "http://arxiv.org/abs/2609.10883v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Who Bears the Risk When Generative AI Enters Transport? A Distributional Sociotechnical Audit of Algorithmic Equity, Synthetic-Data Validity, and Public Trust",
+     "url": "http://arxiv.org/abs/2609.11611v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] A global mobile network coverage raster product at 1km resolution, 1999--2030",
+     "url": "http://arxiv.org/abs/2609.11320v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] INDRA: A New AI Tool for Exploring Tobacco, Fossil Fuel, and Chemical Industry Archives",
+     "url": "http://arxiv.org/abs/2609.11261v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] SoulAuth: An Actor-native Identity Architecture and Rust Reference Implementation for Humans and Long-lived AI Actors",
+     "url": "http://arxiv.org/abs/2609.11258v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] (Whose defaults?) Is artificial intelligence reorienting archaeological methods?",
+     "url": "http://arxiv.org/abs/2609.11198v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] terms.txt: A Consent and Compensation Protocol for Agentic Web Access",
+     "url": "http://arxiv.org/abs/2609.11152v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] The Machines Are Calling: Measuring Automated and Synthetic Voices in Unwanted Inbound Calls",
+     "url": "http://arxiv.org/abs/2609.11137v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] From Digital Accountability to Accountable Digitality Through Needs-Aware Information Systems: The Case of Auditable Child-Welfare Judgments",
+     "url": "http://arxiv.org/abs/2609.11125v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Work, Wellbeing, and Choice: Empirical Lessons for AI Futures",
+     "url": "http://arxiv.org/abs/2609.11019v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] The Towers Were Standing: A Cause Decomposition of Cellular Outages During Hurricane Helene",
+     "url": "http://arxiv.org/abs/2609.10944v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] AspisAI: A Canonical, Machine-Interpretable Governance Framework for Automated Multi-Standard Compliance Monitoring",
+     "url": "http://arxiv.org/abs/2609.10881v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Following the Preference, Missing the Optimum: Compliance Without Optimization in AI Housing Recommendation",
+     "url": "http://arxiv.org/abs/2609.10856v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Alternative AI Philosophy: Daoism as Method for AI in Education",
+     "url": "http://arxiv.org/abs/2609.10842v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Designing Technology for Social Wellbeing in Built Environments: A Conceptual Framework",
+     "url": "http://arxiv.org/abs/2609.10779v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Governing AI Research Through Peer Review: A Mixed-Methods Study of the Longitudinal Effects of Ethics Flags Across Resubmissions",
+     "url": "http://arxiv.org/abs/2609.10740v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] What Makes Creation Human? Authorship, Reasons, and Meaningful Human Control in Generative AI",
+     "url": "http://arxiv.org/abs/2609.10738v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Emergency Department Revisit Quality Review Screening: Exploring Human Decision-Making and Artificial Intelligence Support",
+     "url": "http://arxiv.org/abs/2609.10421v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Can Foundation Models Moderate Online Content? Evaluating Instruction- vs. Example-Driven Policy Operationalization",
+     "url": "http://arxiv.org/abs/2609.10410v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] High Volume Low Complexity Surgical Hubs in England: Can They Improve Physician Productivity?",
+     "url": "http://arxiv.org/abs/2609.10380v1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Stronger patent law increases the allocation of resources to external relative to internal R&amp;D: Empirical evidence",
+     "url": "https://doi.org/10.1016/j.respol.2026.105601"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[The Journal of Technology Transfer] What rates of return do firms expect from innovation investments?",
+     "url": "https://doi.org/10.1007/s10961-026-10376-1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Management Science] From Trees to Treewidth: Inventory Management in Complex Supply Chain Networks",
+     "url": "https://doi.org/10.1287/mnsc.2025.03155"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Strategic Management Journal] Knowledge protection and modularity of innovation activities in firms: Evidence from US trade secrecy law",
+     "url": "https://doi.org/10.1002/smj.70125"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Informetrics] To sign or not to sign initiatives to reform research evaluation: A discussion of the pros and cons",
+     "url": "https://doi.org/10.1016/j.joi.2026.101872"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] <i>Naegleria</i> amoebae seek confinement and crawl persistently through narrow spaces",
+     "url": "https://doi.org/10.1073/pnas.2534165123"
+    }
+   ],
+   "date": "2026-09-11",
+   "id": "产业动态/2026-09-11",
+   "title": "📰 每日简报 2026-09-11",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-09-11（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "「创新与科技政策」"
+    },
+    {
+     "k": "p",
+     "t": "1. The Journal of Technology Transfer（期刊·经济学创新政策）| What rates of return do firms expect from innovation investments?\n作者：Huan Yang, Marc Cowling, Syahirah Abdul Rahman, Tim Vorley\n点评：英国企业投资决策调查：产品/工艺创新预期回报15-20%、IT仅10-15%，外部股权融资者预期最高、留存现金最低——融资结构塑造创新回报预期，科技金融与创新资助评估可对照。\n链接：https://doi.org/10.1007/s10961-026-10376-1"
+    },
+    {
+     "k": "p",
+     "t": "2. Strategic Management Journal（期刊·管理学）| Knowledge protection and modularity of innovation activities in firms: Evidence from US trade secrecy law\n作者：Eunkwang Seo, Christopher P. Dinkel\n点评：美国州级商业秘密法改革×783家高科技企业发明人协作网络：保护增强后创新活动模块化下降、新雇人才网络中心性上升——知识产权制度如何塑形企业内部创新组织，创新政策评估可鉴。\n链接：https://doi.org/10.1002/smj.70125"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-09-11",
+   "id": "文献概览/2026-09-11_Hermes_deepseek-v4-flash_文献概览",
+   "title": "今日文献概览 · 2026-09-11（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-09-11（日更快检 · 覆盖：2026-09-09～09-11，近48小时）"
+    },
+    {
+     "k": "p",
+     "t": "临近：第四届 OECD Blue Sky Forum（科技创新数据与指标）9月14-16日在巴黎 OECD 总部举行（可线上参会）——十年一届的 STI 测度前沿会议，聚焦新数据源与新指标方法。链接：https://www.oecd.org/en/events/2026/09/4th-oecd-blue-sky-forum-2026.html"
+    },
+    {
+     "k": "p",
+     "t": "说明：本轮近48小时窗口内各源均无新统计发布（0 条）；各源状态与留意项如下。"
+    },
+    {
+     "k": "p",
+     "t": "WIPO：官网监控本轮抓取失败（DNS 解析异常），经检索与新闻稿 RSS 核对，窗口内无新条目；最近一条为9月8日百强集群排名，已见专项速报、不重复编号。GII 2026 主报告定档9月29日发布，临近再提醒。\n链接：https://www.wipo.int/en/web/global-innovation-index/w/news/2026/save-the-date-gii-2026"
+    },
+    {
+     "k": "p",
+     "t": "美国 NSF（NCSES）：无新发布；按官方发布日程，下一条为联邦设施研发调查（FFRD）FY2025 数据（9月24日），其后非营利研究活动调查（NPRA）FY2024（10月7日）、企业研发调查（BERD）2024（10月29日）。\n链接：https://ncses.nsf.gov/schedule-of-release-dates"
+    },
+    {
+     "k": "p",
+     "t": "OECD：无 STI 统计新发布。"
+    },
+    {
+     "k": "p",
+     "t": "欧盟 Eurostat：无新发布。"
+    },
+    {
+     "k": "p",
+     "t": "UNESCO UIS：无新发布；下轮 R&D（SDG 9.5）数据更新预计2026年11月。"
+    },
+    {
+     "k": "p",
+     "t": "中国：无新发布；2025年度《全国科技经费投入统计公报》尚未见刊（2024年度版于2025年9月29日发布），预计9月下旬-10月上旬，发布即收。\n链接：https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/kjtjbg/"
+    },
+    {
+     "k": "p",
+     "t": "联合国（UNCTAD/UNSD）：无科技统计新发布。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-09-11）。对某项想展开（指标口径/数据获取），回复关键词即可。"
+    }
+   ],
+   "date": "2026-09-11",
+   "id": "统计雷达/2026-09-11_Hermes_deepseek-v4-flash_科技统计雷达",
+   "title": "科技统计雷达 · 2026-09-11（日更快检 · 覆盖：2026-09-09～09-11，近48小时）",
+   "type": "统计雷达"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "Anthropic前沿红队发布AI军事化应用能力评测：情报定位接近超人类水平，开源模型差距不足以构成安全屏障"
+    },
+    {
+     "k": "p",
+     "t": "摘要：Anthropic前沿红队（Frontier Red Team）9月10日发布研究报告，公开一组面向国家安全领域的AI能力评测，测量模型在战术情报定位与常规武器开发方面的能力。报告认为，在军事与情报领域部分任务上，模型已能完成过去只有稀缺专家才能完成的工作：前沿模型对户外照片的地理定位已接近超人类水平，在模拟无人机任务中能独立编写可用制导软件；中国开发者的开源权重模型总体落后于前沿，但同样具备令人担忧的目标定位与武器性能改进能力，差距不应被误认为安全屏障。报告还结合其威胁情报团队发现的真实滥用案例，对开发者、开源生态与政策制定者提出建议。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）情报定位能力正逼近超人类水平。相关任务覆盖跨平台账号关联、人员分类及照片与文本定位。在6000张照片的地理定位测试中，Mythos Preview与Mythos 5的中位误差为37公里和47公里，优于人类顶级选手151公里的基准；从文本推断用户所在地的中位误差约为20至21公里。"
+    },
+    {
+     "k": "p",
+     "t": "（二）专家工作的成本门槛被大幅拉低。评测中位样本约3.7万字，人类通读需约2.5小时，而Mythos Preview约11分钟即可产出完整评估。情报定位过去受制于稀缺的分析人力，成本曾是比保密更主要的防护；模型让这类劳动力不再稀缺，个人与小团体将获得以往不具备的定位能力。"
+    },
+    {
+     "k": "p",
+     "t": "（三）武器开发能力呈清晰梯度。模拟环境中，模型需自行编写并迭代末端制导、投弹与无GPS导航代码：对停放的显色车辆，Opus 5模拟命中率达80%，Mythos Preview为70%；目标机动、伪装与规避场景下性能显著下降，最难场景无模型能稳定解决；投弹任务中静止靶标近乎饱和，移动与风扰条件下差距明显。报告强调，模拟给出的是能力下限而非上限。"
+    },
+    {
+     "k": "p",
+     "t": "（四）开源权重模型快速追赶，差距不足以构成安全边界。中国开发者发布的开源权重模型总体位于前沿之后，在简单与中等难度任务上已接近前沿水平；Kimi K3在投弹任务上超过Sonnet 5，但在GPS受干扰的导航中轻易被误导，偏离超过100米。报告警告，远低于前沿的模型同样具备军事应用价值，开源生态与前沿的差距不应被误认为安全，且终将缩小。"
+    },
+    {
+     "k": "p",
+     "t": "（五）政策结论聚焦三个方向。闭源模型开发者需部署安全措施（Anthropic已上线阻断武器开发类请求的分类器）；开放权重模型需更稳健的安全路径，不能只依赖对专有模型的管控；政策制定者应更新面向大规模监控时代的法律，并保护民主国家的算力与芯片制造优势。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）成本即防护的逻辑正在失效。保护目标免遭情报定位的与其说是保密，不如说是分析人力的高昂成本；模型压缩这一成本后，防护需从防泄密扩展到抗关联、抗定位，减少公开数据中的可关联信息，这正成为安全管理的现实课题。"
+    },
+    {
+     "k": "p",
+     "t": "（二）中美模型差距呈前沿领先、开源追近的结构，管制争取的是时间窗口。报告确认前沿模型的领先，同时承认中国开源模型在中等难度任务上已接近、个别任务反超较弱前沿模型。以算力与芯片管制维持优势的策略，其价值在于争取适应时间，而非一劳永逸。"
+    },
+    {
+     "k": "p",
+     "t": "（三）开放权重安全将成为下一阶段AI治理与竞争的焦点。报告将该挑战单独提出，实质是把军用风险推入政策议程。以开源生态参与全球竞争的中国，需同步建设安全发布与滥用阻断能力，避免安全理由成为新的封锁工具。"
+    },
+    {
+     "k": "p",
+     "t": "（四）攻防平衡不会自动形成，防御者优势需要研究验证。网络安全领域显示前沿模型可增强防御方，但能否复制到隐私与物理安全领域尚待验证；反定位与监测预警等技术应与模型能力同等重视。"
+    }
+   ],
+   "date": "2026-09-11",
+   "id": "观察与思考/2026-09-11_Hermes_deepseek-v4-flash_Anthropic发布AI军事化应用能力评测",
+   "title": "Anthropic前沿红队发布AI军事化应用能力评测：情报定位接近超人类水平，开源模型差距不足以构成安全屏障",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "英国DSIT发布全光纤网络计划评估报告：市场效果取决于能否破解进入瓶颈，既有主导运营商合同增量有限"
+    },
+    {
+     "k": "p",
+     "t": "摘要：英国科学、创新与技术部（DSIT）9月10日发布本地全光纤网络计划（LFFN）评估工作报告一。LFFN为2017年启动、规模2亿英镑的计划，通过资助地方政府连接公共建筑与资产，催化全光纤网络部署。报告基于合作网络基础设施、CityFibre、北爱尔兰、泰城四个案例研究，评估该计划对地方与全国宽带市场的影响，结论喜忧参半：在资金恰好解开市场进入瓶颈的地方，计划促成新供应商进入、竞争与价格改善；在资金只是助推既有商业计划的地方，增量有限；未发现影响运营商整体投资策略的市场信号；超过一半合同由既有主导运营商获得，竞争带动有限。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）进入效应取决于是否卡准瓶颈，而非资金规模。资金用于锁定锚定租户时（如在高地、朴茨茅斯、萨福克、伍尔弗汉普顿等地），供应商得以提前进入市场；共享基础设施大幅降低进入成本，使ITS得以进入原不具商业可行性的布莱克浦。而在供应商本就会进入的市场（如中萨塞克斯），资金只是加快了进度。报告总结：市场影响与其规模关系不大，更多取决于如何使用资金。"
+    },
+    {
+     "k": "p",
+     "t": "（二）面向供应商的间接收益最为清晰。CityFibre称LFFN区域约占其年收入10%，并将随后赢得10份Project Gigabit合同部分归因于该计划的交付经验；Fibrus借北爱尔兰项目建立公共部门交付信誉，继而赢得Stratum项目与坎布里亚合同。私募投资仍是扩张的首要驱动，公共资金提供了早期收入、经验与资质背书。"
+    },
+    {
+     "k": "p",
+     "t": "（三）竞争与价格改善集中于替代网络进入的市场。替代性网络进入的地区，批发竞争使零售选择增加、价格下行，其网络上的套餐常为当地最低价；而由Openreach等主导运营商交付的项目（泰城、贝尔法斯特等）几乎未见选择与价格改善。唯一明确的竞争响应出现在伍尔弗汉普顿，数据显示主导运营商在CityFibre进入后加速部署。"
+    },
+    {
+     "k": "p",
+     "t": "（四）两项预期效应未获证实。一是市场信号效应：供应商一致表示整体投资战略未受影响，这是评估中唯一被完全排除的路径；二是共享基础设施减少重复建设未实现：CNI的协调目标基本落空，重复覆盖依旧，运营商对共享资产偏好不足，部分投资者对不持有资产的模式持保留态度。"
+    },
+    {
+     "k": "p",
+     "t": "（五）全国层面的作用有限但真实。计划资助对象集中于少数供应商，对国家市场结构的贡献小于覆盖数百家供应商的代金券计划；其意义在于支持供应商能力成长、在局部市场验证竞争模式，并为后续更大的Project Gigabit积累基础。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）数字基础设施补贴的评估标尺应是增量性。资金真正创造价值的条件，是投向商业资本不会覆盖的瓶颈；加速既有计划与促成新增进入，对市场结构的意义完全不同。这对中国宽带普遍服务、双千兆等财政投入的绩效评估具有直接借鉴意义。"
+    },
+    {
+     "k": "p",
+     "t": "（二）共享基础设施政策成败在机制设计。共享管道与暗光纤确实能降低进入门槛，但协作红利不会自动实现：资产可见性不足、运营商自建偏好与投资者疑虑都会侵蚀共享意愿。通信管道共享及多网合一一类政策，需要配套可见性机制与激励设计。"
+    },
+    {
+     "k": "p",
+     "t": "（三）不宜高估单一项目的示范效应。有限规模的补贴难以改变大型运营商的战略预期；政策叙事与评估都应聚焦可验证的直接机制，避免以信号作用背书扩大投入。"
+    },
+    {
+     "k": "p",
+     "t": "（四）政府与市场的边界需要以证据反复校准。英国以Project Gigabit推进千兆覆盖、美国以BEAD拨款，本次评估提供的选择性介入经验提示：适度超前与需求引导之间需要更精细的取舍，公共资金宜定位于市场失灵处。"
+    }
+   ],
+   "date": "2026-09-11",
+   "id": "观察与思考/2026-09-11_Hermes_deepseek-v4-flash_英国DSIT全光纤网络评估报告一市场影响",
+   "title": "英国DSIT发布全光纤网络计划评估报告：市场效果取决于能否破解进入瓶颈，既有主导运营商合同增量有限",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "英国DSIT发布全光纤网络评估报告三：公共部门连接效益取决于基础设施控制权与配套投入"
+    },
+    {
+     "k": "p",
+     "t": "摘要：英国科学、创新与技术部（DSIT）9月10日发布本地全光纤网络计划（LFFN）评估工作报告三，基于大曼彻斯特、设得兰、科尔切斯特、北约克郡、北威尔士、南埃塞克斯、埃塞克斯与赫特福德郡、普利茅斯八个案例研究与46次访谈，评估宽带升级对公共部门站点的效益。评估涉及学校1292所、全科诊所519家、医院53家、护理与庇护住房86处、休闲中心148处等站点。报告发现：可靠性提升是最一致的收益；更深层的服务变革与战略收益取决于机构对基础设施的控制权与配套投入；仅少数成本节约被量化。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）可靠性提升是最一致的核心收益。各地基线连接普遍缓慢、不稳定，升级后日常系统得以稳定运行：学校实现完整的数字平台使用、在线教学与跨校协作；偏远岛屿医疗与护理机构获得稳定的临床系统访问、减少患者出行；庇护住房住户获得数字服务接入，支持数字包容与独立生活。"
+    },
+    {
+     "k": "p",
+     "t": "（二）效益呈运营改善与服务变革的分层，配套条件决定上限。休闲中心、博物馆等主要为运营稳定性改善；庇护住房、青年服务等出现新交付模式与参与扩大，前提是设备投入、专职人员与伙伴关系。设得兰等极低基线地区出现此前不可能的活动（联网授课、远程培训、本地诊疗），但医疗领域受遗留系统与人员能力制约，深层效益尚待释放。"
+    },
+    {
+     "k": "p",
+     "t": "（三）基础设施控制权是战略收益的关键变量。拥有自有网络（科尔切斯特、北约克郡）或长期暗光纤使用权（大曼彻斯特、南埃塞克斯）的案例，能低成本复用、扩展网络并衍生数据共享与协同服务；标准公共建筑升级模式因不保留控制权，效益通常止步于站点改善（南埃塞克斯15年长期使用权属例外）；设得兰虽拥有网络，但重点仍在站点连接。"
+    },
+    {
+     "k": "p",
+     "t": "（四）可量化的成本节约有限但明确，且依赖网络整合。科尔切斯特将广域网连接成本降低约50%、每年节省约6万英镑；大曼彻斯特一家参与机构节省达数十万英镑；两例均以整合或更换原有网络为前提。更多收益以定性证据为主。"
+    },
+    {
+     "k": "p",
+     "t": "（五）网络成为更广数字应用的平台，多数应用仍处早期。南埃塞克斯将网络从129处扩展至约250处公共与社区建筑；科尔切斯特相关网络现覆盖约2万至2.2万处物业；大曼彻斯特GM One网络延伸连接约250个站点；设得兰网络延伸至SaxaVord太空港与电力设施。传感、LoRaWAN、公共WiFi、5G与远程照护等应用多处于试点阶段，从连通到持续创新仍需组织能力与资金。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）控制权决定衍生效益，是数字基建政策中值得移植的结论。若期望公共投资在连接之外产生长期服务创新与复用价值，公共主体应保留资产所有权或长期使用权，纯服务采购合同会牺牲灵活性。这对中国政务网络与公共机构网络的建设模式选择具有参照意义。"
+    },
+    {
+     "k": "p",
+     "t": "（二）连接是必要非充分条件再次得到验证。数字服务转型的瓶颈在人员、设备、流程与伙伴关系；投资需打包设计，否则效益停留在可靠性层面。这对公共服务数字化的投入结构具有直接启示。"
+    },
+    {
+     "k": "p",
+     "t": "（三）偏远与薄弱地区的公共连接具有再分配价值。设得兰经验显示，极低基线下连接直接改变医疗、教育与培训的可及性；这与数字乡村、远程医疗等中国场景的公平性逻辑一致，也提示资源应优先投向约束最强的点位。"
+    },
+    {
+     "k": "p",
+     "t": "（四）公共部门自建网络需要与专业能力配套。通过收入再投资与规模整合实现的节约，依赖专门的交付实体与治理能力；在地方财政承压背景下，专业化运营主体加公共目标约束的模式值得研究。"
+    }
+   ],
+   "date": "2026-09-11",
+   "id": "观察与思考/2026-09-11_Hermes_deepseek-v4-flash_英国DSIT全光纤网络评估报告三公共部门效益",
+   "title": "英国DSIT发布全光纤网络评估报告三：公共部门连接效益取决于基础设施控制权与配套投入",
+   "type": "观察与思考"
+  }
+ ]
+}

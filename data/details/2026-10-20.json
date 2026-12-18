@@ -1,0 +1,310 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Implications of the future information environment for the UK's nuclear strategy and decision-making",
+     "url": "https://www.rand.org/pubs/research_reports/RRA3936-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[斯坦福HAI] Stanford HAI Welcomes 15 New HAI Data Science Scholars",
+     "url": "https://hai.stanford.edu/news/stanford-hai-welcomes-15-new-data-science-scholars"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] 25 Years After the Anthrax Attacks, Reauthorize and Modernize PAHPA to Better Protect Americans",
+     "url": "https://www.csis.org/analysis/25-years-after-anthrax-attacks-reauthorize-and-modernize-pahpa-better-protect-americans"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Space Superiority and the Military Tools to Secure It",
+     "url": "https://www.csis.org/analysis/space-superiority-and-military-tools-secure-it"
+    },
+    {
+     "k": "h",
+     "t": "欧盟政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[欧盟委员会数字战略] First harmonised standard supporting the AI Act published in the Official Journal",
+     "url": "https://digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents",
+     "url": "https://arxiv.org/abs/2610.22732"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Robust Explanatory Analysis for Structured Optimization Networks (REASON) in Learning",
+     "url": "https://arxiv.org/abs/2610.19378"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Recognition Is Not Grounding: Benchmarking Multilingual Financial Evidence Extraction",
+     "url": "https://arxiv.org/abs/2610.19432"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] BRACE: Adapting Whole-Body References for Force and Terrain Aware Humanoid Motion Tracking",
+     "url": "https://arxiv.org/abs/2610.07052"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] DisaggKD: Efficient Knowledge Distillation through Teacher-Student Disaggregation and a Fused Loss",
+     "url": "https://arxiv.org/abs/2610.17644"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Lean4AgenticRL: Advancing Agentic RL with Verifiable Multi-level Process Rewards",
+     "url": "https://arxiv.org/abs/2610.22448"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] EvoWeb: A Benchmark for Coding Agents on Evolving Web Applications",
+     "url": "https://arxiv.org/abs/2610.16402"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] OmniXRef: A Unified Framework for Multimodal Multi-Reference Video Editing",
+     "url": "https://arxiv.org/abs/2610.22744"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Librarian Agents: Training LLMs to Curate Long-Context Workspaces that Anticipate Future Queries",
+     "url": "https://arxiv.org/abs/2610.22273"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] GlobeBench: Evaluating Text-Based World Model Capabilities for Scalable Environment Simulations",
+     "url": "https://arxiv.org/abs/2610.22708"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Relational Learning as World Modeling",
+     "url": "https://arxiv.org/abs/2610.16763"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] What It Is, Not What It Says: Securing Agentic Browsing Interactions with Web Semantics",
+     "url": "https://arxiv.org/abs/2610.22697"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] ARC-SORT: Adaptive, Robust, Compensated Multi-Object Tracking with Interacting Multiple Models",
+     "url": "https://arxiv.org/abs/2610.22306"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] AI-Driven Disaster Response and Displacement Monitoring",
+     "url": "https://arxiv.org/abs/2610.21482"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Xiaomi-Lens-0 Technical Report",
+     "url": "https://arxiv.org/abs/2610.23279"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Advancing coding in low‑resource programming languages",
+     "url": "https://openai.com/index/low-resource-programming-languages"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Germany Wants to Lead the World in Industrial AI: How NVIDIA Will Help",
+     "url": "https://blogs.nvidia.com/blog/germany-wants-to-lead-the-world-in-industrial-ai-how-nvidia-will-help/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] NVIDIA Advances Agentic Security for Media, From European Public Service Broadcasting to Global Content Production",
+     "url": "https://blogs.nvidia.com/blog/media-agentic-security-european-public-service-broadcasting-global-content-production/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Require Police to Get a Warrant to Search ALPR Data",
+     "url": "https://www.eff.org/deeplinks/2026/10/require-police-get-warrant-search-alpr-data"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Announcing Privacy Badger for Safari on macOS",
+     "url": "https://www.eff.org/deeplinks/2026/10/announcing-privacy-badger-safari-macos"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] EFF Launches Privacy Badger for Safari on macOS",
+     "url": "https://www.eff.org/press/releases/eff-launches-privacy-badger-safari-macos"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] The hidden opportunity in the next $2 trillion of US–Latin America trade",
+     "url": "https://www.mckinsey.com/institute-for-economic-mobility/our-insights/the-hidden-opportunity-in-the-next-2-trillion-of-us-latin-america-trade"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] How rural economic woes imperil GOP majorities",
+     "url": "https://www.brookings.edu/articles/how-rural-economic-woes-imperil-gop-majorities/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] I Can See Everything",
+     "url": "https://thezvi.wordpress.com/2026/10/19/i-can-see-everything/"
+    },
+    {
+     "k": "h",
+     "t": "工作论文 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Export Controls and the Economics of National Security -- by Jingting Fan, Kyle Handley, Nuno Limão",
+     "url": "https://www.nber.org/papers/w35898#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Foreign Giants' Broad Shoulders: The Causal Effect of Foreign Ideas on U.S. Innovation -- by Tarek Alexander Hassan, Aakash Kalyani, Juan Cruz Lopez Del Valle",
+     "url": "https://www.nber.org/papers/w35900#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Credit Markets with New Screening Technologies -- by Maryam Farboodi, Péter Kondor, Pablo Kurlat",
+     "url": "https://www.nber.org/papers/w35905#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] The Long March to Innovation: R&D and Competitive Evolution in the Indian Pharmaceutical Industry -- by Chirantan Chatterjee, Aniruddh Bhaskaran, Matthew J. Higgins",
+     "url": "https://www.nber.org/papers/w35916#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] The Effects of a Shorter Workweek on Employment, Output, and Productivity -- by Pauline Carry, Claire Montialoux, Elio Nimier-David, Alexandra Roulet, Nina Roussille",
+     "url": "https://www.nber.org/papers/w35917#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Venture Capital and Customer Capital -- by Martin Aragoneses, Young Soo Jang, Amir Sufi",
+     "url": "https://www.nber.org/papers/w35919#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] The Why and How of Foreign Aid -- by Dean Karlan",
+     "url": "https://www.nber.org/papers/w35926#fromrss"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Mobilizing ecosystem support for architectural innovation: Broker-mediated expectation formation",
+     "url": "https://doi.org/10.1016/j.respol.2026.105633"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Science and Public Policy] Coordinating energy and innovation policies: UK R&amp;D Policy for emerging renewables under Blair, 1997-2003",
+     "url": "https://doi.org/10.1093/scipol/scag081"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Science and Public Policy] Inclusivity, equity, and empowerment in ‘citizen science’ research: persistent issues for science, policy, and participation",
+     "url": "https://doi.org/10.1093/scipol/scag083"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Organization Science] Action-oriented Narratives. How Innovation Emerges from Crowd Discussions",
+     "url": "https://doi.org/10.1287/orsc.2024.19136"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Beyond homogenization in university rankings: a discipline-structure-sensitive evaluation method",
+     "url": "https://doi.org/10.1007/s11192-026-05878-6"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Modeling the global potential of smart farming innovations",
+     "url": "https://doi.org/10.1073/pnas.2530081123"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Leveraging existing grid infrastructure for rapid US renewable and storage deployment",
+     "url": "https://doi.org/10.1073/pnas.2603919123"
+    }
+   ],
+   "date": "2026-10-20",
+   "id": "产业动态/2026-10-20",
+   "title": "📰 每日简报 2026-10-20",
+   "type": "产业动态"
+  }
+ ]
+}

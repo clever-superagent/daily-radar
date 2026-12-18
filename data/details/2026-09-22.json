@@ -1,0 +1,408 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] The State of AI Global Governance and Its Implications for the U.S.-China Summit",
+     "url": "https://www.csis.org/analysis/state-ai-global-governance-and-its-implications-us-china-summit"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] What Would an Interim U.S.-Mexico Trade Deal Actually Involve?",
+     "url": "https://www.csis.org/analysis/what-would-interim-us-mexico-trade-deal-actually-involve"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Rethinking Export Controls as a Tool in Modern Technology Competition",
+     "url": "https://www.csis.org/analysis/rethinking-export-controls-tool-modern-technology-competition"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Behind the Headlines: What Motivates and Moves Japanese Elite Opinion on Nuclear Weapons Acquisition",
+     "url": "https://www.csis.org/analysis/behind-headlines-what-motivates-and-moves-japanese-elite-opinion-nuclear-weapons"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] SteerDuplex: Steerable Duplex Speech Dialogue Models",
+     "url": "https://arxiv.org/abs/2609.12623"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] From Pretraining to Proficiency: Real-World Subtask RL for Long-Horizon Manipulation with Minimal Human Intervention",
+     "url": "https://arxiv.org/abs/2609.21788"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] SiliconBench: Speed, Memory, and Fidelity for LLM Serving on Unified-Memory Desktops",
+     "url": "https://arxiv.org/abs/2609.19169"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] BI-Agent and BI-Bench: Towards Automating End-to-End Business Intelligence",
+     "url": "https://arxiv.org/abs/2609.20886"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Designer-RSI: Evolving Procedural Memory from User Traffic for Agentic Graphic Design",
+     "url": "https://arxiv.org/abs/2609.22086"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Gricea: An Open Science Platform for Conversational AI Research",
+     "url": "https://arxiv.org/abs/2609.22039"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] CADWorld: Computer-Use Benchmark for Long-Horizon Computer-Aided Design",
+     "url": "https://arxiv.org/abs/2609.16251"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] GAVEL: Graph World Models for Verified and Efficient Long-Horizon LLM Task Planning",
+     "url": "https://arxiv.org/abs/2609.19315"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] APort Vault: Benchmarking AI Agent Payment Authorization with the Open Agent Passport",
+     "url": "https://arxiv.org/abs/2609.22076"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Refinement Is Inherently Editable: Training-Free Prompt-to-Prompt Image Editing with Generative Refinement Network",
+     "url": "https://arxiv.org/abs/2609.20633"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] IntBMoE: Integrating Block-Level Conditioning into Expert Composition for Full-Participation Mixture-of-Experts",
+     "url": "https://arxiv.org/abs/2609.21346"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Retention-Constrained Post-Training Quantization of Cellpose-SAM for Stem Cell Microscopy",
+     "url": "https://arxiv.org/abs/2609.21038"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] OmniVChat: Synthesizing, Benchmarking, and Training for Native Audio-Visual Dialogue",
+     "url": "https://arxiv.org/abs/2609.21465"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Geometry of Values: Task Vector Composition for Ethical Preference Alignment in Language Models",
+     "url": "https://arxiv.org/abs/2609.21094"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] FRAUDSkill: Structured Frozen-Weight Skill Optimization for Audio Anti-Fraud Detection",
+     "url": "https://arxiv.org/abs/2609.18766"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (11)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Advisory Group on Mathematics and Artificial Intelligence",
+     "url": "https://openai.com/index/advisory-group-on-mathematics-and-ai"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Higgsfield AI ships new video features in a day with GPT-6 Astra",
+     "url": "https://openai.com/index/higgsfield-from-prompt-to-production-with-astra"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Building standards for the next phase of AI",
+     "url": "https://openai.com/index/building-standards-next-phase-ai"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Expanding OpenAI Academy with new learning paths",
+     "url": "https://openai.com/index/expanding-openai-academy-with-new-learning-paths"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] How V7 gives AI agents institutional memory",
+     "url": "https://openai.com/index/v7"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] NVIDIA Launches DSX Ready to Qualify Power and Cooling Products for AI Factories",
+     "url": "https://blogs.nvidia.com/blog/dsx-ready-ai-factories-power-cooling/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Why Deploying Physical AI at Scale Demands Safety at Every Layer",
+     "url": "https://blogs.nvidia.com/blog/physical-ai-halos-safety/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] From Enablement to Execution, Egypt’s AI Ecosystem Reaches Production Scale",
+     "url": "https://blogs.nvidia.com/blog/egypt-africa-ai-ecosystem/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] AI Security Is an Engineering Problem — How to Solve It at Every Layer of the Agent Stack",
+     "url": "https://blogs.nvidia.com/blog/ai-security-agent-stack/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] 5 Companies Using NVIDIA AI for Clean Energy",
+     "url": "https://blogs.nvidia.com/blog/clean-energy-nvidia-ai/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[微软研究院] Improving synthesis prediction of small molecules at scale with RetroChimera",
+     "url": "https://www.microsoft.com/en-us/research/blog/improving-synthesis-prediction-of-small-molecules-at-scale-with-retrochimera/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (8)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] D.C. Circuit Must Vacate a Drone Flight Restriction That Criminalized Recording Immigration Agents",
+     "url": "https://www.eff.org/deeplinks/2026/09/dc-circuit-must-vacate-drone-flight-restriction-criminalized-recording-immigration"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] EU Kids Act Won't Keep the Internet Accountable and Trustworthy",
+     "url": "https://www.eff.org/deeplinks/2026/09/eu-kids-act-wont-keep-internet-accountable-and-trustworthy"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] The economics of AI",
+     "url": "https://www.mckinsey.com/quarterly/the-five-fifty/five-fifty-the-economics-of-ai"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] WIRED: The AI playbook top companies use",
+     "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/wired-the-ai-playbook-top-companies-use"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] Novartis’s Christian Diehl on scaling AI beyond the demo",
+     "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/novartiss-christian-diehl-on-scaling-ai-beyond-the-demo"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] AI drug discovery: Focusing on what matters most",
+     "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/ai-drug-discovery-focusing-on-what-matters-most"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] A UN satellite proposal tests limits of technological sovereignty",
+     "url": "https://www.brookings.edu/articles/a-un-satellite-proposal-tests-limits-of-technological-sovereignty/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Can we slow down AI without losing to China?",
+     "url": "https://www.brookings.edu/articles/can-we-slow-down-ai-without-losing-to-china/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] Monthly Roundup #46: September 2026",
+     "url": "https://thezvi.wordpress.com/2026/09/21/monthly-roundup-46-september-2026/"
+    },
+    {
+     "k": "h",
+     "t": "工作论文 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Digital (Killer?) Acquisitions -- by Florian Ederer, Regina Seibel, Timothy Simcoe",
+     "url": "https://www.nber.org/papers/w35762#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] When Tax Shields Shrink: Interest Deductibility Limitations and Corporate Innovation -- by Xinru Chen, Mara Faccio, Stefano Manfredonia, Jin Xu",
+     "url": "https://www.nber.org/papers/w35775#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Measuring and Projecting U.S. Investment in Semiconductor Manufacturing Capacity -- by David M. Byrne, Robert J. Kurtzman, Heidi L. Williams",
+     "url": "https://www.nber.org/papers/w35779#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Regulating Entrepreneurship: The Case of Capital Requirements -- by Annika Bacher, Andreas Fagereng, Marius A. K. Ring, Ella Getz Wold",
+     "url": "https://www.nber.org/papers/w35780#fromrss"
+    },
+    {
+     "k": "h",
+     "t": "学术论文 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Leaky-integrator reconstruction: taming error accumulation in recursive differenced time-series forecasting",
+     "url": "http://arxiv.org/abs/2609.23378v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Human-guided physics-constrained AI agents construct an auditable model of soil-plug evolution",
+     "url": "http://arxiv.org/abs/2609.23360v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] A Patient World Model for Early Forecasting of Digital Health Campaign Outcomes: Capabilities and Limits",
+     "url": "http://arxiv.org/abs/2609.23333v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Machine-Interpretable Information: Compiling Documents into Searchable and Readable Protocol States",
+     "url": "http://arxiv.org/abs/2609.23371v1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Science and Public Policy] From policy drafting to policy capacity: rethinking evaluation of fine-tuned generative AI in public administration",
+     "url": "https://doi.org/10.1093/scipol/scag075"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Quantitative Science Studies] Following the evidence: Mapping the cited scientific base of Brazil’s public health guidelines",
+     "url": "https://doi.org/10.1162/qss.a.505"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Quantitative Science Studies] The field-specificity of data practices and the public sharing of research data (Part 1): Evidence from a survey of researchers at German universities",
+     "url": "https://doi.org/10.1162/qss.a.504"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Journal of Informetrics] Specialization indicators in scientometrics: Understanding the Activity Index and the F-measure through their underlying components",
+     "url": "https://doi.org/10.1016/j.joi.2026.101880"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Human learning is an understudied but promising lever for boosting human–AI synergy",
+     "url": "https://doi.org/10.1073/pnas.2536100123"
+    }
+   ],
+   "date": "2026-09-22",
+   "id": "产业动态/2026-09-22",
+   "title": "📰 每日简报 2026-09-22",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-09-22（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "创新与科技政策\n1. NBER 工作论文 w35779：Measuring and Projecting U.S. Investment in Semiconductor Manufacturing Capacity\n作者：David M. Byrne, Robert J. Kurtzman, Heidi L. Williams\n点评：官方统计口径过宽且发布滞后，SEMI 晶圆项目级数据可季度实时追踪美国芯片制造投资，已验证与官方一致。\n链接：https://www.nber.org/papers/w35779"
+    },
+    {
+     "k": "p",
+     "t": "2. NBER 工作论文 w35775：When Tax Shields Shrink: Interest Deductibility Limitations and Corporate Innovation\n作者：Xinru Chen, Mara Faccio, Stefano Manfredonia, Jin Xu\n点评：TCJA 利息扣除限制削弱企业长期债务融资能力，债务税盾实为创新隐性补贴——税收影响创新的新渠道。\n链接：https://www.nber.org/papers/w35775"
+    },
+    {
+     "k": "p",
+     "t": "教育经济学\n3. NBER 工作论文 w35776：Can Early Exposure to the Teaching Profession Increase Teacher Supply and Diversity? New Evidence on the Teacher Pipeline\n作者：Danielle Sanderson Edwards, Matthew A. Kraft\n点评：德州错层扩张高中教育课程：课程虽吸引更多样学生，大学入学种族差距仍是主要卡点，教师供给未增。\n链接：https://www.nber.org/papers/w35776"
+    },
+    {
+     "k": "p",
+     "t": "数字经济与平台治理\n4. NBER 工作论文 w35762：Digital (Killer?) Acquisitions\n作者：Florian Ederer, Regina Seibel, Timothy Simcoe\n点评：八巨头 1200 起初创收购的专利+雇员数据：总体未见杀手式收购抑制创新，但连环收购伴随专利集中。\n链接：https://www.nber.org/papers/w35762"
+    },
+    {
+     "k": "p",
+     "t": "5. NBER 工作论文 w35768：Money and Power: Historical Lessons for Stablecoins and U.S. Dollar Dominance\n作者：Michael D. Bordo, Carolyn Wilkins\n点评：以私人货币史提炼稳定币规模化五项基础，评 GENIUS Act：危机管理与跨境协调最弱，涉及美元货币权力。\n链接：https://www.nber.org/papers/w35768"
+    },
+    {
+     "k": "p",
+     "t": "AI 与人机协同\n6. Proceedings of the National Academy of Sciences：Human learning is an understudied but promising lever for boosting human–AI synergy\n作者：Julian Berger, Jason W. Burton, Ralph Hertwig, Thomas Kosch 等\n点评：重析 74 项实验：AI 解释需配合结果反馈才现正向人机协同，只给解释反而负向——研究设计忽视人类学习。\n链接：https://doi.org/10.1073/pnas.2536100123"
+    },
+    {
+     "k": "p",
+     "t": "老龄化与社会保障\n7. Review of Economic Studies：Revisiting Retirement and Social Security Claiming Decisions\n作者：Neha Bairoliya, Kathleen McKiernan\n点评：主观长寿信念与制度规则认知解开富人早领养老金之谜：忽略申领机制会高估延迟退休个体反应、低估节支。\n链接：https://doi.org/10.1093/restud/rdag107"
+    },
+    {
+     "k": "p",
+     "t": "劳动市场\n8. The Quarterly Journal of Economics：Bringing Work Home: Flexible Work Arrangements as Gateway Jobs for Women in West Bengal\n作者：Lisa Ho, Suhani Jalota, Anahita Karandikar\n点评：1670 户 RCT：居家灵活工作使女性接单率 15%→48%并成固定岗位跳板；代价是准确率降3%、速度降18%。\n链接：https://doi.org/10.1093/qje/qjag045"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-09-22",
+   "id": "文献概览/2026-09-22_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-09-22（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  }
+ ]
+}

@@ -1,0 +1,514 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] China's Local Government Debt: Implications for U.S.-China Competition",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4570-1.html"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] InteractiveWorld: A Verifiable Human-Centric Environment for Building Better Interactive MLLM Assistants",
+     "url": "https://arxiv.org/abs/2610.33966"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Principia: Test-Time Hypotheses to Principle Construction for Scientific Discovery",
+     "url": "https://arxiv.org/abs/2610.32195"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] World-in-Context: Interactive Video World Modeling with In-Context Conditioning",
+     "url": "https://arxiv.org/abs/2610.33169"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Continual Learning Exam: Benchmarking Long-Horizon RSI and Experiential Learning in LLM Agents",
+     "url": "https://arxiv.org/abs/2610.33956"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Trial by Trace: Benchmarking AI Agent Harnesses for Reliability and Failure Attribution",
+     "url": "https://arxiv.org/abs/2610.32285"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Steering Black-Box Large Language Model Agents with Pitfall Anticipation World Model",
+     "url": "https://arxiv.org/abs/2610.29139"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] WorldCast: World-Consistent Character Video Generation with Large-Angle Camera Control",
+     "url": "https://arxiv.org/abs/2610.33135"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] WORTH Benchmark: Evidence Discovery under Not-Fully-Cooperative Information -- A Two-Episode Pilot",
+     "url": "https://arxiv.org/abs/2610.27597"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning",
+     "url": "https://arxiv.org/abs/2610.32093"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Function-Space Temporal Self-Distillation for Policy Optimization",
+     "url": "https://arxiv.org/abs/2610.19687"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] How Much Feedback Is Needed to Break Template Protection? The Geometric Vulnerability of Biometric Authentication",
+     "url": "https://arxiv.org/abs/2610.25118"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Kolab: Benchmarking Human-Agent Collaboration in Long-Horizon Workflows",
+     "url": "https://arxiv.org/abs/2610.21109"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Predictive Closure: A Set-Level Characterization of JEPA's Feature Selection",
+     "url": "https://arxiv.org/abs/2610.27364"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Judging the Justification: Decision Certificate Supervision for Generative Reward Models",
+     "url": "https://arxiv.org/abs/2610.27528"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] On the Token Collapse Phenomenon in Textual Graph Soft Prompting",
+     "url": "https://arxiv.org/abs/2610.31572"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (8)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Greptile takes bug detection beyond code review with GPT-6 Astra",
+     "url": "https://openai.com/index/greptile-code-review-codex-astra"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Working with academic communities to build scientific understanding",
+     "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
+     "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] ChatGPT’s expanding world of work",
+     "url": "https://openai.com/index/chatgpt-expanding-world-of-work"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] How Fanatics and OpenAI streamline the fan experience",
+     "url": "https://openai.com/index/fanatics-streamline-fan-experience"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] How Ultrafast cut incident investigation from hours to minutes at OpenAI",
+     "url": "https://openai.com/index/openai-cut-incident-investigation"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Introducing GPT-6.1 Terra",
+     "url": "https://openai.com/index/introducing-gpt-6-1-terra"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleAI] Our newest AI Quest: Mapping the human brain",
+     "url": "https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (9)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSET] How Black-Box Distillation Works",
+     "url": "https://cset.georgetown.edu/article/how-black-box-distillation-works/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Lessons Learned From 'AdFection' and What To Do Next",
+     "url": "https://www.eff.org/deeplinks/2026/10/lessons-learned-adfection"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Anti-Circumvention Laws Raise the Cost of Knowledge",
+     "url": "https://www.eff.org/deeplinks/2026/10/anti-circumvention-laws-raise-cost-knowledge"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] Agentic AI in financial-crime prevention: Lessons from winners",
+     "url": "https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/agentic-ai-in-financial-crime-prevention-lessons-from-winners"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] The rise of the agentic coworker: A banking CIO’s guide to the next wave of AI",
+     "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-rise-of-the-agentic-coworker-a-banking-cios-guide-to-the-next-wave-of-ai"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] Agentic AI in transaction monitoring: How banks can scale AI in compliance",
+     "url": "https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/agentic-ai-in-transaction-monitoring-how-banks-can-scale-ai-in-compliance"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Country platforms for transformational impact at scale: A proposal",
+     "url": "https://www.brookings.edu/articles/country-platforms-for-transformational-impact-at-scale-a-proposal/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Approving the US-Saudi nuclear deal while reducing proliferation risks",
+     "url": "https://www.brookings.edu/articles/approving-the-us-saudi-nuclear-deal-while-reducing-proliferation-risks/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Mandates, money, and the end of voluntary hospital cybersecurity",
+     "url": "https://www.brookings.edu/articles/mandates-money-and-the-end-of-voluntary-hospital-cybersecurity/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] Gemini 4 Argon: The Model and Safety Cards",
+     "url": "https://thezvi.wordpress.com/2026/10/26/gemini-4-argon-the-model-and-safety-cards/"
+    },
+    {
+     "k": "h",
+     "t": "工作论文 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] HouseholdBench: Evaluating Large Language Models as Predictors of Household Economic Behavior -- by Jin Huang, Diego Ferreras Garrucho, Yutong Xie, Walter M. Yuan, Qiaozhu Mei, Chen Lian, Jonathon Hazell",
+     "url": "https://www.nber.org/papers/w35927#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] The Occupational Ladder: Implications for Life-Cycle Wage Dynamics -- by Henry E. Siu, Kelly Foley, Matias Cortes",
+     "url": "https://www.nber.org/papers/w35929#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] College Success: Understanding the Roles of Financial Aid, Loans, Preparation, and Incentives -- by Douglas N. Harris, Christopher R. Taber, Alan Yang",
+     "url": "https://www.nber.org/papers/w35930#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] We Just Created More Than 1,000 Synthetic Controls To Study California's $20 Fast Food Minimum Wage -- by Jeffrey Clemens, Olivia Edwards, Jonathan Meer, Joshua D. Nguyen",
+     "url": "https://www.nber.org/papers/w35931#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Tax Productivity and Economic Development: A Quantitative Macroeconomic Analysis -- by Radhika Goyal, Anders Jensen, David Lagakos, Abdoulaye Ndiaye, Yuntian Zhao",
+     "url": "https://www.nber.org/papers/w35934#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Representation, Innovation, and Product Adoption -- by Jennifer L. Kao, Tamar Oostrom",
+     "url": "https://www.nber.org/papers/w35936#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Regional Variations and Productivity Puzzles in Health Care -- by Amy Finkelstein, Jonathan S. Skinner",
+     "url": "https://www.nber.org/papers/w35937#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Global Entrepreneurial Talent Flows: Widely Funded, Selectively Successful? -- by Paul Gompers, Henry Woo",
+     "url": "https://www.nber.org/papers/w35943#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] An LLM Workflow for Functional Form Sensitivity Analysis -- by Isaiah Andrews, Simon C. Essig Aberg, Jesse M. Shapiro",
+     "url": "https://www.nber.org/papers/w35947#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Generative AI, Managerial Expectations, and Economic Activity -- by Manish Jha, Jialin Qian, Michael Weber, Baozhong Yang",
+     "url": "https://www.nber.org/papers/w35949#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Training Your Replacement: Worker Incentives and the Pace of Automation -- by Joshua S. Gans, Peter Landry",
+     "url": "https://www.nber.org/papers/w35950#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Competition in Generative AI: Evidence from Consumer Demand -- by Mark L. Egan, Dominic Russel, Claire Shi, Vincent Yao",
+     "url": "https://www.nber.org/papers/w35953#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] When Cash Wakes Up: Inertia in Institutional Money Market Funds and the Potential Effects of AI Disruption -- by Ali Hortaçsu, Younggeun Yoo",
+     "url": "https://www.nber.org/papers/w35954#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Tariff Staggering -- by Stephanie Schmitt-Grohé, Martín Uribe",
+     "url": "https://www.nber.org/papers/w35957#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Who Can Control Our Firms? National Security and Foreign Ownership Regulation -- by Rodrigo Adão, Olivier Kooi",
+     "url": "https://www.nber.org/papers/w35958#fromrss"
+    },
+    {
+     "k": "h",
+     "t": "学术论文 (22)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Toward Fast Human Reaction Modeling from High-Frequency Digital Interaction Data",
+     "url": "http://arxiv.org/abs/2610.35079v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] A Diagnostic Protocol for GNNs in Electricity Load Forecasting: Separating Parameter Sharing from Neighborhood Access",
+     "url": "http://arxiv.org/abs/2610.35074v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Beyond Single-Attribute Auditing: A Configurable Multi-Attribute Benchmark for Intersectional Fairness in LLMs",
+     "url": "http://arxiv.org/abs/2610.35069v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] AutoPRL: Automated Path Representation Learning via a Learnable View Generator",
+     "url": "http://arxiv.org/abs/2610.35032v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Multiscale Policy Optimization for Long-Horizon LLM Agents",
+     "url": "http://arxiv.org/abs/2610.35013v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] The Target Agent Is Its Own Best Critic but a Poor Proposer: Self-Improved Red Teaming",
+     "url": "http://arxiv.org/abs/2610.34965v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] C-SafeGen: Certified Safe LLM Generation with Claim-Based Streaming Guardrails",
+     "url": "http://arxiv.org/abs/2610.34961v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] NumTrace: Auditing the Number Provenance of Financial Analyst Agents",
+     "url": "http://arxiv.org/abs/2610.34887v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Beyond Behaviour: A Stimulus-Response Safety Evaluation of Vision-Language-Action Models",
+     "url": "http://arxiv.org/abs/2610.34837v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Collective Emergent Alignment: Measuring and Amplifying Interaction-Induced Reasoning Alignment in Multi-Agent LLMs",
+     "url": "http://arxiv.org/abs/2610.34836v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Logic Hijacking of RAG: Single-Document Poisoning via Local Optimization",
+     "url": "http://arxiv.org/abs/2610.34829v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] TrustJev: Separating Policy Authority from Untrusted Evidence in LLM-Based Decisions",
+     "url": "http://arxiv.org/abs/2610.34826v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Arya Forge: Auditing Validation and Release Approval for Financial Instruction Data",
+     "url": "http://arxiv.org/abs/2610.34778v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Improving Reasoning with Rollout Agreement for Group-Based Policy Optimization",
+     "url": "http://arxiv.org/abs/2610.34951v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] FATE-5: Faithful Alignment of Trait Expression for Continuous Big Five Personality Control",
+     "url": "http://arxiv.org/abs/2610.34889v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Priority-Preserving Advantage Aggregation for Multi-Reward Policy Optimization",
+     "url": "http://arxiv.org/abs/2610.34862v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] What Effort Level Should I Choose? On the Economics of Reasoning Effort in LLM Agents",
+     "url": "http://arxiv.org/abs/2610.34491v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Safe by Benchmark, Unsafe in Practice: Lessons from 1331 Child-Related AI Incidents",
+     "url": "http://arxiv.org/abs/2610.34705v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] A Battery for AI Propensity Measurement: Rubrics, Synthetic Item Banks, and Annotations",
+     "url": "http://arxiv.org/abs/2610.34614v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Learning by Collaborating in the Age of AI: Research Mentorship for Polymathic, Workflow-Centered Science",
+     "url": "http://arxiv.org/abs/2610.34606v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] The Policies of Programming Language Ecosystems: A \"Qualitative\" Analysis",
+     "url": "http://arxiv.org/abs/2610.34187v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Smart charging without rebound peaks: Wholesale price feedback limits distribution grid peaks from price-responsive electric vehicles",
+     "url": "http://arxiv.org/abs/2610.34133v1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Beyond the clock: Submission timing and research impact",
+     "url": "https://doi.org/10.1016/j.respol.2026.105645"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[The Journal of Technology Transfer] It is all about digitalization: investigating antecedents and effects of digital transformation",
+     "url": "https://doi.org/10.1007/s10961-026-10401-3"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Organization Science] Qualitative Research in the Age of AI: Considerations, Critiques, and Craft",
+     "url": "https://doi.org/10.1287/orsc.2026.ed.v37.n6"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Regional disparities in the research productivity of returned scholars in Chinese universities",
+     "url": "https://doi.org/10.1007/s11192-026-05876-8"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Quantitative Science Studies] Sigmoid-Parameterized Lifepaths: A Dynamic Framework for Analyzing Research Trajectories in Scholarly Ecosystems",
+     "url": "https://doi.org/10.1162/qss.a.508"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Populations, exposures and outcomes: How social media data is poised to advance climate-demography research",
+     "url": "https://doi.org/10.1073/pnas.2321161122"
+    }
+   ],
+   "date": "2026-10-27",
+   "id": "产业动态/2026-10-27",
+   "title": "📰 每日简报 2026-10-27",
+   "type": "产业动态"
+  }
+ ]
+}

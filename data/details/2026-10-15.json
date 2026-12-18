@@ -1,0 +1,594 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Preventing health-related job loss: An evidence-based response to what is needed to provide effective, tiered caseworker support in the UK",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4728-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[斯坦福HAI] The Tests That Grade AI May Be Getting It Wrong",
+     "url": "https://hai.stanford.edu/news/the-tests-that-grade-ai-may-be-getting-it-wrong"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Human Rights Abuses in Drone Production at Yelabuga",
+     "url": "https://www.csis.org/analysis/human-rights-abuses-drone-production-yelabuga"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] The Art of Swarming",
+     "url": "https://www.csis.org/analysis/art-swarming"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] States Weekly: October 14, 2026",
+     "url": "https://www.csis.org/analysis/states-weekly-october-14-2026"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Beyond Perfect Teammates: Multi-Agent Collaboration with Unreliable Colleagues",
+     "url": "https://arxiv.org/abs/2610.16117"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Simplifying and Improving On-Policy Distillation for Few-Step Diffusion",
+     "url": "https://arxiv.org/abs/2610.18472"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Model-Based Online Decision Making via Generative Trajectory Planning",
+     "url": "https://arxiv.org/abs/2610.18677"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Batched Speech Decisions Without Decoding: Single-Token Supervision Lets a Frozen LLM Hear Beyond the Transcript",
+     "url": "https://arxiv.org/abs/2610.02638"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Judges Follow the Reference: The Derivation Gap in Verifying Tool-Call Arguments",
+     "url": "https://arxiv.org/abs/2610.18497"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Who to Trust in Multi-Robot Systems: Joint Robot and Object Hypothesis Trust Inference via Neural-Symbolic Cross-Validation",
+     "url": "https://arxiv.org/abs/2610.14530"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Scaling Verifiable Environments for Long-horizon Work Agents",
+     "url": "https://arxiv.org/abs/2610.04906"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Pristine Models",
+     "url": "https://arxiv.org/abs/2610.14091"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Privacy-Preserving Intent Fulfilment and Assurance for 6G RAN",
+     "url": "https://arxiv.org/abs/2607.08809"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Image Tokenizers Should Be Trained Between Images",
+     "url": "https://arxiv.org/abs/2610.16759"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Beyond the Verdict: Agentic Code Judging with Verifiable Feedback",
+     "url": "https://arxiv.org/abs/2610.18760"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Words to World: Benchmarking LLMs in Interactive Physical Environments",
+     "url": "https://arxiv.org/abs/2610.15228"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] ACCRUE: Continual Off-Policy Reinforcement Learning for Robot Foundation Models",
+     "url": "https://arxiv.org/abs/2610.18596"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Enabling Token-wise Importance Sampling in Off-Policy RLVR with Proximal KL Regularization",
+     "url": "https://arxiv.org/abs/2610.18738"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Reading Right, Acting Wrong: Diagnosing Decision Failures of System One Models in Agent Loops",
+     "url": "https://arxiv.org/abs/2610.18579"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (10)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Amp puts AI agents to work beyond code with OpenAI models",
+     "url": "https://openai.com/index/amp-beyond-coding"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] SentinelOne cuts malware analysis from weeks to hours",
+     "url": "https://openai.com/index/sentinelone"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] How Third Moment Research runs 10,000 agents for 36+ hours",
+     "url": "https://openai.com/index/third-moment-research"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] How Block is building AI-powered security with OpenAI technology",
+     "url": "https://openai.com/index/block-ai-powered-security"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] The EU’s next chapter in AI is agentic",
+     "url": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] NVIDIA Announces New Investments in the UK Startup Ecosystem",
+     "url": "https://blogs.nvidia.com/blog/uk-ecosystem-deployment/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] European Cities Deploy NVIDIA-Powered AI Agents to Run Smarter Urban Operations",
+     "url": "https://blogs.nvidia.com/blog/european-cities-agents-urban-operations/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleResearch] October 14, 2026 Research@ 2026: 10 ways we're amplifying human ingenuity General Science · Generative AI · Health & Bioscience",
+     "url": "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleResearch] October 14, 2026 Analyzing technical documents with Deep Review General Science · Machine Intelligence · Natural Language Processing",
+     "url": "https://research.google/blog/analyzing-technical-documents-with-deep-review/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[GoogleResearch] October 14, 2026 Putting Earth AI to work: Geospatial agents for our planet's biggest challenges Earth AI · General Science · Machine Intelligence",
+     "url": "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] We’re Asking the Wisconsin Supreme Court to End Warrantless ALPR Searches",
+     "url": "https://www.eff.org/deeplinks/2026/10/were-asking-wisconsin-supreme-court-end-warrantless-alpr-searches"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] DHS Inspector General Finds That TSA is Not Properly Safeguarding Passenger Facial Recognition Data",
+     "url": "https://www.eff.org/deeplinks/2026/10/dhs-inspector-general-finds-tsa-not-properly-safeguarding-passenger-facial"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] 🗣 A Victory for Freedom of Speech Online | EFFector 38.18",
+     "url": "https://www.eff.org/deeplinks/2026/10/victory-freedom-speech-online-effector-3818"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] The AI value curve: The economics of applying AI to existing work",
+     "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-ai-value-curve-the-economics-of-applying-ai-to-existing-work"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Reforming regulation: A proposal to end unsound cost-benefit analysis requirements for tax and transfer rules",
+     "url": "https://www.brookings.edu/articles/reforming-regulation-a-proposal-to-end-unsound-cost-benefit-analysis-requirements-for-tax-and-transfer-rules/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Tracking trade amid uncertain and changing tariff policies",
+     "url": "https://www.brookings.edu/articles/tracking-trade-amid-uncertain-and-changing-tariff-policies/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] The Safety Culture at the Labs is Broken",
+     "url": "https://thezvi.wordpress.com/2026/10/14/the-safety-culture-at-the-labs-is-broken/"
+    },
+    {
+     "k": "h",
+     "t": "学术论文 (44)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Euler: Towards Human-Centered Multi-Agent Mathematical Discovery",
+     "url": "http://arxiv.org/abs/2610.19864v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] DeltaStreamer: Towards Human-Like Agentic Streaming Video Understanding",
+     "url": "http://arxiv.org/abs/2610.19849v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] VaryST: Generalizable Spatio-Temporal Forecasting Beyond the Closed-World Setting",
+     "url": "http://arxiv.org/abs/2610.19813v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] LabOPBench: A Multimodal Benchmark for Evidence-Grounded Laboratory Decision Making",
+     "url": "http://arxiv.org/abs/2610.19780v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] What Happens to the Goal? Distinct Failures of Policy Alignment in Goal Misgeneralization",
+     "url": "http://arxiv.org/abs/2610.19731v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Uncertainty-Driven Self-Play for Robust Multi-Agent Driving Policies",
+     "url": "http://arxiv.org/abs/2610.19714v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] RuleTrek: Benchmarking Agentic Rule Reasoning in Complex Scenarios",
+     "url": "http://arxiv.org/abs/2610.19698v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Function-Space Temporal Self-Distillation for Policy Optimization",
+     "url": "http://arxiv.org/abs/2610.19687v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Learning When to Trust Medical Knowledge: Regression-Safe Routing for Clinical Reasoning",
+     "url": "http://arxiv.org/abs/2610.19663v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] AWARE-RG: Abstraction Aware Explanation of Resiliency Graphs for Cyber Physical Systems",
+     "url": "http://arxiv.org/abs/2610.19650v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Eye, Robot: Learning Expressive Gaze Dynamics via a VLM-Guided Transformer-VAE",
+     "url": "http://arxiv.org/abs/2610.19635v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Are AI Decision Models Biased? A Case Study of Jev",
+     "url": "http://arxiv.org/abs/2610.19619v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Instruction-Conditioned Motion Control for Robotic Arms: Language-to-Code Decomposition and Reinforcement Learning",
+     "url": "http://arxiv.org/abs/2610.19617v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Beyond Static Positional Encoding: Bayesian Time-aware Attention for Non-Stationary Long-term Time Series Forecasting",
+     "url": "http://arxiv.org/abs/2610.19603v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Divergence-Routed On-Policy Distillation for Language Models",
+     "url": "http://arxiv.org/abs/2610.19572v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Model vs. User: Whose Values Prevail? Inference-Time Value Alignment in Multi-Turn Conversations",
+     "url": "http://arxiv.org/abs/2610.19817v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Likelihood Is Not Authorship: Can We Reliably Measure Human Contribution in AI-Assisted Writing?",
+     "url": "http://arxiv.org/abs/2610.19767v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Qwen-MT-Lumen at WMT2026: Instruction-Specialized Translation via Quality-Aware Training and On-Policy Distillation",
+     "url": "http://arxiv.org/abs/2610.19758v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] MakSafe: A Spatiotemporal Semantic Framework for Formal Specification and Compliance Checking of Road Vehicle Safety Rules",
+     "url": "http://arxiv.org/abs/2610.19735v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Twenty Days Later: A Pre-Registered Test of History-Based Forecasts of Brand Mentions in Gemini Answers",
+     "url": "http://arxiv.org/abs/2610.19608v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] PA1-OPD: One-Step Prefix-Augmented On-Policy Distillation for Language Model Pretraining",
+     "url": "http://arxiv.org/abs/2610.19601v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Moral Combat: Exploiting Moral Foundations Theory to Jailbreak LLMs",
+     "url": "http://arxiv.org/abs/2610.19587v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Towards Efficient Simultaneous Inverse Text Normalization with Pretrained Text-to-Text Language Model and Read-Tag-Write Policy",
+     "url": "http://arxiv.org/abs/2610.19492v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] How Do LLMs Understand Legal Philosophy? Diagnosing Legal-Philosophical Reasoning in LLMs",
+     "url": "http://arxiv.org/abs/2610.19427v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Vision-Language Models Integrate Conflicting Evidence Like Biased Bayesian Observers",
+     "url": "http://arxiv.org/abs/2610.19407v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] ReproBAIT: Can coding agents build their own biological AI tools?",
+     "url": "http://arxiv.org/abs/2610.19810v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] HACHIMI-II: From Role-Play to Learner Behavior Modeling for Faithful Student Simulation",
+     "url": "http://arxiv.org/abs/2610.19654v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] A Unified Response Framework for Questions and Tutoring Dialogues",
+     "url": "http://arxiv.org/abs/2610.19532v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] From Efficiency to Sufficiency: The Cost-Aware Measurement Design Framework for Automated Essay Scoring",
+     "url": "http://arxiv.org/abs/2610.19287v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Whose Data, Whose Benchmark? A User-Centric Framework for Auditing Evaluation Resources",
+     "url": "http://arxiv.org/abs/2610.19268v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] MemeTrace: A Multimodal LLM-Based Agent for Safety-Aware Meme Provenance Analysis",
+     "url": "http://arxiv.org/abs/2610.19267v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Trust Before Autonomy: Rethinking Agentic Remote Sensing for Crisis Response",
+     "url": "http://arxiv.org/abs/2610.18789v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Looking Complete Is Not Being Grounded: Evaluating LLM Sitreps Against Human-Authored Situation Reports",
+     "url": "http://arxiv.org/abs/2610.18762v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] AgentStripes: An Evidence-Graded Maturity Model for AI Agents",
+     "url": "http://arxiv.org/abs/2610.18603v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Fairness under Prediction Error in Predict-then-Optimize Pipelines",
+     "url": "http://arxiv.org/abs/2610.18593v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Decomposing and Predicting Annotation Disagreement in Harmful Content Across Languages",
+     "url": "http://arxiv.org/abs/2610.18588v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] A Global View of How LLMs Value Human Time",
+     "url": "http://arxiv.org/abs/2610.18515v2"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] How Safe Is ChatGPT Health Advice? Evidence from Real User Conversations in Four Global South Countries",
+     "url": "http://arxiv.org/abs/2610.18465v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] The Singularity Has a Distribution: Exact Timing Laws and Detection Limits for a Stochastic Intelligence Explosion",
+     "url": "http://arxiv.org/abs/2610.18445v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Institutionalizing Trust in Data Exchange: Trust-Anchor Model of the Data Credit Guarantee Organization and Its Simulation-Based Comparison",
+     "url": "http://arxiv.org/abs/2610.18400v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] How Reliable Are Large Language Models for Soil Organic Carbon Assessment? An Australian Benchmark",
+     "url": "http://arxiv.org/abs/2610.18201v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Technology-Supported Moderation in Online Deliberation",
+     "url": "http://arxiv.org/abs/2610.18187v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Which Text Matters: Handling Model Uncertainty in Text-as-Data Regressions, with an Application to Central Bank Communication",
+     "url": "http://arxiv.org/abs/2610.19720v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Long Term Pediatric Vaccine Tender Scheduling with Quantity Discounts",
+     "url": "http://arxiv.org/abs/2610.19045v1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] An (almost) free lunch? Symbolic recognition and knowledge-sharing behavior in online communities",
+     "url": "https://doi.org/10.1016/j.respol.2026.105586"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Management Science] AI-Driven Human Task Substitution: Evidence from Google Translate and ChatGPT",
+     "url": "https://doi.org/10.1287/mnsc.2024.06740"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (8)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Armenia’s science-policy framework for international collaboration: analysis of bilateral funding schemes and bibliometric trends",
+     "url": "https://doi.org/10.1007/s11192-026-05842-4"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Gendered citation practices in software engineering reference lists: a replication study",
+     "url": "https://doi.org/10.1007/s11192-026-05836-2"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Intelligent technological problem–solution recommendation using large language models and heterogeneous graph neural networks",
+     "url": "https://doi.org/10.1007/s11192-026-05826-4"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] From resources to results: how interim outputs improve and mediate R&amp;D output prediction",
+     "url": "https://doi.org/10.1007/s11192-026-05854-0"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] When Acknowledgements Don’t Match: Evidence from Horizon 2020",
+     "url": "https://doi.org/10.1007/s11192-026-05834-4"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] A Bayesian Network analysis: how do distinguished scholars enhance the innovation performance?",
+     "url": "https://doi.org/10.1007/s11192-026-05843-3"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Cardiovascular medicine preprints: publication rates, citation rates, and time to publication",
+     "url": "https://doi.org/10.1007/s11192-026-05859-9"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Correction: Will patents with more interdisciplinary scientific knowledge have higher technological impact? Empirical evidence from USPTO patents",
+     "url": "https://doi.org/10.1007/s11192-026-05855-z"
+    }
+   ],
+   "date": "2026-10-15",
+   "id": "产业动态/2026-10-15",
+   "title": "📰 每日简报 2026-10-15",
+   "type": "产业动态"
+  }
+ ]
+}

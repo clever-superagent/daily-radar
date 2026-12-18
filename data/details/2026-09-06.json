@@ -1,0 +1,96 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "arXiv精选 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] RoboTok: An Internet-Scale Data Engine for Human Demonstration Retrieval and Dexterous Manipulation Learning",
+     "url": "https://arxiv.org/abs/2609.03199"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] GPT-6 Astra: A new generation of intelligence",
+     "url": "https://openai.com/index/gpt-6-astra"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] Claude Mythos 5.1 and Fable 5.1: Capabilities",
+     "url": "https://thezvi.wordpress.com/2026/09/05/claude-mythos-5-1-and-fable-5-1-capabilities/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Administrative Science Quarterly] Cold Starts and Burning Desires: Reputation System Misalignment and Late-Career Transitions to Platform Work",
+     "url": "https://doi.org/10.1177/00018392261464889"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Administrative Science Quarterly] Myopic Expansions on Digital Platforms",
+     "url": "https://doi.org/10.1177/00018392261461268"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] From a one-dimensional hierarchy to a multidimensional space of scientific english: the relationship between a discipline’s place in the hierarchy of the sciences and its use of grammatical structures",
+     "url": "https://doi.org/10.1007/s11192-026-05780-1"
+    }
+   ],
+   "date": "2026-09-06",
+   "id": "产业动态/2026-09-06",
+   "title": "📰 每日简报 2026-09-06",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-09-06（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "数字经济与平台经济\n1. Administrative Science Quarterly | Cold Starts and Burning Desires: Reputation System Misalignment and Late-Career Transitions to Platform Work\n作者：Sienna Helena Parker-Waldern, Paul M. Leonardi\n点评：55岁以上资深者带数十年职业资历转入平台自由职业，声誉系统不认旧资历、冷启动比年轻人更痛——退休后再劳动与平台经济的交叉点，与你老年劳动力供给线直接相关。\n链接：https://doi.org/10.1177/00018392261464889"
+    },
+    {
+     "k": "p",
+     "t": "2. Administrative Science Quarterly | Myopic Expansions on Digital Platforms\n作者：Ahmadreza Mostajabi, Aldona Kapacinskaite, Keyvan Vakili\n点评：以Apple App Store数据证明平台过度消除进入摩擦反致短视扩张：快速铺市场的App短期用户增，但评分、下载、财务绩效与创新长期齐跌。\n链接：https://doi.org/10.1177/00018392261461268"
+    },
+    {
+     "k": "p",
+     "t": "科学学与科技统计\n3. Scientometrics | From a one-dimensional hierarchy to a multidimensional space of scientific english: the relationship between a discipline's place in the hierarchy of the sciences and its use of grammatical structures\n作者：Don Watson, Manfred Krug, Claus-Christian Carbon\n点评：3.98万篇WoS摘要的语法多维分析检验孔德学科层级论：并不存在单维\"软硬\"排序，最硬与最软两端学科语法反而相似，宜用二维学科空间刻画。\n链接：https://doi.org/10.1007/s11192-026-05780-1"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-09-06",
+   "id": "文献概览/2026-09-06_Hermes_deepseek-v4-flash_文献概览",
+   "title": "今日文献概览 · 2026-09-06（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  }
+ ]
+}

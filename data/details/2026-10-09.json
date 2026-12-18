@@ -1,0 +1,538 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[RAND研究报告] Mapping AI Ecosystems in the Netherlands and the United Kingdom: Opportunities for bilateral collaboration and action",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4654-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] Science The missing map of the sky",
+     "url": "https://www.anthropic.com/research/the-missing-map-of-the-sky"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] Frontier Red Team Launching an opt-in vulnerability-finding service for open-source software",
+     "url": "https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] China’s Weaponization of Dual-Use Research Vessels for Undersea Data Dominance",
+     "url": "https://www.csis.org/analysis/chinas-weaponization-dual-use-research-vessels-undersea-data-dominance"
+    },
+    {
+     "k": "h",
+     "t": "欧盟政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[欧盟委员会数字战略] European AI Innovation Month",
+     "url": "https://digital-strategy.ec.europa.eu/en/events/european-ai-innovation-month"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] TokenRouter: Efficient Serving System for Token-Level LLM Routing",
+     "url": "https://arxiv.org/abs/2610.12242"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Scaling to Tens of Thousands of Test-Time Iterations with Loop-Native Attention Residuals",
+     "url": "https://arxiv.org/abs/2610.11570"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] What Did the Agent Actually Do? Evidence-Grounded Oversight for Long-Horizon Agents",
+     "url": "https://arxiv.org/abs/2610.06406"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Reasoning-Informed Visual Editing",
+     "url": "https://arxiv.org/abs/2610.12343"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] In-context Robot Learning Made Simple: A Democratized Recipe for Manipulation Tasks",
+     "url": "https://arxiv.org/abs/2609.38173"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] VibeEdit: Image Editing with Canvas Instructions",
+     "url": "https://arxiv.org/abs/2610.12229"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] From Traces to Agentic Worlds: Agentic Language World Models for Interactive Environment Simulation",
+     "url": "https://arxiv.org/abs/2610.06100"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] From Prompting to Composing: A Spatial Canvas Interface for Poster Generation",
+     "url": "https://arxiv.org/abs/2610.12230"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] SuperNav: An Agentic Navigation System for Any Task in Any Scene",
+     "url": "https://arxiv.org/abs/2610.12126"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] SanSi: A Looped Typed Decision Model for System 1.5 Thinking",
+     "url": "https://arxiv.org/abs/2610.07730"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Chaos in the Text: Revealing the Modality Preference in Mixed-Modality Retrievers",
+     "url": "https://arxiv.org/abs/2610.11816"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] SparseDecoding: Decoding-Aware Pruning for Accurate and Efficient LLM Inference",
+     "url": "https://arxiv.org/abs/2610.12327"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Retrieval-Centric Deep Learning in Growing Nonparametric Neural Networks",
+     "url": "https://arxiv.org/abs/2610.03858"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation",
+     "url": "https://arxiv.org/abs/2610.11322"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] AgentGarten: Code Worlds for Evolving Agents",
+     "url": "https://arxiv.org/abs/2610.12374"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] How Oracle turns days of work into minutes with ChatGPT and Codex",
+     "url": "https://openai.com/index/oracle"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Pollo AI turns creative ideas into campaigns with OpenAI",
+     "url": "https://openai.com/index/pollo-ai"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] LegalOn halves Codex costs while maintaining development speed",
+     "url": "https://openai.com/index/legalon-halves-codex-costs"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Disrupting AI-enabled “false front” operations",
+     "url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+     "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Rally Up: ‘Gears of War: E-Day’ Launches on GeForce NOW",
+     "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-gears-of-war-e-day/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] Techno-Doom Panics Are Wired Into Our Brains",
+     "url": "https://www.policyarena.org/p/techno-doom-panics-are-wired-into"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[ITIF] Don’t Push Global Talent to America’s Competitors",
+     "url": "https://itif.org/publications/2026/10/08/dont-push-global-talent-to-americas-competitors/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] When No ID Means No Internet: Age Verification and the Right to Access Information",
+     "url": "https://www.eff.org/deeplinks/2026/10/when-no-id-means-no-internet-age-verification-and-right-access-information"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] It's DAF Day! Wait...What's a DAF?",
+     "url": "https://www.eff.org/deeplinks/2026/10/its-daf-day-wait-whats-daf"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] The playbook for seeing around geopolitical corners",
+     "url": "https://www.mckinsey.com/capabilities/geopolitics/our-insights/the-playbook-for-seeing-around-geopolitical-corners"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] Reduced immigration and net out-migration are slowing growth in the DMV region",
+     "url": "https://www.brookings.edu/articles/dmv-population-growth-immigration-migration/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[布鲁金斯] The $10 trillion question: Financing the AI buildout",
+     "url": "https://www.brookings.edu/articles/the-10-trillion-question-financing-the-ai-buildout/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] AI #189: New Math",
+     "url": "https://thezvi.wordpress.com/2026/10/08/ai-189-new-math/"
+    },
+    {
+     "k": "h",
+     "t": "学术论文 (32)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments",
+     "url": "http://arxiv.org/abs/2610.12424v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] MAMHOI: Factorizing Scene-Aware Human-Object Interaction through Affordances",
+     "url": "http://arxiv.org/abs/2610.12416v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Predicting Alignment Generalization with Value Representations",
+     "url": "http://arxiv.org/abs/2610.12410v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Searching for \"Harmful Refusal\": A Psychometric Audit of an AI Safety Benchmark",
+     "url": "http://arxiv.org/abs/2610.12409v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] ARC: A Reasoning Recipe for Robot Foundation Models",
+     "url": "http://arxiv.org/abs/2610.12386v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Cited but Not Consulted: A Counterfactual Audit of Legal Chain-of-Thought Faithfulness",
+     "url": "http://arxiv.org/abs/2610.12361v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Verdict Without the Rule: Diagnosing and Auditing Regulatory Rule Sensitivity in LLM Compliance Systems",
+     "url": "http://arxiv.org/abs/2610.12313v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Unlocking the Regulatory Genome by ARGUS: An Evidence-Constrained Agentic Framework for Interpreting Single Nucleotide Variants",
+     "url": "http://arxiv.org/abs/2610.12281v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] How Much Audio Is Left In An Embedding? An Inversion Audit Of Audio Encoders",
+     "url": "http://arxiv.org/abs/2610.12250v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] AdaCast: Conditional Parameter Generation for Adaptive Time Series Forecasting",
+     "url": "http://arxiv.org/abs/2610.12240v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] ReSI: Recursive Safety Improvement toward Resistant and Resilient AI",
+     "url": "http://arxiv.org/abs/2610.12233v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Unifying Policy Learning and State Prediction through Spatial Language Modeling",
+     "url": "http://arxiv.org/abs/2610.12172v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] OA-MAP: Evidence-Grounded Multi-Agent Multimodal Framework for Interpretable Knee Osteoarthritis Progression",
+     "url": "http://arxiv.org/abs/2610.12134v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] When KL Regularization Misfires in Group Policy Optimization",
+     "url": "http://arxiv.org/abs/2610.12161v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] A persistent accuracy ceiling in automated verbal deception detection",
+     "url": "http://arxiv.org/abs/2610.12118v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Agentic-TTT: Training test-time policy for test-time training",
+     "url": "http://arxiv.org/abs/2610.12002v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Same Outcome, Different Evidence: Intent Recovery in LLM Safety Evaluation",
+     "url": "http://arxiv.org/abs/2610.11766v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] DIAL-OPD: Learning More from Fewer Tokens in On-Policy Distillation",
+     "url": "http://arxiv.org/abs/2610.11659v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] OnTrack: Real-Time Monitoring and Intervention in LLM Agent Trajectories via Streaming Structure-Aware Optimal Transport",
+     "url": "http://arxiv.org/abs/2610.12375v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] The learner who does not learn: when optimizing a pedagogical metric degrades LLM tutoring",
+     "url": "http://arxiv.org/abs/2610.12125v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Automated Disinformation and Malicious AI Swarms: Risks for Democracy and Development in Africa",
+     "url": "http://arxiv.org/abs/2610.11930v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Auditing AI-Washing in German Startups: A Mixed-Methods Study of Marketing Claims and Perceptions",
+     "url": "http://arxiv.org/abs/2610.11788v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Political polarization and mental wellbeing: asymmetric evidence for bidirectionality",
+     "url": "http://arxiv.org/abs/2610.11601v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Large Language Model Turnover Undermines Screening for Artificial Intelligence-Assisted Scientific Writing",
+     "url": "http://arxiv.org/abs/2610.11599v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] On-Chain Archaeology of Bitcoin Oracles: Evidence of Use under Limited Observability",
+     "url": "http://arxiv.org/abs/2610.11439v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Can a System-One LLM Perform Knowledge Tracing When Few or No Learners Are Logged?",
+     "url": "http://arxiv.org/abs/2610.11135v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Risk Ceilings and Development Deadlines: Pacing AI under Uncertain Safety Productivity",
+     "url": "http://arxiv.org/abs/2610.11093v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] An ecology of participation for fusion energy development",
+     "url": "http://arxiv.org/abs/2610.10914v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Improving social media for democratic discourse",
+     "url": "http://arxiv.org/abs/2610.10816v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Microfinance Competition in the Presence of Moneylenders: Theory and Evidence",
+     "url": "http://arxiv.org/abs/2610.12186v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] The Myth of Restrictive Working-Time Agreements: Firms' Working-Time Adjustment after Exit from Collective Bargaining",
+     "url": "http://arxiv.org/abs/2610.12049v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Who Leads and Who Collects:Algorithmic Collusion in Markets of Heterogeneous Language Models",
+     "url": "http://arxiv.org/abs/2610.11256v1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Combining digital and green technologies in regions: How to close the gap with respect to the frontier?",
+     "url": "https://doi.org/10.1016/j.respol.2026.105636"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[The Journal of Industrial Economics] Data Sharing in Hybrid Marketplaces With Endogenous Fee Setting",
+     "url": "https://doi.org/10.1111/joie.70049"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Science and Public Policy] Correction to: The university third mission: addressing the refugee crisis caused by war in Ukraine",
+     "url": "https://doi.org/10.1093/scipol/scag086"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Organization Science] When Data Scientists Meet Domain Experts: Artificial Intelligence, Epistemic Conflict, and Knowledge Transformation",
+     "url": "https://doi.org/10.1287/orsc.2023.17369"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Administrative Science Quarterly] Book Review: de Rond, M. Dark Justice: Inside the World of Paedophile Hunters de RondM. (2025). Dark Justice: Inside the World of Paedophile Hunters.Cambridge University Press. 196 pp. ISBN 9781009457026",
+     "url": "https://doi.org/10.1177/00018392261492659"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (10)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Metric capital: how academic indicators become interactional resource",
+     "url": "https://doi.org/10.1007/s11192-026-05848-y"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Does reviewers’ sentiment disagreement during peer review predict novelty and disruption?",
+     "url": "https://doi.org/10.1007/s11192-026-05816-6"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Moving towards decolonizing health professions education research: an analysis of global network patterns and equity implications",
+     "url": "https://doi.org/10.1007/s11192-026-05860-2"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Crossing disciplinary borders: how Italian SSH journal rankings address multidisciplinarity",
+     "url": "https://doi.org/10.1007/s11192-026-05847-z"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Bibliometric reporting frameworks and the data-cleaning gap: a response to McKay",
+     "url": "https://doi.org/10.1007/s11192-026-05865-x"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Are large language models able to predict highly cited papers? Evidence from statistical publications",
+     "url": "https://doi.org/10.1007/s11192-026-05839-z"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Expanding bibliometric reporting frameworks to include data preparation practices",
+     "url": "https://doi.org/10.1007/s11192-026-05864-y"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] How external contexts shape research data sharing practices and scholarly impact",
+     "url": "https://doi.org/10.1007/s11192-026-05862-0"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Identification and analysis of key and core technologies based on multilayer coupled patent networks",
+     "url": "https://doi.org/10.1007/s11192-026-05845-1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Large language models unlock the ecology of species interactions",
+     "url": "https://doi.org/10.1073/pnas.2602244123"
+    }
+   ],
+   "date": "2026-10-09",
+   "id": "产业动态/2026-10-09",
+   "title": "📰 每日简报 2026-10-09",
+   "type": "产业动态"
+  }
+ ]
+}

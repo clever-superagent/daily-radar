@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>📡 每日监测雷达</title>
+<style>
+:root {
+  --blue: #3B82F6; --blue-soft: #EFF6FF;
+  --border: #E8ECF2; --bg: #F6F8FB; --card: #FFFFFF;
+  --text: #1F2937; --muted: #6B7280;
+  --radius: 14px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--bg); color: var(--text);
+  font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+header {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F6F8FB 100%);
+  border-bottom: 1px solid var(--border);
+  padding: 28px 0 20px;
+}
+header h1 { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; }
+header .sub { color: var(--muted); font-size: 13px; margin-top: 6px; }
+.cats { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.cat {
+  font-size: 13px; padding: 5px 14px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--border); background: var(--card); color: var(--muted);
+  user-select: none; transition: all .15s;
+}
+.cat:hover { border-color: #BFDBFE; color: var(--text); }
+.cat.on { background: #111827; color: #fff; border-color: #111827; }
+.toolbar { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
+#q {
+  flex: 1; max-width: 420px; font-size: 14px; padding: 8px 14px;
+  border: 1px solid var(--border); border-radius: 10px; outline: none;
+  background: var(--card); font-family: inherit;
+}
+#q:focus { border-color: var(--blue); box-shadow: 0 0 0 3px var(--blue-soft); }
+#count { color: var(--muted); font-size: 12.5px; }
+main { padding: 22px 0 60px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
+.card {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 16px 18px; cursor: pointer; display: flex; flex-direction: column; gap: 8px;
+  box-shadow: 0 1px 2px rgba(16,24,40,.04); transition: all .15s;
+}
+.card:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(16,24,40,.08); border-color: #D3DEF2; }
+.card .top { display: flex; justify-content: space-between; align-items: center; }
+.badge { font-size: 11.5px; padding: 2px 10px; border-radius: 999px; font-weight: 500; white-space: nowrap; }
+.b-观察与思考 { background:#EFF6FF; color:#2563EB; }
+.b-产业动态   { background:#ECFDF5; color:#059669; }
+.b-金融日课   { background:#FFFBEB; color:#B45309; }
+.b-统计雷达   { background:#F5F3FF; color:#6D28D9; }
+.b-报告日历   { background:#FEF2F2; color:#B91C1C; }
+.b-文献概览   { background:#F0FDFA; color:#0F766E; }
+.b-其他       { background:#F3F4F6; color:#4B5563; }
+.card .date { font-size: 12px; color: var(--muted); }
+.card h3 { font-size: 15px; font-weight: 600; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.card .prev { font-size: 12.5px; color: var(--muted); line-height: 1.6; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.card .foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--blue); }
+.card .foot .n { color: var(--muted); }
+.more {
+  display: block; margin: 26px auto 0; font-size: 14px; padding: 9px 26px;
+  border-radius: 10px; border: 1px solid var(--border); background: var(--card);
+  cursor: pointer; color: var(--text); font-family: inherit;
+}
+.more:hover { border-color: var(--blue); color: var(--blue); }
+.empty { grid-column: 1/-1; text-align: center; color: var(--muted); padding: 60px 0; font-size: 14px; }
+.modal {
+  position: fixed; inset: 0; background: rgba(17,24,39,.45); z-index: 50;
+  display: flex; align-items: flex-start; justify-content: center; padding: 6vh 16px;
+  overflow-y: auto;
+}
+.modal-box {
+  background: var(--card); border-radius: 18px; width: 100%; max-width: 780px;
+  padding: 26px 30px; box-shadow: 0 20px 60px rgba(16,24,40,.25);
+}
+.modal-head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.modal-head .date { color: var(--muted); font-size: 12.5px; }
+.modal-head .close { margin-left: auto; border: none; background: #F3F4F6; color: var(--muted); width: 30px; height: 30px; border-radius: 8px; cursor: pointer; font-size: 13px; }
+.modal-head .close:hover { background: #E5E7EB; color: var(--text); }
+.modal-box h2 { font-size: 18px; line-height: 1.5; margin-bottom: 16px; }
+.modal-body { font-size: 14px; line-height: 1.75; color: #374151; }
+.modal-body h4 { font-size: 14.5px; margin: 14px 0 6px; color: var(--text); padding-left: 8px; border-left: 3px solid var(--blue); }
+.modal-body p { margin: 6px 0; }
+.modal-body .li { margin: 4px 0; padding-left: 14px; position: relative; }
+.modal-body .li::before { content: "·"; position: absolute; left: 2px; color: var(--muted); }
+.modal-body .item { margin: 8px 0; padding: 8px 12px; background: #FAFBFD; border: 1px solid #F0F2F6; border-radius: 10px; }
+.modal-body .item .it { font-weight: 500; }
+.modal-body .item .sub { color: var(--muted); font-size: 13px; margin-top: 2px; }
+.modal-body a { color: var(--blue); text-decoration: none; border-bottom: 1px solid #BFDBFE; }
+.modal-body a:hover { border-bottom-color: var(--blue); }
+.modal-body .src { font-size: 12.5px; white-space: nowrap; }
+footer { text-align: center; color: var(--muted); font-size: 12px; padding: 20px; }
+@media (max-width: 640px) {
+  .grid { grid-template-columns: 1fr; }
+  .modal-box { padding: 20px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>📡 每日监测雷达</h1>
+    <p class="sub" id="subline">加载中…</p>
+    <div class="cats" id="cats"></div>
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="搜索标题或预览…">
+      <span id="count"></span>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="grid" id="grid"></div>
+  <button class="more" id="more" hidden>加载更多</button>
+</main>
+<footer>数据每日 13:30 自动更新 · 卡片内容来自每日监测产出</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-box">
+    <div class="modal-head">
+      <span class="badge" id="m-badge"></span>
+      <span class="date" id="m-date"></span>
+      <button class="close" id="m-close">✕</button>
+    </div>
+    <h2 id="m-title"></h2>
+    <div class="modal-body" id="m-body"></div>
+  </div>
+</div>
+
+<script>
+const TYPES = ["观察与思考","产业动态","金融日课","统计雷达","报告日历","文献概览"];
+const state = { cards: [], current: "全部", q: "", shown: 0, detailCache: {} };
+
+function escapeHtml(s) {
+  return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+}
+function linkify(raw) {
+  let text = escapeHtml(raw);
+  const tokens = [];
+  text = text.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, function (m, label, url) {
+    tokens.push('<a href="' + url + '" target="_blank" rel="noopener">' + label + '</a>');
+    return "\u0000" + (tokens.length - 1) + "\u0000";
+  });
+  text = text.replace(/(https?:\/\/[^\s<>"'\u0000)\]]+)/g, function (m, url) {
+    const u = url.replace(/[.,;:!?、。]+$/, "");
+    return '<a href="' + u + '" target="_blank" rel="noopener" title="' + u + '">↗ 原文</a>';
+  });
+  text = text.replace(/\u0000(\d+)\u0000/g, function (m, i) { return tokens[+i]; });
+  return text;
+}
+function renderBlock(b) {
+  if (b.k === "h") return '<h4>' + linkify(b.t) + '</h4>';
+  if (b.k === "li") return '<div class="li">' + linkify(b.t) + '</div>';
+  if (b.k === "item") {
+    const sub = b.sub ? '<div class="sub">' + linkify(b.sub) + '</div>' : "";
+    const src = b.url ? ' <a class="src" href="' + b.url + '" target="_blank" rel="noopener">↗ 原文</a>' : "";
+    return '<div class="item"><div class="it">' + linkify(b.t) + src + '</div>' + sub + '</div>';
+  }
+  return '<p>' + linkify(b.t) + '</p>';
+}
+function badgeHtml(t) { return '<span class="badge b-' + t + '">' + t + '</span>'; }
+
+function renderCats() {
+  const counts = { "全部": state.cards.length };
+  for (const t of TYPES) counts[t] = state.cards.filter(c => c.type === t).length;
+  const bar = document.getElementById("cats");
+  bar.innerHTML = "";
+  for (const key of ["全部"].concat(TYPES)) {
+    if (!counts[key]) continue;
+    const el = document.createElement("span");
+    el.className = "cat" + (state.current === key ? " on" : "");
+    el.textContent = key + "（" + counts[key] + "）";
+    el.onclick = function () { state.current = key; state.shown = 0; renderCats(); renderGrid(); };
+    bar.appendChild(el);
+  }
+}
+function filtered() {
+  let list = state.cards;
+  if (state.current !== "全部") list = list.filter(c => c.type === state.current);
+  if (state.q) {
+    const q = state.q.toLowerCase();
+    list = list.filter(c => (c.title + " " + c.preview).toLowerCase().indexOf(q) !== -1);
+  }
+  return list;
+}
+function renderGrid() {
+  const list = filtered();
+  const grid = document.getElementById("grid");
+  const more = document.getElementById("more");
+  const count = document.getElementById("count");
+  count.textContent = "共 " + list.length + " 张卡片";
+  if (state.shown >= list.length) { more.hidden = true; return; }
+  const batch = list.slice(state.shown, state.shown + 30);
+  state.shown += batch.length;
+  for (const c of batch) {
+    const el = document.createElement("div");
+    el.className = "card";
+    el.innerHTML = '<div class="top">' + badgeHtml(c.type) + '<span class="date">' + c.date + '</span></div>' +
+      '<h3>' + escapeHtml(c.title) + '</h3>' +
+      '<div class="prev">' + escapeHtml(c.preview) + '</div>' +
+      '<div class="foot"><span>查看全文 ↗</span><span class="n">' + (c.n_links > 0 ? c.n_links + " 个原文链接" : "") + '</span></div>';
+    el.onclick = function () { openModal(c); };
+    grid.appendChild(el);
+  }
+  more.hidden = state.shown >= list.length;
+  if (!list.length && state.shown === 0) {
+    grid.innerHTML = '<div class="empty">没有匹配的卡片</div>';
+  }
+}
+async function openModal(c) {
+  let detail = state.detailCache[c.date];
+  if (!detail) {
+    const r = await fetch("data/details/" + c.date + ".json");
+    detail = await r.json();
+    state.detailCache[c.date] = detail;
+  }
+  const full = detail.cards.find(x => x.id === c.id) || c;
+  const m = document.getElementById("modal");
+  document.getElementById("m-badge").className = "badge b-" + c.type;
+  document.getElementById("m-badge").textContent = c.type;
+  document.getElementById("m-date").textContent = c.date;
+  document.getElementById("m-title").textContent = c.title;
+  const body = document.getElementById("m-body");
+  body.innerHTML = (full.blocks || []).map(renderBlock).join("") || "<p>（无正文）</p>";
+  m.hidden = false;
+  document.body.style.overflow = "hidden";
+}
+function closeModal() {
+  document.getElementById("modal").hidden = true;
+  document.body.style.overflow = "";
+}
+document.getElementById("m-close").onclick = closeModal;
+document.getElementById("modal").addEventListener("click", function (e) { if (e.target === this) closeModal(); });
+document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeModal(); });
+document.getElementById("q").addEventListener("input", function (e) {
+  state.q = e.target.value.trim(); state.shown = 0;
+  document.getElementById("grid").innerHTML = "";
+  renderGrid();
+});
+document.getElementById("more").onclick = function () { renderGrid(); };
+
+fetch("data/index.json").then(r => r.json()).then(function (idx) {
+  state.cards = idx.cards;
+  document.getElementById("subline").textContent =
+    "收录 " + idx.total + " 张监测卡片 · 数据更新于 " + idx.generated;
+  renderCats();
+  renderGrid();
+}).catch(function () {
+  document.getElementById("subline").textContent = "数据加载失败，请稍后刷新";
+});
+</script>
+</body>
+</html>

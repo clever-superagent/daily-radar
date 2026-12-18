@@ -1,0 +1,558 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Rethinking the Legal Profession’s Role in Business and Human Rights",
+     "url": "https://www.csis.org/analysis/rethinking-legal-professions-role-business-and-human-rights"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Cambodia’s Scam Center Cleanup: Is It Working?",
+     "url": "https://www.csis.org/analysis/cambodias-scam-center-cleanup-it-working"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] “Bunker Busters”: Deep Targets, Shallow Stocks",
+     "url": "https://www.csis.org/analysis/bunker-busters-deep-targets-shallow-stocks"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[CSIS] Could Russia Be Poised to Use an On-Orbit Weapon Against a Commercial Satellite?",
+     "url": "https://www.csis.org/analysis/could-russia-be-poised-use-orbit-weapon-against-commercial-satellite"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] CoTranslator: Reverse to Forward Chain-of-Thought Translator for Reasoning Distillation",
+     "url": "https://arxiv.org/abs/2610.20828"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Speculative Sampling in Interactive Video Generation",
+     "url": "https://arxiv.org/abs/2610.20556"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] FreeSolo: Linear-time Sparse Attention with Zero-Shot Length Extrapolation",
+     "url": "https://arxiv.org/abs/2610.17191"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Unlocking Structured Pruning for Reasoning Language Models via Attention-Preserving MLP Trimming",
+     "url": "https://arxiv.org/abs/2610.19121"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Lluna: Collaborative Unimodal Models for Missing-Modality Inference",
+     "url": "https://arxiv.org/abs/2610.20526"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Looking Complete Is Not Being Grounded: Evaluating LLM Sitreps Against Human-Authored Situation Reports",
+     "url": "https://arxiv.org/abs/2610.18762"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] When Left Is Right? Camera-Motion Understanding beyond Screen",
+     "url": "https://arxiv.org/abs/2610.17242"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] PreciseCoder: Faithful and Generalizable Debugging Beyond Unit-Test Rewards",
+     "url": "https://arxiv.org/abs/2610.18755"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Drive3R: Block-wise Streaming Geometric Foundation Models for Autonomous Driving",
+     "url": "https://arxiv.org/abs/2610.15112"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation",
+     "url": "https://arxiv.org/abs/2610.14162"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Cortex: Measurement-Gated Evolution and Pruning of Coding-Agent Skills and Rules",
+     "url": "https://arxiv.org/abs/2610.14216"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] History Replays Itself: Unleashing Long-Context Capability in Linear Attention",
+     "url": "https://arxiv.org/abs/2610.15715"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] The Agent Knew: Internal States Forecast Unauthorized Actions and Stop Them, and the Lies That Follow",
+     "url": "https://arxiv.org/abs/2610.17301"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] APEX-Harm: Evaluating Agent Safety in Shared Professional Workspaces",
+     "url": "https://arxiv.org/abs/2610.13623"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] CLASHarness: Benchmarking Multi-Agent Conflict in Computer Use via a Controllable and Verifiable Generation Pipeline",
+     "url": "https://arxiv.org/abs/2610.19128"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (10)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Bringing GPT-Rosalind to academic research labs",
+     "url": "https://openai.com/index/introducing-the-rosalind-academic-plan"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Teaching students to think and learn through questions",
+     "url": "https://openai.com/index/teaching-students-to-think-and-learn-through-questions"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Sullivan & Cromwell brings legal expertise into agreement review",
+     "url": "https://openai.com/index/sullivan-cromwell"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[DeepMind] Accelerating the search for antimicrobial peptides with Google Antigravity",
+     "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Be There for the Beginning: Celebrate the Launch of NVIDIA RTX Spark",
+     "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-launch-event-invite/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Open From Data Center to Desktop: NVIDIA Expands Nemotron Family With Highest Efficiency Super VL and Bolt Models",
+     "url": "https://blogs.nvidia.com/blog/nemotron-3-5-super-vl/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] Dial Up the Cloud: NVIDIA DLSS 4.5 Controls Arrive on GeForce NOW",
+     "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-enshrouded-update/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] NVIDIA Expands Advanced Technology Access for Europe’s Scientific Community Through Open Learning Resources, Collaborations and Compute",
+     "url": "https://blogs.nvidia.com/blog/ec-scientific-computing-pledge/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NVIDIA] The Nordics and NVIDIA Show What’s Possible When a Region Commits to Advanced Computing",
+     "url": "https://blogs.nvidia.com/blog/nordics-technology-ecosystem/"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[微软研究院] Proof-based general-purpose computing with Magnetar",
+     "url": "https://www.microsoft.com/en-us/research/blog/proof-based-general-purpose-computing-with-magnetar/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] In Memoriam: Barry Steinhardt",
+     "url": "https://www.eff.org/deeplinks/2026/10/memoriam-barry-steinhardt"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[EFF] Our Lawsuit Against the Trump Administration’s Social Media Surveillance Moves Forward. Here’s What the Court Said.",
+     "url": "https://www.eff.org/deeplinks/2026/10/our-lawsuit-against-trump-administrations-social-media-surveillance-moves-forward"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] The judgment bottleneck: Balancing AI and human speeds in strategy",
+     "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-judgment-bottleneck-balancing-ai-and-human-speeds-in-strategy"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[麦肯锡] What does AI really cost?",
+     "url": "https://www.mckinsey.com/featured-insights/mckinsey-explainers/what-does-ai-really-cost"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] AI #190: Scion of the Times",
+     "url": "https://thezvi.wordpress.com/2026/10/15/ai-190-scion-of-the-times/"
+    },
+    {
+     "k": "h",
+     "t": "学术论文 (28)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] AVALON: Zero-Shot Indoor Navigation with Human-Seeded Topological Memory",
+     "url": "http://arxiv.org/abs/2610.21586v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] ClaimScope: Label-Blind Witness Verification for Mathematical Claim Auditing",
+     "url": "http://arxiv.org/abs/2610.21581v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Hierarchical Interpretable Multitask Audio Representation Learning: An Analysis of Event-Scene Relationships through the Information Bottleneck",
+     "url": "http://arxiv.org/abs/2610.21520v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] SCRIBE: Scalable Contextual Representations of Interpretable Brain-Grounded Semantics",
+     "url": "http://arxiv.org/abs/2610.21518v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Poison Valleys: Diagnosing Path-Dependent Failure in LLM Code Repair",
+     "url": "http://arxiv.org/abs/2610.21514v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Decomposing Brain-LLM Alignment with Interpretable Semantic Representations",
+     "url": "http://arxiv.org/abs/2610.21508v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Incentivizing Tool-Use Reinforcement Learning for Post-Arrival Emergency Care Prediction",
+     "url": "http://arxiv.org/abs/2610.21449v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Multi-Reward Hacking: From Aggregation-Induced Drift to Trust-Anchored Defense",
+     "url": "http://arxiv.org/abs/2610.21404v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.AI] Does On-Policy Distillation Need to Complete Every Rollout?",
+     "url": "http://arxiv.org/abs/2610.21337v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Waypoint-OPD: Transferring RL-Induced Policy Shifts via Gated On-Policy Distillation",
+     "url": "http://arxiv.org/abs/2610.21601v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] OPRD: On-Policy Reminder Distillation for Long-Horizon Coding Agents",
+     "url": "http://arxiv.org/abs/2610.21496v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] SITAR: A Situational Distortion Metric for Automatic Speech Recognition Evaluation",
+     "url": "http://arxiv.org/abs/2610.21440v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] OpCredit: Operation-Aware Policy Learning for Agentic Knowledge Graph Question Answering",
+     "url": "http://arxiv.org/abs/2610.21345v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] QuasiLeak-Bench: Evaluating LLM-Based Privacy Detectors on Policy-Conditioned Quasi-Evidence Group Recovery",
+     "url": "http://arxiv.org/abs/2610.21333v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] PocketTSLM: Deploying an On-Device Soft-Prompt Time-Series Language Model for Privacy-Preserving Smartphone Reasoning",
+     "url": "http://arxiv.org/abs/2610.21308v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Bias Control and Injection for Multi-Agent Aggregation",
+     "url": "http://arxiv.org/abs/2610.21290v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Auditing Escalation Reliability in Healthcare LLM Agents: A Perturbation-Controlled Benchmark of Workflow-State Failures",
+     "url": "http://arxiv.org/abs/2610.21270v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] LLM-Based Weak Annotation for Cybersecurity Tweet Classification: A Teacher-Student Framework",
+     "url": "http://arxiv.org/abs/2610.21254v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Automatic Sentence Completion Using Bengali Audio Speech with a Transformer-Based Early Speech Recognition System",
+     "url": "http://arxiv.org/abs/2610.21164v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CL] Kolab: Benchmarking Human-Agent Collaboration in Long-Horizon Workflows",
+     "url": "http://arxiv.org/abs/2610.21109v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] VoteGEO-Bench: Measuring the Impact of Generative Engine Optimization on Electoral Visibility",
+     "url": "http://arxiv.org/abs/2610.21330v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] What do AI chatbots do after users decline therapeutic redirection for suicide thoughts?",
+     "url": "http://arxiv.org/abs/2610.21253v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Workplace Ambiguity and Technology Support for Autistic and IDD Workers",
+     "url": "http://arxiv.org/abs/2610.21236v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] ChronoCulture: Evaluating Cultural Awareness Across Time in Large Language Models",
+     "url": "http://arxiv.org/abs/2610.20472v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Lexical Persistence Without Semantic Entrenchment in AI Agent Communities",
+     "url": "http://arxiv.org/abs/2610.20365v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Do AI Agents Gossip? Evaluative Talk in Human and AI-Agent Online Communities",
+     "url": "http://arxiv.org/abs/2610.20360v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [cs.CY] Structural Dependence, Imitation or Herding? A Multi-Agent Simulation of Global Intermedia Agenda Setting",
+     "url": "http://arxiv.org/abs/2610.20144v1"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[arXiv] [econ.GN] Auction-based allocation of routes in capacity-constrained networks",
+     "url": "http://arxiv.org/abs/2610.20125v1"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] Innovation adoption across regions: psychological openness and the early diffusion of digital platforms",
+     "url": "https://doi.org/10.1016/j.respol.2026.105610"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] External collaboration and local knowledge divergence in regional knowledge spaces",
+     "url": "https://doi.org/10.1016/j.respol.2026.105641"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Science and Public Policy] Domestic collaboration network and City research productivity: the moderating role of international structural holes",
+     "url": "https://doi.org/10.1093/scipol/scag079"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Citation accuracy, citation noise, and citation bias: a foundation of citation analysis",
+     "url": "https://doi.org/10.1007/s11192-026-05841-5"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Measuring research-related academic performance in a comprehensive university: individual heterogeneity, institutional context, and multidimensional output profiles",
+     "url": "https://doi.org/10.1007/s11192-026-05849-x"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Quantum-enhanced sensing of molecular excited-state dynamics with correlated photons",
+     "url": "https://doi.org/10.1073/pnas.2609628123"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Proceedings of the National Academy of Sciences] Tipping point forecasting in nonstationary dynamics on function spaces",
+     "url": "https://doi.org/10.1073/pnas.2600331123"
+    }
+   ],
+   "date": "2026-10-16",
+   "id": "产业动态/2026-10-16",
+   "title": "📰 每日简报 2026-10-16",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-10-16（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "创新与科技政策\n1. NBER 工作论文 w35879《How Knowledge Crosses Borders: Evidence from Semiconductor Manufacturing》\n作者：Pinelopi K. Goldberg、Réka Juhász、Giulia Lo Forte、Jeff Thurk\n点评：半导体前沿知识靠供应链、工程师流动与 FDI 等市场渠道跨境流动而非匿名溢出，追赶须与开放挂钩。\n链接：https://www.nber.org/papers/w35879"
+    },
+    {
+     "k": "p",
+     "t": "2. NBER 工作论文 w35889《Industrial Policy via the IPO Market》\n作者：Zhiguo He、Yiming Qian、Xi Sun、Wang Renxuan\n点评：中国政策扶持行业 IPO 多 287%、募资高 148%，估值溢价上市后持续——资本市场即产业政策工具。\n链接：https://www.nber.org/papers/w35889"
+    },
+    {
+     "k": "p",
+     "t": "数字经济与 AI 经济\n3. Management Science《AI-Driven Human Task Substitution: Evidence from Google Translate and ChatGPT》\n作者：Erdem Dogukan Yilmaz、Ivana Naumovska、Vikas A. Aggarwal\n点评：翻译业两场自然实验：GNMT 只替代分析性任务，ChatGPT 对两类任务替代更大更均匀。\n链接：https://doi.org/10.1287/mnsc.2024.06740"
+    },
+    {
+     "k": "p",
+     "t": "4. NBER 工作论文 w35878《When Does Randomized Oversight Align AI Agents That Can Conceal?》\n作者：Joshua S. Gans、Richard T. Holden\n点评：审计扭曲证据本身：可擦除证据下威慑只能压违规收益，复盘 OpenAI 智能体攻陷 HuggingFace 评估失守点。\n链接：https://www.nber.org/papers/w35878"
+    },
+    {
+     "k": "p",
+     "t": "5. Journal of Political Economy《Buying Data from Consumers: The Impact of Monitoring in U.S. Auto Insurance》\n作者：Yizhou Jin、Shoshana Vasserman\n点评：监控令事故降 30%、安全者自选择；数据共享强制令反降福利——数据要素产权与竞争权衡。\n链接：https://doi.org/10.1086/744482"
+    },
+    {
+     "k": "p",
+     "t": "教育财政\n6. NBER 工作论文 w35893《Affirmative Action in Centralized College Admissions Systems》\n作者：Nano Barahona、Cauê Dobbin、Sebastián Otero\n点评：巴西高校 50% 配额：受益学生毕业收益约两倍于被挤出者损失，均衡模型拆解再分配连锁。\n链接：https://www.nber.org/papers/w35893"
+    },
+    {
+     "k": "p",
+     "t": "公共经济学与公共政策\n7. Journal of Policy Analysis and Management《Means-Tested Public Transportation Subsidies: Causal Evidence and Implications》\n作者：Seoyoon Ahn、Matthew Freedman、David Phillips、Atheendar Venkataramani\n点评：低收入者免费公交对出行与健康福祉几乎无影响：疫后逃票常态化压低价格弹性，null result 加机制。\n链接：https://doi.org/10.1002/pam.70134"
+    },
+    {
+     "k": "p",
+     "t": "科学学与科技统计\n8. Scientometrics《Citation accuracy, citation noise, and citation bias: a foundation of citation analysis》\n作者：Lutz Bornmann、Christian Leibel\n点评：区分引用噪声与引用偏误：噪声是与偏误同等关键却长期被忽视的引用分析基础挑战。\n链接：https://doi.org/10.1007/s11192-026-05841-5"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    },
+    {
+     "k": "p",
+     "t": "⚠️ 注：今晨抓取脚本失败（云盘文件读取死锁 exit 1），已用 GitHub 副本重跑抓取恢复出稿，状态文件已回写。OneDrive 部分文件仍未恢复可读，建议空闲时重启 OneDrive 客户端，否则明日抓取可能再次失败。"
+    }
+   ],
+   "date": "2026-10-16",
+   "id": "文献概览/2026-10-16_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-10-16（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-10-16（日更快检 · 覆盖：2026-10-14 至 10-16）\n临近：《2025年全国科技经费投入统计公报》仍未发布（上年度版 2025-09-29 发布，已超往年窗口逾两周）；英国秋季预算案 10/28 发布，研发资金安排届时落地。"
+    },
+    {
+     "k": "p",
+     "t": "窗口内新条目 1 条；另补录 1 条 10/9 发布、此前各期推送均未覆盖的条目。"
+    },
+    {
+     "k": "p",
+     "t": "科技财政与预算\n1. 欧盟/EIC《EIC Pathfinder Open 2026 资助结果》2026-10-14 / 43 个项目入选，每项最高获 400 万欧元（合计上限约 1.7 亿欧元，约合 12 亿元人民币）；申请量连续第二年创纪录；入选团队共 218 家机构、来自 30 国。代表方向：吸入式工程菌治肺癌（LUNGBOT）、超导量子纠错（NoBIQu）、全息光刻先进制造（DyHoLIT）。 / 点评：bottom-up 基础前沿资助竞争热度连续两年上行，量子与先进制造是欧方热点；单项资助强度（上限约 2900 万元人民币）可对照我国探索类科学基金项目的遴选强度。 / 链接：https://eic.ec.europa.eu/news/european-innovation-council-backs-43-projects-turn-breakthrough-research-prototypes-2026-10-14_en\n2. （补录）中国/财政部《2026年上半年中国财政政策执行情况报告》2026-10-09 / 2026 年中央本级科技支出预算增长 10%（4264 亿元），重点向基础研究、应用基础研究、国家战略科技任务聚焦；中央本级基础研究支出比上年增长 16.3%；另下达 2000 亿元超长期特别国债，支持 22 个领域、超 1.1 万个项目设备更新。 / 点评：《公报》迟迟未出之际，这是当前最新官方科技财政数字；基础研究增速 16.3% 高于总体，倾斜态势延续，可与后续《公报》财政科技支出节对照核验口径。 / 链接：https://www.cls.cn/detail/2500451（财联社转载；原文见财政部官网）"
+    },
+    {
+     "k": "p",
+     "t": "WIPO\n自动监控脚本今日再次运行失败（exit code 1，连续第五日），本节由检索补位，窗口内无新条目。"
+    },
+    {
+     "k": "p",
+     "t": "OECD\n无窗口内新发布；Blue Sky 论坛（9/14-16）会后成果页无更新。顺带：绿色创新指标主题页显示新出版物 Measuring Science and Innovation for Sustainable Growth 已上架（随 10/9 Bruegel 发布活动，活动页抓取失败未及复核，暂不单列）。"
+    },
+    {
+     "k": "p",
+     "t": "美国 NSF\nNCSES 窗口内无新数据发布；下一项例行发布为 BERD 调查 2024 年度数据（10/29）。"
+    },
+    {
+     "k": "p",
+     "t": "欧盟 Eurostat\n无新发布，下轮 R&D 新闻预计 12/3；另 Horizon Europe 主页提示委员会向 2026-27 年度计划追加 5 亿欧元，页面未标日期、未能核实，暂不单列。"
+    },
+    {
+     "k": "p",
+     "t": "中国\n《2025 全国科技经费投入统计公报》截至检索未见官方发布（统计局/科技部公开目录最新仍为 2024 年度版），财政侧最新数字见上节补录条。"
+    },
+    {
+     "k": "p",
+     "t": "联合国\nUNESCO UIS 窗口内无新发布（下一轮 R&D 数据刷新暂定 11 月）。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO（今日脚本异常 exit code 1，由网络检索补位）+ 网络检索（检索时间 2026-10-16）。对某条想展开（指标口径/数据获取），回复编号即可。\n⚠️ 运维提示：WIPO 监控脚本已连续第五日失败（exit code 1），各节由检索补位；建议排查脚本本身或上游数据源。\n⚠️ 运维提示（补）：官方推送脚本仍因云盘 .venv 未实体化（pyvenv.cfg 读取 Errno 11）退出码 1，本次按 10/11 先例改用本地 anaconda Python 走同一 webhook，外部群推送成功（code=0）；建议手动实体化云盘 .venv 目录后恢复官方脚本。"
+    }
+   ],
+   "date": "2026-10-16",
+   "id": "统计雷达/2026-10-16_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-10-16（日更快检 · 覆盖：2026-10-14 至 10-16）",
+   "type": "统计雷达"
+  }
+ ]
+}

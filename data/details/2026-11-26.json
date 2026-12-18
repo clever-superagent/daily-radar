@@ -1,0 +1,534 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "欧盟政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "欧委会拟以量子法案和主权技术基金强化欧洲工业与安全。",
+     "t": "[欧盟委员会数字战略] 欧盟委员会提出《量子法案》和新主权技术股权基金以增强欧洲工业能力与安全（Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security）",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "天文每日一图展示伦索伊斯上空银河的“天空之眼”景象。",
+     "t": "[NASA] APOD：2026年11月26日——天空之眼：伦索伊斯上空的银河（APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/"
+    },
+    {
+     "k": "item",
+     "sub": "讲述在Resolution Island寻求庇护的经历。",
+     "t": "[NASA] 在Resolution Island寻求庇护（Seeking Refuge on Resolution Island）",
+     "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "提出反事实执行方法，应对单数据库奖励可被攻击的问题。",
+     "t": "[HF精选] 单数据库奖励可被攻击：面向可信文本到SQL强化学习的反事实执行（Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL）",
+     "url": "https://arxiv.org/abs/2611.34363"
+    },
+    {
+     "k": "item",
+     "sub": "AIChipBench为自动化AI加速器设计建立LLM智能体评测基准。",
+     "t": "[HF精选] AIChipBench：面向自动化AI加速器设计的LLM智能体基准测试（AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design）",
+     "url": "https://arxiv.org/abs/2611.33093"
+    },
+    {
+     "k": "item",
+     "sub": "DexEngine把人类演示扩展成可物理执行的全机器人数据。",
+     "t": "[HF精选] DexEngine：将人类演示扩展为可物理执行的全机器人数据（DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data）",
+     "url": "https://arxiv.org/abs/2611.33579"
+    },
+    {
+     "k": "item",
+     "sub": "DemoFoundry用编码智能体和生成式渲染规模化产出逼真机器人数据。",
+     "t": "[HF精选] DemoFoundry：借助编码智能体与生成式渲染实现可扩展的逼真机器人数据（DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering）",
+     "url": "https://arxiv.org/abs/2611.34671"
+    },
+    {
+     "k": "item",
+     "sub": "提出有状态欺骗作为AI时代网络防御的成本交换手段。",
+     "t": "[arXiv] [cs.AI]让对手多花钱：作为AI时代网络防御成本交换原语的有状态欺骗（[cs.AI] Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense）",
+     "url": "http://arxiv.org/abs/2611.34770v1"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "GeForce NOW以游戏吸引用户，靠社区留住用户。",
+     "t": "[NVIDIA] 为游戏而来，因社区而留——GeForce NOW（Come for the Games, Stay for the Community With GeForce NOW）",
+     "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "ITIF认为对盟友加征类似对华关税会转移对产能过剩责任的追究。",
+     "t": "[ITIF] ITIF：像对中国一样对盟友征税会淡化产能过剩的责任（Taxing Allies Like China Dilutes Blame for Overcapacity, Says ITIF）",
+     "url": "https://itif.org/publications/2026/11/25/taxing-allies-like-china-dilutes-blame-for-overcapacity-says-itif/"
+    },
+    {
+     "k": "item",
+     "sub": "ITIF称华为被定罪揭示其参与全球电信网络所带来风险。",
+     "t": "[ITIF] ITIF：华为定罪凸显其在全球电信网络中角色的风险（Huawei Conviction Highlights Risks of Its Role in Global Telecommunications Networks, Says ITIF）",
+     "url": "https://itif.org/publications/2026/11/25/huawei-conviction-highlights-risks-of-its-role-in-global-telecommunications-networks-says-itif/"
+    },
+    {
+     "k": "item",
+     "sub": "报告估算2010至2024年数字部门的区域总增加值。",
+     "t": "[英国DSIT] 经济估算：数字部门区域总增加值（2010至2024年）（Economic Estimates: Digital Sector Regional Gross Value Added (2010 to 2024)）",
+     "url": "https://www.gov.uk/government/statistics/economic-estimates-digital-sector-regional-gross-value-added-2010-to-2024"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "AI专栏第196期以“回归”为主题。",
+     "t": "[Zvi] AI #196：回归（AI #196: The Return）",
+     "url": "https://thezvi.wordpress.com/2026/11/26/ai-196-the-return/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "基于法国证据考察AI训练对博士生职业发展的影响。",
+     "t": "[Research Policy] AI领域训练是否影响博士生职业？来自法国的证据（Does training in AI affect PhD students' careers? Evidence from France）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105667"
+    },
+    {
+     "k": "item",
+     "sub": "本条目为编辑委员会相关内容。",
+     "t": "[Research Policy] 编辑委员会（Editorial Board）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105676"
+    },
+    {
+     "k": "item",
+     "sub": "以企业集团专利购买为证据研究司法机构与外部技术获取。",
+     "t": "[Economics of Innovation and New Technology] 司法机构与外部技术获取：来自企业集团专利购买的证据（Judicial institution and external technology acquisition: evidence from patent purchases by business groups）",
+     "url": "https://doi.org/10.1080/10438599.2026.2765763"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨全球冲突与争端对创业活动的影响。",
+     "t": "[Management Science] 不和谐的余音：全球冲突与争端对创业的影响（Echoes of Discord: The Effects of Global Conflicts and Disputes on Entrepreneurship）",
+     "url": "https://doi.org/10.1287/mnsc.2025.04559"
+    }
+   ],
+   "date": "2026-11-26",
+   "id": "产业动态/2026-11-26",
+   "title": "📰 每日简报 2026-11-26",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📅 报告日历 11月26日"
+    },
+    {
+     "k": "p",
+     "t": "今天发布：\n1. 【经济合作与发展组织（OECD）】《数字时代的老年人赋能：人工智能如何支持数字技能发展》（Empowering older adults in the digital age: How artificial intelligence can support digital skills development）——把老年数字鸿沟拆成动机、功能与健康、学习供给与延续、可及性与安全四类障碍，逐类评估证据强度并追问一项工具是“建技能”还是“替技能”；结论是人工智能只能补人、不能替人，对“AI＋养老”与数字包容政策有直接参照。\n链接 https://www.oecd.org/en/publications/empowering-older-adults-in-the-digital-age_4a67264f-en.html"
+    },
+    {
+     "k": "p",
+     "t": "2. 【世界知识产权组织（WIPO）】《技术SPARK报告：深科学初创企业与衍生企业的专利布局》（WIPO Technology SPARK Report: Patenting in Deep Science Startups and Spinouts）——把风投支持的深科学初创企业逐家匹配全球专利数据，比较各国、各收入组、各发展阶段的专利策略与专利合作条约（Patent Cooperation Treaty，PCT）体系使用差异；系2026年全球创新指数专题章的配套报告，日内瓦时间14:00—14:45线上发布（北京时间21:00）。\n链接 https://www.wipo.int/en/web/patent-analytics/w/news/2026/launch-of-the-wipo-technology-spark-report-on-patenting-in-deep-science-startups-and-spinouts"
+    },
+    {
+     "k": "p",
+     "t": "明天发布：\n无已预告的正式报告"
+    },
+    {
+     "k": "p",
+     "t": "未来7天（仅列有明确日期预告）：\n1. 11月30日【OECD】《演进中的通信市场与连接生态系统的竞争动态》（Competition dynamics in evolving communication markets and the connectivity ecosystem），84页政策文件——讨论人工智能与前沿技术推高连接需求后，通信市场整合对投资与创新的影响，以及通信监管机构同竞争主管机构的分工协作，是观察数字基础设施治理取向的参考。\n链接 https://www.oecd.org/en/publications/forthcoming.html#bf651e38"
+    },
+    {
+     "k": "p",
+     "t": "2. 12月1日【OECD】《人工智能的就业影响：来自2026年OECD雇主与劳动者人工智能调查的证据》（The employment impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers）——覆盖14国的雇主与劳动者调查显示，当前尚无普遍性的人工智能替代，但早期职业、低技能劳动者与大企业员工风险更高，劳动者对岗位安全的担忧仍显著，为“AI就业冲击”提供可比基线。\n链接 https://www.oecd.org/en/publications/forthcoming.html#2d7de510"
+    },
+    {
+     "k": "p",
+     "t": "3. 12月2日【欧洲研究基础设施战略论坛（European Strategy Forum on Research Infrastructures，ESFRI）】《2026年研究基础设施路线图》（2026 ESFRI Roadmap on Research Infrastructures in Europe）——第七版路线图，新增6个研究基础设施项目、4个2016年入列项目升为“旗舰”（Landmark），罗马时间09:30—12:30在罗马发布（ICRI 2026会前），是观察欧洲科研基础设施布局与战略自主投向的官方清单。\n链接 https://www.esfri.eu/esfri-events/launch-2026-esfri-roadmap-research-infrastructures-europe"
+    },
+    {
+     "k": "p",
+     "t": "4. 12月3日【OECD】《OECD竞争与人工智能投入要素入门：面向七国集团（Group of Seven，G7）辖区》（OECD primer on competition and AI inputs for G7 jurisdictions）——15页，梳理当前人工智能系统背后的价值链、市场演变与投入要素的关键不确定性，提出竞争政策层面的前瞻问题，为2026年七国集团竞争政策制定者与执法者峰会准备。\n链接 https://www.oecd.org/en/publications/forthcoming.html#30a34951"
+    },
+    {
+     "k": "p",
+     "t": "另：OECD《经济展望》2026年第2期定于12月4日11:00（欧洲中部时间）发布，落在7天窗口之外。"
+    }
+   ],
+   "date": "2026-11-26",
+   "id": "报告日历/2026-11-26_Hermes_deepseek-v4-pro_报告日历",
+   "title": "报告日历 11月26日",
+   "type": "报告日历"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-11-26（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "「数字经济与 AI 经济」\n1. 《管理科学》（Management Science）｜生成式AI何时加剧不平等：来自大学辩论赛的证据\n英文标题：When GenAI Increases Inequality: Evidence from a University Debating Competition\n作者：Antonio Roldán-Monés\n摘要：作者在大学辩论赛中做随机对照实验，随机让部分选手使用生成式AI，回答\"谁在什么任务上从AI获益\"。结果：AI拉大了成绩差距——高能力选手在依赖判断的子任务上获益显著更大，低能力选手只在辩论中专业含量较低的环节借AI弥补。\n点评：实验场景加子任务异质性，直接回应\"AI扩大还是压缩差距\"，是数字鸿沟微观证据的现成样板。\n链接：https://doi.org/10.1287/mnsc.2025.01063"
+    },
+    {
+     "k": "p",
+     "t": "「AI for Science」\n2. 《美国国家科学院院刊》（PNAS）｜深度学习赋能的金刚石氮-空位色心量子传感框架\n英文标题：A deep-learning-boosted framework for quantum sensing with nitrogen-vacancy centers in diamond\n作者：Changyu Yao, Haochen Shen, Zhongyuan Liu, Ruotian Gong 等\n摘要：金刚石氮-空位（NV）色心可高灵敏测量磁场、温度等，瓶颈在于光探测磁共振谱解析速度慢、抗噪差。作者用一维卷积神经网络直接推断参数，无需初值与迭代优化，比传统非线性拟合提速五个数量级以上、低信噪比精度提高约五倍，经活细胞测温与超导涡旋成像验证。\n点评：AI替代科研仪器数据分析瓶颈、提速五个数量级，是AI for Science改造科研工具链的典型样本。\n链接：https://doi.org/10.1073/pnas.2612349123"
+    },
+    {
+     "k": "p",
+     "t": "「创新与科技政策」\n3. 《技术转让杂志》（The Journal of Technology Transfer）｜全球价值链中的供应学习：下游研发溢出如何塑造供应商价值获取\n英文标题：Learning by supplying in global value chains: how downstream R&D spillovers shape supplier value capture\n作者：Jing Tu, Yalan Yan\n摘要：用OECD跨国投入产出表2002–2020年制造业面板数据，检验下游研发溢出在什么条件下能提高全球价值链中供应商的价值获取。基准结果显示两者负相关；供应商前向参与提升价值获取、网络连接度则直接压低它，但这两项都能正向调节\"溢出—价值获取\"关系。\n点评：反常识结论——研发溢出本身反压低价值获取，要靠参与度与连接度转化，直指价值链攀升政策抓手。\n链接：https://doi.org/10.1007/s10961-026-10421-z"
+    },
+    {
+     "k": "p",
+     "t": "「科学学与科技统计」\n4. 《定量科学研究》（Quantitative Science Studies）｜诺贝尔奖提名的地理分布（1901–1975）\n英文标题：The Geography of Nobel Prize Nomination, 1901–1975\n作者：Chad M. Topaz, Anvi Kurongonayini, Bennett Ptak, Arden Fluehr 等\n摘要：作者用档案、议会与网络资料重建1901–1975年五个诺奖的提名网络（512,793条提名关系、8,133位参与者），回答地理筛选发生在评选链条哪一环。提名者选本国候选人的频率是随机匹配的4.85倍（文学8.58倍、物理3.01倍），调整提名基数后本国溢价约15倍；本国提名占比高的候选人反而更难最终获奖。\n点评：诺奖评选链\"地理筛选\"的量化证据，与科技强国语境下的科学中心、学术声誉议题直接对接。\n链接：https://doi.org/10.1162/qss.a.526"
+    },
+    {
+     "k": "p",
+     "t": "5. 《定量科学研究》（Quantitative Science Studies）｜未经筛选的预印本正越来越多地被期刊引用\n英文标题：Preprints Without Curation Are Increasingly Cited by Journals\n作者：Chiaki Miura, Ichiro Sakata\n摘要：作者把六大预印本平台与全球最大文献引用数据库对接，聚焦顶刊引用，与\"作者对预印本、正式论文一视同仁\"的零模型比较。预印本被引频率仍比其文献占比低5–10倍，但期刊引用预印本的趋势自2013年起稳健上升，超过投稿量指数增长的预期；出人意料的是，疫情期间增速反而放缓。\n点评：预印本被顶刊引用自2013年稳健上升且与疫情无关，为开放科学与期刊政策讨论提供新锚点。\n链接：https://doi.org/10.1162/qss.a.527"
+    },
+    {
+     "k": "p",
+     "t": "「国际竞争与大国博弈」\n6. 《经济学季刊》（The Quarterly Journal of Economics）｜贸易网络中的国际权力\n英文标题：International Power\n作者：Ernest Liu, David Y Yang\n摘要：作者构建含双边争端与事后\"敲竹杠\"的贸易模型，以按部门贸易弹性加权的双边进口依赖不对称度度量国际权力，覆盖近20年的国家配对。实证发现：国际权力上升使贸易中断威胁更可信，引发更多双边接触与谈判；地缘关系恶化时，各国会提前调整贸易、积累国际权力以备未来争端。\n点评：把\"贸易即权力\"做成可计算指标，其分析框架可迁移到关键科技供应链的博弈研判。\n链接：https://doi.org/10.1093/qje/qjag061"
+    },
+    {
+     "k": "p",
+     "t": "「公共经济与政府采购」\n7. 《产业经济学杂志》（The Journal of Industrial Economics）｜政府采购中的多样性与公平之辨\n英文标题：Diversity Versus Equity in Government Contracting\n作者：Benjamin V. Rosa\n摘要：政府采购口头上追求\"公平\"——弱势企业也应有均等竞争机会，考核却看中标结果的\"多样性\"（弱势企业中标频次）。作者把统计歧视模型引入采购场景：采购方会区别对待事前相似的弱势企业，中标多样性未必转化为机会公平；模型还揭示企业间策略性激励，凸显公平采购的难点。\n点评：点破\"多样性考核不等于机会公平\"，直接相关于政府采购支持中小企业政策的指标设计。\n链接：https://doi.org/10.1111/joie.70054"
+    },
+    {
+     "k": "p",
+     "t": "「教育财政与教育经济学」\n8. 《政策分析与管理杂志》（Journal of Policy Analysis and Management）｜教师罢工对薪酬、工作条件与生产率的影响\n英文标题：The Effects of Teacher Strikes on Compensation, Working Conditions, and Productivity\n作者：Melissa Arnold Lyon, Matthew A. Kraft, Matthew P. Steinberg\n摘要：作者建立2007–2024年美国745次教师罢工原创数据集，用事件研究法评估其影响。平均一次罢工令教师年薪酬福利上涨6%（7,629美元）、五年后生师比下降3.2%，但学生成绩总体几无变化；在生均支出偏低与罢工违法的州，罢工换得更大幅度涨薪，学生成绩反而上升。\n点评：745次罢工的原创数据加涨薪与学生成绩的净效应识别，是教育财政实证的新基准证据。\n链接：https://doi.org/10.1002/pam.70143"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-11-26",
+   "id": "文献概览/2026-11-26_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-11-26（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-11-26（日更快检 · 覆盖：2026-11-24 ~ 11-26）"
+    },
+    {
+     "k": "p",
+     "t": "欧盟 Eurostat：\n1. Eurostat《欧洲研发统计质量报告 2026 年版（Quality report on European statistics on research and development – 2026 edition）》/ 2026-11-24 发布 / 针对 2023 参考年的欧盟 R&D 支出与人员统计质量总结报告，基于成员国、候选国及 EFTA 国家统计机构元数据。/ 点评：欧盟研发统计元数据与质量基准文件，上版 2024-07，做欧盟口径可比研究与创新记分牌数据核查的直接材料。/ 链接：https://ec.europa.eu/eurostat/web/products-statistical-reports/w/ks-01-26-065"
+    },
+    {
+     "k": "p",
+     "t": "联合国：\n2. UNESCO UIS《2026 年 11 月数据发布》科技与创新主题数据更新 / 2026-11-24 更新 / UIS 年度 R&D 调查秋季数据刷新（10–11 月周期），为 SDG 9.5.1（研发支出占 GDP 比重）与 9.5.2（研究人员密度）提供最新国别数据；UIS 口径 2023 年全球研发强度为 1.92%。/ 点评：覆盖最广的全球研发指标官方数据源，本次刷新更新发展中国家 R&D 口径，全球科技格局分析宜引本版。/ 链接：https://data.uis.unesco.org/"
+    },
+    {
+     "k": "p",
+     "t": "其余源无新发布：WIPO 0 条；美国 NSF（HERD FY2025 已见 11-25 雷达）；美国 DOE/EIA（STEO 下版 12/8）；OECD、中国、日本、韩国、英国窗口内均无确凿新发布。今日新收 2 条。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-11-26）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-11-26",
+   "id": "统计雷达/2026-11-26_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-11-26（日更快检 · 覆盖：2026-11-24 ~ 11-26）",
+   "type": "统计雷达"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "管理科学刊文：生成式AI在辩论赛中扩大而非缩小能力差距"
+    },
+    {
+     "k": "p",
+     "t": "管理学顶刊《管理科学》（Management Science）2026年11月25日刊发西班牙ESADE商学院经济政策中心（EsadeEcPol）主任安东尼奥·罗尔丹-莫内斯（Antonio Roldán-Monés）的论文，报告一项高校辩论赛随机对照试验：142名法学、商科与经济学本科生被随机分配使用ChatGPT备赛。结果显示，生成式人工智能（Generative AI，GenAI）对辩论总体成绩无统计显著影响，但按能力分层后效应显著分化：高能力学生在判断密集环节获益显著更大，低能力学生仅在表述清晰等低专业度环节改善。论文据此判断，在需要即时互动与高阶判断的场景中，生成式AI扩大而非缩小能力差距，与早期文献在编程、写作等书面任务中发现的生产率压缩效应形成对照。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）总体效应不显著，工具可得性不等于现场表现提升。论文报告的估计为：处理组辩论者获胜概率比对照组高9.6个百分点、得分高2.3%（约0.15个标准差），但均未通过统计显著性检验，说明允许使用生成式AI本身并不能系统性改变竞争结果。"
+    },
+    {
+     "k": "p",
+     "t": "（二）核心发现是异质性：生成式AI扩大而非缩小差距。高能力学生在判断密集的子任务上与AI形成互补、获益显著更大；低能力学生仅在AI可作替代的环节获益。论文将其概括为：大模型提供低成本的结构化信息，但尚不能替代即时知识密集型互动中所需的判断力。"
+    },
+    {
+     "k": "p",
+     "t": "（三）五个评分维度的证据。高能力处理组学生在可信度、论证优势、反驳、修辞四个维度得分更高；低能力者仅清晰度一项改善。论文解释，清晰度属执行类技能、AI可以替代；其余维度属判断类技能、AI与高判断力者互补。"
+    },
+    {
+     "k": "p",
+     "t": "（四）与早期文献的调和。此前实验多发现AI令低绩效者获益更多、生产率分布被压缩，论文指出这类结果集中于书面任务；当任务需要高阶技能与不可预测的互动、答案无法直接复制粘贴时，红利向高能力者集中，组织内部绩效差距因此扩大。"
+    },
+    {
+     "k": "p",
+     "t": "（五）方法与口径。试验采用英国议会式一对一辩论赛制，经三轮随机化（处理分配、辩论伙伴、辩位），由三名不知晓实验设置的独立专家评分，并在美国经济学会随机对照试验注册平台登记（注册号AEARCTR-0011113）；论文由商业战略领域编委接收，2026年11月25日刊发。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）对AI生产率效应的主流叙事是一次重要修正。AI红利分配方向取决于任务结构：书面可复制任务抬高底线，即时互动与高阶判断任务抬高天花板。数字鸿沟研究应从接入与使用二分，转向按任务结构区分AI的替代效应与互补效应，判断力正成为新的分层变量。"
+    },
+    {
+     "k": "p",
+     "t": "（二）教育与素养政策的含义。低能力者只在替代型环节获益，说明教会用工具远远不够，关键是培养向AI提问、筛选并批判其输出的判断力。AI素养教育若停留在操作培训层面，可能固化既有能力分层，应把提示设计、信息甄别与反驳训练纳入课程。"
+    },
+    {
+     "k": "p",
+     "t": "（三）组织部署的含义。企业全员发放式的AI部署可能加剧内部绩效分化。应按任务结构设计人机分工：替代型环节优先自动化，判断密集岗位重点赋能高技能者，同时为低技能者设计替代型任务的迁移路径，避免一刀切部署放大差距。"
+    },
+    {
+     "k": "p",
+     "t": "（四）对高端服务业的预判。辩论所模拟的恰是谈判、咨询、法律抗辩等高端知识服务场景，结果提示生成式AI在这些行业的红利将向高技能者集中、工资分化可能扩大，政策上需提前关注高技能劳动力内部的分化与再培训安排。"
+    }
+   ],
+   "date": "2026-11-26",
+   "id": "观察与思考/2026-11-26_Hermes_deepseek-v4-pro_管理科学刊文生成式AI辩论赛试验扩大而非缩小能力差距",
+   "title": "管理科学刊文：生成式AI在辩论赛中扩大而非缩小能力差距",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "美商务部将Megaspeed等7家算力转售实体列入清单"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年11月23日，美国商务部工业与安全局（BIS，美国出口管制主管机构）发布最终规则，将马来西亚、新加坡、泰国三国共7家实体列入出口管制实体清单，理由是这些实体存在将先进计算物项转售给未经授权最终用途或最终用户的重大风险。规则11月23日签署即生效，11月25日刊载于《联邦公报》，系美方2025年10月以来首次扩充实体清单，也是围绕英伟达芯片转售调查首次落地的正式管制行动，与此前远程算力获取新规前后衔接，构成对涉华先进芯片第三国转售通道的系统性封堵。本文梳理事件要点，并从转售网络式执法、管制工具叠加、企业合规风险外溢几个方面对我国科技产业研判提供借鉴。"
+    },
+    {
+     "k": "p",
+     "t": "一、事件要点"
+    },
+    {
+     "k": "p",
+     "t": "（一）7家实体分属马来西亚、新加坡、泰国，新加坡云服务商Megaspeed系单列核心目标。名单包括马来西亚的MSFusion Sdn. Bhd.、PT Megaspeed International、Speedmatrix Sdn Bhd.，新加坡的Apex Enterprise Solutions (Singapore) Private Limited、Megaspeed International Pte. Ltd.、Swiftdata Pte. Ltd.，以及泰国的Megaspeed (Thailand) Co., Ltd.；其中Megaspeed International Pte. Ltd.另附Megaspeed、Megaspeed International、7Road International、7Road International Pte. Ltd.四个别名。列单依据是上述实体存在或可能卷入将先进计算物项转售给未经授权最终用途或最终用户的重大风险，对名单实体的一切受《出口管理条例》管辖物项的出口、再出口与境内转让均须申请许可，许可申请按推定拒绝原则审查。"
+    },
+    {
+     "k": "p",
+     "t": "（二）Megaspeed身处英伟达芯片流向调查与黄仁勋事件的风暴中心。据美国消费者新闻与商业频道（CNBC）报道，Megaspeed累计采购英伟达硬件约48亿美元，美方怀疑其帮助中国企业规避先进人工智能芯片管制，美国商务部与司法部自2024年起对其开展调查；据ITIF文章引述，美方2024年检查其马来西亚一处设施时发现英伟达硬件仍装箱未安装，怀疑设备实际流向中国。Megaspeed控股股东爱丽丝·黄（Alice Huang）被美方情报机构指认为中方情报人员，《纽约时报》上月报道美方认定其曾向北京传递信息。围绕她与英伟达原首席执行官黄仁勋关系的指控，黄仁勋11月12日辞职，据媒体报道11月24日复任英伟达首席执行官，国会两党议员正就复职决定与芯片流向向英伟达和白宫施压。Megaspeed否认存在不当行为，表示配合美方检查并委托美国律所开展独立审查，称爱丽丝·黄已于2025年8月离职。此次列单系美方首次以正式管制行动回应围绕该公司的转售网络。"
+    },
+    {
+     "k": "p",
+     "t": "（三）列单与远程算力新规前后衔接，构成对第三国转售通道的组合封堵。此前一周，BIS于11月16日发布远程算力获取临时最终规则、11月19日生效，对可能向中国企业提供算力的海外数据中心加设芯片出口许可，并要求向印度尼西亚、马来西亚、新加坡、泰国、巴西五国出口先进半导体须取得许可。实体清单的推定拒绝审查叠加远程算力规则的逐案许可，使新加坡、马来西亚、泰国从芯片进口、转售到算力服务的链条整体处于美方管制之下。据CNBC报道，新规出台后二手市场上英伟达B300等高端图形处理器供给量明显上升，部分卖家因原买家为中国企业急于出手；美国贸易代表格里尔表示，新规意在封堵经东南亚等地走私和经第三方数据中心远程获取两个漏洞。"
+    },
+    {
+     "k": "p",
+     "t": "（四）这是2025年10月以来美方首次扩充实体清单，出口管制执法重心从发布规则转向清剿转售网络。据美国律所Faegre Drinker分析，此次列单是2025年10月以来美方首次扩充实体清单；规则由跨部门最终用户审查委员会决定列单，在途货物可按原授权继续运抵，但须在《联邦公报》发布后30天内完成交付。列单与黄仁勋复职时间相接，国会压力持续加大：据美国全国公共广播电台（NPR）报道，参议员沃伦、科顿等两党议员正推动芯片流向追踪、收紧流入中国的制芯设备限制、限制对华先进芯片销售三项立法；众议院民主党委员会领导人11月24日致函总统，要求12月8日前说明黄仁勋复职原委。美方芯片管制的着力点正从制造与出口环节下移到转售商、云服务商与数据中心运营者。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）我国企业经东南亚获取先进算力的存量通道面临关闭风险，海外算力合作需重做合规评估。此次列单显示，美方执法视野已覆盖转售商、云服务商等中间环节，推定拒绝审查意味着名单实体的存量设备、软件更新与售后服务一并中断；与海外供应商、数据中心的合作宜前置开展出口管制尽调，排查上游伙伴是否处于美方调查视野，并同步准备合同中断应对与数据、算力迁转预案。"
+    },
+    {
+     "k": "p",
+     "t": "（二）美方实体清单执法呈现从管产品向管网络的升级，风险预防标准使其覆盖半径显著扩大。七家实体围绕单一核心企业在新马泰三国展开，规则以存在转售重大风险即行列单，反映美方以预防而非既成违法事实为执法门槛；叠加远程算力规则的客户身份尽调义务，芯片供应链上的中间商、物流与资金通道均可能成为管制节点。研判美方管制走向，宜把转售网络识别与盟国司法辖区协同作为新的观察维度。"
+    },
+    {
+     "k": "p",
+     "t": "（三）科技企业核心高管已成为中美技术对抗中的博弈变量，美方国内政治因素加速管制收紧。Megaspeed案叠加黄仁勋辞职复职风波，使两党在芯片管制议题上罕见趋同，对华芯片三项立法获得两党支持；英伟达作为美方人工智能产业链枢纽，其合规争议将持续放大华盛顿对芯片流向的管控压力。宜关注美方围绕分销商尽调、芯片定位追踪等义务的立法进展，及其对第三方市场芯片流通生态的连带影响。"
+    },
+    {
+     "k": "p",
+     "t": "（四）我国算力自主供给与数字基建出海布局宜同步加力。远程算力新规与此次列单表明，美方目标是切断我国企业从任何通道获取先进算力的可能；宜加快先进算力自主供给体系建设，同时在东南亚等重点区域数字基础设施合作中评估东道国受美方长臂管辖影响的可能，在项目架构上预留合规替代弹性。"
+    },
+    {
+     "k": "p",
+     "t": "来源：美国《联邦公报》最终规则Additions to the Entity List（RIN 0694-AK59，11月23日签署生效、11月25日刊载）：https://www.federalregister.gov/d/2026-23999；规则预刊文本：https://public-inspection.federalregister.gov/2026-23999.pdf；CNBC报道（2026年11月25日）：https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html；NPR报道（2026年11月25日）：https://www.npr.org/2026/11/25/nx-s1-6052467/lawmakers-seek-answers-on-the-national-security-as-nvidia-ceo-returns；ITIF文章Don't Let China's Espionage Become America's Own Goal（2026年11月12日）：https://itif.org/publications/2026/11/12/dont-let-chinas-espionage-become-americas-own-goal；Faegre Drinker律所分析（2026年11月25日）：https://www.faegredrinker.com/en/insights/publications/2026/11/bis-targets-remote-access-to-advanced-ai-chips-adds-megaspeed-network-to-entity-list。"
+    }
+   ],
+   "date": "2026-11-26",
+   "id": "观察与思考/2026-11-26_Hermes_deepseek-v4-pro_美商务部将Megaspeed等7家算力转售实体列入清单",
+   "title": "美商务部将Megaspeed等7家算力转售实体列入清单",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "美国科学院院刊刊文：AI框架实时解析量子传感数据，低信噪比增益最大"
+    },
+    {
+     "k": "p",
+     "t": "美国《国家科学院院刊》（Proceedings of the National Academy of Sciences，PNAS）2026年11月25日刊发圣路易斯华盛顿大学（Washington University in St. Louis）物理系Chong Zu团队联合多单位完成的研究（2026年3月已以预印本公开），提出以深度学习解析金刚石氮空位（Nitrogen-Vacancy，NV）色心量子传感数据的推断框架：用一维卷积神经网络（one-dimensional convolutional neural network，1D-CNN）对光探测磁共振（optically detected magnetic resonance，ODMR）谱做直接参数推断，无需初值猜测与迭代优化，天然支持图形处理器（GPU）并行高通量处理。合成与实验数据均显示，该框架在吞吐量、精度与鲁棒性上优于传统非线性拟合，且增益在低信噪比区间最大，并在细胞内温度诊断与高温超导体涡旋宽场磁成像两项应用中完成验证。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）问题定位：ODMR谱分析是量子传感实时化的卡点。金刚石NV色心是测量磁场、温度与应变的高灵敏平台，空间分辨率达纳米级，但目标物理量编码在共振谱特征中；传统非线性拟合计算成本高、依赖初值设定、低信噪比下易失败，制约高通量与实时测量。"
+    },
+    {
+     "k": "p",
+     "t": "（二）方法创新：以1D-CNN实现免迭代的直接参数推断。模型无需初始猜测与迭代优化，直接输出物理参数，且天然适合在GPU上并行化，为高通量谱数据处理提供可扩展路径。"
+    },
+    {
+     "k": "p",
+     "t": "（三）性能验证：合成与实验数据双重检验，全面优于标准拟合。结果显示该框架在吞吐量、精度与鲁棒性上均获改善，且优势在低信噪比区间最大——信号越弱、硬件越受限，算法增益越显著，直接指向实用场景中代价最高的极端工况。"
+    },
+    {
+     "k": "p",
+     "t": "（四）两项应用完成落地验证。其一，以纳米金刚石探针诊断细胞内温度变化，服务生物医学测量；其二，对高温超导体中超导涡旋做宽场磁成像，服务凝聚态物理。两项应用覆盖从生命科学到量子材料的典型测量需求。"
+    },
+    {
+     "k": "p",
+     "t": "（五）团队与发表轨迹。论文16位作者，覆盖物理学、计算机科学、医学与生物学等多学科，通讯团队来自圣路易斯华盛顿大学物理系Chong Zu实验室；论文2026年3月以预印本公开，11月25日由PNAS正式刊发。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）以算法换仪器的追赶路径。低信噪比区间增益最大，意味着同等灵敏度下可降低硬件要求与测量时间，对量子测量领域的后发者有利：以更经济的传感硬件叠加更强的软件栈，可在一定程度上对冲硬件代差，是一条值得评估的弯道路径。"
+    },
+    {
+     "k": "p",
+     "t": "（二）软件栈正成为量子测量产业的竞争力一环。量子传感走向医疗影像、芯片检测、导航等产业化场景时，数据分析是共性瓶颈，此类框架可标准化为仪器内置软件。我国量子测量企业宜将算法栈与硬件同步布局，避免仪器竞争力受软件短板制约。"
+    },
+    {
+     "k": "p",
+     "t": "（三）AI for Science从离线走向在线。该框架使量子传感从采集后离线分析走向实时闭环，支持反馈控制与自适应测量，对生物医学与材料研究是范式升级；我国大科学装置与高端科研仪器平台可参考部署同类推断框架，提高实验通量。"
+    },
+    {
+     "k": "p",
+     "t": "（四）人才观察。团队负责人Chong Zu为清华大学物理系本科（2011年）与博士（2016年）毕业生，曾在加州大学伯克利分校做博士后，2021年入职圣路易斯华盛顿大学；其团队横跨物理、计算与医学的多学科构成，印证AI与量子交叉正成为新增长点，此类顶尖团队亦值得人才工作与科研合作网络关注。"
+    }
+   ],
+   "date": "2026-11-26",
+   "id": "观察与思考/2026-11-26_Hermes_deepseek-v4-pro_美国科学院院刊刊文AI框架解析量子传感数据低信噪比增益最大",
+   "title": "美国科学院院刊刊文：AI框架实时解析量子传感数据，低信噪比增益最大",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "英国网络安全认证最新季度签发同比增两成，全年6.4万张小微占七成"
+    },
+    {
+     "k": "p",
+     "t": "英国科学、创新与技术部（Department for Science, Innovation and Technology，DSIT）2026年11月25日更新网络安全认证方案Cyber Essentials的季度管理信息统计。最新数据显示，2026年第三季度（7月至9月）签发认证16,837张，同比（2025年第三季度14,040张）增长19.9%，创该系列2023年第三季度发布以来新高；过去12个月（2025年10月至2026年9月）累计签发64,146张，其中经外部技术核验的增强认证Cyber Essentials Plus占比24.7%，微型与小型组织合计占比71.5%，约四分之三为基础认证续证。官方同时给出获证组织网络保险索赔可能性低92%的口径。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）最新季度签发量创新高，认证体系仍处扩张通道。2026年第三季度共签发16,837张，其中基础认证（Cyber Essentials，CE）12,928张、增强认证（Cyber Essentials Plus，CE+）3,909张；基础认证较2023年第三季度的7,314张增长76.8%，增强认证同期由2,074张增至3,909张、增长88.5%。"
+    },
+    {
+     "k": "p",
+     "t": "（二）存量规模与认证结构：过去12个月签发64,146张，CE+占24.7%。即每四张认证中约一张通过外部技术核验的增强认证，说明相当比例组织不满足于自我评估型基线认证、自愿接受更高强度核验。"
+    },
+    {
+     "k": "p",
+     "t": "（三）微型与小型组织是绝对主体。过去12个月基础认证中，微型组织17,620张、小型组织16,948张，合计占71.5%；增强认证中两者合计亦超过六成，大型组织占比不足一成，认证体系实际服务对象以中小企业为主。"
+    },
+    {
+     "k": "p",
+     "t": "（四）体系进入存量维护阶段。基础认证约四分之三为续证（以2025年第二季度为例，续证7,497张、新发证2,470张）。证书12个月有效期的制度设计使续证成为常态流量，认证体系正从新增扩张转向存量滚动维护。"
+    },
+    {
+     "k": "p",
+     "t": "（五）申办动机以市场信号为主。2025年第二季度数据显示，基础认证申办动机中向客户传递信心占38.1%、总体改善自身安全占31.7%，政府合同要求占11.9%、商业合同要求占11.8%；官方口径另给出获证组织网络保险索赔可能性低92%。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）与我国双轨格局的对照。英国以低成本自愿认证加采购杠杆普及网络安全底线能力，我国以等级保护2.0强制性合规为主轴。对数量庞大、安全投入意愿弱的中小企业，我国缺乏介于强制合规与放任之间的低成本基线机制，可研究引入基础认证与增强认证双层设计，作为等保体系的有益补充。"
+    },
+    {
+     "k": "p",
+     "t": "（二）采购杠杆是成本最低的普及抓手。政府与商业合同要求合计驱动约四分之一认证，公共采购安全条件事实上把合规压力传导至供应商链条。我国已出台政府采购安全需求标准，可进一步把获证作为加分或准入条件，以政府订单撬动市场自驱循环。"
+    },
+    {
+     "k": "p",
+     "t": "（三）认证与保险联动机制可引入。92%索赔减少的口径为网络安全保险定价提供了现成锚点。我国网络安全保险试点可建立认证折价机制，把合规投入转化为保费收益，缓解中小企业安全投入无回报的激励缺口，同步扩大保险机构可保标的池。"
+    },
+    {
+     "k": "p",
+     "t": "（四）统计基建本身即政策资产。季度、分规模、分动机的公开管理信息使认证政策可被持续评估。我国网络安全认证相关数据分散于测评机构与行业主管单位，缺乏统一公开口径，评估基本盘与政策效果难度大，宜参照此模式建立季度统计发布机制。"
+    }
+   ],
+   "date": "2026-11-26",
+   "id": "观察与思考/2026-11-26_Hermes_deepseek-v4-pro_英国网络安全认证最新季度签发同比增两成全年6.4万张小微占七成",
+   "title": "英国网络安全认证最新季度签发同比增两成，全年6.4万张小微占七成",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "【企业金融日课｜周四·链主年报日】2026年11月26日"
+    },
+    {
+     "k": "p",
+     "t": "今日读链主英伟达（NVIDIA）最新年报：FY2026年度10-K，2026年2月25日提交，财年截至2026年1月25日，EDGAR官方链接：https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm（已存06资料目录）。年报已交九个多月，最新读数另附8月26日提交的Q2 FY2027季报10-Q：https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+    },
+    {
+     "k": "p",
+     "t": "读四块（页码为文件印刷页码，逐页核对）：\n一、管理层讨论MD&A（第35至43页）：全年收入2159.38亿美元、同比增65%，毛利率71.1%（上年75.0%，降3.9个百分点），净利1200.67亿美元（第36页汇总表，单位原文为百万美元）；第36页数据中心讨论：数据中心收入同比增68%；第40页研发与经营费用讨论。\n二、业务分部数据（第75至78页）：计算与网络分部收入1934.79亿美元、经营利润1301.41亿美元；图形分部仅224.59亿美元。终端市场口径：数据中心1937.37亿美元。地域分布：美国1496.17亿、台湾423.45亿、中国大陆及香港196.77亿；最大直接客户占总收入22%。\n三、研发与资本开支：研发184.97亿美元（第40页讨论、第50页报表）；购建固定资产与无形资产60.42亿美元（第54页）只是小头，重头是承诺：第69页制造供应与产能承诺952亿美元、多年云服务承诺270亿美元；第79页2027至2030财年将新增227亿美元数据中心租约；第60页另记2025年12月以130亿美元取得Groq语言处理单元技术授权（入账144亿美元商誉加25亿美元技术无形资产）。\n四、现金流量表（第54页）：经营现金流1027.18亿美元；回购400.86亿美元（2.82亿股）、分红9.74亿美元；投资活动净流出522.28亿美元。"
+    },
+    {
+     "k": "p",
+     "t": "最新读数（Q2 FY2027季报）：单季收入962.21亿美元、同比增106%、环比增18%；数据中心890亿、同比增117%（Blackwell Ultra放量）；上半年经营现金流744.21亿美元。"
+    },
+    {
+     "k": "p",
+     "t": "引导问题：英伟达自己背952亿供应承诺、270亿云服务承诺、227亿数据中心租约，是算力链的需求方兼供给方。若下游资本开支退潮，哪份承诺最先收缩？去第69页找\"cancellable、able to be rescheduled\"的原文措辞对照判断。"
+    }
+   ],
+   "date": "2026-11-26",
+   "id": "金融日课/2026-11-26_Hermes_deepseek-v4-pro_日课",
+   "title": "【企业金融日课｜周四·链主年报日】2026年11月26日",
+   "type": "金融日课"
+  }
+ ]
+}

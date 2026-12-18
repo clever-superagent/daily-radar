@@ -1,0 +1,472 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "美国政府·能源 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "夏季天然气发电创新高，同时可再生能源占比提升。",
+     "t": "[美国EIA·今日能源] 天然气发电创夏季纪录，可再生能源市场份额上升（Natural gas generation set summer record as renewables gained market share）",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "聚焦月球采矿相关科学与技术问题。",
+     "t": "[GAO] 科技聚焦：月球采矿（Science & Tech Spotlight: Moon Mining）",
+     "url": "https://www.gao.gov/products/gao-27-109433"
+    },
+    {
+     "k": "item",
+     "sub": "NIST纳米模拟助力开发更坚固的多种应用材料。",
+     "t": "[NIST] NIST纳米级模拟可助制造商开发更坚固的航空航天、防弹衣和智能手机材料（NIST’s Nanoscale Simulations Could Help Manufacturers Develop Stronger Materials for Aerospace, Body Armor, Smartphones）",
+     "url": "https://www.nist.gov/news-events/news/2026/12/nists-nanoscale-simulations-could-help-manufacturers-develop-stronger"
+    },
+    {
+     "k": "item",
+     "sub": "宇航员完成IROSA太阳能电池板安装。",
+     "t": "[NASA] 宇航员安装IROSA（Astronaut Installs IROSA）",
+     "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/"
+    },
+    {
+     "k": "item",
+     "sub": "好奇号团队制定科学内容丰富的感恩节工作计划。",
+     "t": "[NASA] 好奇号博客，第5084–5090火星日：充满精彩科学的感恩节计划（Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science）",
+     "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/"
+    },
+    {
+     "k": "item",
+     "sub": "好奇号在此期间开展地层调查研究。",
+     "t": "[NASA] 好奇号博客，第5077–5083火星日：研究地层（Curiosity Blog, Sols 5077-5083: Investigating the Layers）",
+     "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/"
+    },
+    {
+     "k": "item",
+     "sub": "当日天文图片展示名为“龙蛋”的天体。",
+     "t": "[NASA] APOD：2026年12月3日——龙蛋（APOD: 2026 December 3 – The Dragon’s Egg）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍美国历史上第一份宅地申请。",
+     "t": "[NASA] 美国首份宅地申请（America’s First Homestead Claim）",
+     "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "提出带闭环视觉反馈的智能体框架生成安全关键驾驶场景。",
+     "t": "[HF精选] Loop2Scenic：面向多模态安全关键驾驶场景生成的自 refining 闭环视觉反馈智能体框架（Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation）",
+     "url": "https://arxiv.org/abs/2612.02878"
+    },
+    {
+     "k": "item",
+     "sub": "研究计算机使用智能体的接地策略学习方法。",
+     "t": "[arXiv] [cs.AI] 计算机使用智能体的接地策略学习（[cs.AI] Grounded Policy Learning for Computer Use Agents）",
+     "url": "http://arxiv.org/abs/2612.04357v1"
+    },
+    {
+     "k": "item",
+     "sub": "提出AfterMath方法预测三维世界中的运动。",
+     "t": "[arXiv] [cs.AI] AfterMath：从人类与机器人动作预测三维世界运动（[cs.AI] AfterMath: Predicting 3D World Motion from Human and Robot Actions）",
+     "url": "http://arxiv.org/abs/2612.04328v1"
+    },
+    {
+     "k": "item",
+     "sub": "提出审计文生图模型人口统计偏见的替代框架。",
+     "t": "[arXiv] [cs.AI] 像素之前的偏见：审计文生图模型人口统计偏见的替代框架（[cs.AI] Bias Before Pixels: A Surrogate Framework for Auditing Demographic Bias in Text-to-Image Models）",
+     "url": "http://arxiv.org/abs/2612.03974v1"
+    },
+    {
+     "k": "item",
+     "sub": "探讨希腊高等教育落实生成式AI的挑战与优先事项。",
+     "t": "[arXiv] [cs.CY] 从欧洲AI政策到教育实践：希腊高等教育生成式AI的挑战与优先事项（[cs.CY] From European AI Policy to Educational Practice: Challenges and Priorities for Generative AI in Greek Higher Education）",
+     "url": "http://arxiv.org/abs/2612.03453v1"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (10)"
+    },
+    {
+     "k": "item",
+     "sub": "两家公司合作构建NightFalcon以保护复杂工作流程安全。",
+     "t": "[OpenAI] Intuit与OpenAI打造NightFalcon保障复杂工作流（Intuit and OpenAI build NightFalcon to secure complex workflows）",
+     "url": "https://openai.com/business/customer-stories/intuit"
+    },
+    {
+     "k": "item",
+     "sub": "探讨市场对前沿人工智能能力的需求。",
+     "t": "[OpenAI] 对前沿智能的需求（The demand for frontier intelligence）",
+     "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    },
+    {
+     "k": "item",
+     "sub": "该CIO借助圆点标记识别出一张过时的演示幻灯片。",
+     "t": "[OpenAI] Leave a Nest首席信息官如何用圆点发现过时幻灯片（How Leave a Nest’s CIO caught an outdated slide with his dot）",
+     "url": "https://openai.com/business/customer-stories/leave-a-nest"
+    },
+    {
+     "k": "item",
+     "sub": "双方扩展合作，把Salesforce工作流接入ChatGPT与dots。",
+     "t": "[OpenAI] OpenAI与Salesforce扩大合作，将Salesforce工作流引入ChatGPT和dots（OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots）",
+     "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+    },
+    {
+     "k": "item",
+     "sub": "多方就向后量子密码学过渡发表联合声明。",
+     "t": "[OpenAI] 关于向后量子密码迁移的联合声明（Joint statement on transition to post-quantum cryptography）",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+    },
+    {
+     "k": "item",
+     "sub": "GoDaddy把OpenAI Daybreak应用于日常安全防护工作。",
+     "t": "[OpenAI] GoDaddy如何将OpenAI Daybreak融入日常安全工作（How GoDaddy brings OpenAI Daybreak into everyday security work）",
+     "url": "https://openai.com/business/customer-stories/godaddy"
+    },
+    {
+     "k": "item",
+     "sub": "dots功能向更多ChatGPT用户开放。",
+     "t": "[OpenAI] 将dots带给更多ChatGPT用户（Bringing dots to more people in ChatGPT）",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    },
+    {
+     "k": "item",
+     "sub": "Momentic开发能随产品演进而自适应的软件测试。",
+     "t": "[OpenAI] Momentic打造随产品变化而调整的软件测试（Momentic builds software tests that adapt as products change）",
+     "url": "https://openai.com/business/customer-stories/momentic"
+    },
+    {
+     "k": "item",
+     "sub": "Kelleher谈AI智能体在医疗临床与科研中的应用。",
+     "t": "[NVIDIA] 英伟达Rory Kelleher：医疗领域AI智能体走向床边与实验台（NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench）",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/"
+    },
+    {
+     "k": "item",
+     "sub": "两位专家回顾Genesis Mission第一年的进展与行动。",
+     "t": "[NVIDIA] “重要的是去做”：美国能源部Darío Gil与英伟达Ian Buck谈Genesis Mission首年（‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year）",
+     "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (12)"
+    },
+    {
+     "k": "item",
+     "sub": "欧盟习惯性监管反应或致其在人工智能竞赛中落后。",
+     "t": "[ITIF] 欧盟的监管反射将使其在AI领域持续追赶（The EU’s Regulatory Reflex Will Keep It Playing Catch-Up on AI）",
+     "url": "https://datainnovation.org/2026/12/the-eus-regulatory-reflex-means-it-will-always-play-catch-up-on-ai/"
+    },
+    {
+     "k": "item",
+     "sub": "2026年12月关于地缘政治与全球贸易格局的更新。",
+     "t": "[麦肯锡] 地缘政治与全球贸易几何：2026年12月更新（Geopolitics and the geometry of global trade: December 2026 update）",
+     "url": "https://www.mckinsey.com/mgi/our-research/global-trade-regional-updates"
+    },
+    {
+     "k": "item",
+     "sub": "探讨高校行为威胁评估管理的实践、挑战与机会。",
+     "t": "[RAND研究报告] 高等教育机构的行为威胁评估与管理：现状、挑战与机遇（Behavioral Threat Assessment and Management at Institutions of Higher Education: Current Practices, Challenges, and Opportunities）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4391-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "评估47号提案资助的约洛县CARE转处项目。",
+     "t": "[RAND研究报告] 对约洛县CARE连接的评估：一项47号提案资助的转处项目（Evaluation of Yolo County Connections to CARE: A Proposition 47–Funded Diversion Program）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5324-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "基于2000名Claude用户研究幸福感与AI使用关系。",
+     "t": "[Anthropic研究] 幸福感与AI使用：对2000名Claude用户的研究（Wellbeing and AI use: A study of 2,000 Claude users）",
+     "url": "https://www.anthropic.com/research/wellbeing-ai-use"
+    },
+    {
+     "k": "item",
+     "sub": "呼吁协调盟友共同应对中俄合作并推动对俄脱钩。",
+     "t": "[CSIS] 与俄罗斯脱钩：协调盟友应对中俄勾结（Decoupling from Russia: Coordinating Allied Responses to Sino-Russian Collusion）",
+     "url": "https://www.csis.org/analysis/decoupling-russia-coordinating-allied-responses-sino-russian-collusion"
+    },
+    {
+     "k": "item",
+     "sub": "探讨建设进程中的经济复苏议题。",
+     "t": "[CSIS] 建设中复苏（Recovery Under Construction）",
+     "url": "https://www.csis.org/analysis/recovery-under-construction"
+    },
+    {
+     "k": "item",
+     "sub": "分析对手窃取开源情报的动机与原因。",
+     "t": "[CSIS] 对手为何要窃取开源情报？（Why Would an Adversary Steal OSINT?）",
+     "url": "https://www.csis.org/analysis/why-would-adversary-steal-osint"
+    },
+    {
+     "k": "item",
+     "sub": "对2026年台湾地方选举结果进行解读分析。",
+     "t": "[CSIS] 台湾投票：解读2026年台湾地方选举（Taiwan Votes: Reading the 2026 Taiwan Local Elections）",
+     "url": "https://www.csis.org/analysis/taiwan-votes-reading-2026-taiwan-local-elections"
+    },
+    {
+     "k": "item",
+     "sub": "幼儿AI政策需区分不同AI并明确关键问题。",
+     "t": "[布鲁金斯] 并非所有AI都平等：幼儿政策应追问什么（Not all AI is created equal: What policy for young children should ask）",
+     "url": "https://www.brookings.edu/articles/not-all-ai-is-created-equal-what-policy-for-young-children-should-ask/"
+    },
+    {
+     "k": "item",
+     "sub": "分析移民激增对地方经济结构的重塑作用。",
+     "t": "[布鲁金斯] 移民潮如何重塑地方经济（How the migration surge reshaped local economies）",
+     "url": "https://www.brookings.edu/articles/how-the-migration-surge-reshaped-local-economies/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨AI能否增进黑人社区健康领域的赋权与信任。",
+     "t": "[布鲁金斯] AI能否为黑人社区在健康领域建立更多共享权力与信任？（Can AI build more shared power and trust in health for Black communities?）",
+     "url": "https://www.brookings.edu/articles/can-ai-build-more-shared-power-and-trust-in-health-for-black-communities/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "本期AI通讯提醒关注交接环节的风险。",
+     "t": "[Zvi] AI第197期：警惕交接（AI #197: Beware the Handover）",
+     "url": "https://thezvi.wordpress.com/2026/12/03/ai-197-beware-the-handover/"
+    },
+    {
+     "k": "item",
+     "sub": "对Dario第二篇关于前沿节奏的文章进行评论。",
+     "t": "[Zvi] 评达里奥第二篇《把握前沿节奏》文章（On Dario’s Second Pacing the Frontier Essay）",
+     "url": "https://thezvi.wordpress.com/2026/12/02/on-darios-second-pacing-the-frontier-essay/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "研究需求导向标准化如何促进生态对齐与创新。",
+     "t": "[Strategic Management Journal] 图像制造者：面向生态系统对齐与创新的需求导向标准化（The image makers: Demand‐led standardization for ecosystem alignment and innovation）",
+     "url": "https://doi.org/10.1002/smj.70146"
+    },
+    {
+     "k": "item",
+     "sub": "系统综述人力资源数字化转型并提研究议程。",
+     "t": "[Journal of Management Studies] 人力资源职能的数字化转型：系统文献综述与研究议程（Digital Transformation of the Human Resource Function: A Systematic Literature Review and Research Agenda）",
+     "url": "https://doi.org/10.1111/joms.70198"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "研究巴西各部门COVID-19文章的开放获取与团队规模。",
+     "t": "[Scientometrics] 巴西不同宏观部门发表COVID-19文章的引领作用：探究开放获取出版与团队规模（Brazilian leadership on COVID-19 articles published by different macro-sectors: investigating open access publications and team size）",
+     "url": "https://doi.org/10.1007/s11192-026-05911-8"
+    },
+    {
+     "k": "item",
+     "sub": "以可再生能源知识库证据说明声望不等于影响力。",
+     "t": "[Quantitative Science Studies] 声望不等于影响力：来自可再生能源与可持续性知识库的证据（Prestige is not impact: evidence from the renewable energy and sustainability knowledge base）",
+     "url": "https://doi.org/10.1162/qss.a.529"
+    },
+    {
+     "k": "item",
+     "sub": "按学科比较哥伦比亚科学成果的Altmetric覆盖与可见度。",
+     "t": "[Quantitative Science Studies] 哥伦比亚科学活动的Altmetric覆盖与可见度：按学科的对比分析（Altmetric Coverage and Visibility of Colombian Scientific Activity: A comparative analysis by disciplines）",
+     "url": "https://doi.org/10.1162/qss.a.528"
+    },
+    {
+     "k": "item",
+     "sub": "用多模态融合框架预测早期颠覆性研究以缓解认可延迟。",
+     "t": "[Journal of Informetrics] 通过多模态融合框架克服颠覆性研究的认可延迟以实现早期颠覆预测（Overcoming recognition delays in disruptive research via a multimodal fusion framework for early disruption prediction）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101903"
+    },
+    {
+     "k": "item",
+     "sub": "提出数据驱动的非马尔可夫天气建模方法应对复杂气候动力学。",
+     "t": "[Proceedings of the National Academy of Sciences] 非平稳、非高斯与异方差气候动力学下天气的数据驱动非马尔可夫建模（Data-driven, non-Markovian modeling of weather in the presence of nonstationary, non-Gaussian, and heteroskedastic climate dynamics）",
+     "url": "https://doi.org/10.1073/pnas.2608142123"
+    }
+   ],
+   "date": "2026-12-03",
+   "id": "产业动态/2026-12-03",
+   "title": "📰 每日简报 2026-12-03",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-12-03（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "「教育经济」"
+    },
+    {
+     "k": "p",
+     "t": "1. Journal of Political Economy｜女教师对女学生终身福祉的影响 / 英文标题：The Impact of Female Teachers on Female Students' Lifetime Well-Being\n作者：David Card、Ciprian Domnisoru、Seth Sanders、Lowell Taylor 等\n摘要：研究20世纪40年代美国农村小学女教师对女学生的终身影响。用历史普查数据联动美国国税局（IRS）纳税记录、后续普查与死亡记录，发现小学阶段女教师比例更高的女生教育成就更高，更可能读完高中并上大学，且婚姻生育推迟、配偶学历更高、家庭收入更高、寿命更长。\n点评：Card团队把\"角色榜样效应\"做成终身结局证据，跨几十年的行政数据联动思路可借鉴到教育财政线。\n链接：https://doi.org/10.1086/744712"
+    },
+    {
+     "k": "p",
+     "t": "「公共经济与税收」"
+    },
+    {
+     "k": "p",
+     "t": "2. American Economic Review｜让税基对政府清晰可见：身份识别在税收中的必要与不充分作用 / 英文标题：Becoming Legible to the State: The Necessary but Not Sufficient Role of Identification in Taxation\n作者：Oyebola Okunogbe\n摘要：在利比里亚用新建的数字房产数据库做随机实验：在税单中加入业主姓名与房产照片等识别信息后，纳税概率从2%升至8%以上，但仅当税单同时写明违规处罚时成立；效应持续到第四年，说明\"可见性\"与执法缺一不可。\n点评：税收征管\"信息+威慑\"双条件的实地实验证据，对发展中国家税基建设与数字化征管有直接参照。\n链接：https://doi.org/10.1257/aer.20230586"
+    },
+    {
+     "k": "p",
+     "t": "「创新与科技政策」"
+    },
+    {
+     "k": "p",
+     "t": "3. The Journal of Technology Transfer｜科技政策组合与组织异质性：研发执行机构视角 / 英文标题：S&T policy mixes and organisational heterogeneity: a view from R&D performers\n作者：Leonid Gokhberg、Mikhail Gershman、Dirk Meissner、Stanislav Zaichenko\n摘要：基于俄罗斯719所大学、科研院所与工业研发实验室的调查，用层次聚类识别出8种典型科技政策组合，并考察其与组织特征、管理实践及预期的关联：有的密集依靠资助冲击前沿卓越，有的近乎\"政府最小干预\"。\n点评：把政策组合类型学落到组织层面，提供\"工具×机构异质性\"实证框架，可对照我国科研院所分类改革。\n链接：https://doi.org/10.1007/s10961-026-10423-x"
+    },
+    {
+     "k": "p",
+     "t": "4. The Journal of Technology Transfer｜国防创新改革与官僚在位者：韩国效仿DARPA的局限 / 英文标题：Defense innovation reform and bureaucratic incumbency: limits of DARPA emulation in South Korea\n作者：Soul Han\n摘要：以韩国\"未来挑战国防技术开发计划\"（K-DARPA）为案例，基于文献与对国防官员、项目经理、科学家、产业界人士的25次访谈，识别出官僚体系过滤DARPA模式的三条机制：组织内嵌削弱项目经理裁量权、评估惯性把部署标准套用到探索性研究、问责恐惧使\"光荣失败\"条款形同虚设。\n点评：最可能成功复制DARPA的国家反而走样，三条机制直指我国新型研发机构与\"揭榜挂帅\"的官僚化风险。\n链接：https://doi.org/10.1007/s10961-026-10420-0"
+    },
+    {
+     "k": "p",
+     "t": "「AI 治理的经济学」"
+    },
+    {
+     "k": "p",
+     "t": "5. Management Science｜监管\"会自我改进\"的新产品：更少审查能否换来更好的开发实践？ / 英文标题：Regulating Adaptive New Products: Can Less Oversight Lead to Better Development Practices?\n作者：Jiayi Lai、Liang Xu、Xin Fang、Tinglong Dai\n摘要：以FDA对AI医疗器械\"预定变更控制计划\"（PCCP）为背景建两阶段博弈模型，比较\"更新须重新审批\"与\"预设更新免审\"两条路径。发现改进潜力中等、或潜力高且监管检测能力中等时，简化监管反而提高用户福利——免审抬高改进回报，又借初始审批强化如实申报。\n点评：松监管靠\"动态激励\"自强化合规的反直觉结论，为AI监管沙盒与敏捷治理提供机制依据。\n链接：https://doi.org/10.1287/mnsc.2024.08402"
+    },
+    {
+     "k": "p",
+     "t": "「科学学与科技统计」"
+    },
+    {
+     "k": "p",
+     "t": "6. Scientometrics｜描绘中国企业科学的崛起：基于企业署名论文的分析 / 英文标题：Mapping the rise of corporate science in China: an analysis of firm-affiliated publications\n作者：Chun Yang、Zhaoxuan Li、Yue Chen\n摘要：用Scopus与中国科学引文数据库（CSCD）2000–2020年企业署名论文，追踪中国企业科学在产出、学科构成、合作网络、被引与资助来源上的演变。发现扩张剧烈但高度不均：产出集中于少数头部企业，同时深度嵌入高校与国际合作网络，被引影响力上升，政府资助占比突出。\n点评：中国企业科学20年全景：扩张、集中、嵌入并存，与美欧企业科学收缩形成对比，直接服务科技统计与\"企业创新主体\"议题。\n链接：https://doi.org/10.1007/s11192-026-05894-6"
+    },
+    {
+     "k": "p",
+     "t": "「计量方法与政策评估」"
+    },
+    {
+     "k": "p",
+     "t": "7. American Economic Review｜连续处理变量下的双重差分 / 英文标题：Difference-in-Differences with a Continuous Treatment\n作者：Brantly Callaway、Andrew Goodman-Bacon、Pedro H. C. Sant'Anna\n摘要：系统分析处理变量连续的DiD设计：平行趋势下可识别被处理者参数，但跨处理水平比较难，因平行趋势不排除按结局的自我选择；流行的双向固定效应估计量有多个解释、各有严重局限，作者提出新估计程序并给出实证应用。\n点评：DiD方法论三大家更新剂量式政策评估方法，做补贴强度、税率档位、数字鸿沟暴露度类研究可现取现用。\n链接：https://doi.org/10.1257/aer.20240137"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-12-03",
+   "id": "文献概览/2026-12-03_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-12-03（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-12-03（日更快检 · 覆盖：2026-12-01 至 12-03）"
+    },
+    {
+     "k": "p",
+     "t": "临近：美国现行持续决议 12/11 到期，参众两院 FY2027 科学拨款版本未调和（NSF：参院 88.3 亿美元 vs 众院 70 亿美元、-20%）；NCSES 12/7 发布 FFRDC 博士后调查 FY2025、12/9 发布企业研发调查 ABS 2024 数据；Eurostat R&D 年度文章 12/9 更新（2025 年数据首轮）。"
+    },
+    {
+     "k": "p",
+     "t": "美国 NSF：\n1. NCSES《Doctorate Recipients from U.S. Universities: 2025》/ 2026-12-01（SED 调查 2025 学年）/ 美国高校研究型博士学位获得者 59,015 人、比上年 +1,002，增量显著高于 2024 年（+212）与 2023 年（+366）；报告含人口特征、学科领域、经费来源与毕业后去向全套数据表。/ 点评：博士供给量加速上行，与 11/18 GSS 显示的理工卫领域研究生入学 -2.7% 形成\"存量毕业冲高、增量入学收缩\"对照，是科技人才统计线的高频锚点。/ 链接：https://www.ncses.nsf.gov/pubs/nsf27306"
+    },
+    {
+     "k": "p",
+     "t": "联合国：\n2. UNCTAD《电商与数字经济核心指标修订报告（Task Group on Core Indicators, TGCI）》/ 电商与数字经济衡量工作组（WG-ECDE）第七次会议 2026-12-03~04 日内瓦开幕审议（报告 11/19 发布）/ 企业 ICT 核心指标拟由 12 项调整为 11 项：新增\"电商销售与数字化出口额\"\"企业 AI 使用比例\"2 项（AI 指标为专家最迫切诉求，口径拟与 OECD 即将出版的 AI 统计手册对齐），废止内联网、局域网、外联网 3 项，并修订网络用途活动分类等多项定义。/ 点评：企业 AI 使用首次进入联合国官方核心统计指标清单，国际数字统计框架向 AI 测量迭代，是数字鸿沟与 AI 统计研究线可直接引用的口径更新。/ 链接：https://unctad.org/system/files/information-document/wgecde2026_en_reportontgci.pdf"
+    },
+    {
+     "k": "p",
+     "t": "其余源无新：WIPO 窗口内 0 条；OECD 无新（11/17 GBARD 已收）；EIA 无新（DCECS 提案已收，STEO 下版 12/8）；Eurostat 无新（数据库最后更新 11/3，年度文章 12/9）；UNESCO UIS 与欧盟 Horizon Europe 检索受限未见确凿条目；中国无窗口内新发布（10/16 统计公报已收）；日本第 2 次补正预算案仍在编成阶段、无金额文本。今日新收 2 条。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-12-03）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-12-03",
+   "id": "统计雷达/2026-12-03_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-12-03（日更快检 · 覆盖：2026-12-01 至 12-03）",
+   "type": "统计雷达"
+  },
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "荣鼎集团测算强化执法可令中美算力差距短期翻倍"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年12月2日，美国荣鼎集团（Rhodium Group，美国独立经济研究机构，长期以数据测算跟踪中美经贸与科技议题）发布由Reva Goujon和本·雷诺兹（Ben Reynolds）主笔的《递归式自我否认：美国技术管制走到十字路口》（Recursive Self-Denial: US Tech Controls at a Crossroads）。报告认为，美国对华技术管制正处在交易式接触与强化执法两条路线的岔路口，芯片走私与境外数据中心远程算力两个后门是否封死，是决定中美算力差距走向的关键变量，而最可能出现、也成本最高的结果是摇摆于两者之间的中间路线。为此，报告向美国提出的政策倡议，重点强调要先封堵走私与不受监管的远程访问两条后门，再决定是否以滑动尺度许可换取中国对美国芯片的依赖。本文梳理报告核心观点，并从算力差距的情景推演、管制文字与执法强度的分离、1月停火谈判节点的博弈节奏几个方面对我国研判美国管制走向提供重要借鉴。"
+    },
+    {
+     "k": "h",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）管制路线分歧的实质是对递归式自我改进是否构成拐点的判断之争，美方三方都在为各自选择付出被自己否认的成本。报告将当前美国政策辩论归结为对递归式自我改进（recursive self-improvement，系报告用语，指用人工智能帮助构建下一代人工智能，报告界定其为光谱而非单一时点）是否构成决定性拐点的不同判断：以Anthropic为代表的技术鹰派认为窗口期以月计，主张最大化管制并同步放慢自身前沿节奏；以英伟达首席执行官黄仁勋为代表的技术鸽派视之为渐进加速，主张以中国对美依赖换取战略筹码。报告用递归式自我否认（系报告用语）概括三方困境：北京为自主而舍弃美国芯片、鹰派为管制而舍弃中国市场收入与部分前沿速度、鸽派为收入而舍弃管制强度。报告并列五项结构性力量支持其判断，其中包括模型差距短期重新拉大：7月月之暗面Kimi K3与顶尖美国模型在人工智能分析指数上仅差几分，10月中国最佳模型已滑落至第九位、落后八个美国模型。"
+    },
+    {
+     "k": "p",
+     "t": "（二）报告测算显示，封死走私与远程算力两个后门可令中美算力差距从6倍扩大至12倍，执法强度是数字背后的真正变量。报告将美方政策推演为两条路径并给出量化结果：交易式路线（场景一）下，美方把H200对华销售的滑动尺度测试延伸至远程算力，允许美国超大规模云厂商在集群规模、访问类型和最终用途受限内出租算力给中国客户，美国已装机算力与中国企业可用算力总量之比将从2027年峰值7倍回落至2030年的5倍或3倍；强化执法路线（场景二）下，美方封堵远程访问与走私、取消H200对华许可、收紧代工渠道，这一差距倍数将从2026年的6倍扩大至2027年的12倍，2030年在中国扩产不力时为17倍、顺利扩产时为5倍。报告同时援引美国进步研究所10月评估：2026年底中国可获得的算力约460万个H100等效单位，2027年底约880万个，其中美国芯片占比约65%，约280万个来自中国企业租用海外数据中心的美制芯片；并援引众议院外交事务委员会披露的商务部许可数据：截至5月11日，以字节跳动和阿里巴巴为首的中国买家已申请约344万颗英伟达H200和超威半导体MI325X芯片，商务部两批批准约88万颗，另约60万颗H200因北京拒绝批准进口而滞留香港仓库。"
+    },
+    {
+     "k": "p",
+     "t": "（三）中国人工智能资本开支对管制路线高度敏感，但支出最高的情景未必获得最多算力。报告给出中国2027年人工智能资本开支的四档估计：后门敞开的基准情景约1.31万亿元人民币；强化执法情景约3300亿元，较2026年下降约65%；滑动尺度加护栏情景最高，约1.56万亿元；各情景中枢约9500亿元，与2026年大体持平。报告强调花钱多不等于算力多：护栏情景下增量支出流向落后美国一代的许可芯片，远程算力租赁支出从约1900亿元降至约1000亿元；后门敞开时中国以更少支出获得更多前沿算力。报告据此判定，任何留有后门的政策安排都是对中国最有利、对美国最不利的情景，封堵后门是一切政策组合的前提。"
+    },
+    {
+     "k": "p",
+     "t": "（四）中间路线是最可能的结果，也是被报告认定为代价最高的选项。报告认为，中国在关键投入品上的反制杠杆决定美方难以全力执行任何一条路线，最可能出现的是被短期停火打断的渐进管制。报告指出，釜山停火（Busan truce，系报告用语）将于2027年1月10日到期，已有迹象显示可能再延两个月；中方近期动作被报告逐一解读为谈判信号：11月24日商务部将对美镓、锗、锑出口禁令的暂停延至1月27日，同时保留停火到期后重启稀土管制措施的选项；11月30日出台机器人出口管制并于12月29日生效，被视为对美国联邦通信委员会禁令的回应和推动特朗普延续缓和路线的信号。报告给出中间路线的三点后果：其一，后门敞开的任何情景都是中国最优情景；其二，若只封后门而不扩围半导体设备管制和实体清单，差距倍数短期可从6倍扩大至12倍，但到2030年将回落至5倍；其三，若不采取阻断中国厂商进入他国技术供应链的贸易限制措施，中国仍将以够用技术在全球市场与美国人工智能技术栈竞争。报告警告，摇摆路线同时消耗美方战略杠杆与其无法恢复的时间资源。"
+    },
+    {
+     "k": "p",
+     "t": "（五）报告的政策处方集中于成体系封堵后门，从实体清单、代工收紧到芯片位置核验逐项加码。报告建议：继续将Megaspeed等转口实体列入实体清单，在釜山停火失效后恢复附属规则；推动国会通过远程访问安全法案等立法补齐对云服务的管辖权限；禁止台积电、三星等外国代工厂为中国设计企业生产14纳米及以下芯片，以挤占中芯国际产能；暂停H200对华许可并把管制阈值下调至推理芯片；对长鑫存储等中国存储企业实施实体清单、以匹配法案（MATCH Act）协调盟国设备管制；强制芯片位置核验以侦测走私；对涉蒸馏企业实施制裁。报告同时提示，任何路线都需要美方以协调盟国市场准入和集体威慑来对冲中国的关键投入品报复。"
+    },
+    {
+     "k": "h",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）美国下一阶段管制强度的最可观测先行指标是后门封堵的执行力度，宜以执法数据而非条文表述校准研判。报告的方法论结论是管制文字与执法强度分离，同样的规则在不同执法强度下对应7倍与12倍两种差距走向。对我国而言，跟踪商务部对海外数据中心远程访问的实际核查、英伟达核验工具的落地率、东南亚转口通道的查处案例，比跟踪新规文本更能判断前沿算力可得性的真实变化，宜建立相应的高频监测指标。"
+    },
+    {
+     "k": "p",
+     "t": "（二）中间路线判断提示1月10日前后是下一个关键博弈窗口，我缓释与威慑工具的组合已被美方精确计价。报告将镓锗锑暂停延长、机器人出口管制逐一解读为谈判信号，显示美方研究界对我反制节奏的跟踪已精细到具体日期与生效时点。宜在年底停火谈判窗口前后保持反制工具的时序弹性，同时注意到报告的一个算账：接受对美芯片依赖的护栏情景下中国资本开支最高、算力获得反而不及后门敞开情景，这一结论值得纳入谈判底线评估。"
+    },
+    {
+     "k": "p",
+     "t": "（三）美方政策辩论正从是否管制转向管制能否换来时间，国产算力扩产进度将成为美方情景推演的核心输入。报告两个场景的2030年结果都以中国本土芯片产能爬坡快慢为分叉变量，说明美方把国产替代速度视为决定性不确定性。可留意两点：一是国内先进制程与高带宽存储器产能的真实进度直接影响美方管制加码的紧迫性叙事；二是防止关键产能数据过度外溢，统一对外口径，避免为美方情景推演提供现成参数。"
+    },
+    {
+     "k": "p",
+     "t": "（四）模型差距先收窄后拉大的趋势提示，依靠开放权重模型与外部算力的追赶路径面临系统性收紧。报告将7月至10月中国模型排名下滑部分归因于美方反蒸馏与算力约束，与近期国内头部企业新模型发布节奏放缓的现象互为印证。宜把模型竞争力跟踪从单一榜单名次扩展为训练算力可得性、训练数据通道、蒸馏依赖度多个维度，同时关注美方已在酝酿对中国开放权重模型的立法限制，提前评估其对我模型出海与开源生态的冲击。"
+    },
+    {
+     "k": "p",
+     "t": "来源：美国荣鼎集团（Rhodium Group），Recursive Self-Denial: US Tech Controls at a Crossroads，2026年12月2日发布，https://rhg.com/research/recursive-self-denial-us-tech-controls-at-a-crossroads/"
+    }
+   ],
+   "date": "2026-12-03",
+   "id": "观察与思考/2026-12-03_Hermes_deepseek-v4-pro_荣鼎集团测算强化执法可令中美算力差距短期翻倍",
+   "title": "荣鼎集团测算强化执法可令中美算力差距短期翻倍",
+   "type": "观察与思考"
+  }
+ ]
+}

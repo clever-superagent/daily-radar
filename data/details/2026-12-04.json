@@ -1,0 +1,674 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "欧盟政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "呼吁为《数字服务法》评估提供证据。",
+     "t": "[欧盟委员会数字战略] 就《数字服务法》评估征集证据（Call for evidence on the Digital Services Act evaluation）",
+     "url": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "展示BepiColombo探测器拍摄的水星影像。",
+     "t": "[NASA] APOD：2026年12月4日——BepiColombo拍摄的北半球水星（APOD: 2026 December 4 – Northern Mercury from BepiColombo）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/"
+    },
+    {
+     "k": "item",
+     "sub": "强风暴给南加州带来大量降雨。",
+     "t": "[NASA] 强风暴侵袭南加州（Major Storm Soaks Southern California）",
+     "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA载人航天负责人Glaze宣布退休。",
+     "t": "[NASA] NASA载人航天负责人Lori Glaze将在19年后退休（NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years）",
+     "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍利用Landsat卫星管理新墨西哥州水资源。",
+     "t": "[NASA] 像素与地块——用Landsat管理新墨西哥州水资源（Pixels & Parcels – Managing New Mexico’s Water with Landsat）",
+     "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA混合喷气发动机项目第一阶段告捷。",
+     "t": "[NASA] NASA混合喷气发动机项目首阶段取得成功（First Portion of NASA Hybrid Jet Engine Project Yields Successes）",
+     "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨更轻便或更环保的电池方案。",
+     "t": "[DARPA] 无负担的电池（Batteries without the baggage）",
+     "url": "https://www.darpa.mil/news/2026/batteries-without-baggage"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "大规模研究机器人使用智能体的框架设计。",
+     "t": "[HF精选] 迈向智能体机器人：面向机器人使用智能体的 harness 设计大规模研究（Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents）",
+     "url": "https://arxiv.org/abs/2611.34778"
+    },
+    {
+     "k": "item",
+     "sub": "研究计算机使用智能体的接地策略学习。",
+     "t": "[HF精选] 面向计算机使用智能体的接地策略学习（Grounded Policy Learning for Computer Use Agents）",
+     "url": "https://arxiv.org/abs/2612.04357"
+    },
+    {
+     "k": "item",
+     "sub": "研究LLM安全评判器在换文字越狱下的判定差异。",
+     "t": "[arXiv] [cs.CL] 同一请求、不同文字、相反裁决：LLM安全评判器对换文字越狱的判定（[cs.CL] Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks）",
+     "url": "http://arxiv.org/abs/2612.05682v1"
+    },
+    {
+     "k": "item",
+     "sub": "用蜜罐审计生成式AI聊天机器人对robots.txt的遵守情况。",
+     "t": "[arXiv] [cs.CL] 一群不守规矩的机器人！对生成式AI聊天机器人服务遵守robots.txt的蜜罐审计（[cs.CL] A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt）",
+     "url": "http://arxiv.org/abs/2612.05667v1"
+    },
+    {
+     "k": "item",
+     "sub": "探讨自动化、机器人与AI如何支撑关怀社会。",
+     "t": "[arXiv] [cs.CY] 通过自动化实现富足：关怀社会中的机器人、AI与通用期望资源（[cs.CY] Abundance through Automation: Robots, AI and Universal Desired Resources for a Society of Care）",
+     "url": "http://arxiv.org/abs/2612.05386v1"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (8)"
+    },
+    {
+     "k": "item",
+     "sub": "介绍衡量AI对齐的方法。",
+     "t": "[OpenAI] 我们如何衡量对齐（How we measure alignment）",
+     "url": "https://openai.com/index/how-we-measure-alignment"
+    },
+    {
+     "k": "item",
+     "sub": "Pillsbury重塑集体法律知识的获取途径。",
+     "t": "[OpenAI] Pillsbury正重新思考其集体法律知识的获取方式（Pillsbury is rethinking access to its collective legal knowledge）",
+     "url": "https://openai.com/business/customer-stories/pillsbury"
+    },
+    {
+     "k": "item",
+     "sub": "Gemini API新增对话中途指令功能。",
+     "t": "[GoogleAI] 在Gemini API中引入对话中途指令（Introducing mid-conversation instructions in the Gemini API）",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+     "k": "item",
+     "sub": "汇总2026年11月发布的最新AI新闻。",
+     "t": "[GoogleAI] 我们2026年11月发布的最新AI新闻（The latest AI news we announced in November 2026）",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍三个Gemini节日趋势及配套提示词。",
+     "t": "[GoogleAI] 3个Gemini节日趋势——以及可尝试的提示词（3 Gemini holiday trends — and prompts to try）",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+    },
+    {
+     "k": "item",
+     "sub": "Shainer谈网络如何把服务器机架连成一台计算机。",
+     "t": "[NVIDIA] NVIDIA的Gilad Shainer：网络将成排服务器连接成“一台计算机”（NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’）",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
+    },
+    {
+     "k": "item",
+     "sub": "两位NVIDIA专家谈数据中心与电网协同。",
+     "t": "[NVIDIA] 从开关到调光器：NVIDIA的Vladimir Troy与Warren Barkley谈与电网协同的数据中心（Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid）",
+     "url": "https://blogs.nvidia.com/blog/grid-data-centers/"
+    },
+    {
+     "k": "item",
+     "sub": "Stanwyck谈多项突破加速量子计算时间线。",
+     "t": "[NVIDIA] NVIDIA的Sam Stanwyck：超级智能、模拟与纠错突破加速量子时间线（NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline）",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (11)"
+    },
+    {
+     "k": "item",
+     "sub": "新调查数据表明宽带政策优先方向需要调整。",
+     "t": "[ITIF] 新互联网使用调查数据证实需转变宽带政策优先事项（New Internet Use Survey Data Confirm the Need to Shift Broadband Policy Priorities）",
+     "url": "https://itif.org/publications/2026/12/03/new-internet-use-survey-data-confirm-need-shift-broadband-policy-priorities/"
+    },
+    {
+     "k": "item",
+     "sub": "针对挪威数字市场法案提案提交意见。",
+     "t": "[ITIF] 就数字市场法案提案向挪威数字化与公共治理部提交的意见（Comments to the Norwegian Ministry of Digitalisation and Public Governance Regarding the Proposed Act on Digital Markets）",
+     "url": "https://itif.org/publications/2026/12/03/comments-regarding-norways-proposed-act-on-digital-markets/"
+    },
+    {
+     "k": "item",
+     "sub": "解读本周密码学新闻对读者的影响。",
+     "t": "[EFF] 本周密码学新闻对你的意义（What This Week's Cryptography News Means for You）",
+     "url": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you"
+    },
+    {
+     "k": "item",
+     "sub": "司法部被指协助专利所有者逃避反垄断审查。",
+     "t": "[EFF] 司法部正帮助专利所有者规避反垄断审查（The Justice Department Is Helping Patent Owners Dodge Antitrust Scrutiny）",
+     "url": "https://www.eff.org/deeplinks/2026/12/justice-department-helping-patent-owners-dodge-antitrust-scrutiny"
+    },
+    {
+     "k": "item",
+     "sub": "探讨首席营销官是否准备好应对AI购物变革。",
+     "t": "[麦肯锡] AI正改变消费者购物方式。CMO们准备好了吗？（AI is changing the way consumers shop. Are CMOs ready?）",
+     "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-is-changing-the-way-consumers-shop-are-cmos-ready"
+    },
+    {
+     "k": "item",
+     "sub": "回顾2026年美国中期选举。",
+     "t": "[Anthropic研究] 回顾2026年中期选举（Looking back on the 2026 midterms）",
+     "url": "https://www.anthropic.com/research/2026-midterms"
+    },
+    {
+     "k": "item",
+     "sub": "发布面向健康AI开发者的最强开放模型MedGemma 2。",
+     "t": "[GoogleResearch] 2026年12月3日 推出MedGemma 2：我们面向健康AI开发者最强的开放模型 生成式AI·健康与生物科学·机器智能（December 3, 2026 Introducing MedGemma 2: Our most capable open model for health AI developers Generative AI · Health & Bioscience · Machine Intelligence）",
+     "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨主权AI智能体相关议题。",
+     "t": "[CNAS] 主权智能体（Sovereign Agents）",
+     "url": "https://www.cnas.org/publications/reports/sovereign-agents"
+    },
+    {
+     "k": "item",
+     "sub": "主张核决策中使用AI需建立基准测试。",
+     "t": "[CSIS] 核决策中的AI：基准测试的必要性（AI in Nuclear Decisionmaking: The Need for Benchmarking）",
+     "url": "https://www.csis.org/analysis/ai-nuclear-decisionmaking-need-benchmarking"
+    },
+    {
+     "k": "item",
+     "sub": "分析Eisenkot领导下的以色列政府前景。",
+     "t": "[CSIS] 处于十字路口的以色列：Gadi Eisenkot领导的政府值得期待什么？（Israel at a Crossroads: What Should We Expect from a Government Led by Gadi Eisenkot?）",
+     "url": "https://www.csis.org/analysis/israel-crossroads-what-should-we-expect-government-led-gadi-eisenkot"
+    },
+    {
+     "k": "item",
+     "sub": "探讨如何回应AI监督需求。",
+     "t": "[布鲁金斯] 回应AI监督的呼声（Answering the call for AI oversight）",
+     "url": "https://www.brookings.edu/articles/answering-the-call-for-ai-oversight/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "从多维度重新解读经济复杂性。",
+     "t": "[Research Policy] 多维视角下重新解读经济复杂性（Reinterpreting economic complexity in multiple dimensions）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105669"
+    },
+    {
+     "k": "item",
+     "sub": "以Sonera为例研究认知距离的重塑。",
+     "t": "[Research Policy] 移动的最优：内部组织与市场开放如何重塑知识搜索中的认知距离——Sonera，1980–2010（The moving optimum: How internal organizing and market opening reshape cognitive distance in knowledge search–Sonera, 1980–2010）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105671"
+    },
+    {
+     "k": "item",
+     "sub": "研究高技能劳动力与自动化的协同创新收益。",
+     "t": "[Research Policy] 高技能劳动力与工作场所自动化的协同收益：企业创新案例（Synergistic gains between high skilled labor and workplace automation: The case of corporate innovation）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105659"
+    },
+    {
+     "k": "item",
+     "sub": "比较欧洲长差分与短面板证据分析企业AI与生产率。",
+     "t": "[Economics of Innovation and New Technology] 企业AI使用与官方生产率统计：比较欧洲的长差分与短面板证据（Enterprise AI use and official productivity statistics: comparing long-difference and short-panel evidence from Europe）",
+     "url": "https://doi.org/10.1080/10438599.2026.2771183"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "研究央行数字货币对银行选择的影响。",
+     "t": "[Management Science] 央行数字货币与银行选择（Central Bank Digital Currency and Banking Choices）",
+     "url": "https://doi.org/10.1287/mnsc.2025.02581"
+    },
+    {
+     "k": "item",
+     "sub": "探讨运营数据分析中的迁移、交叉与协同学习。",
+     "t": "[Management Science] 迁移学习、交叉学习与协同学习：结合运营数据分析（ODA）（Transfer Learning, Cross Learning and Co-Learning with Operational Data Analytics (ODA)）",
+     "url": "https://doi.org/10.1287/mnsc.2023.03688"
+    },
+    {
+     "k": "item",
+     "sub": "用大数据分析网络形成的多项结构指标。",
+     "t": "[Management Science] 用大数据分析研究网络形成：度分布、聚类系数、直径与同配性研究（Analyzing Network Formation Using Big Data Analytics: A Study of Degree Distribution, Clustering Coefficient, Diameter, and Assortativity）",
+     "url": "https://doi.org/10.1287/mnsc.2023.00475"
+    },
+    {
+     "k": "item",
+     "sub": "研究银行业IT支出与贷款技术投资。",
+     "t": "[Management Science] 投资贷款技术：银行业IT支出（Investing in Lending Technology: IT Spending in Banking）",
+     "url": "https://doi.org/10.1287/mnsc.2024.04608"
+    },
+    {
+     "k": "item",
+     "sub": "探讨临床试验平台对非洲科学的影响。",
+     "t": "[Strategic Management Journal] 建好平台，人自会来：临床试验平台如何塑造非洲科学（If you build it, they will come: How clinical trial platforms shape African science）",
+     "url": "https://doi.org/10.1002/smj.70145"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "研究引言逻辑推进与学术影响力的关系。",
+     "t": "[Journal of Informetrics] 追踪引言中的逻辑推进及其学术影响（Tracing the logical progression in introductions and its scholarly impact）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101904"
+    },
+    {
+     "k": "item",
+     "sub": "分析eLife新模式与评审特征及早期影响的关系。",
+     "t": "[Journal of Informetrics] eLife新出版模式与同行评审词汇特征及发表后早期科学影响的关联（The association of eLife’s new publishing model with peer review lexical characteristics and early post-publication scientific impact） 📰 每日简报 2026-12-04（25 条新）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101887"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "阿尔忒弥斯三号任务乘组对猎户座飞船进行检查。",
+     "t": "[NASA] 阿尔忒弥斯三号乘组检查猎户座飞船（Artemis III Crew Inspects Orion）",
+     "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA与意大利将就月球基地计划提供最新情况通报。",
+     "t": "[NASA] NASA与意大利将通报月球基地计划进展（NASA, Italy to Provide Update on Moon Base Plans）",
+     "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA志愿者追踪阿尔忒弥斯二号任务，成果或有助于未来任务。",
+     "t": "[NASA] NASA志愿者追踪阿尔忒弥斯二号，或助力未来任务（NASA Volunteers Tracked Artemis II, Could Help Future Missions）",
+     "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "TMin高效后训练终端智能体，可用学术算力研究奖励黑客。",
+     "t": "[HF精选] TMin：高效后训练终端智能体，助力用学术算力研究奖励黑客（TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute）",
+     "url": "https://arxiv.org/abs/2612.04874"
+    },
+    {
+     "k": "item",
+     "sub": "提出规则约束的视觉语言模型SleepVLM用于可审计睡眠分期。",
+     "t": "[HF精选] SleepVLM：用于可审计睡眠分期的规则约束视觉语言模型（SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging）",
+     "url": "https://arxiv.org/abs/2603.26738"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "介绍扩大加州公共服务人员使用人工智能渠道的举措。",
+     "t": "[OpenAI] 扩大加州公务员的AI使用渠道（Expanding AI access for California’s public servants）",
+     "url": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (11)"
+    },
+    {
+     "k": "item",
+     "sub": "民主党人除关注英伟达外，也着手防范AI最严重危害。",
+     "t": "[CSET] 超越英伟达：民主党人将目光投向防范AI最严重危害（Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms）",
+     "url": "https://cset.georgetown.edu/article/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/"
+    },
+    {
+     "k": "item",
+     "sub": "电子前沿基金会回顾其在MozFest 2026上的见闻与思考。",
+     "t": "[EFF] EFF对MozFest 2026的反思（EFF's Reflections from MozFest 2026）",
+     "url": "https://www.eff.org/deeplinks/2026/12/effs-reflections-mozfest-2026"
+    },
+    {
+     "k": "item",
+     "sub": "探讨政策制定者在不确定环境中管理AI风险的方法。",
+     "t": "[OECDAI] 政策制定者如何在不确定性下管理AI风险？（How can policymakers manage AI risks under uncertainty?）",
+     "url": "https://wp.oecd.ai/how-can-policymakers-manage-ai-risks-under-uncertainty/"
+    },
+    {
+     "k": "item",
+     "sub": "讨论如何弥合人工智能领域的价值差距问题。",
+     "t": "[麦肯锡] 弥合AI价值差距（Bridging the AI value gap）",
+     "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/bridging-the-ai-value-gap"
+    },
+    {
+     "k": "item",
+     "sub": "Chhangani被一份涉中国数字人民币与数字欧元潜力的报告引用。",
+     "t": "[大西洋理事会] Chhangani被国际治理创新中心报告引用，涉中国数字人民币发展及数字欧元潜力（Chhangani cited in Centre for International Governance Innovation report on China’s digital renminbi development and the potential for a digital Euro）",
+     "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-cited-in-centre-for-international-governance-innovation-report-on-chinas-digital-renminbi-development-and-the-potential-for-a-digital-euro/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨如何衡量模型能力以掌控前沿AI的发展节奏。",
+     "t": "[Anthropic研究] 衡量模型能力以把控前沿节奏（Measuring model capabilities for pacing the frontier）",
+     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    {
+     "k": "item",
+     "sub": "介绍无需标注推理理由即可训练推理模型的承诺调优方法。",
+     "t": "[GoogleResearch] 2026年12月4日 承诺调优：无需标注理由训练推理模型（综合科学·机器智能·自然语言处理）（December 4, 2026 Commitment tuning: Training reasoning models without annotated rationales General Science · Machine Intelligence · Natural Language Processing）",
+     "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+    },
+    {
+     "k": "item",
+     "sub": "报道乌克兰实质性重建工作低调启动的情况。",
+     "t": "[CSIS] 乌克兰真正重建的悄然起步（Ukraine’s Quiet Start to Real Reconstruction）",
+     "url": "https://www.csis.org/analysis/ukraines-quiet-start-real-reconstruction"
+    },
+    {
+     "k": "item",
+     "sub": "新报告指戈达德中心人员流失与整合带来任务与安全风险。",
+     "t": "[美国国家科学院] 新报告称戈达德航天中心劳动力流失与校园快速整合给任务成功和安全带来风险，并提出前进路径（Loss of Workforce, Rapid Campus Consolidation at Goddard Space Flight Center Created Risks to Mission Success, Safety, Says New Report that Offers Path Forward）",
+     "url": "https://www.nationalacademies.org/news/loss-of-workforce-rapid-campus-consolidation-at-goddard-space-flight-center-created-risks-to-mission-success-safety-says-new-report-that-offers-path-forward"
+    },
+    {
+     "k": "item",
+     "sub": "讨论在人工智能时代如何防范类似“数字珍珠港”的攻击。",
+     "t": "[布鲁金斯] 在AI时代防范“数字珍珠港”事件（Guarding against ‘digital Pearl Harbors’ in the age of AI）",
+     "url": "https://www.brookings.edu/articles/guarding-against-digital-pearl-harbors-in-the-age-of-ai/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍美国与加拿大之间的能源流动情况。",
+     "t": "[布鲁金斯] 美加能源流动（US-Canada energy flows）",
+     "url": "https://www.brookings.edu/articles/us-canada-energy-flows/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "文章论述反对所谓“交权主义”的立场与观点。",
+     "t": "[Zvi] 反对交权主义（Being Against Handoverism）",
+     "url": "https://thezvi.wordpress.com/2026/12/04/being-against-handoverism/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "从知识重组视角研究生成式AI与企业技术空间扩展。",
+     "t": "[Economics of Innovation and New Technology] 生成式人工智能与企业技术空间扩展：知识重组视角（Generative artificial intelligence and firms’ technological space expansion: a knowledge recombination perspective）",
+     "url": "https://doi.org/10.1080/10438599.2026.2772818"
+    },
+    {
+     "k": "item",
+     "sub": "探讨学术创业对大学科研表现的挤出与互利双重效应。",
+     "t": "[Science and Public Policy] 挤出还是互利？学术创业对大学科研表现的双重效应（Crowding out or mutually beneficial? Dual effects of academic entrepreneurship on research performance in universities）",
+     "url": "https://doi.org/10.1093/scipol/scag071"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "分析拉美加勒比与撒哈拉以南非洲的学术流动与合作模式。",
+     "t": "[Scientometrics] 拉丁美洲和加勒比与撒哈拉以南非洲的学术流动与研究合作模式（Patterns of academic mobility and research collaboration in Latin America &amp; Caribbean and sub-Saharan Africa）",
+     "url": "https://doi.org/10.1007/s11192-026-05874-w"
+    },
+    {
+     "k": "item",
+     "sub": "研究研究方向在解释性别引用差距中所起的作用。",
+     "t": "[Scientometrics] 解释性别引用差距：研究方向的作用（Explaining the gender citation gap: the role of research orientation）",
+     "url": "https://doi.org/10.1007/s11192-026-05861-1"
+    },
+    {
+     "k": "item",
+     "sub": "介绍德国研究机构收集出版费用数据以提升透明度的做法。",
+     "t": "[Quantitative Science Studies] 追求透明：德国研究机构如何收集出版费用数据（Pursuing transparency: How research organizations in Germany collect data on publication costs）",
+     "url": "https://doi.org/10.1162/qss.a.510"
+    },
+    {
+     "k": "item",
+     "sub": "探讨研究主题选择中所存在的抽样不确定性。",
+     "t": "[Journal of Informetrics] 研究主题的抽样不确定性（Sampling uncertainty of research topics）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101907"
+    },
+    {
+     "k": "item",
+     "sub": "提出用于恒定成本粒子输运的生成式蒙特卡洛采样方法。",
+     "t": "[Proceedings of the National Academy of Sciences] 面向恒定成本粒子输运的生成式蒙特卡洛采样（Generative Monte Carlo sampling for constant-cost particle transport）",
+     "url": "https://doi.org/10.1073/pnas.2536588123"
+    }
+   ],
+   "date": "2026-12-04",
+   "id": "产业动态/2026-12-04",
+   "title": "📰 每日简报 2026-12-04",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-12-04（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "「数字经济与金融」"
+    },
+    {
+     "k": "p",
+     "t": "1. Management Science｜央行数字货币与居民的银行存款选择（Central Bank Digital Currency and Banking Choices）\n作者：Jiaqi Li、Andrew Usher、Yu Zhu\n摘要：研究家庭如何在央行数字货币（CBDC）与银行存款之间配置流动资产，以及 CBDC 对存款的挤出幅度。用结构模型估计发现，决定采用与挤出的关键是两个非价格设计属性——与银行的互操作性和线下服务网点网络；农村家庭更看重网点、高收入家庭更在意利息，较高的持有限额可大幅减少存款挤出、仅小幅降低储户福利。\n点评：把互操作、网点、限额等非价格设计属性量化进存款挤出，可直接对标数字人民币限额与普惠设计。\n链接：https://doi.org/10.1287/mnsc.2025.02581"
+    },
+    {
+     "k": "p",
+     "t": "「科学学与科技统计」"
+    },
+    {
+     "k": "p",
+     "t": "2. Quantitative Science Studies｜期刊声望不等于论文影响力：来自可再生能源与可持续研究领域的证据（Prestige is not impact: evidence from the renewable energy and sustainability knowledge base）\n作者：Bruno Damásio、Helena Oliveira、Sandro Mendonça\n摘要：检验期刊声望能否预示单篇论文的引用影响力。用 12 本期刊 2016–2021 年 14,819 篇论文发现：团队规模、参考文献数等五个文章结构特征能以约 91% 准确率区分期刊档次，但同档内部这些特征几乎解释不了引用差异（交叉验证 R² 仅 0.02–0.05），子领域单独也能以 86.5% 准确率分档——结构特征标记的是声望，不是影响力。\n点评：用近 1.5 万篇论文证明\"以刊评文\"在单篇层面预测力弱，可直接引作科研评价改革的计量证据。\n链接：https://doi.org/10.1162/qss.a.529"
+    },
+    {
+     "k": "p",
+     "t": "3. Scientometrics｜巴西 COVID-19 论文的国家主导地位：分宏观部门的开放获取与团队规模考察（Brazilian leadership on COVID-19 articles published by different macro-sectors: investigating open access publications and team size）\n作者：Jacqueline Leta、Kizi Mendonça de Araújo\n摘要：以\"通讯作者隶属巴西机构\"界定国家主导，用 Scopus 7,533 篇 COVID-19 论文（2000–2022）比较大学、政府、企业/私营、医院四类宏观部门的产出格局与发表策略。发现大学与政府部门产出最多，各部门 84%–95% 采用开放获取，平均团队规模逐年上升；公立大学与研究院所是主导力量，契合联合国教科文组织（UNESCO）开放科学倡议。\n点评：以\"通讯作者机构\"界定国家主导、按四类宏观部门分解产出，口径与模板可移植到我国科技产出结构分析。\n链接：https://doi.org/10.1007/s11192-026-05911-8"
+    },
+    {
+     "k": "p",
+     "t": "另注：今日窗口与你研究线最贴的另一篇《Enterprise AI use and official productivity statistics》（Economics of Innovation and New Technology，作者 Weijie Tang，比较欧洲企业 AI 使用的长差分与短面板证据），因出版方反爬且 Crossref、RePEc、Semantic Scholar 等均无摘要，按\"不凭标题写摘要\"纪律未入选；如需可自行打开核对：https://doi.org/10.1080/10438599.2026.2771183"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-12-04",
+   "id": "文献概览/2026-12-04_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-12-04（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "Anthropic发布两千名Claude用户幸福感研究：怎么用比用多少更关键"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年12月2日，美国人工智能公司Anthropic发布研究报告《幸福感与AI使用：对2000名Claude用户的研究》（Wellbeing and AI use: A study of 2,000 Claude users）。研究以生活满意度、能力感、自我认知、人际关系四项指标测度幸福感，2026年3月对约2000名Claude用户开展付费观察性调查（基线2192人），9月对其中624人纵向回访，并将问卷结果与产品使用日志匹配。核心发现：使用量与幸福感几乎无关，使用方式才有关联；使用越具意图性者幸福感越高，感到被AI增强者高于被动接受者；半年间受访者能力感轻微下滑，18至24岁青年下滑最明显。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点\n（一）用户总体状况与公众持平，对AI总体正面。基线2192人中70%表示生活\"顺利或非常顺利\"，与《世界价值观调查》第七波显示的美国及全球人群分布大致相当；80%对AI持净正面态度；能力感与自我认知评分最高，人际关系评分相对较低。\n（二）关键变量是使用方式而非使用量。活跃分钟数、活跃天数、对话次数与账号时长等用量指标与各项幸福感几乎无关；用途与用法仅与能力感存在小幅关联：多用个人账号处理工作事务者能力感更高（β=0.17），以自动化方式交办任务者能力感更高，Claude Code用户能力感与生活满意度略高但使用意图性偏低。研究总结，怎么用比用多少更能说明幸福感。\n（三）使用意图性与幸福感全面正相关。73%受访者意图性评分在3.5分以上（满分5分），86%称使用AI是刻意选择，76%称能控制使用量与频率，69%称可轻松一整天不用，38%承认有时出于习惯使用。意图性高者在能力感、人际关系、自我认知与生活满意度四项上均更高，且倾向年龄更大。\n（四）被增强优于被动接受。访谈与回归显示，感觉AI在增强自身能力者四项幸福感均略高（β为0.09至0.17），对AI使用抱有认命心态者四项均略低（β为-0.10至-0.15）；称某技能因AI改善者能力感高0.33个标准差，习得全新技能者高0.27个标准差，而称技能退化者人际关系低0.34个标准差。\n（五）半年追踪：能力感轻微下滑，青年尤甚。624名两次受访者能力感均值由4.21降至4.12（5分制，降0.09分），18至24岁群体降0.27分，约为平均降幅的3倍；青年在所有幸福感指标与使用意图性上均低于年长群体。报告披露局限：量表内部一致性中等（克朗巴哈α系数0.60至0.69）、自我报告偏差、相关关系不构成因果，样本限于Claude用户。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示\n（一）监管与产品设计的重心应从用量管制转向使用质量。屏幕时间式的时限干预可能瞄错靶子；意图性既是与幸福感最稳定的关联变量，也是可测量、可干预的抓手。Anthropic已开始测试旨在改善用户体验的产品改动，并邀集福祉科学、产品设计、健康AI治理等领域外部专家研讨测度框架，监管方与家长同样应关注怎么用而非用多久。\n（二）青年群体是明确的预警信号。18至24岁人群基线更低、意图性更低、半年能力感降幅达平均值3倍，与既有数字技术研究的证据方向一致；这一代人在生成式AI进入课堂与职场起点时最先大规模使用，需要先行的保护性设计与研究，Anthropic已宣布将专门开展青年AI体验研究。\n（三）增强还是替代之争获得用户侧证据。感到被增强者幸福感更高，而技能被AI接管的感受与更低的人际关系相关，提示产品设计坚持增强路线、把人的判断保留在回路中，不仅关乎效率，也关乎使用者的长期福祉；对就业政策讨论而言，工具增强人的方向具有福利层面的依据。\n（四）AI使用与公共福祉的循证证据正在成为行业治理话语权的一部分。此类研究依赖问卷与产品日志的纵向拼合，我国平台与模型企业拥有可比的用户与日志条件，却少见公开的同口径研究；在生成式AI用户规模快速扩大阶段，可复核的用户福祉证据既是对外治理信用，也是对内产品迭代的依据，宜由公共机构牵头建立常态化测度。"
+    }
+   ],
+   "date": "2026-12-04",
+   "id": "观察与思考/2026-12-04_Hermes_deepseek-v4-pro_Anthropic两千名用户幸福感研究怎么用比用多少更关键",
+   "title": "Anthropic发布两千名Claude用户幸福感研究：怎么用比用多少更关键",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "CRS报告：对华芯片管制松动争议与执行漏洞并存"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年12月2日，美国国会研究服务处（Congressional Research Service，CRS，美国国会图书馆下属的非党派研究机构，为国会两院议员提供决策参考）发布由卡伦·萨特（Karen M. Sutter）主笔的《美国出口管制与中国：先进半导体》（U.S. Export Controls and China: Advanced Semiconductors）报告更新版（第10版）。报告认为，美国自2018年以来持续收紧的对华先进芯片管制确实扰乱了中国获取尖端算力、拖慢了自主半导体生态建设，但许可裁量反复、改型芯片、第三国数据中心与走私转售等漏洞仍在削弱管制效果，出口管制的战略价值最终取决于执法力度与国会监督。为此，报告向国会提出的政策倡议，重点强调要立法禁止以许可审批换取收益分成、将工业与安全局2022年以来的管制规则法典化，并恢复和强化对许可活动与中方芯片进展的报告监督。本文梳理报告核心观点，并从管制规则的可逆性、算力获取通道的风险研判、管制立法化与谈判空间收窄几个方面对我国应对芯片管制提供重要借鉴。"
+    },
+    {
+     "k": "h",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）出口管制确有迟滞作用，但对华开放的供应链环节和规避手段使效果大打折扣。报告首先梳理2018年以来的管制脉络：实体清单、外国直接产品规则、2022年10月规则、2025年1月AI扩散规则等，认为管制已扰乱中国对先进算力的获取并放慢其自主生态建设。报告同时列出仍对华开放的环节，包括成熟制程技术、部分经许可的先进芯片、第三方算力、研发与开源技术、材料中间品与人员培训，并细数规避路径：华为剥离的荣耀公司未被列入清单，得以恢复与美国及外国企业的技术许可合作；英伟达与超微为中国市场设计低于管制阈值的改型芯片；长鑫存储据报重新申报芯片指标以落入管控线以下。报告用设备出口数据佐证供应链的现实联系：美国对华半导体制造设备出口额2014年为14亿美元，2021年升至68亿美元，2024年为42亿美元（美国普查局数据，不含经第三国转口）。"
+    },
+    {
+     "k": "p",
+     "t": "（二）2025年以来管制出现明显反复，H20与H200许可条件成为国会争议焦点。报告记录，2025年1月商务部发布AI扩散规则，同年7月又以中方同意恢复稀土永磁对美许可为背景撤销对电子设计自动化企业的许可要求，8月批准英伟达H20与超微MI308对华销售，12月再批准H200。报告称，国会议员对特朗普政府就出口管制条款与中方谈判并批准上述销售表示关切；部分前官员担心这是在用国家安全决策换取贸易让步或政府收入，与以往拒绝与中方就此谈判的美方惯例相悖。报告专门梳理了这一安排的法律边界：宪法第一条第九款第五项禁止联邦征收出口税，出口管制改革法第4815(c)条禁止工业与安全局就许可审查收费，政府能否从许可芯片销售中获益存在法律疑问。报告援引众议院外交事务委员会材料称，2020年11月至2021年4月，工业与安全局据报批准对华为、中芯国际的出口许可价值超过1000亿美元。"
+    },
+    {
+     "k": "p",
+     "t": "（三）远程访问新规下管制覆盖反而收窄，报告新设专章讨论Megaspeed案与第三国数据中心。报告以专章讨论英伟达与Megaspeed公司案，以及第三国数据中心为中方训练前沿模型提供的算力通道。报告指出，与实行全球许可框架的AI扩散规则相比，2026年11月16日远程访问新规仅要求对较窄的一组国家申请许可，工业与安全局对先进芯片全球流向的可见度反而下降。报告还记录中方反制与要价：中方对H20提出安全关切，并实际上封禁另一款对华特供芯片RTX Pro 6000D；据报还在推动放松对高带宽存储的管制；英伟达2020年对华承诺条款则要求维持对华供应水平、确保与中国产品互操作、采用开源软件，并每半年向国家市场监督管理总局报告。"
+    },
+    {
+     "k": "p",
+     "t": "（四）报告建议国会收紧立法与监督，把管制从行政裁量转化为刚性约束。报告向国会提出多项政策选项：立法禁止以许可审批换取利润分成，或允许工业与安全局对审批收费；将2022年以来工业与安全局发布的管制规则法典化，以防行政层面稀释或倒退；依据P.L. 119-34强化对许可发放与最终用途核查的年度报告监督；恢复工业与安全局自2022年起停止发布的年度对华贸易公开报告；指示工业与安全局评估中国半导体进展在多大程度上借助了美国技术与支持，以识别管制缺口与中方进展质量。"
+    },
+    {
+     "k": "h",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）美方管制体系正从物项清单转向许可政治化，其内部行政与立法裂痕是研判供给走向的关键变量。报告最值得注意的是把H20、H200许可批准本身列为国会争议对象，并讨论政府从许可销售中分成的合宪性，说明对华芯片出口在美国内部已从技术政策演变为政治筹码，许可节奏不再只由技术参数决定。跟踪许可条件调整与国会立法博弈的进程，比跟踪清单增删更能预判我方实际可获得的芯片供给与谈判空间。"
+    },
+    {
+     "k": "p",
+     "t": "（二）报告开列的漏洞清单就是美方眼中的算力获取通道清单，可作为我国算力安全压力测试的反向底稿。报告详列的改型芯片、远程租用第三国算力、走私转售等规避路径，反映美方情报与执法部门对我算力获取方式的研判重点。对我国而言，这份清单提示国产替代与合法合规双线都需要前瞻评估：既要防止对非正式通道形成依赖，也要在管制升级前为关键环节锁定供给备份与应急方案。"
+    },
+    {
+     "k": "p",
+     "t": "（三）规则法典化若落地，管制将更刚性、更难以谈判，我国应提前布局长期约束下的算力自主节奏。报告建议把2022年以来的行政规则上升为立法，与国会推动中的芯片法案相互配合，意味着管制将从可谈判的行政裁量转为难以逆转的立法约束，我国通过双边谈判争取空间的成本将明显抬高。相应地，国产算力扩产、开源生态与国际科研合作的布局，需要为更长期的刚性约束预留余量，并对美方监控我方产能进度的意图保持口径统一。"
+    },
+    {
+     "k": "p",
+     "t": "来源：美国国会研究服务处（CRS），U.S. Export Controls and China: Advanced Semiconductors，2026年12月2日更新（第10版），https://www.congress.gov/crs-product/R48642"
+    }
+   ],
+   "date": "2026-12-04",
+   "id": "观察与思考/2026-12-04_Hermes_deepseek-v4-pro_CRS报告对华芯片管制松动争议与执行漏洞并存",
+   "title": "CRS报告：对华芯片管制松动争议与执行漏洞并存",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "大西洋理事会报告：电力成为美国对华AI竞争决胜变量"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年12月2日，大西洋理事会（Atlantic Council，美国跨大西洋政策研究智库）全球能源中心发布《以电力丰裕推进美国AI领导力》（Advancing Electricity Abundance for US AI Leadership）报告（12月3日更新）。报告认为，AI领导力竞争不只取决于芯片、代码、模型与算力，同样取决于电厂、输电线路与配电网；中国电力网络扩张速度几乎超过世界上其他所有国家，并依托电力体系成建制输出能源基础设施与AI技术，嵌入新兴AI经济体。为此，报告向美国政策界提出的倡议，重点强调要通过系统规划改革、电价与市场机制调整、数据中心灵活性开发、社区共识构建与盟友合作五条路径，建成支撑AI规模的电力丰裕体系，并把美国方案打包为与中国竞争的出口产品。本文梳理报告核心观点，并从电力作为AI竞争变量的研判价值、算力电力协同布局、绿色算力机制建设几个方面提供借鉴。"
+    },
+    {
+     "k": "h",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）电力是与芯片同等重要的AI竞争决胜变量。报告在引言中提出，AI正在引发一场将决定未来数十年经济与军事实力格局的全球竞赛；这场竞赛常被描述为芯片、代码、模型与算力之争，而真正的AI领导力同样由提供电力的电厂、输电线路与配电网决定。报告给出量化锚点：美国电力研究院（EPRI）预计数据中心装机容量可能增长60%至198%，具体取决于规划项目落地情况；咨询机构Grid Strategies估算，数据中心将驱动美国2025至2030年预计峰值负荷增长的46%至55%。报告据此判断，为AI快速、可靠、规模化供电的能源体系建设将具有决定性意义。"
+    },
+    {
+     "k": "p",
+     "t": "（二）报告把中国电力扩张列为美国AI领导力的主要风险来源。报告称，美国在这场竞赛中的主要竞争者中国深知电力对构建AI经济的作用，过去两年中国建成的电力网络扩张速度几乎超过其他所有国家，并已具备成套输出能源基础设施与AI技术的基础，中国体系正嵌入新兴AI经济体；报告判断，把AI雄心建立在中国体系之上的国家，美国将难以赢回（系报告表述）。这一判断把能源电力从AI竞争的背景变量提升为争夺对象，也把中国的电力基础设施扩张定性为对美国AI生态的替代性供给。"
+    },
+    {
+     "k": "p",
+     "t": "（三）美国电网多重瓶颈正在放慢数据中心建设并侵蚀社会支持。报告梳理五类瓶颈：并网排队周期以年计；输电建设受审批拖延与成本分摊争议拖累；变压器、燃气轮机与开关设备供应链受限，既阻碍新系统建设也阻碍存量系统更新；电力市场机制难以对新增投资发出正确信号、难以公平分摊新增容量成本；电价上涨放大社区对数据中心建设的反对。报告认为，每一个瓶颈都在放慢美国AI领导力的推进并给竞争者让出空间，同时提示过度建设将使搁浅资产由普通用户埋单，建设不足则面临竞争者步步紧逼。"
+    },
+    {
+     "k": "p",
+     "t": "（四）报告提出五项政策路径并给出可复制工具。报告按五场工作坊的主题成体系提出建议：以创新规划方法、表后电源与再调度能力平衡AI发展与用电可负担性；通过电价与市场改革合理分摊电网成本；把数据中心灵活性变成电网资源，报告援引谷歌与虚拟电厂平台Voltus合作在PJM电力市场聚合1吉瓦虚拟电厂、谷歌与艾克赛尔能源签订780兆瓦数据中心供电协议（捆绑1.9吉瓦风光与表前储能建设）等实例；构建社区信任与社会许可，使民众分享项目收益；最后把美国国内解决方案打包为面向盟友的出口产品，在融资、标准与电网技术层面与中国方案竞争，支撑AI经济生态。"
+    },
+    {
+     "k": "h",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）电力已从AI竞争的隐性约束变为显性战场，宜纳入中美科技竞争研判的常规维度。此前围绕中美AI竞争的讨论多集中于芯片、模型与数据，这份报告把电网扩容、电价机制与社区阻力列为核心变量，并用峰值负荷占比等数据把电力瓶颈量化。对我国而言，算力与电力协同已是政策主线，但把电力扩张、绿电供给与电网灵活性作为研判美方竞争态势的标尺、作为评估其数据中心建设真实进度的先行指标，仍有提升空间。"
+    },
+    {
+     "k": "p",
+     "t": "（二）报告对中国电力与AI一体化输出的定位，提示我数字基础设施出海将遭遇规则化对冲。需要诚实评估的是，这份报告主体是美国国内电网政策建议，涉华部分主要是竞争叙事与对标；但其关于中国依托电力网络成建制输出能源与AI技术、嵌入新兴经济体的判断，与我算力基础设施、模型与应用打包出海的路径部分吻合。美方正在酝酿以市场设计、电网技术与融资方案为内容的盟友合作产品来对冲中国方案，这一动向对我海外算力与能源合作项目的推进环境值得持续跟踪。"
+    },
+    {
+     "k": "p",
+     "t": "（三）虚拟电厂、表后电源与需求响应合同等工具对我绿色算力建设有直接借鉴。报告所举谷歌聚合1吉瓦虚拟电厂、数据中心与电力公司捆绑绿电与储能建设等做法，与我国算力枢纽绿电直供、源网荷储一体化方向相通。可在绿色算力政策中引入数据中心灵活性价值评估，把算力中心的负荷调节能力作为电力保障与绿电消纳的机制抓手，既提升电网利用效率，也为算力基础设施争取更大的选址与建设空间。"
+    },
+    {
+     "k": "p",
+     "t": "来源：大西洋理事会全球能源中心，Advancing Electricity Abundance for US AI Leadership，2026年12月2日发布（12月3日更新），https://www.atlanticcouncil.org/in-depth-research-reports/report/advancing-electricity-abundance-for-us-ai-leadership/"
+    }
+   ],
+   "date": "2026-12-04",
+   "id": "观察与思考/2026-12-04_Hermes_deepseek-v4-pro_大西洋理事会报告电力成为美国对华AI竞争决胜变量",
+   "title": "大西洋理事会报告：电力成为美国对华AI竞争决胜变量",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "美国政府问责署月球采矿简报：基础设施先行、开采争议风险待解"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年12月3日，美国政府问责署（Government Accountability Office，GAO）发布《科技聚焦：月球采矿》（Science & Tech Spotlight: Moon Mining，GAO-27-109433），系两页篇幅的正式产品。报告援引业界估计称，\"月球经济\"到2050年可创造逾3000亿美元经济价值，来源包括氦-3与稀土矿物等可商业售往地球的资源，月球采矿亦可支撑美国长期驻留月球与深空探索。报告核心判断有三：采矿须以月球基础设施先行为前提；月表环境与地球运输构成双重技术挑战；国际规则缺失使资源开采存在争端风险，决策者须明确监管归属与技术优先级。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点\n（一）月球经济价值可观，但基础设施是开采前提。报告称月球采矿指从月表提取资源，既可为月球作业与深空探索提供氧气和水等就地资源，也可开采氦-3、稀土矿物等售往地球的材料。任何开采之前须先建成水、电、路等配套基础设施，NASA已将月球作业基础设施与能力列为民用航天技术缺口第一位。报告列出的支撑技术包括表面供电（先进太阳能或紧凑型核微堆，配合高能量密度储能以度过约两周月夜）、表面勘察（自主机器人）、低重力建造与开采，以及耐极端温度与磨蚀月尘的环境防护。\n（二）技术成熟度低，仍处原型验证阶段。报告指出，尚无任何技术在真实月球采矿作业中得到演示，原型仅在实验室与月面零星试验，结果好坏参半：2025年3月NASA在月面测试工业界研制的钻具，虽采集到有效数据，但载具在环形山侧翻致试验提前结束；同一任务中改装的商用质谱仪（用于土壤成分分析、绘制资源图）与电动防尘罩测试成功。\n（三）运输与争端是两大结构性难题。从地球向月球发射火箭成本高昂，设备须小到能装入火箭又足够坚固以耐受剧烈振动，复杂、易碎或大型设备或需在月面就地制造，尚待技术突破；同时国际上没有约束性框架解决月球资源开采争端，开采活动可能引发国际争议。\n（四）监管归属与技术优先级待决策者回答。报告指出新兴技术横跨多个联邦机构管辖，存在监督与监管难题，并列出两个关键政策问题：哪些国内与国际监管机构应对月球资源开采行使监督权；决策者依据什么因素排定月球技术开发优先级。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示\n（一）月球采矿入列国会监督议题，标志太空资源进入规则竞争阶段。美国2015年《商业航天发射竞争力法》已赋予本国公民开采太空资源的权利，卢森堡、阿联酋、日本相继立法，2020年《阿尔忒弥斯协定》以多边协调绕开联合国框架。GAO简报再提监管归属问题，实质是在规则真空期追问谁定规则；谁先完成开采技术演示，谁就在争端解决方案中占据先手。\n（二）先基础设施后开采的技术排序，与我国以国际月球科研站为抓手的路径同构，竞争焦点在电源与无人化作业。供电（核微堆、长夜储能）与自主机器人被报告列为首要支撑技术，恰是中美月面工程共同的硬骨头；先解决两周月夜连续供电与无人化月壤处理的一方，将定义月球经济的工程标准。\n（三）警惕月球经济叙事与资源经济性的落差。报告承认开采技术未经验证，氦-3与稀土要成为商业资源，取决于地球侧核聚变、量子计算冷却等下游需求是否成立，2050年3000亿美元的估值只是业界口径。国内跟踪与政策叙事宜区分资源存在与资源可采可盈利，避免把月球故事直接折算为近中期产业机会。\n（四）规则真空也是我国参与规则塑造的窗口。报告提出的两个问题——监管机构归属与优先级标准——正是可推动的国际议程；结合我国嫦娥工程实绩，可在联合国和平利用外层空间委员会等平台倡导开采登记、透明通报与争端预防机制的讨论，而非默认接受先到先得的现状。"
+    }
+   ],
+   "date": "2026-12-04",
+   "id": "观察与思考/2026-12-04_Hermes_deepseek-v4-pro_美问责署月球采矿简报基础设施先行开采争议待解",
+   "title": "美国政府问责署月球采矿简报：基础设施先行、开采争议风险待解",
+   "type": "观察与思考"
+  }
+ ]
+}

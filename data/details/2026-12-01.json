@@ -1,0 +1,516 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨中国内部安全机构智能化与AI警务发展趋势。",
+     "t": "[RAND研究报告] 中国内部安全机构的未来：智能化与AI警务兴起（The Future of China’s Internal Security Apparatus: Intelligentization and the Rise of AI-Enabled Policing）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4633-1.html"
+    },
+    {
+     "k": "h",
+     "t": "欧盟政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "Meta承诺简化非法内容举报与审核申诉流程。",
+     "t": "[欧盟委员会数字战略] 欧盟委员会接受Meta依DSA所作承诺，简化非法内容举报与内容审核申诉（Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation）",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "哈勃望远镜观测一个类似银河系的星系。",
+     "t": "[NASA] 哈勃研究类似银河系的星系（Hubble Studies Galaxy Similar to Milky Way）",
+     "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/"
+    },
+    {
+     "k": "item",
+     "sub": "天文每日一图展示星团前的超级月亮。",
+     "t": "[NASA] APOD：2026年11月30日——星团前的超级月亮（APOD: 2026 November 30 – Supermoon Before Star Cluster）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/"
+    },
+    {
+     "k": "item",
+     "sub": "喜马拉雅山在霞光映照下呈现金色。",
+     "t": "[NASA] 霞光染金喜马拉雅（Alpenglow Bathes Himalayas in Gold）",
+     "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍自主翱翔飞行从理论走向现实的进展。",
+     "t": "[DARPA] 自主翱翔飞行：从理论到现实（Autonomous soaring flight: from theory to reality）",
+     "url": "https://www.darpa.mil/news/2026/autonomous-soaring-flight-theory-to-reality"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "推出评估专业视频制作编程智能体的基准测试。",
+     "t": "[HF精选] FrontierVideo：面向专业视频制作的编程智能体基准测试（FrontierVideo: Benchmarking Coding Agents for Professional Video Production）",
+     "url": "https://arxiv.org/abs/2611.39988"
+    },
+    {
+     "k": "item",
+     "sub": "扩展自我改进的Real2Sim2Real方法用于机器人操作。",
+     "t": "[HF精选] Real2Worlds2Real：扩展自我改进的智能体Real2Sim2Real用于机器人操作（Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation）",
+     "url": "https://arxiv.org/abs/2611.31098"
+    },
+    {
+     "k": "item",
+     "sub": "提出面向AAA游戏的实时AGI具身任务智能体ZETA。",
+     "t": "[HF精选] ZETA：面向前沿AAA游戏的实时AGI与第零具身任务智能体（ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent）",
+     "url": "https://arxiv.org/abs/2611.36517"
+    },
+    {
+     "k": "item",
+     "sub": "通过认知偏差建模识别冒充人类的语言模型。",
+     "t": "[arXiv] [cs.AI] 就做人类：用认知偏差建模检测冒充人类的LLM（[cs.AI] Just Be Human: Cognitive Bias Modeling to Detect LLMs Impersonating Humans）",
+     "url": "http://arxiv.org/abs/2611.39642v1"
+    },
+    {
+     "k": "item",
+     "sub": "探讨工业自动化中可解释人工智能的应用。",
+     "t": "[arXiv] [cs.AI] 面向工业自动化的可解释人工智能（[cs.AI] Interpretable Artificial Intelligence for Industrial Automation）",
+     "url": "http://arxiv.org/abs/2611.39461v1"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "Netomi为企业解锁智能体网络能力。",
+     "t": "[OpenAI] Netomi为企业开启智能体网络（Netomi unlocks the agentic web for the enterprise）",
+     "url": "https://openai.com/business/customer-stories/netomi-2026"
+    },
+    {
+     "k": "item",
+     "sub": "强调人们应保持对未来的掌控权。",
+     "t": "[OpenAI] 人们必须继续掌控未来（People must remain in control of the future）",
+     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+    },
+    {
+     "k": "item",
+     "sub": "Smart Biz iT与dots合作为小企业构建网络教练。",
+     "t": "[OpenAI] Smart Biz iT携手dots为小企业打造网络教练（Smart Biz iT builds a cyber coach for small businesses with dots）",
+     "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+    },
+    {
+     "k": "item",
+     "sub": "探讨AI智能体对软件工程的重塑作用。",
+     "t": "[GoogleAI] 智能体如何重塑软件工程（How agents are reshaping software engineering）",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+    },
+    {
+     "k": "item",
+     "sub": "为搜索服务历史推出新的模型训练控制功能。",
+     "t": "[GoogleAI] 我们正为搜索服务历史推出新的模型训练控制（We're rolling out a new model training control for Search Services History.）",
+     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    },
+    {
+     "k": "item",
+     "sub": "通过压力测试考察AI模型遗忘信息的真实程度。",
+     "t": "[微软研究院] 被遗忘还是仅被隐藏？压力测试AI模型的遗忘能力（Forgotten, or just hidden? Stress testing how AI models unlearn）",
+     "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "美国生物科学产业2025年经济产出达3.19万亿美元。",
+     "t": "[ITIF] 每周事实：2025年美国生物科学产业创造3.19万亿美元经济产出（Fact of the Week: The US Bioscience Industry Generated $3.19 Trillion in Economic Output in 2025）",
+     "url": "https://itif.org/publications/2026/11/30/us-bioscience-industry-generated-3-trillion-economic-output-2025/"
+    },
+    {
+     "k": "item",
+     "sub": "法案需明确四方面要求以禁止警用武器化无人机和机器人。",
+     "t": "[EFF] 禁止警用武器化无人机与机器人的法案必须做到的四件事（Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do）",
+     "url": "https://www.eff.org/deeplinks/2026/11/four-things-bill-prohibiting-weaponized-police-drones-and-robots-must-do"
+    },
+    {
+     "k": "item",
+     "sub": "在了解Flock之后探讨下一步应对之策。",
+     "t": "[EFF] 既然你已听说Flock，接下来怎么办？🤔（So You’ve Heard About Flock. Now What? 🤔）",
+     "url": "https://www.eff.org/deeplinks/2026/11/so-youve-heard-about-flock-now-what"
+    },
+    {
+     "k": "item",
+     "sub": "M集团以平台主导运营模式提升客户交付成效。",
+     "t": "[麦肯锡] M集团如何构建平台主导运营模式以更快更好地服务客户（How M Group built a platform-led operating model to deliver better and faster outcomes for its clients）",
+     "url": "https://www.mckinsey.com/capabilities/operations/how-we-help-clients/how-m-group-built-a-platform-led-operating-model-to-deliver-better-and-faster-outcomes-for-its-clients"
+    },
+    {
+     "k": "item",
+     "sub": "评估洛杉矶县2026年心理健康社会营销活动。",
+     "t": "[RAND研究报告] 洛杉矶县2026年“为心理健康采取行动”社会营销活动评估（Evaluation of Los Angeles County’s 2026 Take Action for Mental Health Social Marketing Campaign）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5067-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "通过利益相关者访谈探讨农村州慢性病预防。",
+     "t": "[RAND研究报告] 农村各州慢性病预防：利益相关者访谈洞见（Chronic Disease Prevention Across Rural States: Insights from Stakeholder Interviews）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4840-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "提出日本防务中利用私营部门的应急准备框架。",
+     "t": "[RAND研究报告] 有效利用私营部门助力日本防务：应急准备综合框架（Effective Use of the Private Sector in Japan's Defense: An Integrated Framework for Contingency Readiness）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4955-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "评估洛杉矶县心理健康局ARISE培训第三年成果。",
+     "t": "[RAND研究报告] 洛杉矶县心理健康局ARISE培训成果：第三年评估（Outcomes of the Los Angeles County Department of Mental Health’s Anti-Racism, Inclusion, Solidarity, and Empowerment (ARISE) Training: Year 3 Evaluation）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA5067-2.html"
+    },
+    {
+     "k": "item",
+     "sub": "借助生成式AI工具GenFocal聚焦气候风险议题。",
+     "t": "[GoogleResearch] 2026年11月30日 以GenFocal聚焦气候风险：气候与可持续发展·生成式AI（November 30, 2026 Bringing climate risk into focus with GenFocal Climate & Sustainability · Generative AI）",
+     "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+    },
+    {
+     "k": "item",
+     "sub": "解决维修权问题需多管齐下的综合工具。",
+     "t": "[CSIS] 解决维修权问题需要工具箱而非单一扳手（Solving the Right to Repair Demands a Toolkit, Not a Single Wrench）",
+     "url": "https://www.csis.org/analysis/solving-right-repair-demands-toolkit-not-single-wrench"
+    },
+    {
+     "k": "item",
+     "sub": "分析俄罗斯混合升级背景下欧洲面临的威慑困境。",
+     "t": "[CSIS] 停滞的危险：俄罗斯混合升级与欧洲的威慑困境（The Danger of Standing Still: Russian Hybrid Escalation and Europe’s Deterrence Dilemma）",
+     "url": "https://www.csis.org/analysis/danger-standing-still-russian-hybrid-escalation-and-europes-deterrence-dilemma"
+    },
+    {
+     "k": "item",
+     "sub": "总结马尼拉战略论坛关于联盟现代化与多元化的要点。",
+     "t": "[CSIS] 2026年马尼拉战略论坛要点：联盟现代化与多元化（Takeaways from the 2026 Manila Strategy Forum: Alliance Modernization and Diversification）",
+     "url": "https://www.csis.org/analysis/takeaways-2026-manila-strategy-forum-alliance-modernization-and-diversification"
+    },
+    {
+     "k": "item",
+     "sub": "呼吁重新授权EXIM以创造美国和非洲就业。",
+     "t": "[CSIS] 重新授权EXIM以促进美国与非洲就业（Reauthorizing EXIM to Build Jobs in the United States and Africa）",
+     "url": "https://www.csis.org/analysis/reauthorizing-exim-build-jobs-united-states-and-africa"
+    },
+    {
+     "k": "item",
+     "sub": "提出四项举措以重塑加州教育应对AI时代。",
+     "t": "[布鲁金斯] 为AI时代重塑加州教育体系：培养青年应对不确定未来的四项举措（Redesigning California’s education systems for an AI world: 4 moves to prepare young people for an uncertain future）",
+     "url": "https://www.brookings.edu/articles/redesigning-californias-education-systems-for-an-ai-world-4-moves-to-prepare-young-people-for-an-uncertain-future/"
+    },
+    {
+     "k": "item",
+     "sub": "指出借入投资偿还策略无法解决社保体系问题。",
+     "t": "[布鲁金斯] 借入-投资-偿还策略：并非社会保障体系的解决方案（A borrow-invest-paydown strategy: Not a fix for the Social Security system）",
+     "url": "https://www.brookings.edu/articles/a-borrow-invest-paydown-strategy-not-a-fix-for-the-social-security-system/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "OpenAI提出用困惑度衡量智能水平。",
+     "t": "[Zvi] OpenAI以困惑度作为智能衡量指标（OpenAI Shares Perplexity As Measure of Intelligence）",
+     "url": "https://thezvi.wordpress.com/2026/11/30/openai-shares-perplexity-as-measure-of-intelligence/"
+    },
+    {
+     "k": "h",
+     "t": "工作论文 (10)"
+    },
+    {
+     "k": "item",
+     "sub": "研究新技术推广面临的金融障碍问题。",
+     "t": "[NBER] 转型中的迷失：新技术的金融障碍（Lost in Transition: Financial Barriers to New Technologies -- by Philippe Aghion, Antonin Bergeaud, Maarten De Ridder, John Van Reenen）",
+     "url": "https://www.nber.org/papers/w36061#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "分析名义关税非真关税情形下的贸易动态。",
+     "t": "[NBER] 当关税并非关税时的贸易动态（Trade Dynamics When Tariffs are not Tariffs -- by George A. Alessandria, Shafaat Yar Khan, Armen Khederlarian, Kim J. Ruhl, Joseph B. Steinberg）",
+     "url": "https://www.nber.org/papers/w36063#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "研究最低工资福利效应存在的性别差异。",
+     "t": "[NBER] 最低工资福利效应中的性别差异（Gender Disparities in the Welfare Effect of the Minimum Wage -- by Decio Coviello, Erika Deserranno, Nicola Persico）",
+     "url": "https://www.nber.org/papers/w36076#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "探讨中间商与质量激励对供应链升级的作用。",
+     "t": "[NBER] 中间商、质量激励与供应链升级（Intermediaries, Quality Incentives, and Upgrading along Supply Chains -- by Jie Bai, Lauren F. Bergquist, Ameet Morjaria, Russell Morton, Yulu Tang）",
+     "url": "https://www.nber.org/papers/w36077#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "研究预测分析算法中的沟通、隐私与权重问题。",
+     "t": "[NBER] 预测分析算法：沟通、隐私与权重（Algorithms for Predictive Analytics: Communication, Privacy and Weights -- by Weili Ding, Steven F. Lehrer, Tian Xie）",
+     "url": "https://www.nber.org/papers/w36078#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "基于加纳短期证据考察孵化器与培训对创业的影响。",
+     "t": "[NBER] 商业孵化器、培训与创业：加纳短期证据（Business Incubators, Training and Entrepreneurship: Short-Term Evidence from Ghana -- by Ama B. Abeberese, Patrick O. Asuming, Ritam Chaurey）",
+     "url": "https://www.nber.org/papers/w36080#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "研究外部利益相关者对创业实验严谨性的影响。",
+     "t": "[NBER] 外部利益相关者与创业实验的严谨性（External Stakeholders and the Rigor of Entrepreneurial Experimentation -- by Jennifer L. Kao, Abhishek Nagaraj）",
+     "url": "https://www.nber.org/papers/w36081#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "提出状态空间带隶属度的决策理论框架。",
+     "t": "[NBER] 状态空间含隶属度的决策理论（Decision Theory with Degree of Membership in the State Space -- by Jeff Dominitz, Charles F. Manski）",
+     "url": "https://www.nber.org/papers/w36082#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "论述从人力依赖转向自主AI驱动创新的转型。",
+     "t": "[NBER] 第三次大转型：从依赖人力到自主AI驱动创新（The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation -- by Oded Galor）",
+     "url": "https://www.nber.org/papers/w36083#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "研究通胀预期、AI建议与家庭支出之间的关系。",
+     "t": "[NBER] 吉夫斯会怎么做？通胀预期、AI建议与家庭支出（What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending -- by Yuriy Gorodnichenko, Philipp Heil）",
+     "url": "https://www.nber.org/papers/w36084#fromrss"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "考察企业研发效率与外部技术需求的关系。",
+     "t": "[Research Policy] 领先者与落后者：研发效率与外部技术需求考察（Leaders and laggards: Examining R&amp;D efficiency and the demand for external technology）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105670"
+    },
+    {
+     "k": "item",
+     "sub": "研究采购安全评估对竞争创新等多方面的影响。",
+     "t": "[Research Policy] 公共采购中国家安全评估对竞争、可持续性、创新与关键技术采购的影响（The effects of national security assessments in public procurement on competition, sustainability, innovation, and critical technology procurement）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105657"
+    },
+    {
+     "k": "item",
+     "sub": "分析韩国效仿DARPA模式所面临的局限。",
+     "t": "[The Journal of Technology Transfer] 防务创新改革与官僚在位者：韩国效仿DARPA的局限（Defense innovation reform and bureaucratic incumbency: limits of DARPA emulation in South Korea）",
+     "url": "https://doi.org/10.1007/s10961-026-10420-0"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "研究假阳性结果如何影响新型筛查技术的采用。",
+     "t": "[Management Science] 好产品为何失败：假阳性如何影响新型筛查技术的使用（When Good Products Fail: How False Positives Affect Usage of Novel Screening Technologies）",
+     "url": "https://doi.org/10.1287/mnsc.2025.02654"
+    },
+    {
+     "k": "item",
+     "sub": "探讨数据与创新的互补关系对企业成长的影响。",
+     "t": "[Management Science] 数据与创新的互补性与企业成长（Data-Innovation Complementarity and Firm Growth）",
+     "url": "https://doi.org/10.1287/mnsc.2025.05255"
+    },
+    {
+     "k": "item",
+     "sub": "基于零工平台证据考察客户评分是否放大歧视。",
+     "t": "[Management Science] 客户评分会成为歧视放大器吗？来自零工经济平台的证据（Can Customer Ratings Be Discrimination Amplifiers? Evidence from a Gig Economy Platform）",
+     "url": "https://doi.org/10.1287/mnsc.2024.04384"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (7)"
+    },
+    {
+     "k": "item",
+     "sub": "利用大语言模型进行主题表示与趋势预测。",
+     "t": "[Scientometrics] 基于大语言模型的分类对齐主题表示与趋势预测（Taxonomy-aligned topic representation and trend forecasting with large language models）",
+     "url": "https://doi.org/10.1007/s11192-026-05901-w"
+    },
+    {
+     "k": "item",
+     "sub": "提出可解释机器学习框架识别高临床影响文献。",
+     "t": "[Scientometrics] 识别具有高临床影响力的医学文献：可解释机器学习框架（Identifying medical literature with high clinical impact: an interpretable machine learning framework）",
+     "url": "https://doi.org/10.1007/s11192-026-05906-5"
+    },
+    {
+     "k": "item",
+     "sub": "研究团队互补性在影响溢价与颠覆性间的权衡。",
+     "t": "[Journal of Informetrics] 团队互补性的影响溢价与颠覆性权衡（The impact premium and disruption trade-off of team complementarity）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101905"
+    },
+    {
+     "k": "item",
+     "sub": "对Formiga等关于PCNA与COVID-19研究的更正。",
+     "t": "[Proceedings of the National Academy of Sciences] 更正：Formiga等关于胞质PCNA驱动COVID-19中性粒细胞过度活化的研究（Correction for Formiga et al., Cytosolic proliferating cell nuclear antigen (PCNA) orchestrates neutrophil hyperactivation in COVID-19）",
+     "url": "https://doi.org/10.1073/pnas.2640025123"
+    },
+    {
+     "k": "item",
+     "sub": "结合卫星观测与因果推断揭示石油土地污染健康代价。",
+     "t": "[Proceedings of the National Academy of Sciences] 卫星观测与因果推断揭示石油致土地污染的重大健康代价（Satellite observations and causal inference reveal substantial health toll of oil-induced land contamination）",
+     "url": "https://doi.org/10.1073/pnas.2627574123"
+    },
+    {
+     "k": "item",
+     "sub": "研究发现核内IGF1R经EZH2通路促进肝癌发生。",
+     "t": "[Proceedings of the National Academy of Sciences] 核内IGF1R通过阻止Smurf2依赖的EZH2降解促进肝细胞癌肿瘤发生（Nuclear IGF1R promotes tumorigenesis via preventing Smurf2-dependent degradation of EZH2 in hepatocellular carcinoma）",
+     "url": "https://doi.org/10.1073/pnas.2611194123"
+    },
+    {
+     "k": "item",
+     "sub": "探讨数据市场在弥合生物多样性信息缺口中的作用。",
+     "t": "[Proceedings of the National Academy of Sciences] 模型与指标还不够：数据市场如何助力弥合生物多样性信息缺口（Models and metrics are not enough: How data marketplaces can help close the biodiversity information gap）",
+     "url": "https://doi.org/10.1073/pnas.2611401123"
+    }
+   ],
+   "date": "2026-12-01",
+   "id": "产业动态/2026-12-01",
+   "title": "📰 每日简报 2026-12-01",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "RAND研判中国内保体系智能化：AI赋能警务转移而非消除风险"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年11月30日，兰德公司（RAND Corporation，美国非营利综合性战略研究机构）发布由政治学家Jake Rinaldi与Shanshan Mei主笔的《中国内部安全体系的未来：智能化与AI赋能警务的兴起》（The Future of China's Internal Security Apparatus: Intelligentization and the Rise of AI-Enabled Policing，编号RR-A4633-1）。报告认为，智能化——把人工智能融入内部安全工作——是中方在不重组分散的公安、情报、武警与纪检机构的前提下提升中央可见性、实现更早干预的变通手段；它在缩小旧漏洞的同时制造了集中平台单点故障、误报扩大、基层数据博弈等新风险，属于风险转移而非风险消除。为此，报告提示美方在评估中国共产党政权韧性时，应关注失败形态从频繁小故障向罕见大事故的转变，而非仅盯监控能力的扩张。本文梳理报告核心观点，并从智慧治理平台建设、管制清单覆盖企业、美方涉华科技叙事几个方面提供观察与思考。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）智能化是变通而非重构，意在用技术缝合集权与分散的二元结构。报告将中国内部安全体系概括为政治上高度集权、组织上高度分散：权威向党中央与国家安全委员会、中央政法委员会等协调机构上收，执行仍散布于公安、国安、司法、武警等机构。报告认为，智能化平台的设计目标是提高中央可见性、实现更早干预，而不是重组这些分散的组织；其逻辑是先把各部门数据汇聚、集中比对，再在问题经传统渠道显现之前采取行动。"
+    },
+    {
+     "k": "p",
+     "t": "（二）具体能力驱动推进，机构间采用进度不均。据报告梳理，公安部体系最为广泛，已建成情指行一体化、一人一档与一案一档的人口级画像，13个省份、11个城市试点数据标准化，天津一个市整合83类、超10亿条数据；纪检监察系统建基层公权力大数据监督平台；应急管理部部署基于国产算力的久安大模型；中央网信办对生成式人工智能服务实行备案登记。报告判断，智能化不会造就均匀的智慧安全国家，而是分化体系中的若干孤岛，各机构按自身授权与数据禀赋推进。"
+    },
+    {
+     "k": "p",
+     "t": "（三）报告识别四类新风险，称其为风险的转移而非消除。一是集中化把故障集中到新的关键节点，地方局部失灵可能升级为多域同时失灵；二是先发制人逻辑扩大误报孔径，维稳与反腐系统的监测范围从既成事实扩展到背景条件与关系网络；三是技术依赖抬高系统中断的代价，报告援引正常事故理论说明紧耦合系统的失效在结构上不可避免；四是基层存在操纵数据动机，报告以中央网信办整治指尖上的形式主义为据，并引述习近平曾指出上面搞形式主义、下面就会造假数据，推断安全指标同样会被博弈。"
+    },
+    {
+     "k": "p",
+     "t": "（四）失败形态正从频繁而小转向稀少而大，中方官方话语尚未充分正视。报告认为，智能化之前的失败是有界的——某地报告迟报、报表被悄悄篡改；智能化之后，一个模型对整类人群的误判、一次平台中断可能同时致盲多个辖区，且高度关注内部安全的领导层在可见性受损时可能反应更强烈。报告提醒美方，评估政权韧性时应盯住这类大而集中的失败信号，包括安全机构对系统依赖过深所显露的紧张迹象。"
+    },
+    {
+     "k": "p",
+     "t": "（五）报告附中国内部安全体系五层架构盘点与科技企业管制状态表。附录按党的指挥中枢、核心国安机构、强制与支援力量、人才与技术赋能者、对外投射五层梳理体系，估计武警约50万至60万人、公安民警约200万人；并列出海康威视、大华、商汤、旷视、依图、科大讯飞、云从、美亚柏科、大疆、华为、中兴、天地伟业、宇视、中控智慧等约20家安防科技企业，逐一标注美方商务部实体清单、财政部军事企业清单、联邦通信委员会覆盖清单、国防部1260H清单四项限制状态，并提示中控智慧尚无联邦层面限制、系政策框架潜在缺口。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）报告对智能平台失灵模式的分析，对我国智慧治理与智慧警务平台建设具有直接的方法论借鉴。集中平台单点故障、误报放大、基层数据博弈三点风险清单，提示在推进人工智能+政务服务与基层智治平台时应同步设计容错降级、人工复核与数据质量审计机制；报告引用的正常事故理论提示，把安全指标纳入考核时尤其要防止指尖上的形式主义式博弈，考核设计宜以数据质量而非上报数量为锚。"
+    },
+    {
+     "k": "p",
+     "t": "（二）美方已系统化建立对中国内部安全智能化的中文一手资料监测能力，颗粒度达到机构与平台层级。报告大量引述公安、武警院校学报与政法机关文件，并附企业管制状态对照表；提示我方智库对美方同类议题的英文一手资料监测应达到对等颗粒度，同时关注报告附录企业清单可能成为美方后续扩展管制或制裁的候选池，涉安防业务企业宜提前开展合规与舆情预案。"
+    },
+    {
+     "k": "p",
+     "t": "（三）涉华科技叙事的内部安全化绑定值得警惕，科技议题政治化风险上升。报告把反腐败、维稳、统战、监狱管理等治理议题统一纳入内部安全体系叙事，与美中经济与安全审查委员会（USCC）年度报告第7章数据即资产与弹药的论断相互呼应，可能推动美方将更多中国科技企业卷入实体清单与金融制裁。宜在对外科技交流与人工智能治理对话中预先划清技术合作与内政议题的边界，避免技术合作项目被关联叙事牵累。"
+    },
+    {
+     "k": "p",
+     "t": "（四）该报告以我国为直接研究对象，关联度高；其风险清单可转作我国智慧治理平台建设标准的对照项，而其体系化盘点与管制状态表则为研判美方下一轮对华科技限制提供了企业层级的观察底稿，宜跟踪报告发布后美方议员与行政部门对附录清单的后续动作。"
+    },
+    {
+     "k": "p",
+     "t": "来源：RAND报告页（2026年11月30日发布）：https://www.rand.org/pubs/research_reports/RRA4633-1.html；报告PDF：https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4633-1/RAND_RRA4633-1.pdf。"
+    }
+   ],
+   "date": "2026-12-01",
+   "id": "观察与思考/2026-12-01_Hermes_deepseek-v4-pro_RAND研判中国内保体系智能化AI警务转移而非消除风险",
+   "title": "RAND研判中国内保体系智能化：AI赋能警务转移而非消除风险",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "中国对部分腿式机器人实施出口管制"
+    },
+    {
+     "k": "p",
+     "t": "摘要：2026年11月30日，商务部、海关总署联合发布2026年第63号公告，决定对部分腿式机器人相关物项实施出口管制，自12月29日起施行。这是中国首次将腿式机器人纳入两用物项出口管制清单，管制范围涵盖足式、轮足整机及一体化关节、软件、技术四类物项；官方称相关物项可用于侦察、排爆等军事领域，军民两用属性明显。本文梳理事件要点，并从参数划线逻辑、对具身智能产业出海的影响、中美管制工具对等化几个方面对我国科技产业研判提供借鉴。"
+    },
+    {
+     "k": "p",
+     "t": "一、事件要点"
+    },
+    {
+     "k": "p",
+     "t": "（一）整机以七项性能参数划线，足式、轮足机器人满足其一即受管制。公告按海关商品编号8479897010设定两类整机：足式机器人七项指标为额定负载下设备总重含电池不低于80公斤或不含电池不低于65公斤、能在不低于55摄氏度或不高于零下30摄氏度条件下稳定工作、具备电台或卫星通讯能力、最大运动速度不低于20公里每小时、最大续航距离不低于15公里、最大跳跃长度不低于60厘米、最大攀越高度不低于30厘米；轮足机器人的速度、续航、跳跃、攀越门槛分别提高至25公里每小时、25公里、100厘米、80厘米。能够拼接或分离成管制物项的腿式机器人同样受控，不能拼接成管制物项的单足、双足机器人不在整机管制范围内。"
+    },
+    {
+     "k": "p",
+     "t": "（二）管制向下延伸至核心零部件与软件技术，实质覆盖腿式机器人技术全栈。专门用于受控整机、关节最大扭矩大于200牛米且扭矩密度大于100牛米每公斤的一体化关节纳入管制；专门设计用于所有类型腿式机器人的机器人操作系统、虚拟仿真系统、云边端协同平台、数据采集与模型训练系统四类软件，以及机械臂设计、灵巧手、智能柔性关节、多模态传感器、多模态感知融合、运动与作业控制、任务决策、人机交互、定位导航、多机协同集群作业十类技术一并纳管，仅用于基础研究的运动与作业控制技术豁免。出口上述物项须向国务院商务主管部门申请许可。"
+    },
+    {
+     "k": "p",
+     "t": "（三）海关环节同步设防，预防性申报义务覆盖管制边界附近物项。属于管制物项的，须在报关单备注栏注明属于两用物项并列明出口管制编码；不属于管制物项但参数、指标、性能接近的，须注明不属于管制物项并填写具体参数指标。海关对填报信息存疑的将依法质疑，质疑期间出口货物不予放行。"
+    },
+    {
+     "k": "p",
+     "t": "（四）官方定性为防扩散与国家安全，强调许可管理而非禁绝。商务部新闻发言人表示，相关物项可用于侦察、排爆等军事领域，军民两用属性明显，管制符合国际通行做法，目的是维护国家安全和利益、履行防扩散等国际义务；对符合规定的许可申请将予以批准。发言人并称，此前已向与中方建立出口管制对话机制的国家和地区作了通报，愿通过双边机制就出口管制政策和实践开展沟通。据行业媒体对照宇树科技官网与招股说明书披露的B2四足机器人公开参数，其速度、续航、跳跃、攀越四项均已触及或超过门槛，出口或转入许可管理。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）具身智能首次进入两用物项管制视野，机器人出海正从贸易问题转为战略物项问题。我国四足、轮足机器人头部企业的海外订单、售后支持与零部件供应需重新评估许可流程；公告明确对符合规定的申请予以批准，显示管制目标是管理与威慑而非禁绝，企业宜在12月29日施行前梳理存量订单与在途货物，通过合规申报维持正常贸易。"
+    },
+    {
+     "k": "p",
+     "t": "（二）软件与技术条目覆盖所有类型腿式机器人，管制的实质是技术能力而非单一产品。数据采集与模型训练系统、任务决策、多模态感知融合等条目几乎涵盖具身智能核心技术环节，出口经营者自身难以判断边界，需关注主管部门后续指引；高校与科研机构在国际合作中涉及腿式机器人软件技术输出的情形，宜对照豁免条款（仅基础研究的运动与作业控制技术）提前评估。"
+    },
+    {
+     "k": "p",
+     "t": "（三）参数划线加许可管理的模式与国际通行安排逻辑相近，中方出口管制工具箱制度化提速。从镓、锗、锑到无人机，再到此次腿式机器人，中方自主管制与反制清单持续扩容，编号体系（2B905、2D905、2E905）与瓦森纳安排及美国出口管制分类编码架构同构；宜将两用物项清单向新兴领域延伸作为长期趋势，纳入科技合作与对外投资研判框架。"
+    },
+    {
+     "k": "p",
+     "t": "（四）施行时点与中美管制博弈窗口相互咬合，腿式机器人管制或成谈判筹码组合一部分。12月29日施行日置于美方关联企业规则明年1月10日恢复生效节点之前，且中方先于施行前向建立出口管制对话机制的国家通报，保留双边协调空间；宜关注美方及盟友对此次管制的产业界与智库反应，以及腿式机器人管制是否像稀土、无人机管制一样进入动态调整节奏。"
+    },
+    {
+     "k": "p",
+     "t": "来源：商务部、海关总署公告2026年第63号《公布对部分腿式机器人相关物项实施出口管制的决定》（2026年11月30日）：https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html；新华社报道（2026年11月30日）：http://finance.people.com.cn/n1/2026/1130/c1004-40843226.html；商务部新闻发言人就相关管制答记者问（2026年11月30日）：https://finance.ifeng.com/c/8yTrv1qEgAe；行业媒体对照宇树科技公开参数的分析（2026年12月1日）：https://mekawire.com/zh/news/china-export-controls-legged-robots-wheel-legged-integrated-joints-software-mofcom-announcement-63-dec-29-20261201。"
+    }
+   ],
+   "date": "2026-12-01",
+   "id": "观察与思考/2026-12-01_Hermes_deepseek-v4-pro_中国对部分腿式机器人实施出口管制",
+   "title": "中国对部分腿式机器人实施出口管制",
+   "type": "观察与思考"
+  }
+ ]
+}

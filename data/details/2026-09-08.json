@@ -1,0 +1,472 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "重磅报告 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Anthropic研究] Formalizing Fermat's Last Theorem",
+     "url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (15)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Unfold The World: Factorize 4D Properties in Reinforcing Spatial Reasoning",
+     "url": "https://arxiv.org/abs/2609.03729"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] HarvestBench: Measuring Whether LLM Agents Will Pay to Avoid Killing Animals",
+     "url": "https://arxiv.org/abs/2609.04444"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Dr. Claw: An AI Scientist Workspace for Vibe Research",
+     "url": "https://arxiv.org/abs/2609.00365"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Knowing What Not to Answer: Selective Non-Compliance in Vision-Language Models",
+     "url": "https://arxiv.org/abs/2609.04720"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Refuse without Refusal: A Structural Analysis of Safety-Tuning Responses for Reducing False Refusals in Language Models",
+     "url": "https://arxiv.org/abs/2609.04714"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] The 2026 PNPL Competition: Word Classification and Efficient Cross-Subject Generalisation in LibriBrain100",
+     "url": "https://arxiv.org/abs/2609.03231"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] UniMate: One Unified Model to Animate Diverse Skeletons",
+     "url": "https://arxiv.org/abs/2609.05415"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] One Editor, Many Edits: A Unified Training-Free Framework for Diverse Video Editing",
+     "url": "https://arxiv.org/abs/2609.04190"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Beneath the Surface of Chains-of-Thought: A Mechanistic Interpretation of Reasoning Operations in LLMs",
+     "url": "https://arxiv.org/abs/2609.04753"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Training-Free Speech-Centric Omni Understanding with Frozen VLMs",
+     "url": "https://arxiv.org/abs/2609.04242"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Bilevel Coordinated Reflection: A Game-Theoretic Approach to Multi-Agent LLM Systems",
+     "url": "https://arxiv.org/abs/2609.02750"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] The Attention Triangle in Audio-Video Models",
+     "url": "https://arxiv.org/abs/2609.03586"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] To See a World in a Living Context: Unified Indoor-Outdoor Urban World Generation",
+     "url": "https://arxiv.org/abs/2608.05879"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] τ^τ-Bench: An Environment for End-To-End, Realistic Agent Construction",
+     "url": "https://arxiv.org/abs/2609.04611"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[HF精选] Enoki: Efficient Multi-Level Hallucination Detection",
+     "url": "https://arxiv.org/abs/2609.00581"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[OpenAI] Supporting independent journalism in Ukraine",
+     "url": "https://openai.com/index/supporting-independent-journalism-in-ukraine"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[英国DSIT] A study of cybersecurity literature on open-source software and AI",
+     "url": "https://www.gov.uk/government/publications/a-study-of-cybersecurity-literature-on-open-source-software-and-ai"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Zvi] An Alien Mind: Jakub Pachocki Warns Us",
+     "url": "https://thezvi.wordpress.com/2026/09/07/an-alien-mind-jakub-pachocki-warns-us/"
+    },
+    {
+     "k": "h",
+     "t": "工作论文 (8)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Air Pollution and Learning -- by A. Patrick Behrer, Joshua Goodman, J. Parker Goyer, R. Jisung Park",
+     "url": "https://www.nber.org/papers/w35670#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] PLRD: Partially Linear Regression Discontinuity Inference -- by Aditya Ghosh, Guido Imbens, Stefan Wager",
+     "url": "https://www.nber.org/papers/w35699#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Cross-Section Estimation of Long-Run Relations Using Time-Compressed Data -- by Serena Ng, Nikolay Gospodinov",
+     "url": "https://www.nber.org/papers/w35700#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] The Allocative Cost of War: A View to a Kill...ing of Productivity -- by Marvin Amann, Yuriy Gorodnichenko, Oleksandr Talavera",
+     "url": "https://www.nber.org/papers/w35704#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Female Micro-Entrepreneurship and Child Development -- by Andrew Foster, Moritz Poll, Hyun Soo Suh",
+     "url": "https://www.nber.org/papers/w35710#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Will New Transportation Technologies Increase Urban Density -- by Edward L. Glaeser",
+     "url": "https://www.nber.org/papers/w35718#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] The Utility of AI Tools in Auditing Adherence to Pre-Analysis Plans -- by Jeffrey Clemens, Anwita Mahajan",
+     "url": "https://www.nber.org/papers/w35719#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[NBER] Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting -- by David Autor, Tanya Rodchenko, Josh Martin, Zanna Iscenko, Scott Strand, David Pearl, Melissa Ferere",
+     "url": "https://www.nber.org/papers/w35720#fromrss"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Research Policy] A note on the changing appropriability conditions and technological opportunities for innovation in Japan; 1994–2020",
+     "url": "https://doi.org/10.1016/j.respol.2026.105608"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Interoperability between local and global databases in scientometrics: lattes, CAPES, and OpenAlex",
+     "url": "https://doi.org/10.1007/s11192-026-05765-0"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Predicting promising young tech-talents by inventor profile learning",
+     "url": "https://doi.org/10.1007/s11192-026-05790-z"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Reply to Professor Goel’s comment entitled “extending pivotal self-citation plots: four evidence-based directions for a more rigorous and equitable bibliometric framework”",
+     "url": "https://doi.org/10.1007/s11192-026-05801-z"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Temporal regularities in scientific authorship: the distribution of time to previous publication",
+     "url": "https://doi.org/10.1007/s11192-026-05800-0"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Stated preferences for LLM involvement in peer review among Chinese researchers: evidence from a discrete choice experiment",
+     "url": "https://doi.org/10.1007/s11192-026-05806-8"
+    },
+    {
+     "k": "item",
+     "sub": "",
+     "t": "[Scientometrics] Extending pivotal self-citation plots: four evidence-based directions for a more rigorous and equitable bibliometric framework",
+     "url": "https://doi.org/10.1007/s11192-026-05795-8"
+    }
+   ],
+   "date": "2026-09-08",
+   "id": "产业动态/2026-09-08",
+   "title": "📰 每日简报 2026-09-08",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-09-08（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "「教育经济学与人力资本」"
+    },
+    {
+     "k": "p",
+     "t": "1. NBER 工作论文 w35670 | Air Pollution and Learning\n作者：A. Patrick Behrer, Joshua Goodman, J. Parker Goyer, R. Jisung Park\n点评：近千万学生 PSAT 纵向数据配野火烟 IV：一年污染暴露损学习 0.04-0.06SD，损害几乎全来自 EPA 旧标准以下的中度污染日且指向教学中断机制，对空气阈值设定有直接含义。\n链接：https://www.nber.org/papers/w35670"
+    },
+    {
+     "k": "p",
+     "t": "2. NBER 工作论文 w35701 | Tracking Inequality: Teachers and the Allocation of Educational Opportunities\n作者：Michela Carlana, Francesca Miserocchi, Eleonora Patacchini\n点评：行政数据+情境实验+信念引出+田野实验：教师系统高估高成就弱势学生的失败率、少荐学术轨；反馈真实升学表现后推荐差距缩小、短期成绩无损——教育机会分配可被低成本信息干预纠正。\n链接：https://www.nber.org/papers/w35701"
+    },
+    {
+     "k": "p",
+     "t": "「公共经济学与转移支付设计」"
+    },
+    {
+     "k": "p",
+     "t": "3. NBER 工作论文 w35698 | Is a Dollar a Dollar? How Transfer Design Shapes Household Spending\n作者：Therese Bonomo, Krista J. Ruffini, Diane Whitmore Schanzenbach\n点评：四类疫情期儿童家庭转移配高频扫码数据，首次给出内部可比的食品店 MPC：实物券 0.18-0.38 约为现金 0.06-0.20 两倍、按月优于一次性——转移设计本身即是政策杠杆，与你的专项转移支付研究线同源。\n链接：https://www.nber.org/papers/w35698"
+    },
+    {
+     "k": "p",
+     "t": "「AI 经济学与 AI for Science」"
+    },
+    {
+     "k": "p",
+     "t": "4. NBER 工作论文 w35720 | Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting\n作者：David Autor, Tanya Rodchenko, Josh Martin, Zanna Iscenko 等\n点评：预注册 RCT 覆盖 133 名专利律师：AI 使交付质量升 0.34-0.38SD 且初级律师获益最大，但撤掉 AI 后增益只留在资深律师、初级两极分化——基础专长是吸收 AI 红利的前提。\n链接：https://www.nber.org/papers/w35720"
+    },
+    {
+     "k": "p",
+     "t": "5. NBER 工作论文 w35719 | The Utility of AI Tools in Auditing Adherence to Pre-Analysis Plans\n作者：Jeffrey Clemens, Anwita Mahajan\n点评：LLM 对自家研究做预分析计划依从审计：能系统识别预承诺设计、评估偏离并大幅省人工，但跨模型输出差异大、人类判断仍不可替代，AI 辅助研究诚信审计的新范式。\n链接：https://www.nber.org/papers/w35719"
+    },
+    {
+     "k": "p",
+     "t": "「科学学与科技统计」"
+    },
+    {
+     "k": "p",
+     "t": "6. Scientometrics（期刊·科学学/科技统计）| Assessing and comparing the coverage of publications of six Italian universities in OpenCitations\n作者：Erica Andreose, Ivan Heibi, Silvio Peroni, Leonardo Zilli\n点评：开放引文库 OpenCitations 对六所意大利高校成果覆盖超 40%、与 Scopus/WoS 报告水平相当，但人文社科专著等类型仍有缺口——开放科研信息渐成商业数据库的可替代数据源。\n链接：https://doi.org/10.1007/s11192-026-05788-7"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-09-08",
+   "id": "文献概览/2026-09-08_Hermes_deepseek-v4-flash_文献概览",
+   "title": "今日文献概览 · 2026-09-08（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "Anthropic发布费马大定理首个端到端机器验证证明：多智能体11天完成预计数年的形式化工程"
+    },
+    {
+     "k": "p",
+     "t": "摘要：美国人工智能企业Anthropic于2026年9月4日发布研究公告，其模型Claude以多智能体近乎自主方式用时11天完成费马大定理的首个端到端计算机可验证证明。项目沿达蒙、戴蒙德与泰勒对怀尔斯1995年证明的简化阐述推进，产出约1300万行Lean代码、证明3.03万个中间定理，规模超过主流数学库Mathlib五倍，仅依赖Lean三条标准公理，定理陈述经比对与Mathlib一致，并获巴扎德等复核。数学界视其为自动形式化领域历史性节点，人类数学的大规模机器验证已变得可行。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）验证速度实现数量级跨越，核验负担由人类转向算法。费马大定理人类证明达129页，社区2024年启动的Lean形式化预计耗时数年，仅初步蓝图即86页；本次以约60亿输出token在11天内完成，输出物稳健到可供后续研究直接构建。"
+    },
+    {
+     "k": "p",
+     "t": "（二）任务编排平台决定自动形式化能否规模化。早期尝试因智能体丢失项目状态、协作失效而失败，其产物仍占最终证明非模板代码约7%；改用哥伦比亚大学团队的开源平台Prove2Me后，以定理陈述的有向无环图指导分工、分离定理与证明文件降低编译开销、以自然语言描述支撑检索复用，并行协作才成为可能，人类仅提供少量高层指令。"
+    },
+    {
+     "k": "p",
+     "t": "（三）创新点在验证而非发现。与产出新数学的黎曼猜想相关工作不同，本成果把核验长篇证明变成类似计算器验算的常规操作，可排查既有数学语料错误、减轻同行评审负担，并为激增的AI生成结论提供可信任的验证通道；机器验证与面向人类的论文并行发布将成常态。"
+    },
+    {
+     "k": "p",
+     "t": "（四）协作门槛正下探至消费级产品。同一架构下仅凭三份个人版Claude Max订阅，智能体三天即完成维诺格拉多夫三素数定理的形式化，重大定理的机器验证不再专属大型实验室。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）机器可验证的数学产出正成为AI科研实力的新标尺。其底层Lean生态与形式化工具链积累目前集中于欧美社区，中国大模型在数学推理评测上进步迅速，但证明助手人才与基础设施储备薄弱，宜将形式化工具链纳入AI科研基础设施规划，避免验证通道受制于人。"
+    },
+    {
+     "k": "p",
+     "t": "（二）形式化可充当AI for Science成果的审计底稿。AI深度介入证明与实验后，人类难以逐行复核其推理，机器可验证记录提供了独立于论文与同行评审的确证通道；国内宜把机器可验证性作为重大AI科研成果发布与评价的前置要求。"
+    },
+    {
+     "k": "p",
+     "t": "（三）科研评价与人才结构将随之调整。数天即可完成过去耗时数年的证明核验，使论文发表加多年审稿的知识确证链条面临重构；同时掌握领域知识与证明助手的复合型人才价值上升，高校培养方案宜提前布局。"
+    },
+    {
+     "k": "p",
+     "t": "（四）开放成果与封闭算力并存的格局值得跟踪。证明代码与协作平台均开源，驱动其完成的模型与算力却集中于少数企业，这一结构对国际科学合作秩序与竞争公平性的长期影响需要持续观察。"
+    }
+   ],
+   "date": "2026-09-08",
+   "id": "观察与思考/2026-09-08_Hermes_deepseek-v4-flash_Anthropic11天形式化费马大定理",
+   "title": "Anthropic发布费马大定理首个端到端机器验证证明：多智能体11天完成预计数年的形式化工程",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "NBER发布AI辅助专利撰写三个月实地实验：资深律师技能留存显著、初级律师两极分化"
+    },
+    {
+     "k": "p",
+     "t": "摘要：美国全国经济研究局（NBER）2026年9月发布工作论文第35720号《AI辅助是增强还是侵蚀专长？专利撰写领域三个月实地实验的证据》，作者为麻省理工学者奥特尔（David Autor）及谷歌研究团队。研究为预先注册的随机对照实验：美国11家知识产权律所133名执业专利律师使用定制AI撰写助手，全部工作由不知情专家盲评。结果显示，使用AI期间基准撰写任务质量第10天提高0.34个标准差、第90天提高0.38个标准差（p=0.03、0.01），初级律师即时获益最大；三个月后脱离AI完成审查现有专利申请的核心任务时，实验组仍领先对照组0.32个标准差（p=0.04），但优势完全集中于资深律师（0.45个标准差，p=0.02），初级律师无平均增益且成绩两极分化。作者判断，基础专长可能是从AI辅助实践中获得持久技能的先前条件。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）使用AI期间交付质量显著提升且随使用时间扩大：第10天与第90天分别提高0.34与0.38个标准差，与其它白领岗位证据一致。"
+    },
+    {
+     "k": "p",
+     "t": "（二）即时增益集中于初级律师。AI起到经验补偿器作用，帮助新人缩小与资深者的产出差距，印证AI入门加速器预期。"
+    },
+    {
+     "k": "p",
+     "t": "（三）脱离AI后的技能留存出现关键分化。资深律师获0.45个标准差的持久增益；初级律师平均增益为零且两极分化，中等水平明显减少、优秀与较差同时增多，提示部分人以AI替代判断、另一部分将其用作训练素材。"
+    },
+    {
+     "k": "p",
+     "t": "（四）结论指向专长吸收假说。AI并未整体侵蚀专业技能，但把成长与否的主动权交给使用者的既有功底与学习方式：最大持久收益归于留存能力最强的人，基础专长是从AI辅助经验中获益的先决条件。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）对AI是否造就技能空心化一代给出审慎回答。AI不会自动把经验传授给新手，若初级从业者长期以AI产出替代自身思考，可能出现即时绩效上升与长期能力停滞并存。中国办公场景AI渗透快速提升，职前与在职培训应把脱离AI的独立作业能力纳入训练与考核。"
+    },
+    {
+     "k": "p",
+     "t": "（二）绩效考核需区分用AI的产出与不用AI的能力。实验显示二者可以背离：初级律师用AI时增益最大、脱离后留存为零，按AI辅助产出考核会系统性高估初级人力资本积累。专利代理、审计、法律与金融分析等专业服务行业的晋升与培训宜引入脱离AI的能力抽检。"
+    },
+    {
+     "k": "p",
+     "t": "（三）对专利质量治理具有警示意义。AI将大幅提高专利申请文本生产效率，但质量取决于使用者的专长底线；若低专长从业者借AI放量，低质量权利要求与问题专利可能加速累积，与我国推动专利高质量发展的方向相悖，代理行业能力门槛与审查把关需同步加强。"
+    },
+    {
+     "k": "p",
+     "t": "（四）实验提供了可复制的评估范式。预注册、随机分组、盲评加短长期双期测量可推广至审计、临床诊断、科研写作等任务域，此类实地证据是判断AI技能效应与设计再培训政策的稀缺依据。"
+    }
+   ],
+   "date": "2026-09-08",
+   "id": "观察与思考/2026-09-08_Hermes_deepseek-v4-flash_专利律师AI辅助实验技能留存分化",
+   "title": "NBER发布AI辅助专利撰写三个月实地实验：资深律师技能留存显著、初级律师两极分化",
+   "type": "观察与思考"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "英国发布开源软件与开源AI网络安全证据报告：定义混乱与上游治理空白构成主要风险"
+    },
+    {
+     "k": "p",
+     "t": "摘要：英国政府委托格林威治大学完成的《开源软件与开源AI网络安全文献研究》于2026年9月7日发布，为系统综述类正式报告。研究系统检索2020至2026年文献：14561条学术记录筛至43项，灰色文献纳入172条，及GitHub与Hugging Face平台分析。核心结论：开源AI定义与部署前治理证据不足，多数所谓开源模型不符合开源AI定义（OSAID），构成真实监管风险。"
+    },
+    {
+     "k": "p",
+     "t": "一、报告主要观点"
+    },
+    {
+     "k": "p",
+     "t": "（一）定义不一致本身即治理风险。开源软件以OSD为广泛采用基准，开源AI却无共识，存在代码访问、开放权重与供应链三种视角，定义止步之处安全责任随之消失。"
+    },
+    {
+     "k": "p",
+     "t": "（二）上游文献近乎空白，不足以支撑国家治理框架。学术证据集中于入侵检测等下游风险，对模型训练数据、权重分发与文档等上游问题近乎沉默。"
+    },
+    {
+     "k": "p",
+     "t": "（三）即便对照现有最全面的OSAID，多数主流模型仍不达标。Llama 2、Phi-2与Mixtral等均不合格，完全合规的仅Pythia、OLMo、T5等研究机构与非营利联盟的小规模模型，分界线在发布机构激励而非模型规模；不达标者却可能在欧盟AI法案下凭开源地位获豁免。"
+    },
+    {
+     "k": "p",
+     "t": "（四）开源AI特有风险应对远未成熟。开源软件以供应链攻击为主，已有SBOM与安全设计等成熟手段；开源AI的数据集投毒、权重篡改与溯源缺失难经常规审查发现，平台实测Hugging Face下载量前一万模型中仅15个（不足0.2%）附安全文档，约2000个AI相关GitHub仓库中仅131个（约6%）含实质性安全内容。报告建议：以OSD与OSAID为锚确立政策定义，牵头溯源与文档标准并发展AI物料清单，与GitHub、Hugging Face等平台商谈治理要求，经ISO/IEC与ETSI渠道塑造国际规范。"
+    },
+    {
+     "k": "p",
+     "t": "二、思考与启示"
+    },
+    {
+     "k": "p",
+     "t": "（一）真开源的判定权正成为国际AI规则竞争支点。开源与否直接决定欧盟AI法案等域外监管的豁免与合规成本。中国大模型生态普遍采用开放权重加闭源数据模式，在OSAID口径下同样处于灰色地带，须评估定义演进对开源出海的影响并参与修订博弈。"
+    },
+    {
+     "k": "p",
+     "t": "（二）上游治理空白是各国共同短板，也是规则增量空间。率先建立可操作的数据溯源与模型文档标准者，有望像SBOM那样把本国实践外推为国际规范；中国可在国际AI安全治理倡议中就数据溯源与模型文档提出方案。"
+    },
+    {
+     "k": "p",
+     "t": "（三）AI供应链安全应纳入关键基础设施防护。开源组件已占商业代码库约96%，开源权重模型构成底层依赖，Log4Shell与XZ后门显示上游单点风险可放大为系统性危机；国内关键行业引入开源模型应建立权重校验、微调溯源与漏洞披露机制。"
+    },
+    {
+     "k": "p",
+     "t": "（四）对国内选题亦有对照价值。报告绘出AI安全证据空白地图，下游证据充分、上游证据匮乏的结构性结论同样适用于中国：训练数据、权重分发与模型文档标准的实证研究在国内近乎空白，兼具政策与发表价值。"
+    }
+   ],
+   "date": "2026-09-08",
+   "id": "观察与思考/2026-09-08_Hermes_deepseek-v4-flash_英国开源软件与开源AI网络安全证据报告",
+   "title": "英国发布开源软件与开源AI网络安全证据报告：定义混乱与上游治理空白构成主要风险",
+   "type": "观察与思考"
+  }
+ ]
+}
