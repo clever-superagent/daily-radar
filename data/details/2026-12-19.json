@@ -3,6 +3,130 @@
   {
    "blocks": [
     {
+     "k": "h",
+     "t": "政府法规·美国 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "修订职业辐射防护要求，以支持核反应堆测试改革。",
+     "t": "[Energy Department] 修订职业辐射防护要求以支持核反应堆测试改革（Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing）",
+     "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor"
+    },
+    {
+     "k": "item",
+     "sub": "介绍出口管理条例下的综合太空改革（CSR）。",
+     "t": "[Commerce Department] 出口管理条例：综合太空改革（CSR）（Export Administration Regulations: Combined Space Reform (CSR)）",
+     "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "天文每日一图展示2026年12月19日的针孔全景太阳轨迹图。",
+     "t": "[NASA] APOD：2026年12月19日——针孔全景太阳轨迹图（APOD: 2026 December 19 – Pinhole Panorama Solargraph）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+    },
+    {
+     "k": "item",
+     "sub": "发布倾转机翼试验台首次测试（TWTR1）的性能数据。",
+     "t": "[NASA] 倾转机翼试验台测试1（TWTR1）性能数据（Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data）",
+     "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "介绍一家小型财富管理公司如何应用ChatGPT、Codex和dots。",
+     "t": "[OpenAI] 一家小型财富管理公司如何运用ChatGPT、Codex和dots（How a small wealth firm puts ChatGPT, Codex, and dots to work）",
+     "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "呼吁华盛顿特区在2027年前为自动驾驶出租车制定清晰的发展路径。",
+     "t": "[ITIF] 华盛顿特区需在2027年为自动驾驶出租车明确路径（D.C. Needs a Clear Path for Robotaxis in 2027）",
+     "url": "https://datainnovation.org/2026/12/d-c-needs-a-clear-path-for-robotaxis-in-2027/"
+    },
+    {
+     "k": "item",
+     "sub": "指出保障美国生物技术未来仍有未完成的工作。",
+     "t": "[ITIF] 保障美国生物技术未来的未竟工作（The Unfinished Work of Securing America’s Biotech Future）",
+     "url": "https://itif.org/publications/2026/12/18/the-unfinished-work-of-securing-americas-biotech-future/"
+    },
+    {
+     "k": "item",
+     "sub": "探讨美国对自由贸易的信仰与二战前和平主义的相似之处。",
+     "t": "[ITIF] 美国对自由贸易的信仰与二战前和平主义的共同点（What America’s Faith in Free Trade Has in Common With Pre-WWII Pacifism）",
+     "url": "https://www.policyarena.org/p/what-americas-faith-in-free-trade"
+    },
+    {
+     "k": "item",
+     "sub": "指出人工智能的未来仍取决于人们的选择。",
+     "t": "[斯坦福HAI] 人工智能的未来仍是一种选择（AI’s Future Is Still a Choice）",
+     "url": "https://hai.stanford.edu/news/ais-future-is-still-a-choice"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "讨论如何尝试避免RSI与失配问题。",
+     "t": "[Zvi] 试图避免RSI与失配（Trying to Avoid RSI and Misalignment）",
+     "url": "https://thezvi.wordpress.com/2026/12/19/trying-to-avoid-rsi-and-misalignment/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨癌症研究中计算研究的取向、创新特征与认可情况。",
+     "t": "[Journal of Informetrics] 癌症研究中的计算研究方向、创新特征与认可（Computational research orientations, innovation profiles, and recognition in cancer research） 📰 每日简报 2026-12-19（3 条新）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101911"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·能源 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "特朗普政府让印第安纳州燃煤发电机组继续运行，以支持电网可靠性。",
+     "t": "[美国能源部] 特朗普政府维持印第安纳州燃煤发电机组运行以保障电网可靠性（Trump Administration Keeps Indiana Coal Electric Generating Units Operating to Support Grid Reliability）",
+     "url": "https://www.energy.gov/articles/trump-administration-keeps-indiana-coal-electric-generating-units-operating-support-grid"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "提出以对抗性自我博弈应对多轮交互中的安全问题。",
+     "t": "[HF精选] 打持久战：面向多轮安全的对抗性自我博弈（Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety）",
+     "url": "https://arxiv.org/abs/2612.23707"
+    },
+    {
+     "k": "item",
+     "sub": "指出相关性不等于一致性，重新思考世界模型评估机器人策略的作用。",
+     "t": "[HF精选] 相关不等于一致：重新审视世界模型作为机器人策略评估器（Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators）",
+     "url": "https://arxiv.org/abs/2612.26425"
+    }
+   ],
+   "date": "2026-12-19",
+   "id": "产业动态/2026-12-19",
+   "title": "📰 每日简报 2026-12-19",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
      "k": "p",
      "t": "📅 报告日历 12月19日"
     },
