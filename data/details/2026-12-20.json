@@ -3,6 +3,132 @@
   {
    "blocks": [
     {
+     "k": "h",
+     "t": "美国政府·机构 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "天文每日一图以至日为主题，展示加州一年间的日落。",
+     "t": "[NASA] APOD：2026年12月20日——至日：加州日落的一年（APOD: 2026 December 20 – Solstice: A Year of California Sunsets）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (13)"
+    },
+    {
+     "k": "item",
+     "sub": "标题讨论如何从行动中断转向战略效果，以打击毒品和跨国有组织犯罪。",
+     "t": "[RAND专家视角] 从行动中断到战略效果：在打击毒品和跨国有组织犯罪中实现战略成功（From Operational Disruption to Strategic Effect: Achieving Strategic Success in Countering Narcotics and Transnational Organized Crime）",
+     "url": "https://www.rand.org/pubs/perspectives/PEA4648-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "这是一份向国会提交的年度报告。",
+     "t": "[USCC年度报告] 向国会提交的年度报告（Annual Report to Congress）",
+     "url": "https://www.uscc.gov/annual-report/2026-annual-report-congress"
+    },
+    {
+     "k": "item",
+     "sub": "这是一份向国会提交的年度报告。",
+     "t": "[USCC年度报告] 向国会提交的年度报告（Annual Report to Congress）",
+     "url": "https://www.uscc.gov/annual-report/2025-annual-report-congress"
+    },
+    {
+     "k": "item",
+     "sub": "这是一份向国会提交的年度报告。",
+     "t": "[USCC年度报告] 向国会提交的年度报告（Annual Report to Congress）",
+     "url": "https://www.uscc.gov/annual-report/2024-annual-report-congress"
+    },
+    {
+     "k": "item",
+     "sub": "重点研究在美国主要证券交易所上市的中国公司。",
+     "t": "[USCC研究报告] 在美国主要证券交易所上市的中国公司（重点研究）（Chinese Companies Listed on Major U.S. Stock Exchanges FEATURED RESEARCH）",
+     "url": "https://www.uscc.gov/research/chinese-companies-listed-major-us-stock-exchanges"
+    },
+    {
+     "k": "item",
+     "sub": "标题涉及中国在国际组织中的参与和角色。",
+     "t": "[USCC研究报告] 中国在国际组织中的角色（PRC in International Organizations）",
+     "url": "https://www.uscc.gov/research/prc-international-organizations"
+    },
+    {
+     "k": "item",
+     "sub": "以时间线形式梳理中国与乌克兰相关事件。",
+     "t": "[USCC研究报告] 中国—乌克兰时间线（China-Ukraine Timeline）",
+     "url": "https://www.uscc.gov/research/chinas-position-russias-invasion-ukraine"
+    },
+    {
+     "k": "item",
+     "sub": "以时间线形式梳理中国与伊朗相关事件。",
+     "t": "[USCC研究报告] 中国—伊朗时间线（China-Iran Timeline）",
+     "url": "https://www.uscc.gov/research/enabling-iran-timeline-chinas-role-during-and-after-operation-epic-fury"
+    },
+    {
+     "k": "item",
+     "sub": "一份解释人工智能技术栈相关术语的词汇表。",
+     "t": "[USCC研究报告] AI技术栈术语表（AI Technology Stack Glossary）",
+     "url": "https://www.uscc.gov/research/ai-technology-stack-glossary"
+    },
+    {
+     "k": "item",
+     "sub": "标题讨论中国对跨太平洋海底电缆构成的灰色地带威胁。",
+     "t": "[USCC研究报告] 中国对跨太平洋海底电缆的灰色地带威胁（China’s Gray Zone Threats to Trans-Pacific Undersea Cables）",
+     "url": "https://www.uscc.gov/research/chinas-gray-zone-threats-trans-pacific-undersea-cables"
+    },
+    {
+     "k": "item",
+     "sub": "分析达赖喇嘛继任的地缘政治影响，并向国会提出政策建议。",
+     "t": "[USCC研究报告] 达赖喇嘛继任问题：地缘政治影响及对国会的政策建议（The Dalai Lama's Succession: Geopolitical Implications and Policy Recommendations for Congress）",
+     "url": "https://www.uscc.gov/research/dalai-lamas-succession-geopolitical-implications-and-policy-recommendations-congress"
+    },
+    {
+     "k": "item",
+     "sub": "简要介绍中国与俄罗斯关系的入门性情况简报。",
+     "t": "[USCC研究报告] 中俄情况简报：两国关系简要入门（China-Russia Fact Sheet: A Short Primer on the Relationship）",
+     "url": "https://www.uscc.gov/research/china-russia-fact-sheet-short-primer-relationship"
+    },
+    {
+     "k": "item",
+     "sub": "标题涉及一项关于半导体的领域性协议。",
+     "t": "[CNAS] 半导体领域协议（A Sectoral Agreement on Semiconductors）",
+     "url": "https://www.cnas.org/publications/reports/a-sectoral-agreement-on-semiconductors"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "标题指出，未观察到AI失配的活跃损害，不足以说明未来风险更低。",
+     "t": "[Zvi] 未观察到AI失配造成的活跃损害，并不能证明未来失配风险更低（Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment）",
+     "url": "https://thezvi.wordpress.com/2026/12/20/lack-of-observed-active-damage-from-ai-misalignment-is-not-evidence-of-lower-future-risk-from-misalignment/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨经济学作者字母排序的弱化，以及自报贡献份额和分数计数的局限。",
+     "t": "[Journal of Informetrics] 经济学中按字母顺序排列作者的做法被削弱：自报贡献份额与分数计数的局限（The erosion of alphabetical author order in economics: Self-reported contribution shares and the limits of fractional counting）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101893"
+    },
+    {
+     "k": "item",
+     "sub": "标题讨论国际学术流动中的性别差距及其“漏水管道”现象。",
+     "t": "[Journal of Informetrics] 流动中的漏水管道：国际学术流动中的性别差距（A leaky pipeline in motion: Gender gaps in international academic mobility）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101889"
+    }
+   ],
+   "date": "2026-12-20",
+   "id": "产业动态/2026-12-20",
+   "title": "📰 每日简报 2026-12-20",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
      "k": "p",
      "t": "📡 科技统计雷达 · 2026-12-20（日更快检 · 覆盖：2026-12-18 至 12-20）"
     },
