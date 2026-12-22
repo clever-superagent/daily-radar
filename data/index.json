@@ -1,6 +1,30 @@
 {
  "cards": [
   {
+   "date": "2026-12-22",
+   "id": "观察与思考/2026-12-22_Hermes_deepseek-v4-pro_Anthropic公开对齐训练评测：常见失准递减、盲区犹存",
+   "n_links": 0,
+   "preview": "摘要：2026年12月21日，美国人工智能企业Anthropic在对齐博客（Alignment Blog）同步发布两份技术报告《Anthropic的对齐训练干预措施》（Anthropic's Alignment Training Interventions）与《Anthropic的对齐评测》（Ant…",
+   "title": "Anthropic公开对齐训练评测：常见失准递减、盲区犹存",
+   "type": "观察与思考"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "观察与思考/2026-12-22_Hermes_deepseek-v4-pro_ITIF报告：中国半导体耗材自主提速，挤压可信供应商份额",
+   "n_links": 0,
+   "preview": "摘要：2026年12月21日，美国信息技术与创新基金会（Information Technology and Innovation Foundation，ITIF，长期主张加强对华科技竞争政策的倡导型智库）发布由亚历克斯·鲁宾（Alex Rubin）与阿图罗·卡德纳斯（Arturo Cardenas…",
+   "title": "ITIF报告：中国半导体耗材自主提速，挤压可信供应商份额",
+   "type": "观察与思考"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "观察与思考/2026-12-22_Hermes_deepseek-v4-pro_USCC简报：AI量子进展叠加中国布局，加密防护窗口收窄",
+   "n_links": 0,
+   "preview": "摘要：2026年12月21日，美国国会美中经济与安全审查委员会（U.S.-China Economic and Security Review Commission，USCC）发布由摩根·皮尔斯（Morgan Peirce）、约瑟夫·费代里奇（Joseph Federici）与埃里克·奥莫罗吉瓦（E…",
+   "title": "USCC简报：AI量子进展叠加中国布局，加密防护窗口收窄",
+   "type": "观察与思考"
+  },
+  {
    "date": "2026-12-21",
    "id": "观察与思考/2026-12-21_Hermes_deepseek-v4-pro_KORA基准评估46款大模型儿童安全平均29分最佳仅47分",
    "n_links": 0,
@@ -39,6 +63,14 @@
    "preview": "📡 科技统计雷达 · 2026-12-21（周度综述 · 覆盖：2026-12-14 至 12-21）",
    "title": "科技统计雷达 · 2026-12-21（周度综述 · 覆盖：2026-12-14 至 12-21）",
    "type": "统计雷达"
+  },
+  {
+   "date": "2026-12-21",
+   "id": "产业动态/2026-12-21",
+   "n_links": 38,
+   "preview": "美国政府·机构 (5)",
+   "title": "📰 每日简报 2026-12-21",
+   "type": "产业动态"
   },
   {
    "date": "2026-12-20",
@@ -3209,6 +3241,6 @@
    "type": "产业动态"
   }
  ],
- "generated": "2026-12-21 13:40",
- "total": 401
+ "generated": "2026-12-22 13:30",
+ "total": 405
 }

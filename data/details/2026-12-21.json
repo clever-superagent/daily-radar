@@ -3,6 +3,274 @@
   {
    "blocks": [
     {
+     "k": "h",
+     "t": "美国政府·机构 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "NASA 通过授予合同推进月球基地建设扩展。",
+     "t": "[NASA] NASA 授予合同以扩展月球基地建设（NASA Awards Contracts to Expand Moon Base Development）",
+     "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA 在奥兰多举办展览向旅客介绍阿尔忒弥斯二号。",
+     "t": "[NASA] NASA“月球欢乐”展览向奥兰多旅客分享阿尔忒弥斯二号（NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers）",
+     "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
+    },
+    {
+     "k": "item",
+     "sub": "NASA 展望月球基地任务控制的相关工作。",
+     "t": "[NASA] NASA 展望月球基地任务控制（NASA Looks Ahead to Moon Base Mission Control）",
+     "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/"
+    },
+    {
+     "k": "item",
+     "sub": "回顾NASA数十年来以单箱燃料飞行航天器的经验。",
+     "t": "[NASA] NASA 数十年来如何用单箱燃料学会飞行航天器（NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel）",
+     "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
+    },
+    {
+     "k": "item",
+     "sub": "回顾2026年取得的非凡科学进展。",
+     "t": "[NASA] 2026：非凡科学之年——让我们回顾一下（2026: The Year of Extraordinary Science – Let’s Take a Look Back）",
+     "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "利用小型视觉语言模型实现隐私保护的视频理解。",
+     "t": "[HF精选] 用小视觉语言模型实现隐私保护视频理解（Privacy-Preserving Video Understanding with Small Vision-Language Models）",
+     "url": "https://arxiv.org/abs/2612.08468"
+    },
+    {
+     "k": "item",
+     "sub": "提出从离线智能体交互中自监督学习在线策略的方法。",
+     "t": "[HF精选] SOLO：从离线智能体交互中进行自监督在线策略强化学习（SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions）",
+     "url": "https://arxiv.org/abs/2612.31328"
+    },
+    {
+     "k": "item",
+     "sub": "探索让机器人超越动作策略进行使用的能力。",
+     "t": "[HF精选] Native-RUA：学习超越动作策略使用机器人（Native-RUA: Learning to Use Robots Beyond Action Policies）",
+     "url": "https://arxiv.org/abs/2612.28879"
+    },
+    {
+     "k": "item",
+     "sub": "提出以度量点云作为机器人使用智能体共享状态的方法。",
+     "t": "[HF精选] Uni-MapX：以度量点云作为机器人使用智能体的共享状态（Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents）",
+     "url": "https://arxiv.org/abs/2612.22483"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "OpenAI 宣布推出名为 Voyager 的新产品。",
+     "t": "[OpenAI] 推出 OpenAI Voyager（Introducing OpenAI Voyager）",
+     "url": "https://openai.com/index/voyager"
+    },
+    {
+     "k": "item",
+     "sub": "GPT-Ada 被用于协助物理学家攻克长期存在的难题。",
+     "t": "[OpenAI] GPT-Ada 帮助物理学家在数十年难题上取得进展（GPT-Ada helps physicists make progress on decades-old problems）",
+     "url": "https://openai.com/index/gpt-ada-physics"
+    },
+    {
+     "k": "item",
+     "sub": "介绍下一代游戏开发的相关内容。",
+     "t": "[OpenAI] 下一代游戏开发（The next generation of game development）",
+     "url": "https://openai.com/index/next-generation-game-development"
+    },
+    {
+     "k": "item",
+     "sub": "发布 GPT‑6.2 Cyber 及 Daybreak 中的网络关键模型。",
+     "t": "[OpenAI] 推出 GPT‑6.2 Cyber 及 Daybreak 中的网络关键模型（Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak）",
+     "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
+    {
+     "k": "item",
+     "sub": "汇总2026年最实用的70条技巧和提示词。",
+     "t": "[GoogleAI] 我们2026年最有用的70条技巧与提示词（70 of our most helpful tips and prompts of 2026）",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (11)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨如何在利用治理机构数据的同时避免抑制创新。",
+     "t": "[ITIF] 基于治理机构的数据而不扼杀创新（Governing Body-Based Data Without Stifling Innovation）",
+     "url": "https://itif.org/publications/2026/12/21/governing-body-based-data-without-stifling-innovation/"
+    },
+    {
+     "k": "item",
+     "sub": "数据显示22%的欧盟中小企业把逾一成员工投入监管合规工作。",
+     "t": "[ITIF] 本周事实：22%的欧盟中小企业将超过10%的员工用于监管合规（Fact of the Week: 22 Percent of Small and Medium-Sized EU Firms Devote More Than 10 Percent of Their Workforce to Regulatory Compliance）",
+     "url": "https://itif.org/publications/2026/12/21/22-percent-small-medium-sized-eu-firms-more-than-10-percent-workforce-regulatory-compliance/"
+    },
+    {
+     "k": "item",
+     "sub": "中国正推动在半导体耗材领域替代现有可信供应商。",
+     "t": "[ITIF] 中国正努力取代半导体耗材领域的可信供应商（China Is Working to Displace Trusted Suppliers in Semiconductor Consumables）",
+     "url": "https://itif.org/publications/2026/12/21/china-working-displace-trusted-suppliers-semiconductor-consumables/"
+    },
+    {
+     "k": "item",
+     "sub": "纽约州州长否决了一项被视为威胁开放网络的提案。",
+     "t": "[EFF] 胜利！纽约州州长否决了威胁开放网络的提案（Victory! New York Governor Vetoes Threat to the Open Web）",
+     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+    },
+    {
+     "k": "item",
+     "sub": "发布2026年美国教学资源调查的技术文档与结果。",
+     "t": "[RAND研究报告] 美国教学资源调查：2026年技术文档与调查结果（American Instructional Resources Survey: 2026 Technical Documentation and Survey Results）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4594-6.html"
+    },
+    {
+     "k": "item",
+     "sub": "评估以企业股权资助儿童储蓄账户的余额与预算影响。",
+     "t": "[RAND研究报告] 以企业股权资助儿童储蓄账户：假设性强制企业股权缴款的账户余额与联邦预算影响（Funding Child Savings Accounts with Corporate Equity: Account Balances and Federal Budget Effects of a Hypothetical Mandatory Corporate Equity Contribution）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA4392-4.html"
+    },
+    {
+     "k": "item",
+     "sub": "探讨提升快速出动生成能力的战术与训练方法。",
+     "t": "[RAND专家视角] 快速出动生成的战术与训练（Tactics and Training for Rapid Sortie Generation）",
+     "url": "https://www.rand.org/pubs/perspectives/PEA3729-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "分析中国、人工智能和量子计算对美国加密数据的威胁。",
+     "t": "[USCC研究报告] 美国加密数据面临的威胁：中国、人工智能与量子计算（The Threats to America's Encrypted Data: China, AI, and Quantum Computing）",
+     "url": "https://www.uscc.gov/research/threats-americas-encrypted-data-china-ai-and-quantum-computing"
+    },
+    {
+     "k": "item",
+     "sub": "介绍当前对 Claude 进行对齐的方法。",
+     "t": "[Anthropic研究] 分享我们当前对齐 Claude 的方法（Sharing our current approach to aligning Claude）",
+     "url": "https://www.anthropic.com/research/aligning-claude"
+    },
+    {
+     "k": "item",
+     "sub": "概述2026年工业基础的发展趋势。",
+     "t": "[CSIS] 工业基础趋势：2026（Industrial Base Trends: 2026）",
+     "url": "https://www.csis.org/analysis/industrial-base-trends-2026"
+    },
+    {
+     "k": "item",
+     "sub": "在背景中解读日本新发布的战略文件。",
+     "t": "[CSIS] 结合背景看日本的新战略文件（Japan’s New Strategic Documents in Context）",
+     "url": "https://www.csis.org/analysis/japans-new-strategic-documents-context"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "标题指向婚礼撰写相关内容。",
+     "t": "[Zvi] 撰写婚礼（Write Wedding）",
+     "url": "https://thezvi.wordpress.com/2026/12/21/write-wedding/"
+    },
+    {
+     "k": "h",
+     "t": "工作论文 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "研究学术期刊在共享新知识方面的作用。",
+     "t": "[NBER] 论通过学术期刊共享新知识——作者：Lorenzo Ductor、Marcel Fafchamps、Sanjeev Goyal、Fulin Guo（On the Sharing of New Knowledge through Academic Journals -- by Lorenzo Ductor, Marcel Fafchamps, Sanjeev Goyal, Fulin Guo）",
+     "url": "https://www.nber.org/papers/w36148#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "分析美国创业的决定因素及其回报。",
+     "t": "[NBER] 在美国创建新企业：创业的决定因素与回报——作者：Raj Chetty、Gaia Dossi、Matthew Smith、John Van Reenen、Owen M. Zidar、Eric Zwick（Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship -- by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, Owen M. Zidar, Eric Zwick）",
+     "url": "https://www.nber.org/papers/w36158#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "探讨监管能力对金融科技创新的影响。",
+     "t": "[NBER] 监管能力与金融科技创新——作者：Murillo Campello、Lin William Cong、Diemo Dietrich（Regulatory Capability and FinTech Innovation -- by Murillo Campello, Lin William Cong, Diemo Dietrich）",
+     "url": "https://www.nber.org/papers/w36162#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "讨论人工智能给金融领域带来的新变化。",
+     "t": "[NBER] 人工智能与金融的美丽新世界——作者：Markus K. Brunnermeier（Artificial Intelligence and the Brave New World in Finance -- by Markus K. Brunnermeier）",
+     "url": "https://www.nber.org/papers/w36164#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "研究人工智能如何影响专家人才的培养路径。",
+     "t": "[NBER] 年轻人在哪里学习：人工智能与专家培养管道——作者：Fernando E. Alvarez、Francisco J. Buera、Nicholas Trachter（Where the Young Learn: AI and the Pipeline of Experts -- by Fernando E. Alvarez, Francisco J. Buera, Nicholas Trachter）",
+     "url": "https://www.nber.org/papers/w36166#fromrss"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "研究算法反馈不对称如何导致算法厌恶。",
+     "t": "[Management Science] 重审算法厌恶的成因：实地与实验室中的算法反馈不对称（Revisiting the Cause of Algorithm Aversion: Algorithm Feedback Asymmetry in the Field and Lab）",
+     "url": "https://doi.org/10.1287/mnsc.2025.01338"
+    },
+    {
+     "k": "item",
+     "sub": "分析早期机器学习企业的技术配置与竞争优势演变。",
+     "t": "[Organization Science] 早期机器学习企业的发展路径：技术配置与随时间变化的竞争优势（Growth Paths in Early Machine Learning Ventures: Technical Configuration and Competitive Advantage Over Time）",
+     "url": "https://doi.org/10.1287/orsc.2022.17147"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨数学期刊评价中子领域差异与结果不一致问题。",
+     "t": "[Journal of Informetrics] 反思数学期刊评价：不同评估基础下的子领域异质性与不一致结果（Rethinking journal evaluation in mathematics: Subfield heterogeneity and non-aligned outcomes under different assessment foundations）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101917"
+    },
+    {
+     "k": "item",
+     "sub": "研究年轻与古老蛋白质在序列空间中的分布情况。",
+     "t": "[Proceedings of the National Academy of Sciences] 进化上年轻和古老的蛋白质在序列空间中如何分布？（How are evolutionarily young and old proteins distributed in sequence space?）",
+     "url": "https://doi.org/10.1073/pnas.2630457123"
+    },
+    {
+     "k": "item",
+     "sub": "探讨多元智能相关的科学研究。",
+     "t": "[Proceedings of the National Academy of Sciences] 多元智能的科学（The science of diverse intelligences）",
+     "url": "https://doi.org/10.1073/pnas.2637877123"
+    },
+    {
+     "k": "item",
+     "sub": "回应关于沉没核潜艇释放放射性核素的讨论。",
+     "t": "[Proceedings of the National Academy of Sciences] 回复 McPhee-Shaw 与 Nowell：沉没核潜艇“共青团员”号释放放射性核素（Reply to McPhee-Shaw and Nowell: The release of radionuclides from the sunken nuclear submarine Komsomolets）",
+     "url": "https://doi.org/10.1073/pnas.2633878123"
+    },
+    {
+     "k": "item",
+     "sub": "对Winne等人关于细胞外基质与知觉学习研究的更正。",
+     "t": "[Proceedings of the National Academy of Sciences] 更正：Winne 等人，《细胞外基质完整性的经验依赖性调节支持知觉技能学习与记忆》（Correction for Winne et al., Experience-dependent modulation of extracellular matrix integrity supports perceptual skill learning and memory）",
+     "url": "https://doi.org/10.1073/pnas.2641977123"
+    }
+   ],
+   "date": "2026-12-21",
+   "id": "产业动态/2026-12-21",
+   "title": "📰 每日简报 2026-12-21",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
      "k": "p",
      "t": "📡 科技统计雷达 · 2026-12-21（周度综述 · 覆盖：2026-12-14 至 12-21）"
     },
