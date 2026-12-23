@@ -4,6 +4,172 @@
    "blocks": [
     {
      "k": "h",
+     "t": "美国政府·机构 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "标题指向大麦哲伦云中的天文景象。",
+     "t": "[NASA] 在大麦哲伦云中放空（Space Out in the Large Magellanic Cloud）",
+     "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
+    },
+    {
+     "k": "item",
+     "sub": "当日天文图片主题为星辰与盖亚卫星。",
+     "t": "[NASA] APOD：2026年12月22日——星辰与盖亚共舞歌唱（APOD: 2026 December 22 – Stars Dance and Sing with Gaia）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
+    },
+    {
+     "k": "item",
+     "sub": "好奇号在“Valle Grande”拍摄沉积学特征。",
+     "t": "[NASA] 好奇号博客，第5104-5110火星日：拍摄“Valle Grande”的沉积特征（Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’）",
+     "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "提出数据驱动的微服务架构，用于认知智能体数字孪生。",
+     "t": "[arXiv] [cs.AI] 从AI/机器学习到受治理行动：面向认知智能体数字孪生的数据驱动微服务架构（[cs.AI] From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins）",
+     "url": "http://arxiv.org/abs/2612.35342v1"
+    },
+    {
+     "k": "item",
+     "sub": "用情境化红队测试刻画基础模型机器人的交互漏洞。",
+     "t": "[arXiv] [cs.AI] 混沌的具身智能体：通过情境化红队测试刻画基础模型驱动机器人的交互漏洞（[cs.AI] Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming）",
+     "url": "http://arxiv.org/abs/2612.35217v1"
+    },
+    {
+     "k": "item",
+     "sub": "SafeRobo提供真实世界数据以训练通用机器人安全操作。",
+     "t": "[arXiv] [cs.AI] SafeRobo：用于训练通用机器人安全操作的真实世界数据（[cs.AI] SafeRobo: Real-World Data for Training Generalist Robots in Safe Manipulation）",
+     "url": "http://arxiv.org/abs/2612.35137v1"
+    },
+    {
+     "k": "item",
+     "sub": "介绍用AI智能体自动采集职业监管数据的方法。",
+     "t": "[arXiv] [cs.CY] 使用AI智能体自动收集职业监管数据（[cs.CY] Automated Collection of Data on Occupational Regulation Using AI Agents）",
+     "url": "http://arxiv.org/abs/2612.33717v1"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "新版金融服务ChatGPT借助GPT-6.3 Astra提升智能水平。",
+     "t": "[OpenAI] 面向金融服务的新版ChatGPT借助GPT-6.3 Astra变得更智能（The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra）",
+     "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+     "k": "item",
+     "sub": "介绍OpenAI在安全案例方法上的最新更新。",
+     "t": "[OpenAI] OpenAI安全案例方法的最新进展（An update on OpenAI’s approach to safety cases）",
+     "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+     "k": "item",
+     "sub": "OpenAI宣布在加拿大设立办公室。",
+     "t": "[OpenAI] OpenAI在加拿大开设办公室（Opening an OpenAI Office in Canada）",
+     "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+    },
+    {
+     "k": "item",
+     "sub": "Hebbia使用GPT-6.3后，得出正确答案所需步骤减少40%。",
+     "t": "[OpenAI] Hebbia借助GPT-6.3以少40%的步骤得出正确答案（Hebbia gets the right answer in 40% fewer steps with GPT-6.3）",
+     "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    },
+    {
+     "k": "item",
+     "sub": "介绍面向AI智能体的实时安全监督机制。",
+     "t": "[DeepMind] 为AI智能体引入实时安全监督（Bringing real-time security oversight to AI agents）",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (10)"
+    },
+    {
+     "k": "item",
+     "sub": "ITIF主张国会应加强芯片出口管制执行，避免给合法客户增加负担。",
+     "t": "[ITIF] ITIF称国会应聚焦执行芯片出口管制，而非加重合法客户负担（Congress Should Focus on Enforcing Chip Export Controls, Not Burdening Legitimate Customers, Says ITIF）",
+     "url": "https://itif.org/publications/2026/12/21/congress-should-focus-on-enforcing-chip-export-controls-not-burdening-legitimate-customers-says-itif/"
+    },
+    {
+     "k": "item",
+     "sub": "标题称该挑战将让所有参与者共同受益。",
+     "t": "[EFF] 在这场挑战中，我们都会赢（In This Challenge, We All Win）",
+     "url": "https://www.eff.org/deeplinks/2026/12/challenge-we-all-win"
+    },
+    {
+     "k": "item",
+     "sub": "更新关于证明自动驾驶可靠性所需驾驶里程的研究。",
+     "t": "[RAND研究报告] 《安全驾驶》更新：展示自动驾驶汽车可靠性需要多少英里驾驶？（Update to Driving to Safety: How Many Miles of Driving Would It Take to Demonstrate Autonomous Vehicle Reliability?）",
+     "url": "https://www.rand.org/pubs/research_reports/RR1478-2.html"
+    },
+    {
+     "k": "item",
+     "sub": "评估脑机接口技术用于军事领域的影响。",
+     "t": "[RAND研究报告] 脑机接口在军事应用中的影响评估（Assessment of the Impact of Brain-Computer Interfaces for Military Applications）",
+     "url": "https://www.rand.org/pubs/research_reports/RRA3874-1.html"
+    },
+    {
+     "k": "item",
+     "sub": "Claude无法发现暗物质，但可提供重要协助。",
+     "t": "[Anthropic研究] Claude会发现暗物质吗？不会，但它能提供很大帮助（Will Claude discover dark matter? No, but it can help (a lot)）",
+     "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter"
+    },
+    {
+     "k": "item",
+     "sub": "探讨人工智能如何改变人工智能研究本身。",
+     "t": "[Anthropic研究] AI如何改变AI研究（How AI is changing AI research）",
+     "url": "https://www.anthropic.com/research/ai-changing-ai-research"
+    },
+    {
+     "k": "item",
+     "sub": "介绍谷歌购物中无嵌入主题发现及相关AI议题。",
+     "t": "[GoogleResearch] 2026年12月22日 谷歌购物中的无嵌入主题发现 机器智能·自然语言处理·负责任AI·安全、隐私与滥用防范（December 22, 2026 Embedding-free topic discovery in Google Shopping Machine Intelligence · Natural Language Processing · Responsible AI · Security, Privacy and Abuse Prevention）",
+     "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/"
+    },
+    {
+     "k": "item",
+     "sub": "讨论国家在网络攻击围困下如何维持运转。",
+     "t": "[CSIS] 绝境之中：在网络围攻下维持国家存续（On Desperate Ground: Keeping States Standing Under Cyber Siege）",
+     "url": "https://www.csis.org/analysis/desperate-ground-keeping-states-standing-under-cyber-siege"
+    },
+    {
+     "k": "item",
+     "sub": "Prva Iskra爆炸后，文章主张西方应对俄罗斯采取强硬立场。",
+     "t": "[CSIS] Prva Iskra爆炸后，西方应直面俄罗斯（After the Prva Iskra Explosion, the West Should Confront Russia）",
+     "url": "https://www.csis.org/analysis/after-prva-iskra-explosion-west-should-confront-russia"
+    },
+    {
+     "k": "item",
+     "sub": "新报告列举21项计算突破，助理解未来创新条件。",
+     "t": "[美国国家科学院] 新报告列出计算领域21项突破，以更好理解未来创新条件（New Report Names 21 Breakthroughs in Computing to Better Understand Conditions for Future Innovation）",
+     "url": "https://www.nationalacademies.org/news/new-report-names-21-breakthroughs-in-computing-to-better-understand-conditions-for-future-innovation"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "研究SJR期刊四分位中Q1状态的领域依赖持续性。",
+     "t": "[Journal of Informetrics] Q1状态有多稳定？SJR期刊四分位的领域依赖持续性（How stable is Q1 status? Field-dependent persistence in SJR journal quartiles）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101918"
+    }
+   ],
+   "date": "2026-12-22",
+   "id": "产业动态/2026-12-22",
+   "title": "📰 每日简报 2026-12-22",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "h",
      "t": "Anthropic公开对齐训练评测：常见失准递减、盲区犹存"
     },
     {

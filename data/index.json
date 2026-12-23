@@ -1,6 +1,62 @@
 {
  "cards": [
   {
+   "date": "2026-12-23",
+   "id": "金融日课/2026-12-23_Hermes_deepseek-v4-pro_日课",
+   "n_links": 0,
+   "preview": "今日读PitchBook第四季度分析师笔记《投资AI与数据中心》（Investing in AI and Datacenters，Q4 2026；源页面已存06资料目录）：https://pitchbook.com/news/reports/q4-2026-investing-in-ai-and-d…",
+   "title": "【企业金融日课｜周三·机构报告日】2026年12月23日",
+   "type": "金融日课"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "观察与思考/2026-12-23_Hermes_deepseek-v4-pro_Anthropic系统卡披露Opus5.6跨过生化武器阈值",
+   "n_links": 0,
+   "preview": "摘要：2026年12月21日，美国人工智能企业Anthropic发布Claude Opus 5.6与Claude Sonnet 5.6两款新一代大语言模型，并同步公开276页官方系统卡，完整披露负责任扩展政策（Responsible Scaling Policy，RSP）与前沿合规框架（Fronti…",
+   "title": "Anthropic系统卡认定Opus 5.6跨过生化武器能力阈值：以推迟发布换取更严安全护栏",
+   "type": "观察与思考"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "观察与思考/2026-12-23_Hermes_deepseek-v4-pro_CSIS研究东南亚涉华数据中心260亿美元交易受管制波及",
+   "n_links": 0,
+   "preview": "摘要：2026年12月21日，美国战略与国际研究中心（CSIS，总部位于华盛顿的跨党派智库）发布《最大化美国芯片管制在东南亚的影响》（Maximizing the Impact of U.S. Chip Controls in Southeast Asia）研究分析（林赛·艾利森、法比奥·穆尔贾负责…",
+   "title": "CSIS研究东南亚涉华数据中心260亿美元交易受管制波及",
+   "type": "观察与思考"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "观察与思考/2026-12-23_Hermes_deepseek-v4-pro_出口管制现代化法案众院全票通过送交总统签署",
+   "n_links": 0,
+   "preview": "摘要：2026年12月21日（美东时间），美国国会众议院以331票赞成、0票反对通过《出口管制现代化法案》（Export Controls Modernization Act，S.6088），继参议院12月20日一致通过后完成两院程序，法案送交总统特朗普签署。欧盟及荷兰对法案中的多边技术控制对齐条款…",
+   "title": "美国出口管制现代化法案经众议院全票通过送交总统签署",
+   "type": "观察与思考"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "统计雷达/2026-12-23_Hermes_deepseek-v4-pro_科技统计雷达",
+   "n_links": 0,
+   "preview": "📡 科技统计雷达 · 2026-12-23（日更快检 · 覆盖：2026-12-21 至 12-23）",
+   "title": "科技统计雷达 · 2026-12-23（日更快检 · 覆盖：2026-12-21 至 12-23）",
+   "type": "统计雷达"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "报告日历/2026-12-23_Hermes_deepseek-v4-pro_报告日历",
+   "n_links": 0,
+   "preview": "📅 报告日历 12月23日",
+   "title": "报告日历 12月23日",
+   "type": "报告日历"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "产业动态/2026-12-23",
+   "n_links": 9,
+   "preview": "美国政府·机构 (3)",
+   "title": "📰 每日简报 2026-12-23",
+   "type": "产业动态"
+  },
+  {
    "date": "2026-12-22",
    "id": "观察与思考/2026-12-22_Hermes_deepseek-v4-pro_Anthropic公开对齐训练评测：常见失准递减、盲区犹存",
    "n_links": 0,
@@ -23,6 +79,14 @@
    "preview": "摘要：2026年12月21日，美国国会美中经济与安全审查委员会（U.S.-China Economic and Security Review Commission，USCC）发布由摩根·皮尔斯（Morgan Peirce）、约瑟夫·费代里奇（Joseph Federici）与埃里克·奥莫罗吉瓦（E…",
    "title": "USCC简报：AI量子进展叠加中国布局，加密防护窗口收窄",
    "type": "观察与思考"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "产业动态/2026-12-22",
+   "n_links": 23,
+   "preview": "美国政府·机构 (3)",
+   "title": "📰 每日简报 2026-12-22",
+   "type": "产业动态"
   },
   {
    "date": "2026-12-21",
@@ -3241,6 +3305,6 @@
    "type": "产业动态"
   }
  ],
- "generated": "2026-12-22 13:30",
- "total": 405
+ "generated": "2026-12-23 13:30",
+ "total": 413
 }
