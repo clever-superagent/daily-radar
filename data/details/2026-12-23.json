@@ -69,8 +69,152 @@
     {
      "k": "item",
      "sub": "介绍Claude Opus 5.6与Sonnet 5.6的系统卡。",
-     "t": "[Zvi] Claude Opus 5.6与Sonnet 5.6：系统卡（Claude Opus 5.6 and Sonnet 5.6: The System Card）",
+     "t": "[Zvi] Claude Opus 5.6与Sonnet 5.6：系统卡（Claude Opus 5.6 and Sonnet 5.6: The System Card） 📰 每日简报 2026-12-23（20 条新）",
      "url": "https://thezvi.wordpress.com/2026/12/22/claude-opus-5-6-and-sonnet-5-6-the-system-card/"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "NASA月球无人机项目在JPL推进成形。",
+     "t": "[NASA] NASA的MoonFall月球无人机在JPL成形（NASA’s MoonFall Lunar Drones Taking Shape at JPL）",
+     "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+    },
+    {
+     "k": "item",
+     "sub": "好奇号成为运行时间最长的火星表面任务。",
+     "t": "[NASA] NASA好奇号火星车成为运行最久的表面任务（NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission）",
+     "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+    },
+    {
+     "k": "item",
+     "sub": "讲述低地球轨道上的圣诞节。",
+     "t": "[NASA] 低地球轨道上的圣诞节（Christmas in Low Earth Orbit）",
+     "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/"
+    },
+    {
+     "k": "item",
+     "sub": "天文每日一图聚焦超新星遗迹中缺失的“尸体”。",
+     "t": "[NASA] APOD：2026年12月23日——SNR G156.2+5.7中缺失的尸体（APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "研究接触丰富具身交互的去中心化多智能体策略学习。",
+     "t": "[HF精选] 近距离接触：面向接触丰富具身交互的去中心化多智能体策略学习（Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction）",
+     "url": "https://arxiv.org/abs/2612.37736"
+    },
+    {
+     "k": "item",
+     "sub": "提出机器人使用智能体递归自我改进的基准。",
+     "t": "[HF精选] RUA-Arena：机器人使用智能体递归自我改进的基准测试（RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents）",
+     "url": "https://arxiv.org/abs/2612.37516"
+    },
+    {
+     "k": "item",
+     "sub": "用反思式微调把VLM训练成开源机器人使用智能体。",
+     "t": "[HF精选] AuroRUA：通过反思式微调将VLM训练为开源机器人使用智能体（AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning）",
+     "url": "https://arxiv.org/abs/2612.31345"
+    },
+    {
+     "k": "item",
+     "sub": "在模拟IC版图任务中压力测试LLM智能体与人类专家。",
+     "t": "[HF精选] BeyondDRC：在模拟IC版图中对LLM智能体与人类专家进行压力测试（BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout）",
+     "url": "https://arxiv.org/abs/2612.35410"
+    },
+    {
+     "k": "item",
+     "sub": "考察浪漫AI伴侣应用中的政策、用户控制与问责。",
+     "t": "[arXiv] [cs.CY] 亲密识别缺口：追踪浪漫AI伴侣应用中的政策、用户控制与问责（[cs.CY] The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps）",
+     "url": "http://arxiv.org/abs/2612.36989v1"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "标题指向为世界制作动画的主题。",
+     "t": "[OpenAI] 为世界制作动画（Animating worlds）",
+     "url": "https://openai.com/index/animating-worlds"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "论述英伟达收购Hugging Face的合理性。",
+     "t": "[ITIF] 让英伟达收购Hugging Face的理由（The Case for Letting Nvidia Buy Hugging Face）",
+     "url": "https://itif.org/publications/2026/12/22/the-case-for-letting-nvidia-buy-hugging-face/"
+    },
+    {
+     "k": "item",
+     "sub": "主张安全互联网与自由互联网相辅相成。",
+     "t": "[EFF] 把握时机：安全的互联网就是自由的互联网（Meeting the Moment: A Secure Internet Is a Free Internet）",
+     "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet"
+    },
+    {
+     "k": "item",
+     "sub": "呼吁搜索结果只给链接而非AI概览。",
+     "t": "[EFF] 🐱 不要AI概览，只要链接 | EFFector 38.23（🐱 No AI Overview, Just the Links, Please | EFFector 38.23）",
+     "url": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823"
+    },
+    {
+     "k": "item",
+     "sub": "介绍将原始NMR谱图转为精确分子结构的研究。",
+     "t": "[GoogleResearch] 2026年12月23日 将原始NMR谱图转化为精确分子结构 通用科学·健康与生物科学·机器智能（December 23, 2026 Transforming raw NMR spectra into precise molecular structures General Science · Health & Bioscience · Machine Intelligence）",
+     "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (4)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨经纪人中介的期望形成如何动员生态支持架构创新。",
+     "t": "[Research Policy] 动员生态系统支持架构创新：经纪人中介的期望形成（Mobilizing ecosystem support for architectural innovation: Broker-mediated expectation formation）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105633"
+    },
+    {
+     "k": "item",
+     "sub": "分析关税对贸易逆差的影响。",
+     "t": "[The Quarterly Journal of Economics] 关税如何影响贸易逆差（How Tariffs Affect Trade Deficits）",
+     "url": "https://doi.org/10.1093/qje/qjag065"
+    },
+    {
+     "k": "item",
+     "sub": "从社会科学角度解释意识的存在。",
+     "t": "[The Quarterly Journal of Economics] 我们为何有意识？一种社会科学解释（Why Are We Conscious? A Social Scientific Explanation）",
+     "url": "https://doi.org/10.1093/qje/qjag066"
+    },
+    {
+     "k": "item",
+     "sub": "研究空中拦截、毒品贩运转移与亚马逊暴力。",
+     "t": "[American Economic Journal: Applied Economics] 水上降落：空中拦截、毒品贩运转移与巴西亚马逊地区的暴力（Landing on Water: Air Interdiction, Drug-Trafficking Displacement, and Violence in the Brazilian Amazon）",
+     "url": "https://doi.org/10.1257/app.20240737"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "提供AI研究主题相变的大规模证据与早期预警信号。",
+     "t": "[Quantitative Science Studies] 人工智能研究中的主题相变：大规模证据与新兴主题的早期预警信号（Topical Phase Transitions in Artificial Intelligence Research: Large-Scale Evidence and an Early-Warning Signature for Emerging Topics）",
+     "url": "https://doi.org/10.1162/qss.a.532"
+    },
+    {
+     "k": "item",
+     "sub": "开发并验证衡量大学媒体可见度的大规模网络指标。",
+     "t": "[Quantitative Science Studies] 媒体可见度指数（MVI）：一种大规模网络大学媒体可见度指标的开发与验证（Media Visibility Index (MVI): Development and validation of a large-scale web-based indicator of universities’ visibility in the media）",
+     "url": "https://doi.org/10.1162/qss.a.531"
     }
    ],
    "date": "2026-12-23",
