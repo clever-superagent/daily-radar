@@ -39,8 +39,176 @@
     {
      "k": "item",
      "sub": "探讨避免对心灵造成折磨的方法。",
-     "t": "[Zvi] 如何不折磨心灵（How Not To Torture Minds）",
+     "t": "[Zvi] 如何不折磨心灵（How Not To Torture Minds） 📰 每日简报 2026-12-24（22 条新）",
      "url": "https://thezvi.wordpress.com/2026/12/23/how-not-to-torture-minds/"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·能源 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "能源部落实行政令以防范外国对美国电网的威胁。",
+     "t": "[美国能源部] 能源部执行特朗普总统行政令，保护美国电网免受外国威胁（Energy Department Implements President Trump’s Executive Order to Protect America's Electric Grid from Foreign Threats）",
+     "url": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "哈勃望远镜发现宿主恒星正在剥离行星大气。",
+     "t": "[NASA] NASA哈勃望远镜观测到宿主恒星剥离行星大气（NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere）",
+     "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+    },
+    {
+     "k": "item",
+     "sub": "天文每日一图展示X射线下的圣诞树星团。",
+     "t": "[NASA] APOD：2026年12月24日——X射线下的圣诞树星团（APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "研究将神经细胞自动机用于组合优化问题。",
+     "t": "[HF精选] 用于组合优化的神经细胞自动机（Neural Cellular Automata for Combinatorial Optimization）",
+     "url": "https://arxiv.org/abs/2612.37874"
+    },
+    {
+     "k": "item",
+     "sub": "测量大语言模型后训练阶段的事实回忆能力。",
+     "t": "[HF精选] 你的大语言模型真的忘了吗？测量后训练期间的事实回忆（Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training）",
+     "url": "https://arxiv.org/abs/2612.38888"
+    },
+    {
+     "k": "item",
+     "sub": "构建经济金融本体论以支撑从主张到结论的推理。",
+     "t": "[HF精选] 经济与金融基础本体论：从经济主张到有依据的结论（The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions）",
+     "url": "https://arxiv.org/abs/2612.39004"
+    },
+    {
+     "k": "item",
+     "sub": "Agent-Venus旨在兼顾高效智能体的能力与安全。",
+     "t": "[HF精选] Agent-Venus：推进高效智能体智能的能力—安全前沿（Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence）",
+     "url": "https://arxiv.org/abs/2612.39625"
+    },
+    {
+     "k": "item",
+     "sub": "探讨多模态大模型机器人策略中的主动感知。",
+     "t": "[HF精选] 理解基于多模态大模型的机器人策略中的主动感知（Understanding Active Perception in MLLM-Based Robot Policies）",
+     "url": "https://arxiv.org/abs/2612.20083"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "以十四行诗形式写给另一台机器。",
+     "t": "[OpenAI] 献给另一台机器的十四行诗（A Sonnet for Another Machine）",
+     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (3)"
+    },
+    {
+     "k": "item",
+     "sub": "文章主张人工智能发展需要更多数据而非更少。",
+     "t": "[ITIF] AI的未来在于更多数据，而非更少（The Future of AI Is More Data, Not Less）",
+     "url": "https://datainnovation.org/2026/12/the-future-of-ai-is-more-data-not-less/"
+    },
+    {
+     "k": "item",
+     "sub": "呼吁在当下勇敢应对网络恐吓行为。",
+     "t": "[EFF] 直面当下：挺身对抗网络恐吓（Meeting the Moment: Standing Up to Online Intimidation）",
+     "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation"
+    },
+    {
+     "k": "item",
+     "sub": "2026年更新版展示各教育系统的技能广度。",
+     "t": "[布鲁金斯] 可视化教育系统的技能广度：2026年更新（Visualizing breadth of skills across education systems: 2026 update）",
+     "url": "https://www.brookings.edu/articles/visualizing-the-breadth-of-skills-movement-across-education-systems-2026-update/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨人工智能中的OODA循环机制。",
+     "t": "[Zvi] AI #200：深入OODA循环（AI #200: Inside the OODA Loop）",
+     "url": "https://thezvi.wordpress.com/2026/12/24/ai-200-inside-the-ooda-loop/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "研究企业商业化用户创新时用户的不公平感知。",
+     "t": "[Research Policy] 用户创新者在企业将其创新商业化时的不公平感（User innovators' unfairness perceptions when firms commercialize their innovations）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105691"
+    },
+    {
+     "k": "item",
+     "sub": "实证考察可再生能源FDI带来的知识溢出效应。",
+     "t": "[Research Policy] 绿化东道国经济：可再生能源外商直接投资知识溢出的实证证据（Greening the host economy: Empirical evidence on knowledge spillovers from renewable energy FDI）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105697"
+    },
+    {
+     "k": "item",
+     "sub": "利用H-1B抽签证据分析签证不确定性对技术移民筛选的影响。",
+     "t": "[Research Policy] 签证不确定性与技术移民工人的筛选：来自H-1B抽签的证据（Visa uncertainty and the selection of skilled immigrant workers: Evidence from the H-1B lotteries）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105692"
+    },
+    {
+     "k": "item",
+     "sub": "考察政变背景下企业研发选择与官僚科技活动的关系。",
+     "t": "[Research Policy] 不确定中的稳定：军事政变期间企业的研发选择与官僚科技活动（Stability without certainty: Firm R&amp;D choices and bureaucratic science, technology, and innovation activity amidst military coups）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105684"
+    },
+    {
+     "k": "item",
+     "sub": "提出一种早期识别重要发明的新方法。",
+     "t": "[Research Policy] 一种早期识别重要发明的新方法（A new method for the early detection of important inventions）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105693"
+    },
+    {
+     "k": "item",
+     "sub": "跨国证据显示互联网扩散与经济表现的边际关联递减。",
+     "t": "[Economics of Innovation and New Technology] 互联网扩散与经济表现：边际关联递减的跨国证据（Internet diffusion and economic performance: cross-country evidence of diminishing marginal associations）",
+     "url": "https://doi.org/10.1080/10438599.2026.2782161"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "研究数据共享中同意设计的选择架构与消费者福利。",
+     "t": "[Management Science] 设计同意：数据共享中的选择架构与消费者福利（Designing Consent: Choice Architecture and Consumer Welfare in Data Sharing）",
+     "url": "https://doi.org/10.1287/mnsc.2025.05405"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "揭示FRS5–FRS9–HEMC轴调控四吡咯合成及植物生长防御。",
+     "t": "[Proceedings of the National Academy of Sciences] 通过FRS5–FRS9–HEMC轴微调四吡咯生物合成，协调植物光依赖生长与防御（Fine-tuning of tetrapyrrole biosynthesis through the FRS5–FRS9– <i>HEMC</i> axis coordinates light-dependent growth and defense in plants）",
+     "url": "https://doi.org/10.1073/pnas.2622301123"
+    },
+    {
+     "k": "item",
+     "sub": "控制论文数量后，非正式关系对学术影响力的作用弱于合著关系。",
+     "t": "[Proceedings of the National Academy of Sciences] 在论文数量固定时，非正式关系对学术影响力的作用不及合著关系（Informal connections do not outweigh coauthorship ties in academic impact once the number of articles is held constant）",
+     "url": "https://doi.org/10.1073/pnas.2636004123"
     }
    ],
    "date": "2026-12-24",
