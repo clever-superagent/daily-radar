@@ -1,0 +1,132 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📅 报告日历 12月27日"
+    },
+    {
+     "k": "p",
+     "t": "今天发布：\n无已预告的正式报告"
+    },
+    {
+     "k": "p",
+     "t": "明天发布：\n无已预告的正式报告"
+    },
+    {
+     "k": "p",
+     "t": "未来7天（仅列有明确日期预告）：\n暂无确认日期"
+    },
+    {
+     "k": "p",
+     "t": "备注：本周末适逢圣诞与新年假期之间的休假期，主要国际经济组织与智库暂无科技战略类正式报告的明确日期预告。已确认的近期安排：乔治城大学安全与新兴技术中心（Center for Security and Emerging Technology，CSET）《美中人工智能竞赛：通往通用人工智能的两条路径》（The U.S.–China AI Competition: Two Paths to Artificial General Intelligence）官方页面标注即将发布，确切日期待确认，链接 https://cset.georgetown.edu/?p=25749 ；世界经济论坛（World Economic Forum，WEF）《2027年全球风险报告》（Global Risks Report 2027）按惯例于1月达沃斯年会前发布，官方尚未公布具体日期。上一周经济合作与发展组织（OECD）12月24日发布的加拿大、瑞典研究与实践伙伴关系政策简报等，属教育研究议题，不在本范围。"
+    }
+   ],
+   "date": "2026-12-27",
+   "id": "报告日历/2026-12-27_Hermes_deepseek-v4-pro_报告日历",
+   "title": "报告日历 12月27日",
+   "type": "报告日历"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📚 今日文献概览 · 2026-12-27（27 刊 + NBER，arXiv 已排除）"
+    },
+    {
+     "k": "p",
+     "t": "「数字经济、平台与 AI 经济」"
+    },
+    {
+     "k": "p",
+     "t": "1. PNAS｜零工经济中的歧视：相同的标价带来不平等的结局（Evidence for discrimination in the gig economy: Equal list prices lead to unequal outcomes for minority workers in online labor markets）\n作者：David P. Daniels、Polly Kang\n摘要：本文分析1.9万余个在线劳动平台劳动者档案，检验平台\"同价同酬\"的承诺。利用报价恰好越过整数关口（如19.99与20.01美元/小时）触发的锚定效应作准实验：越过后最终时薪跳升2至3美元，但少数族裔获得的锚定溢价比白人低30%，族群越\"非典型\"差距越大——标价平等并不带来结果平等，在线劳动市场同样存在族裔歧视。\n点评：整数关口识别干净，把歧视从报价机制中单独拎出；方法可移植到国内外卖、网约车等平台劳动者研究。\n链接：https://doi.org/10.1073/pnas.2530197123"
+    },
+    {
+     "k": "p",
+     "t": "2. NBER 工作论文 w36166｜年轻人在哪里学习：AI 与专家培养通道（Where the Young Learn: AI and the Pipeline of Experts）\n作者：Fernando E. Alvarez、Francisco J. Buera、Nicholas Trachter\n摘要：作者构建技术世代型人力资本模型，回应\"AI取代初级工作、掐断专家成长通道\"的担忧：经验只在初级工作中习得，AI改变的是年轻人在哪里学、而非学多少。结论反直觉：AI是\"成熟世代\"的技术，AI变便宜反而延长老技术寿命、使职业阶梯更陡、抬高每个劳动者终身收入；仅当经验像AI一样可替代初级工作时才反转。\n点评：AI越便宜、经验反而越值钱的反直觉结论，直接回应AI替代初级岗位的政策焦虑，是AI就业影响的稀缺理论支点。\n链接：https://www.nber.org/papers/w36166"
+    },
+    {
+     "k": "p",
+     "t": "3. Economics of Innovation and New Technology｜互联网扩散与经济表现：边际关联递减的跨国证据（Internet diffusion and economic performance: cross-country evidence of diminishing marginal associations）\n作者：Natália Teixeira、Sébastien Chantelot、Alexandra Fernandes\n摘要：用2010至2021年35国面板数据与双向固定效应模型，检验互联网渗透率与人均GDP的关联如何随扩散推进而变化。发现渗透率较低时两者显著正相关，随扩散深入边际关联持续减弱；结论在多种固定效应设定下稳健，但动态面板估计不显著，故作者只主张\"边际关联递减\"，不主张因果关系或先进数字技术收益递减。\n点评：互联网\"后来者红利\"随扩散缩水的跨国证据，稳健性边界交代清楚，可作数字鸿沟议题的引证素材。\n链接：https://doi.org/10.1080/10438599.2026.2782161"
+    },
+    {
+     "k": "p",
+     "t": "「创新与创业」"
+    },
+    {
+     "k": "p",
+     "t": "4. NBER 工作论文 w36158｜在美国创办新企业：创业的决定因素与回报（Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship）\n作者：Raj Chetty、Gaia Dossi、Matthew Smith、John Van Reenen 等\n摘要：用个人与企业纳税申报数据构建1000万创业者的匿名样本，考察创业倾向与回报的决定因素。分别以IPO财富冲击、本地行业招聘率波动、跨社区搬家年龄识别资金、早期职业经验、童年环境三条渠道的因果效应，发现早期在创业型行业的从业经验最重要；被\"推入\"创业者的回报不低于平均，说明现实中存在大量\"缺失的创业者\"。\n点评：Chetty团队\"机会洞察\"系列新作，三渠道因果识别精巧；\"早期职业经验重于资金\"直指创业人才培养政策。\n链接：https://www.nber.org/papers/w36158"
+    },
+    {
+     "k": "p",
+     "t": "「科学学与科技统计」"
+    },
+    {
+     "k": "p",
+     "t": "5. Quantitative Science Studies｜人工智能研究的主题相变：大规模证据与新兴主题预警信号（Topical Phase Transitions in Artificial Intelligence Research: Large-Scale Evidence and an Early-Warning Signature for Emerging Topics）\n作者：Rasul Khanbayov、Hasan Kurban\n摘要：用2017至2025年五大顶级AI会议（ACL、CVPR、ICLR、ICML、NeurIPS）8万余篇录用论文，发现AI主题呈\"相变\"式跃迁：长期边缘后在1至3年内跨会场爆发（如大语言模型、扩散模型），强化学习则平滑增长，可区分真跃迁与普通增长。用2017至2021年数据冻结四项预警签名，样本外检验精确率22.5%、召回率39%（基线12.2%），标记LLM推理、智能体等为2026至2028年监测主题。\n点评：把\"主题跃迁预警\"做成可复现的签名并开源，与弱信号监测思路高度契合，可迁移到其他技术领域。\n链接：https://doi.org/10.1162/qss.a.532"
+    },
+    {
+     "k": "p",
+     "t": "6. NBER 工作论文 w36148｜论学术期刊的新知识共享（On the Sharing of New Knowledge through Academic Journals）\n作者：Lorenzo Ductor、Marcel Fafchamps、Sanjeev Goyal、Fulin Guo\n摘要：用1970至2022年六个学科（经济学、物理学、数学、政治学、社会学、心理学）200万篇文章的引文网络，刻画综合类与专业类期刊在知识扩散中的角色。发现综合类期刊文章被更跨学科的读者引用、更具\"荣誉徽章\"效应；顶级综合刊对其他学科的开放性反而低于顶级专业刊；跨学科综合刊传播面最广，但其精英地位并非在所有学科都被认可。\n点评：两百万篇文章的大引文网络实证期刊体系的知识扩散分工，为学术评价与期刊政策讨论提供数据底座。\n链接：https://www.nber.org/papers/w36148"
+    },
+    {
+     "k": "p",
+     "t": "「AI for Science 与数据基建」"
+    },
+    {
+     "k": "p",
+     "t": "7. NBER 工作论文 w36156｜从扫描版中国族谱自动构建家族树的管线（An Automated Pipeline for Building Family Trees from Scanned Chinese Genealogies）\n作者：Yue Yu、Carol H. Shiue、Wolfgang Keller\n摘要：中国族谱是人类历史上连续时间最长的家庭记录之一，但数万部扫描本极少被量化研究利用，难点在于谱牒以版面空间表达亲缘、条目跨页散落。作者开发端到端自动管线：版面感知读取、结构化记录抽取、代际关系重建，抽样120部族谱恢复25万余名男性信息，父子链接与人工转录一致率97%，为\"版面本身承载信息\"的文献恢复结构化数据提供通用框架。\n点评：把扫描古籍变成结构化可复用数据，印证\"数据价值在结构\"，方法可推广到方志、家谱类文献数字化。\n链接：https://www.nber.org/papers/w36156"
+    },
+    {
+     "k": "p",
+     "t": "「教育经济」"
+    },
+    {
+     "k": "p",
+     "t": "8. NBER 工作论文 w36155｜罢课离场：学生主导停课的持久后果（Walking Out: The Lasting Consequences of Student-Led School Shutdowns）\n作者：Catalina Morales Lema、Cristina Riquelme、Sergio S. Urzúa\n摘要：以智利2011年学生运动（高中生占领学校停课数月）为自然实验，同市镇内受冲击与未受冲击学校对照，用2006至2016年行政数据做双重差分：受冲击学校12年级学生达到大学申请门槛的概率低4.6个百分点、接受高等教育概率低4.9个百分点，后续入读队列同样受损，新聘数学教师效能低0.06至0.08个标准差——临时停课通过改变\"谁来上、谁来教\"产生持久影响。\n点评：机制落在生源与师资结构变化而非单纯课时损失，为停课、撤校类教育冲击的评估提供新口径。\n链接：https://www.nber.org/papers/w36155"
+    },
+    {
+     "k": "p",
+     "t": "来源：Crossref 27 刊 + NBER 工作论文。需要精读某篇或补全作者，回复篇名即可。"
+    }
+   ],
+   "date": "2026-12-27",
+   "id": "文献概览/2026-12-27_Hermes_deepseek-v4-pro_文献概览",
+   "title": "今日文献概览 · 2026-12-27（27 刊 + NBER，arXiv 已排除）",
+   "type": "文献概览"
+  },
+  {
+   "blocks": [
+    {
+     "k": "p",
+     "t": "📡 科技统计雷达 · 2026-12-27（日更快检 · 覆盖：2026-12-25 至 12-27）"
+    },
+    {
+     "k": "p",
+     "t": "WIPO：窗口内无新发布（固定抓取正常）。"
+    },
+    {
+     "k": "p",
+     "t": "中国：\n1. 国家统计局《2026年1—11月份全国规模以上工业企业利润增长14.8%》12/27 发布（2026 年 1—11 月数据，增速按可比口径）/ 点评：电子行业利润同比翻番，高技术制造业、装备制造业利润分别 +51.3%、+18.8%；算力带动光纤、光缆制造利润 +6.6 倍、+1.7 倍，AI 需求沿芯片、光通信全链条传导，可作高技术产业景气月度监测。/ 链接：https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966160.html"
+    },
+    {
+     "k": "p",
+     "t": "其余各源窗口内无新发布：OECD（无新）；美国 NSF（NCSES 最新仍为 12/9《年度企业调查》，已收）；美国 DOE 与 EIA（无新）；欧盟 Eurostat（无新）；联合国（无新）；科技财政与预算（日本 FY2027 预算案 12/25 已收；美国 CR 拨款维持至 2027-03-19，窗口内无新动作）。"
+    },
+    {
+     "k": "p",
+     "t": "今日仅 1 条。"
+    },
+    {
+     "k": "p",
+     "t": "来源说明：固定监控 WIPO + 网络检索（检索时间 2026-12-27）。对某条想展开（指标口径/数据获取），回复编号即可。"
+    }
+   ],
+   "date": "2026-12-27",
+   "id": "统计雷达/2026-12-27_Hermes_deepseek-v4-pro_科技统计雷达",
+   "title": "科技统计雷达 · 2026-12-27（日更快检 · 覆盖：2026-12-25 至 12-27）",
+   "type": "统计雷达"
+  }
+ ]
+}

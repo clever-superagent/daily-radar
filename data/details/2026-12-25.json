@@ -53,8 +53,92 @@
     {
      "k": "item",
      "sub": "对2017至2025年DFG个人资助项目的研究数据管理作定量分析。",
-     "t": "[Quantitative Science Studies] 政策与提案之间：DFG个人资助项目研究数据管理的定量分析（2017–2025）（Between policy and proposal: A quantitative analysis of research data management in DFG individual grants (2017–2025)）",
+     "t": "[Quantitative Science Studies] 政策与提案之间：DFG个人资助项目研究数据管理的定量分析（2017–2025）（Between policy and proposal: A quantitative analysis of research data management in DFG individual grants (2017–2025)） 📰 每日简报 2026-12-25（10 条新）",
      "url": "https://doi.org/10.1162/qss.a.525"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "天文每日一图展示恒星形成区S106，形似雪天使。",
+     "t": "[NASA] APOD：2026年12月25日——恒星形成区S106：天界雪天使（APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨AI规避装置中内省盲区与观察者崩塌问题。",
+     "t": "[HF精选] 推理作为不在场证明：涌现式AI规避装置中的内省盲区与观察者崩塌（Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices）",
+     "url": "https://arxiv.org/abs/2612.34295"
+    },
+    {
+     "k": "item",
+     "sub": "研究语言模型如何观察并识别自身偏见。",
+     "t": "[HF精选] 语言模型作为自身偏见的观察者（Language Models as Observers of Their Own Bias）",
+     "url": "https://arxiv.org/abs/2612.34280"
+    },
+    {
+     "k": "item",
+     "sub": "提出Human-Venus视觉语言模型，聚焦以人为中心的图像视频理解。",
+     "t": "[HF精选] Human-Venus：面向以人为中心的图像与视频理解的视觉语言模型（Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding）",
+     "url": "https://arxiv.org/abs/2612.32047"
+    },
+    {
+     "k": "item",
+     "sub": "研究断连智能体在陈旧状态下的预算化策略租约与安全弃权。",
+     "t": "[arXiv] [cs.AI] 断连智能体何时可行动？预算化策略租约与陈旧状态下的安全弃权（[cs.AI] When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State）",
+     "url": "http://arxiv.org/abs/2612.41317v1"
+    },
+    {
+     "k": "item",
+     "sub": "比较Meta Audiobox自动音频美学评分与人类感知音乐复杂度。",
+     "t": "[arXiv] [cs.AI] 人类与AI：Meta Audiobox的自动音频美学评分是否与人类感知的音乐复杂度重合？流行鼓点模式研究（[cs.AI] Human vs. AI: Do Automated Audio Aesthetic Scores By Meta Audiobox Overlap with Human Perceived Music Complexity? A Study of Popular Drum Patterns）",
+     "url": "http://arxiv.org/abs/2612.41032v1"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "呼吁全球共同行动，捍卫自由开放的互联网。",
+     "t": "[EFF] 迎难而上：为自由互联网而战的全球行动（Meeting the Moment: A Global Fight for a Free Internet）",
+     "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "METR在Anthropic发布的一份控制相关报告。",
+     "t": "[Zvi] METR在Anthropic：控制报告（METR at Anthropic: The Control Report）",
+     "url": "https://thezvi.wordpress.com/2026/12/25/metr-at-anthropic-the-control-report/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "提出理论解释现有产品线对企业创新与商业化激励的影响。",
+     "t": "[Research Policy] 产品蚕食、企业重组与创新：现有产品线如何影响企业创新与商业化激励的理论（Product cannibalization, corporate restructuring, and innovation: A theory of how existing product lines affect firms’ innovation and commercialization incentives）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105666"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨LLM辅助写作对不同章节及学术影响的不均等作用。",
+     "t": "[Journal of Informetrics] 并非所有章节都平等：LLM辅助写作与学术影响（Not all sections are equal: LLM-assisted writing and scholarly impact）",
+     "url": "https://doi.org/10.1016/j.joi.2026.101921"
     }
    ],
    "date": "2026-12-25",

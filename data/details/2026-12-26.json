@@ -1,0 +1,68 @@
+{
+ "cards": [
+  {
+   "blocks": [
+    {
+     "k": "h",
+     "t": "美国政府·机构 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "天文每日一图展示米勒的《星夜》。",
+     "t": "[NASA] APOD：2026年12月26日——让-弗朗索瓦·米勒的《星夜》（APOD: 2026 December 26 – Starry Night by Jean-François Millet）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "评估AI智能体自我改进框架的能力。",
+     "t": "[HF精选] RSIBench：AI智能体能否改进自身框架？（RSIBench: Can AI Agents Improve Their Own Harnesses?）",
+     "url": "https://arxiv.org/abs/2612.41450"
+    },
+    {
+     "k": "item",
+     "sub": "提出EmbodiedPerf以刻画并优化具身AI执行。",
+     "t": "[HF精选] 从政策到系统：用EmbodiedPerf刻画并优化具身AI执行（From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf）",
+     "url": "https://arxiv.org/abs/2612.40954"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨如何重新掌控个人数据。",
+     "t": "[EFF] 把握时机：夺回你的数据控制权（Meeting the Moment: Reclaiming Control of Your Data）",
+     "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "METR在Anthropic发布的失准报告。",
+     "t": "[Zvi] METR在Anthropic：失准报告（METR at Anthropic: The Misalignment Report）",
+     "url": "https://thezvi.wordpress.com/2026/12/26/metr-at-anthropic-the-misalignment-report/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "分析医生抵制职业逻辑去合法化并转向创业。",
+     "t": "[Administrative Science Quarterly] 同行者：当医生抵制职业逻辑被去合法化并拥抱创业（The Company They Keep: When Physicians Resist Delegitimation of Their Professional Logic and Embrace Entrepreneurship）",
+     "url": "https://doi.org/10.1177/00018392261511901"
+    }
+   ],
+   "date": "2026-12-26",
+   "id": "产业动态/2026-12-26",
+   "title": "📰 每日简报 2026-12-26",
+   "type": "产业动态"
+  }
+ ]
+}
