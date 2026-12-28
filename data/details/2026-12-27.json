@@ -3,6 +3,54 @@
   {
    "blocks": [
     {
+     "k": "h",
+     "t": "美国政府·机构 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "天文每日一图展示芒玉瀑布上空的双子座流星雨。",
+     "t": "[NASA] APOD：2026年12月27日：芒玉瀑布上空的双子座流星雨（APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "介绍为Gemini增设的专用密码分析安全防护措施。",
+     "t": "[DeepMind] 为Gemini提供专用密码分析防护（Dedicated cryptanalysis safeguards for Gemini）",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "呼吁抓住时机，建设没有大规模监控的未来。",
+     "t": "[EFF] 把握时机：构建无大规模监控的未来（Meeting the Moment: Building a Future Without Mass Surveillance）",
+     "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "一篇题为“婚礼颂”的作品，内容围绕婚礼展开。",
+     "t": "[Zvi] 婚礼颂（Ode to a Wedding）",
+     "url": "https://thezvi.wordpress.com/2026/12/27/ode-to-a-wedding/"
+    }
+   ],
+   "date": "2026-12-27",
+   "id": "产业动态/2026-12-27",
+   "title": "📰 每日简报 2026-12-27",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
      "k": "p",
      "t": "📅 报告日历 12月27日"
     },
