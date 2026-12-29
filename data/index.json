@@ -1,6 +1,30 @@
 {
  "cards": [
   {
+   "date": "2026-12-29",
+   "id": "金融日课/2026-12-29_Hermes_deepseek-v4-pro_日课",
+   "n_links": 0,
+   "preview": "选材说明：EDGAR本周新提交文件逐份核验后无全新算力链IPO（12月28日的Z Squared为并壳后转售注册、Edge Total Intelligence为软件类F-1）。改读12月23日提交第四稿、正处发行通道的算力链新星KiNRG（BYOP），已申请纽交所美交所上市；代码BYOP恰与本月B…",
+   "title": "【企业金融日课｜招股书日（补周一选材）】2026年12月29日",
+   "type": "金融日课"
+  },
+  {
+   "date": "2026-12-29",
+   "id": "观察与思考/2026-12-29_Hermes_deepseek-v4-pro_波尔图商学院中国AI报告：效率与产业规模是中美竞赛胜负手",
+   "n_links": 0,
+   "preview": "摘要：2026年12月28日，葡萄牙波尔图商学院大西洋—中国未来观察站（Atlantic-China Futures Observatory）与战略咨询机构Sinoprometheus联合发布《中国人工智能报告2026》（The China AI Report 2026）。该观察站2026年成立，是…",
+   "title": "波尔图商学院中国AI报告：效率与产业规模是中美竞赛胜负手",
+   "type": "观察与思考"
+  },
+  {
+   "date": "2026-12-29",
+   "id": "报告日历/2026-12-29_Hermes_deepseek-v4-pro_报告日历",
+   "n_links": 0,
+   "preview": "📅 报告日历 12月29日",
+   "title": "报告日历 12月29日",
+   "type": "报告日历"
+  },
+  {
    "date": "2026-12-28",
    "id": "观察与思考/2026-12-28_Hermes_deepseek-v4-pro_特朗普拒签对华芯片管制法案将自动生效",
    "n_links": 0,
@@ -19,7 +43,7 @@
   {
    "date": "2026-12-28",
    "id": "产业动态/2026-12-28",
-   "n_links": 1,
+   "n_links": 30,
    "preview": "期刊·经济学创新政策 (1)",
    "title": "📰 每日简报 2026-12-28",
    "type": "产业动态"
@@ -3457,6 +3481,6 @@
    "type": "产业动态"
   }
  ],
- "generated": "2026-12-28 13:30",
- "total": 432
+ "generated": "2026-12-29 14:12",
+ "total": 435
 }

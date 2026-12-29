@@ -9,8 +9,214 @@
     {
      "k": "item",
      "sub": "基于法国证据，探讨AI培训对博士生职业发展的影响。",
-     "t": "[Research Policy] AI培训是否影响博士生职业发展？来自法国的证据（Does training in AI affect PhD students' careers? Evidence from France）",
+     "t": "[Research Policy] AI培训是否影响博士生职业发展？来自法国的证据（Does training in AI affect PhD students' careers? Evidence from France） 📰 每日简报 2026-12-28（29 条新）",
      "url": "https://doi.org/10.1016/j.respol.2026.105667"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "NASA与协定伙伴共同推进月球探索进展。",
+     "t": "[NASA] NASA与《阿尔忒弥斯协定》伙伴推动月球探索势头（NASA, Artemis Accords Partners Build Momentum for Lunar Exploration）",
+     "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
+    },
+    {
+     "k": "item",
+     "sub": "介绍CSDA项目对商业卫星数据的评估流程。",
+     "t": "[NASA] 从采购到应用：CSDA项目如何评估商业卫星数据（From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data）",
+     "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"
+    },
+    {
+     "k": "item",
+     "sub": "韦布望远镜让此前隐藏的恒星显现。",
+     "t": "[NASA] 韦布望远镜揭示隐藏恒星（Webb Telescope Brings Hidden Stars to Light）",
+     "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
+    },
+    {
+     "k": "item",
+     "sub": "展示马尼托巴上空出现的月华、月晕与弧光。",
+     "t": "[NASA] 每日天文一图：2026年12月28日——马尼托巴上空的月华、月晕与弧光（APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
+    },
+    {
+     "k": "item",
+     "sub": "标题信息有限，仅表明为迈向2027年的倒计时系列之一。",
+     "t": "[NASA] 倒计时迈向2027：四（Counting Down to 2027: Four）",
+     "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "提出校正全美雷达降雨误差概率偏差的深度学习框架。",
+     "t": "[HF精选] 产品误差网络：面向全美雷达降雨误差概率偏差校正的深度学习框架（Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS）",
+     "url": "https://arxiv.org/abs/2612.40160"
+    },
+    {
+     "k": "item",
+     "sub": "提出在学习新技能时仍保持音频忠实的JEV模型。",
+     "t": "[HF精选] AF-JEV：在学习新技能时持续聆听的音频忠实JEV模型（AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills）",
+     "url": "https://arxiv.org/abs/2612.38166"
+    },
+    {
+     "k": "item",
+     "sub": "研究面向机器人控制的运动世界模型。",
+     "t": "[HF精选] 用于机器人控制的运动世界模型（Motion World Models for Robot Control）",
+     "url": "https://arxiv.org/abs/2612.41448"
+    },
+    {
+     "k": "item",
+     "sub": "提出用于视频制作自动化的全栈智能体框架。",
+     "t": "[HF精选] UniVA-Skill：面向视频制作自动化的全栈智能体框架（UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation）",
+     "url": "https://arxiv.org/abs/2612.37753"
+    },
+    {
+     "k": "item",
+     "sub": "提出以数据-时间策略引导LLM智能体的方法。",
+     "t": "[HF精选] 别只标记错误，要给模型指明前路——SteerGen：用数据-时间策略引导LLM智能体（Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies）",
+     "url": "https://arxiv.org/abs/2612.39241"
+    },
+    {
+     "k": "h",
+     "t": "产业发布 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "介绍用搜索功能坚持2027年目标的六种方法。",
+     "t": "[GoogleAI] 借助搜索坚持2027年决心的6种方法（6 ways to stick to your 2027 resolutions with Search）",
+     "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "呼吁建设让人工智能惠及所有人的未来。",
+     "t": "[EFF] 把握当下：构建人工智能服务所有人的未来（Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us）",
+     "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us"
+    },
+    {
+     "k": "item",
+     "sub": "展望智能体AI如何改变2027年的购物体验。",
+     "t": "[麦肯锡] 2027年五大电商趋势：智能体AI如何重塑购物方式（Five ecommerce trends in 2027: How agentic AI will reshape the way we shop）",
+     "url": "https://www.mckinsey.com/cn/our-insights/our-insights/five-ecommerce-trends-in-2027-how-agentic-ai-will-reshape-the-way-we-shop"
+    },
+    {
+     "k": "item",
+     "sub": "分析全球AI竞争对中间走廊格局的影响。",
+     "t": "[CSIS] 全球AI竞赛如何重塑中间走廊（How the Global AI Race Is Reshaping the Middle Corridor）",
+     "url": "https://www.csis.org/analysis/how-global-ai-race-reshaping-middle-corridor"
+    },
+    {
+     "k": "item",
+     "sub": "讨论美国袭击古巴后的可能走向。",
+     "t": "[CSIS] 美国袭击古巴——接下来会怎样？（The United States Attacks Cuba—What’s Next?）",
+     "url": "https://www.csis.org/analysis/united-states-attacks-cuba-whats-next"
+    },
+    {
+     "k": "item",
+     "sub": "汇总2026年12月23日各州相关动态。",
+     "t": "[CSIS] 各州周报：2026年12月23日（States Weekly: December 23, 2026）",
+     "url": "https://www.csis.org/analysis/states-weekly-december-23-2026"
+    },
+    {
+     "k": "item",
+     "sub": "探讨紧急状态教育从临时例外转向制度化体系。",
+     "t": "[布鲁金斯] 2030年后的紧急状态教育：从例外走向体系（Education in emergencies post-2030: From exceptions to systems）",
+     "url": "https://www.brookings.edu/articles/education-in-emergencies-post-2030/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "该模型能力强，但存在明显问题。",
+     "t": "[Zvi] Claude Opus 5.6 能力出众但问题不少（Claude Opus 5.6 Is Capable But Troubled）",
+     "url": "https://thezvi.wordpress.com/2026/12/28/claude-opus-5-6-is-capable-but-troubled/"
+    },
+    {
+     "k": "h",
+     "t": "工作论文 (8)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨人工智能在交易应用中的边界与限制。",
+     "t": "[NBER] AI交易的局限（The Limits of AI Trading -- by Winston Wei Dou, Itay Goldstein, Zigang Li, Liyan Yang）",
+     "url": "https://www.nber.org/papers/w36170#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "讨论AI“苦涩教训”在何种条件下适用。",
+     "t": "[NBER] AI的“苦涩教训”何时成立？（When Does AI's Bitter Lesson Hold? -- by Joshua S. Gans）",
+     "url": "https://www.nber.org/papers/w36172#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "分析数据中心反对声浪给AI扩张带来的政治风险。",
+     "t": "[NBER] 数据中心反弹与AI建设扩张的政治风险（Data-Center Backlash and Political Risk to the AI Build-Out -- by Junho Choi, Harrison Hong）",
+     "url": "https://www.nber.org/papers/w36180#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "从理论与证据探讨去风险化下的最优关税。",
+     "t": "[NBER] 战略脆弱性与最优关税：去风险化的理论与证据（Strategic Vulnerability and Optimal Tariffs: Theory and Evidence on De-risking -- by Ahmad Lashkaripour, Ina Simonovska）",
+     "url": "https://www.nber.org/papers/w36182#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "介绍科研人员如何借助Claude开展科学发现。",
+     "t": "[NBER] AI助力科学发现：研究人员如何使用Claude（AI for Scientific Discovery: How Researchers Use Claude -- by Johannes Hermle, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim N. Massenkoff, Peter McCrory）",
+     "url": "https://www.nber.org/papers/w36184#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "研究生产网络在风险配置中的静态与动态效应。",
+     "t": "[NBER] 作为风险配置技术的生产网络：静态中性与动态非中性（Production Networks as Risk-Allocation Technologies: Static Neutrality and Dynamic Non-Neutrality -- by Andre Victor D. Luduvice, Eugenio I. Rojas, Felipe Saffie）",
+     "url": "https://www.nber.org/papers/w36186#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "提出面向高等教育的动态匹配式劳动力资助方案。",
+     "t": "[NBER] 面向高等教育的动态匹配劳动力资助（Dynamically Aligned Workforce Grant Aid for Postsecondary Education -- by Rajeev Darolia, Chuanyi Guo, Kangwook Noh, Emily Wilcox Walls, Ron Zimmer）",
+     "url": "https://www.nber.org/papers/w36192#fromrss"
+    },
+    {
+     "k": "item",
+     "sub": "以新数据和链接算法重新检验历史移民同化与流动性。",
+     "t": "[NBER] 用新数据与链接算法重审历史移民同化与流动性结果（Revisiting Results on Historical Immigrant Assimilation and Mobility with New Data and Linking Algorithms -- by Ran Abramitzky, Leah Platt Boustan, Katherine Eriksson, Mi Liu）",
+     "url": "https://www.nber.org/papers/w36208#fromrss"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨人机冗余设计中的信息、激励与操作者困境。",
+     "t": "[Management Science] 设计人机冗余：信息、激励与操作者的困境（Designing Human-Automation Redundancy: Information, Incentives, and the Operator’s Dilemma）",
+     "url": "https://doi.org/10.1287/mnsc.2025.00881"
+    },
+    {
+     "k": "item",
+     "sub": "提出虚假信号理论解释前沿技术收购中的技术注水。",
+     "t": "[Administrative Science Quarterly] 买者当心：解释前沿技术收购中技术注水的虚假信号理论（Caveat Emptor: A Theory of False Signaling to Explain Technology Padding in Frontier-Technology Acquisitions）",
+     "url": "https://doi.org/10.1177/00018392261509131"
+    },
+    {
+     "k": "h",
+     "t": "期刊·科学学/科技统计 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "指出德里周边空气污染问题仍未改善。",
+     "t": "[Proceedings of the National Academy of Sciences] 德里后院依旧没有清新空气（No breath of fresh air in Delhi’s backyard）",
+     "url": "https://doi.org/10.1073/pnas.2637865124"
     }
    ],
    "date": "2026-12-28",
