@@ -4,6 +4,174 @@
    "blocks": [
     {
      "k": "h",
+     "t": "政府法规·美国 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "标题聚焦美国大容量电力系统的安全保障。",
+     "t": "[Energy Department] 保障美国大容量电力系统安全（Securing the United States Bulk-Power System）",
+     "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system"
+    },
+    {
+     "k": "h",
+     "t": "美国政府·机构 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "美国政府就后量子密码发布后续联合声明。",
+     "t": "[NIST] 美国政府后量子密码后续联合声明（USG Follow-Up Joint Statement on Post Quantum Cryptography）",
+     "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+    },
+    {
+     "k": "item",
+     "sub": "介绍2026年NASA工程与安全中心荣誉奖。",
+     "t": "[NASA] 2026年NASA工程与安全中心荣誉奖（2026 NASA Engineering & Safety Center Honor Awards）",
+     "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+    },
+    {
+     "k": "item",
+     "sub": "解析阿尔忒弥斯3号短堆加注测试倒计时。",
+     "t": "[NASA] NASA阿尔忒弥斯3号短堆加注测试倒计时解析（NASA’s Artemis III Short Stack Tanking Test Countdown Explained）",
+     "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+    },
+    {
+     "k": "item",
+     "sub": "技术公告涉及高氧环境使用的机织物。",
+     "t": "[NASA] TB 26-11：高氧环境用机织物（TB 26-11: Woven Fabric for Use in a High Oxygen Environment）",
+     "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+    },
+    {
+     "k": "item",
+     "sub": "标题呈现白雪覆盖的芝加哥景象。",
+     "t": "[NASA] 白雪覆盖的芝加哥（Snowy Chicago）",
+     "url": "https://www.nasa.gov/image-article/snowy-chicago/"
+    },
+    {
+     "k": "item",
+     "sub": "天文每日一图展示新年之路上的双子座流星雨。",
+     "t": "[NASA] APOD：2026年12月30日——新年之路上的双子座流星雨（APOD: 2026 December 30 – Geminids Above the Road to a New Year）",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+    },
+    {
+     "k": "h",
+     "t": "arXiv精选 (5)"
+    },
+    {
+     "k": "item",
+     "sub": "提出用机器人中心点图扩展机器人学习的方法。",
+     "t": "[HF精选] PointmapVLA：以机器人中心点图扩展机器人学习（PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps）",
+     "url": "https://arxiv.org/abs/2612.43639"
+    },
+    {
+     "k": "item",
+     "sub": "用特权蒸馏压缩推理并加速机器人使用智能体训练。",
+     "t": "[HF精选] Robota-PD：通过特权蒸馏压缩推理并加速机器人使用智能体训练（Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation）",
+     "url": "https://arxiv.org/abs/2612.46308"
+    },
+    {
+     "k": "item",
+     "sub": "研究如何验证机器人策略的自动评估器。",
+     "t": "[arXiv] [cs.AI] 选择遗憾：验证机器人策略的自动评估器（[cs.AI] Selection Regret: Validating Automatic Evaluators for Robot Policies）",
+     "url": "http://arxiv.org/abs/2612.47170v1"
+    },
+    {
+     "k": "item",
+     "sub": "衡量智能体系统陈述安全与执行安全之间的差距。",
+     "t": "[arXiv] [cs.AI] 言安全而行不安全：衡量智能体系统陈述与执行的安全差距（[cs.AI] Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems）",
+     "url": "http://arxiv.org/abs/2612.46899v1"
+    },
+    {
+     "k": "item",
+     "sub": "提出在行动同时进行全双工人机交互的DuoRUA。",
+     "t": "[arXiv] [cs.AI] DuoRUA：边行动边进行全双工人机交互（[cs.AI] DuoRUA: Full-Duplex Human-Robot Interaction While Acting）",
+     "url": "http://arxiv.org/abs/2612.46803v1"
+    },
+    {
+     "k": "h",
+     "t": "智库报告 (2)"
+    },
+    {
+     "k": "item",
+     "sub": "标题呼吁在2027年把握时机并建设未来。",
+     "t": "[EFF] 把握当下，共建2027年未来（Meeting the Moment and Building the Future in 2027）",
+     "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-and-building-future-2027"
+    },
+    {
+     "k": "item",
+     "sub": "标题追问美国医疗成本曲线是否已被压低。",
+     "t": "[布鲁金斯] 美国是否压低了医疗成本曲线？（Has the United States bent the health care cost curve?）",
+     "url": "https://www.brookings.edu/articles/has-the-united-states-bent-the-health-care-cost-curve/"
+    },
+    {
+     "k": "h",
+     "t": "独立通讯 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "标题涉及Anthropic与对齐议题。",
+     "t": "[Zvi] Anthropic与对齐（Anthropic and Alignment）",
+     "url": "https://thezvi.wordpress.com/2026/12/30/anthropic-and-alignment/"
+    },
+    {
+     "k": "h",
+     "t": "期刊·经济学创新政策 (6)"
+    },
+    {
+     "k": "item",
+     "sub": "探讨企业政治活动与撒哈拉以南非洲新产品开发的关系。",
+     "t": "[Research Policy] 企业政治活动与创新：撒哈拉以南非洲的模仿式与创新式新产品开发（Corporate political activity and innovation: Imitative vs. innovative new product development in sub-Saharan Africa）",
+     "url": "https://doi.org/10.1016/j.respol.2026.105690"
+    },
+    {
+     "k": "item",
+     "sub": "标题关注高技能移民对美国创新的贡献。",
+     "t": "[American Economic Review] 高技能移民对美国创新的贡献（The Contribution of High-Skilled Immigrants to Innovation in the United States）",
+     "url": "https://doi.org/10.1257/aer.20230421"
+    },
+    {
+     "k": "item",
+     "sub": "研究管理者商业教育对美丹工资与劳动份额的影响。",
+     "t": "[American Economic Review] 租金分享的日食：管理者商业教育对美国与丹麦工资及劳动份额的影响（Eclipse of Rent Sharing: The Effects of Managers’ Business Education on Wages and the Labor Share in the United States and Denmark）",
+     "url": "https://doi.org/10.1257/aer.20231640"
+    },
+    {
+     "k": "item",
+     "sub": "标题关注空气污染对生存的长期影响。",
+     "t": "[American Economic Review] 空气污染对生存的长期影响（The Long-Run Effect of Air Pollution on Survival）",
+     "url": "https://doi.org/10.1257/aer.20240584"
+    },
+    {
+     "k": "item",
+     "sub": "探讨灵活劳动合同与创新中合同类型和技能的作用。",
+     "t": "[Economics of Innovation and New Technology] 灵活劳动合同与创新：合同类型与技能的作用（Flexible labor contracts and innovation: the role of contract types and skills）",
+     "url": "https://doi.org/10.1080/10438599.2026.2776416"
+    },
+    {
+     "k": "item",
+     "sub": "研究伦理与监管治理如何影响新兴技术的信任和期望。",
+     "t": "[Science and Public Policy] 理解研究伦理与监管治理如何塑造对新兴技术的信任和社会期望（Understanding how research ethics and regulatory governance shape trust and societal expectations of emerging technologies）",
+     "url": "https://doi.org/10.1093/scipol/scag104"
+    },
+    {
+     "k": "h",
+     "t": "期刊·管理学 (1)"
+    },
+    {
+     "k": "item",
+     "sub": "提出求解高维随机联合补货问题的计算方法。",
+     "t": "[Management Science] 求解高维随机联合补货问题的计算方法（A Computational Method for Solving the Stochastic Joint Replenishment Problem in High Dimensions）",
+     "url": "https://doi.org/10.1287/mnsc.2025.05068"
+    }
+   ],
+   "date": "2026-12-30",
+   "id": "产业动态/2026-12-30",
+   "title": "📰 每日简报 2026-12-30",
+   "type": "产业动态"
+  },
+  {
+   "blocks": [
+    {
+     "k": "h",
      "t": "美防部将长鑫存储移出1260H涉军企业清单：程序纠偏未改管制基本面"
     },
     {
